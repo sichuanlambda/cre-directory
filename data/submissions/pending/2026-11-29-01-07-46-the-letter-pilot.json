@@ -1,0 +1,15 @@
+{
+  "tool_name": "The Letter Pilot",
+  "website": "https://theletterpilot.com/solutions/hoa-mailing",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "Property Management",
+  "description": "Property managers use a web dashboard to send individual or bulk USPS letters and track Certified Mail.",
+  "pricing": "Pay per mailed piece with no subscription. First-Class bulk mail starts at $2.99 per piece.",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "Upload one letter and a recipient list, review the total before sending, and find Certified Mail tracking and mailing records in the dashboard.",
+  "screenshot_urls": "",
+  "submitted_at": "2026-11-29T01:07:46.563Z",
+  "source": "web-form",
+  "status": "pending"
+}
