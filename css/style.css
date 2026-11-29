@@ -137,7 +137,9 @@ nav .nav-links a.active { color: var(--white); background: rgba(255,255,255,0.12
 .cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
 
 /* Category Carousel */
-.cat-carousel-wrapper { overflow: visible; position: relative; clip-path: inset(-10px -0px -10px -0px); }
+/* overflow-x: clip hides off-screen cards without widening the page (clip-path did not);
+   overflow-y stays visible so the hover lift is not cut off. overflow: hidden is the fallback. */
+.cat-carousel-wrapper { position: relative; overflow: hidden; overflow-x: clip; overflow-y: visible; }
 .cat-carousel { display: flex; gap: 20px; transition: transform 0.4s ease; }
 .cat-carousel-card {
   flex: 0 0 calc(50% - 10px);
@@ -493,6 +495,8 @@ a.product-card-link:hover {
 .carousel-btn:hover { border-color: var(--accent); color: var(--accent); }
 .carousel-btn.prev { left: -17px; }
 .carousel-btn.next { right: -17px; }
+/* Homepage category carousel buttons sit in the heading row, not over a track */
+.carousel-nav .carousel-btn { position: static; transform: none; }
 
 /* Bottom CTA */
 .bottom-cta { text-align: center; padding: 36px; background: var(--gray-50); border-radius: var(--radius-lg); margin-bottom: 28px; }
