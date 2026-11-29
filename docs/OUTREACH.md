@@ -14,8 +14,9 @@ https://cresoftware.tech/products/[slug]/
 
 A couple of things you can do with it:
 
-- Add the "Listed on" badge to your site (embed code is at the bottom of your
-  listing page). It links straight back to your listing.
+- Add your badge to your site: https://cresoftware.tech/badges/?p=[slug]
+  It links straight back to your listing. Tools ranked in one of our buyer's
+  guides also get a "Top N" badge there.
 - If anything in the listing is off (pricing, features, positioning), reply
   and we'll fix it. Free, always.
 
