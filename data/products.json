@@ -1851,16 +1851,25 @@
       }
     ],
     "pricing": {
-      "model": "Subscription",
-      "starting_price": "From $125/user/month",
+      "model": "Quote-based",
       "billing_options": [],
       "free_trial": false,
       "free_tier": false,
       "plans": [
         {
-          "name": "Solutions",
-          "price": "Starting at $125 per user per month",
-          "description": "Detailed pricing through a demo request; larger organizations go to enterprise sales."
+          "name": "Essentials",
+          "price": "Contact for pricing",
+          "description": "System of record: contacts, marketing documents, listing sites, syndication and deals."
+        },
+        {
+          "name": "Core",
+          "price": "Contact for pricing",
+          "description": "Adds the Otto AI assistant for every seat, owner contact data, drip campaigns, commissions and QuickBooks sync."
+        },
+        {
+          "name": "Signature",
+          "price": "Contact for pricing",
+          "description": "Adds custom home pages, roles, reports and AI agents. All packages are billed per user, per month."
         }
       ]
     },
@@ -1921,11 +1930,11 @@
         "Buildout alternatives"
       ]
     },
-    "last_updated": "2026-10-25",
+    "last_updated": "2026-11-30",
     "is_verified": true,
     "is_featured": true,
     "domain": "buildout.com",
-    "pricing_model": "Subscription",
+    "pricing_model": "Quote-based",
     "is_free": false,
     "tagline": "Marketing and deal management made easy.",
     "property_types": [
@@ -7910,7 +7919,7 @@
     "url": "https://www.placer.ai",
     "logo_url": "/img/logos/placer.png",
     "headline": "Location analytics and foot traffic intelligence",
-    "description": "Placer.ai is the leading location intelligence and foot traffic analytics platform for commercial real estate, retail, and hospitality. It provides granular foot traffic data, visitor demographics, trade area analysis, and competitive benchmarking for any physical location in the US. CRE professionals use Placer.ai to evaluate investment properties, assess retail tenant performance, analyze market trends, and inform site selection decisions. The platform offers a free edition alongside custom plans with an API, data feeds and, for enterprise accounts, an MCP server that lets AI assistants run Placer analyses, processing data from a de-identified mobile panel with 92%+ accuracy.",
+    "description": "Placer.ai is the leading location intelligence and foot traffic analytics platform for commercial real estate, retail, and hospitality. It provides granular foot traffic data, visitor demographics, trade area analysis, and competitive benchmarking for any physical location in the US. CRE professionals use Placer.ai to evaluate investment properties, assess retail tenant performance, analyze market trends, and inform site selection decisions. Placer.ai publishes free public tools such as chain analysis and industry trends alongside custom plans with an API, data feeds and, for enterprise accounts, an MCP server that lets AI assistants run Placer analyses, processing data from a de-identified mobile panel with 92%+ accuracy.",
     "short_description": "Location analytics platform providing foot traffic intelligence and consumer behavior insights.",
     "target_audience": {
       "roles": [
@@ -8014,21 +8023,14 @@
       }
     ],
     "pricing": {
-      "model": "Freemium",
-      "starting_price": "Free",
+      "model": "Quote-based",
+      "starting_price": "Custom quote (free public tools)",
       "billing_options": [
         "Annual"
       ],
       "free_trial": false,
-      "free_tier": true,
+      "free_tier": false,
       "plans": [
-        {
-          "name": "Free",
-          "price": "Free",
-          "features": [
-            "Free edition of the platform"
-          ]
-        },
         {
           "name": "Custom plans",
           "price": "Contact for pricing",
@@ -8057,7 +8059,7 @@
     ],
     "video_url": null,
     "pros": [
-      "Free dashboard provides real value for quick lookups and basic analysis",
+      "Free public tools for chain analysis and industry trends",
       "92%+ accuracy with best-in-class mobile data science methodology",
       "Unique foot traffic data unavailable from traditional CRE data providers",
       "Powerful for retail CRE, tenant performance, site selection, and trade area analysis",
@@ -8112,7 +8114,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-10-22",
+    "last_updated": "2026-11-30",
     "is_verified": false,
     "is_featured": false,
     "domain": "placer.ai",
@@ -8162,7 +8164,7 @@
     "url": "https://plotzy.ai",
     "logo_url": "/img/logos/Plotzy.png",
     "headline": "Find & Research Parcels with AI",
-    "description": "Plotzy is an AI-powered parcel and zoning research platform for commercial real estate brokers, land acquisition teams, developers and investors. It covers 150M+ parcels across 3,200+ US counties, updated bi-weekly, and attaches a two-level zoning designation to every parcel so you can search by permitted use, lot size, land use, assessed value, owner type and sale date instead of decoding municipal code parcel by parcel. A Zoning AI chat answers code questions in plain language, FEMA flood layers and satellite basemaps sit on the same map, and owner contact lookup, folders, deal notes and CSV export turn a search into a prospect list. Pricing is published and month to month: Starter at $180/month, Production at $300/month with sub-level zoning filters and 100 owner contacts a month, and a custom Scale plan with API access and integrations. A 7-day free trial on the Production plan needs no credit card. The product is still labeled beta, and sub-level zoning depth varies by municipality.",
+    "description": "Plotzy is an AI-powered parcel and zoning research platform for commercial real estate brokers, land acquisition teams, developers and investors. It covers 150M+ parcels across 3,200+ US counties, updated bi-weekly, and attaches a two-level zoning designation to every parcel so you can search by permitted use, lot size, land use, assessed value, owner type and sale date instead of decoding municipal code parcel by parcel. A Zoning AI chat answers code questions in plain language, FEMA flood layers and satellite basemaps sit on the same map, and owner contact lookup, folders, deal notes and CSV export turn a search into a prospect list. Pricing is published and month to month: Scout at $85/month ($935 a year), Starter at $180/month, Production at $300/month with sub-level zoning filters and 50 owner contacts a month, and a custom Scale plan with API access and integrations. A one-time free trial (50 parcel lookups and 5 owner contact lookups) needs no credit card. The product is still labeled beta, and sub-level zoning depth varies by municipality.",
     "short_description": "AI parcel search with two-level zoning, owner contacts and exports across 150M+ US parcels.",
     "target_audience": {
       "roles": [
@@ -8239,13 +8241,25 @@
     ],
     "pricing": {
       "model": "Subscription",
-      "starting_price": "$180/month",
+      "starting_price": "$85/month",
       "billing_options": [
-        "Monthly"
+        "Monthly",
+        "Annual"
       ],
       "free_trial": true,
       "free_tier": false,
       "plans": [
+        {
+          "name": "Scout",
+          "price": "$85",
+          "period": "monthly",
+          "features": [
+            "Same tools as Starter, for lighter use",
+            "300 parcel lookups a month",
+            "15 owner contact lookups a month",
+            "$935 a year billed annually"
+          ]
+        },
         {
           "name": "Starter",
           "price": "$180",
@@ -8253,8 +8267,8 @@
           "features": [
             "Nationwide parcel search and filters",
             "Two-level zoning on every parcel",
-            "About 1,000 parcel lookups a month",
-            "25 owner contact lookups a month",
+            "750 parcel lookups a month",
+            "30 owner contact lookups a month",
             "Folders, notes and CSV export",
             "Saved searches"
           ]
@@ -8266,8 +8280,8 @@
           "features": [
             "Everything in Starter",
             "Sub-level zoning filters",
-            "About 2,000 parcel lookups a month",
-            "100 owner contact lookups a month",
+            "1,250 parcel lookups a month",
+            "50 owner contact lookups a month",
             "Zoning AI chat (included in beta)",
             "FEMA flood and map layers"
           ]
@@ -8304,15 +8318,15 @@
       "Nationwide coverage: 150M+ parcels across 3,200+ counties, updated bi-weekly",
       "Two-level zoning on every parcel, with sub-level filters for finding sites by permitted use",
       "Owner contact lookup, folders, notes and CSV export in the same workflow as search",
-      "Published month-to-month pricing and a 7-day trial with no credit card",
+      "Published month-to-month pricing and a free trial with no credit card",
       "Zoning AI chat answers code questions without reading the ordinance"
     ],
     "cons": [
       "Still labeled beta; sub-level zoning depth varies by municipality",
-      "Owner contacts are metered (25 a month on Starter, 100 on Production)",
+      "Owner contacts are metered (15 a month on Scout, 30 on Starter, 50 on Production)",
       "No debt, mortgage, lease or sales comp data",
       "API access and custom integrations only on the Scale plan",
-      "Starter and Production are marked pre-launch pricing"
+      "Scout, Starter and Production are marked pre-launch pricing"
     ],
     "integrations": [],
     "company": {
@@ -8341,7 +8355,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-10-25",
+    "last_updated": "2026-11-30",
     "is_verified": true,
     "is_featured": true,
     "domain": "plotzy.ai",
@@ -10135,7 +10149,7 @@
     "url": "https://www.buildout.com/solutions/rethink-by-buildout",
     "logo_url": "/img/logos/rethink-crm.png",
     "headline": "Commercial real estate CRM built by brokers, for brokers.",
-    "description": "Rethink is a commercial real estate CRM owned by Buildout, which acquired the company in February 2021. It is built on the Salesforce platform and covers contact management and activity tracking, deal pipeline management, a property and listing database with comps tracking, dashboards, branded client activity reports and map-based search of CRM data, with a marketing integration to Buildout Showcase. Rethink+, launched in 2025, adds property ownership data, intelligent property and owner search, AI owner research, predictive analytics and property records fueled by Prospect by Buildout, plus 10 hours of premium support. Buildout publishes pricing of $129 per month for Rethink and $299 per month for Rethink+ and provides onboarding that imports contacts, companies, properties and historical deals. It is used by individual brokers, teams and brokerages across investment sales, leasing, tenant rep and capital markets. The old rethinkcrm.com domain no longer belongs to the product.",
+    "description": "Rethink is a commercial real estate CRM owned by Buildout, which acquired the company in February 2021. It is built on the Salesforce platform and covers contact management and activity tracking, deal pipeline management, a property and listing database with comps tracking, dashboards, branded client activity reports and map-based search of CRM data, with a marketing integration to Buildout Showcase. Rethink+, launched in 2025, adds property ownership data, intelligent property and owner search, AI owner research, predictive analytics and property records fueled by Prospect by Buildout, plus 10 hours of premium support. Buildout no longer publishes Rethink prices and provides onboarding that imports contacts, companies, properties and historical deals. It is used by individual brokers, teams and brokerages across investment sales, leasing, tenant rep and capital markets. The old rethinkcrm.com domain no longer belongs to the product.",
     "short_description": "Buildout's CRE brokerage CRM on Salesforce: contacts, properties, comps and deal pipelines, with a Rethink+ data upgrade.",
     "target_audience": {
       "roles": [
@@ -10192,20 +10206,19 @@
       }
     ],
     "pricing": {
-      "model": "Subscription",
-      "starting_price": "$129/month",
+      "model": "Quote-based",
       "billing_options": [],
       "free_trial": false,
       "free_tier": false,
       "plans": [
         {
           "name": "Rethink",
-          "price": "$129/month",
+          "price": "Contact for pricing",
           "description": "Core CRE CRM: contacts, deal pipelines, properties, listings, comps, dashboards and client reports."
         },
         {
           "name": "Rethink+",
-          "price": "$299/month",
+          "price": "Contact for pricing",
           "description": "Everything in Rethink plus ownership data, owner search, AI owner research, predictive analytics, property records and 10 hours of premium support."
         }
       ]
@@ -10214,12 +10227,12 @@
     "video_url": null,
     "pros": [
       "Purpose-built CRE CRM on the Salesforce platform",
-      "Published pricing for both tiers",
+      "Two tiers, so teams can start with the CRM alone",
       "Rethink+ adds ownership data and AI owner research inside the CRM",
       "Connects to Buildout's marketing and prospecting tools"
     ],
     "cons": [
-      "Buildout's page does not say whether the published prices are per user or how they are billed",
+      "No published prices; pricing is by quote",
       "No free trial advertised; access starts with a demo",
       "Ownership data and predictive analytics require the Rethink+ upgrade"
     ],
@@ -10253,11 +10266,11 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-11-02",
+    "last_updated": "2026-11-30",
     "is_verified": false,
     "is_featured": false,
     "domain": "buildout.com",
-    "pricing_model": "Subscription",
+    "pricing_model": "Quote-based",
     "is_free": false,
     "tagline": "Commercial real estate CRM built by brokers, for brokers.",
     "property_types": [
@@ -12244,47 +12257,43 @@
       }
     ],
     "pricing": {
-      "model": "Subscription",
-      "starting_price": "$15/month (billed annually)",
+      "model": "Freemium",
+      "starting_price": "Free; paid plans from $12.42/month",
       "billing_options": [
         "Monthly",
         "Annual"
       ],
       "free_trial": true,
-      "free_tier": false,
+      "free_tier": true,
       "plans": [
         {
-          "name": "Starter",
-          "price": "$15/month annual ($18 monthly)",
+          "name": "Free",
+          "price": "$0/month",
           "period": "monthly",
           "features": [
-            "Up to 10 leases",
-            "Listing syndication",
-            "Tenant screening",
-            "Online payments",
-            "Mobile apps"
+            "List and market rentals",
+            "Screen applicants",
+            "Collect rent online"
           ]
         },
         {
-          "name": "Growth",
-          "price": "$29/month annual ($35 monthly)",
+          "name": "Essentials",
+          "price": "From $12.42/month",
           "period": "monthly",
           "features": [
-            "Up to 30 leases",
-            "Lead text messaging",
-            "Custom listing website",
-            "Tenant message board"
+            "Unlimited leases and e-signatures",
+            "Faster rent payouts",
+            "Phone support"
           ]
         },
         {
           "name": "Pro",
-          "price": "$50/month annual ($60 monthly)",
+          "price": "From $16.58/month",
           "period": "monthly",
           "features": [
-            "Up to 60 leases",
-            "Lease builder",
-            "Move in/out inspections",
-            "State-specific forms"
+            "Income verification and fraud detection",
+            "Automated accounting",
+            "Tax-ready reports"
           ]
         },
         {
@@ -12292,9 +12301,10 @@
           "price": "From $100/month",
           "period": "monthly",
           "features": [
-            "Unlimited leases",
-            "All features",
-            "Priority support"
+            "Owner management",
+            "Team permissions",
+            "Bank reconciliation",
+            "14-day trial"
           ]
         }
       ]
@@ -12302,16 +12312,16 @@
     "screenshots": [],
     "video_url": null,
     "pros": [
-      "Free starter plan with core features for small landlords",
+      "Free plan covers listings, applicant screening and online rent collection",
       "Reduces late payments by 90% with autopay feature",
       "Separate mobile apps for landlords, tenants, owners, and service providers",
       "Comprehensive tenant screening with 99.9% accuracy",
       "Integrates with 10+ third-party apps including QuickBooks and Google Calendar"
     ],
     "cons": [
-      "No free plan; Starter is $15/month billed annually ($18 monthly)",
-      "Plans are capped by lease count (10, 30, 60) rather than units",
-      "Advanced features like lease builder and inspections only on higher tiers"
+      "Prices rise with the number of units",
+      "Owner, team and bank reconciliation tools only on Business, from $100/month",
+      "Automated accounting and tax-ready reports need Pro or higher"
     ],
     "integrations": [
       "QuickBooks Online",
@@ -12346,7 +12356,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-10-25",
+    "last_updated": "2026-11-30",
     "is_verified": false,
     "is_featured": false,
     "domain": "tenantcloud.com",
@@ -15678,12 +15688,12 @@
       "plans": [
         {
           "name": "Essentials (web app)",
-          "price": "$92/mo",
+          "price": "$888/year ($74/month)",
           "description": "1 user, 25 searches a month ($4.25 overage), 1 verified zoning report, 10 Bassett AI messages."
         },
         {
           "name": "Advanced (web app)",
-          "price": "$279/mo",
+          "price": "$2,676/year ($223/month)",
           "description": "1 user, 150 searches a month ($2.50 overage), 5 verified zoning reports, partner integrations, ZoneCheck plugin."
         },
         {
@@ -15693,17 +15703,17 @@
         },
         {
           "name": "API Starter",
-          "price": "$134/mo",
+          "price": "$1,340/year ($112/month)",
           "description": "10,000 tiling calls and 100 point calls a month."
         },
         {
           "name": "API Builder",
-          "price": "$284/mo",
+          "price": "$2,840/year ($237/month)",
           "description": "25,000 tiling calls, 250 point calls, 1,000 Zone Permits credits."
         },
         {
           "name": "API Growth",
-          "price": "$549/mo",
+          "price": "$5,490/year ($458/month)",
           "description": "75,000 tiling calls, 600 point calls, plus Prospector and Bassett allowances."
         },
         {
@@ -15712,7 +15722,7 @@
           "description": "Custom volumes."
         }
       ],
-      "starting_price": "$92/month (Essentials web app)"
+      "starting_price": "$74/month billed annually ($888/year, Essentials web app)"
     },
     "screenshots": [
       {
@@ -15738,8 +15748,8 @@
     ],
     "cons": [
       "Coverage varies by city and state, not all areas fully digitized",
-      "No free plan; web app starts at $92 a month and API plans at $134",
-      "Annual billing is advertised at 20% off but annual prices are not shown"
+      "No free plan; the web app starts at $888 a year and API plans at $1,340 a year",
+      "The pricing pages list annual prices only"
     ],
     "integrations": [
       "Redfin",
@@ -15771,7 +15781,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-10-25",
+    "last_updated": "2026-11-30",
     "is_verified": false,
     "is_featured": false,
     "domain": "zoneomics.com",
@@ -15812,7 +15822,7 @@
     "url": "https://www.testfit.io",
     "logo_url": "/img/logos/testfit.png",
     "headline": "Site feasibility & planning. Understand if you can make a deal make sense.",
-    "description": "TestFit is a site feasibility platform that lets developers, architects and brokers generate and edit building configurations on a real site. Its generative engine produces an AI-generated site plan with 3D massing that the user then adjusts, with automatic takeoffs for parking, infrastructure and earthwork. Typologies include multifamily, single-family, industrial, data centers, retail, hotels and parking. The Site Intelligence add-on layers zoning (FAR, lot coverage, setbacks, height), FEMA flood, wetlands, soil and utility data onto the site, and the Pro Forma add-on keeps the financial model live-linked to the plan so returns move as the layout changes. Designs push to Revit and export to AutoCAD, SketchUp, Excel and PDF. Pricing is published: Parking Solver at $195 a month with unlimited users, Site Solver from $15,000 a year and Site Solver Portfolio from $20,000 a year.",
+    "description": "TestFit is a site feasibility platform that lets developers, architects and brokers generate and edit building configurations on a real site. Its generative engine produces an AI-generated site plan with 3D massing that the user then adjusts, with automatic takeoffs for parking, infrastructure and earthwork. Typologies include multifamily, single-family, industrial, data centers, retail, hotels and parking. The Site Intelligence add-on layers zoning (FAR, lot coverage, setbacks, height), FEMA flood, wetlands, soil and utility data onto the site, and the Pro Forma add-on keeps the financial model live-linked to the plan so returns move as the layout changes. Designs push to Revit and export to AutoCAD, SketchUp, Excel and PDF. Pricing is published: Urban Planner at $75 and Parking Solver at $195 per user per month, Site Solver from $15,000 a year and Site Solver Portfolio from $20,000 a year.",
     "short_description": "Site feasibility & planning. Understand if you can make a deal make sense.",
     "target_audience": {
       "roles": [
@@ -15918,7 +15928,7 @@
     ],
     "pricing": {
       "model": "Subscription",
-      "starting_price": "$195/month",
+      "starting_price": "$75/user/month (Urban Planner)",
       "billing_options": [
         "Monthly",
         "Annual"
@@ -15927,9 +15937,14 @@
       "free_tier": false,
       "plans": [
         {
+          "name": "Urban Planner",
+          "price": "$75/user/month",
+          "description": "Billed monthly, for district-scale massing studies."
+        },
+        {
           "name": "Parking Solver",
-          "price": "$195/month",
-          "description": "Billed monthly, unlimited users. Add-ons: Site Intelligence +$150/month, Pro Forma +$170/month, MCP Connection +$100/month."
+          "price": "$195/user/month",
+          "description": "Billed monthly, per user. Add-ons: Site Intelligence +$150/month, Pro Forma +$170/month, MCP Connection +$100/month."
         },
         {
           "name": "Site Solver",
@@ -15961,7 +15976,7 @@
     "pros": [
       "Generates editable site plans and 3D massing in minutes across multifamily, industrial, data center, retail, hotel and parking typologies",
       "Pro Forma add-on is live-linked to the site plan, so returns update as the layout changes",
-      "Published pricing, including a monthly Parking Solver plan with unlimited users",
+      "Published pricing, including monthly per-user plans",
       "Pushes to Revit and exports to AutoCAD, SketchUp, Excel and PDF"
     ],
     "cons": [
@@ -16002,7 +16017,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-11-02",
+    "last_updated": "2026-11-30",
     "is_verified": false,
     "is_featured": false,
     "domain": "testfit.io",
@@ -17583,7 +17598,7 @@
     ],
     "video_url": null,
     "pros": [
-      "Very affordable at $2-2.50/unit/month with no minimum",
+      "Low entry price: $25/month for up to 10 properties",
       "Award-winning US-based customer support team",
       "Free ACH payments for tenants saves money",
       "Publishes vacancies to 20+ listing sites automatically",
@@ -17635,7 +17650,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-11-02",
+    "last_updated": "2026-11-30",
     "is_verified": false,
     "is_featured": false,
     "domain": "rentecdirect.com",
@@ -30366,7 +30381,7 @@
     "url": "https://www.covercy.com",
     "logo_url": "/img/logos/covercy.png",
     "headline": "Investment management platform with embedded banking for CRE syndicators and funds.",
-    "description": "Covercy is a CRE investment management platform for GPs, syndicators and fund managers that combines fundraising, investor CRM, an investor portal, waterfall distributions and reporting with embedded US banking (through Thread Bank) and international payments (through Currencycloud). Distributions and capital calls can be paid from the same platform that calculates them, without separate wire work. The current product, Covercy One, adds an AI assistant called Neo. Investment management plans are priced per legal entity and billed monthly, from $249 per entity on Fundraising Starter (listed at $498 a month for two entities), with 14-day trials; banking tiers start with a free Smart Payments plan. Covercy started in 2015 as a cross-border payments company and launched investment management in 2020.",
+    "description": "Covercy is a CRE investment management platform for GPs, syndicators and fund managers that combines fundraising, investor CRM, an investor portal, waterfall distributions and reporting with embedded US banking (through Thread Bank) and international payments (through Currencycloud). Distributions and capital calls can be paid from the same platform that calculates them, without separate wire work. The current product, Covercy One, adds an AI assistant called Neo. Investment management plans are priced per legal entity and billed monthly, from $249 per entity on Raise (listed at $498 a month for two entities), with 14-day trials; banking tiers start with a free Smart Payments plan. Covercy started in 2015 as a cross-border payments company and launched investment management in 2020.",
     "short_description": "Investment management platform with embedded banking for CRE.",
     "target_audience": {
       "roles": [
@@ -30441,7 +30456,7 @@
     ],
     "pricing": {
       "model": "Per entity subscription",
-      "starting_price": "$498/month (Fundraising Starter, 2 entities)",
+      "starting_price": "$498/month (Raise, 2 entities)",
       "billing_options": [
         "Monthly"
       ],
@@ -30449,7 +30464,7 @@
       "free_tier": false,
       "plans": [
         {
-          "name": "Fundraising Starter",
+          "name": "Raise",
           "price": "$249/entity/month ($498/month for 2 entities)",
           "period": "monthly",
           "features": [
@@ -30458,7 +30473,7 @@
           ]
         },
         {
-          "name": "Standard",
+          "name": "Manage",
           "price": "$566/month for 2 entities, scaling to $1,680/month for 30+ entities",
           "period": "monthly",
           "features": [
@@ -30467,7 +30482,7 @@
           ]
         },
         {
-          "name": "Professional",
+          "name": "Raise + Manage",
           "price": "$812/month for 2 entities, scaling to $2,520/month for 30+ entities",
           "period": "monthly",
           "features": [
@@ -30476,7 +30491,7 @@
           ]
         },
         {
-          "name": "Enterprise / Fund Administration",
+          "name": "+ Admin",
           "price": "Contact sales",
           "period": "",
           "features": [
@@ -30579,7 +30594,7 @@
         "embedded banking"
       ]
     },
-    "last_updated": "2026-10-23",
+    "last_updated": "2026-11-30",
     "is_verified": false,
     "is_featured": false,
     "domain": "covercy.com",
@@ -35995,7 +36010,7 @@
     "url": "https://apers.app",
     "logo_url": "/img/logos/apers.png",
     "headline": "AI that reads the deal, builds the Excel model, and writes the memo.",
-    "description": "Apers is an AI system for institutional real estate that reads deal documents, builds the financial model, and writes the memo end to end. Its UDPE engine extracts structured data from unstructured documents such as offering memos, rent rolls, T-12s, appraisals, ARGUS exports, and tax returns, flagging conflicts during reconciliation, while the XL-2 engine converts plain-language descriptions into formula-based Excel models. A deal workflow layer handles acquisition underwriting, waterfall modeling, debt sizing, and IC memo generation, drawing on a pre-built model library that also covers development and ground leases. It targets REITs, private equity firms, family offices, affordable housing organizations, boutique funds, and developers. Published plans run from Basic at $19/month to Pro at $99/month, with custom enterprise pricing; sign-up starts free with no credit card required.",
+    "description": "Apers is an AI system for institutional real estate that reads deal documents, builds the financial model, and writes the memo end to end. Its UDPE engine extracts structured data from unstructured documents such as offering memos, rent rolls, T-12s, appraisals, ARGUS exports, and tax returns, flagging conflicts during reconciliation, while the XL-2 engine converts plain-language descriptions into formula-based Excel models. A deal workflow layer handles acquisition underwriting, waterfall modeling, debt sizing, and IC memo generation, drawing on a pre-built model library that also covers development and ground leases. It targets REITs, private equity firms, family offices, affordable housing organizations, boutique funds, and developers. Published plans run from Basic at $19/month and Pro at $99/month to Max at $399/month, with custom enterprise pricing; sign-up starts free with no credit card required.",
     "short_description": "AI that turns deal documents into formula-based Excel underwriting models and IC memos.",
     "tagline": "Reads the deal. Builds the model. Writes the memo.",
     "categories": [
@@ -36083,6 +36098,11 @@
           "description": "1,000 monthly credits, XL-2 institutional-grade Excel modeling, Playbook, Max Mode, workflow automation and knowledge library."
         },
         {
+          "name": "Max",
+          "price": "$399/month",
+          "description": "5,000 monthly credits, the lowest price per credit and priority support. Billed monthly."
+        },
+        {
           "name": "Enterprise",
           "price": "Custom",
           "description": "Tailored credits and seats, multi-seat team access, enterprise security, custom onboarding, dedicated support."
@@ -36116,7 +36136,7 @@
       "Multifamily"
     ],
     "review_count": 0,
-    "last_updated": "2026-10-20",
+    "last_updated": "2026-11-30",
     "status": "active",
     "enriched": true
   },
@@ -41395,7 +41415,7 @@
     "url": "https://www.guesty.com",
     "logo_url": "/img/logos/guesty.png",
     "headline": "AI-powered short-term rental platform for hosts through enterprise operators.",
-    "description": "Guesty is an AI-powered property management platform for short-term and vacation rentals, sold in tiers for solo hosts (Guesty Lite, 1-3 listings), professional managers (Guesty Pro, 4-199 listings), and large operators (Guesty Enterprise, 200+ listings). Its channel manager syncs listings to 60+ platforms including Airbnb, Vrbo, and Booking.com, with a multi-calendar and unified guest inbox at the core. The suite adds AI-driven messaging, pricing, and content generation, revenue management with dynamic pricing, GuestyPay payments, trust accounting, task automation, review management, damage protection, and a direct booking website builder. Published pricing starts at $9 per month, with 24/7 support and personalized onboarding.",
+    "description": "Guesty is an AI-powered property management platform for short-term and vacation rentals, sold in tiers for solo hosts (Guesty Lite, 1-3 listings), professional managers (Guesty Pro, 4-199 listings), and large operators (Guesty Enterprise, 200+ listings). Its channel manager syncs listings to 60+ platforms including Airbnb, Vrbo, and Booking.com, with a multi-calendar and unified guest inbox at the core. The suite adds AI-driven messaging, pricing, and content generation, revenue management with dynamic pricing, GuestyPay payments, trust accounting, task automation, review management, damage protection, and a direct booking website builder. Published pricing starts at $9 per listing per month, with a 14-day trial on Guesty Lite, with 24/7 support and personalized onboarding.",
     "short_description": "AI-powered short-term rental PMS with 60+ channel sync, automation, payments, and trust accounting.",
     "tagline": "One platform for every stage of short-term rental growth.",
     "categories": [
@@ -41468,13 +41488,13 @@
     ],
     "pricing": {
       "model": "Subscription",
-      "starting_price": "From $9/month (Guesty Lite)",
-      "free_trial": false,
+      "starting_price": "From $9/listing/month (Guesty Lite)",
+      "free_trial": true,
       "free_tier": false,
       "plans": [
         {
           "name": "Guesty Lite",
-          "price": "From $9/month",
+          "price": "From $9/listing/month",
           "description": "For solo hosts managing 1-3 listings."
         },
         {
@@ -41515,7 +41535,7 @@
       "Vacation Rental"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-11-30",
     "status": "active",
     "enriched": true,
     "screenshots": [
@@ -42327,7 +42347,7 @@
     ],
     "pricing": {
       "model": "Pay-per-project plus hardware",
-      "starting_price": "$6.99 CAD per project (camera $3,499 CAD)",
+      "starting_price": "$6.99 CAD per 75 scans (RADIX; camera $3,499 CAD)",
       "free_trial": false,
       "free_tier": false
     },
@@ -42358,7 +42378,7 @@
       "Commercial"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-11-30",
     "status": "active",
     "enriched": true,
     "screenshots": [
@@ -42911,7 +42931,7 @@
     ],
     "pricing": {
       "model": "Freemium subscription",
-      "starting_price": "$12/month billed annually ($15 monthly), 3 units included, $1.20 per extra unit",
+      "starting_price": "$12/month billed annually ($15 monthly), 3 units included, $1 per extra unit ($1.20 monthly)",
       "free_trial": true,
       "free_tier": true,
       "plans": [
@@ -42922,12 +42942,12 @@
         },
         {
           "name": "Pro",
-          "price": "$15/month or $144/year (3 units) + $1.20 per additional unit",
+          "price": "$15/month or $144/year (3 units) + $1.20 per additional unit monthly, $1.00 billed annually",
           "description": "3 users; AI-assisted bookkeeping, 5 bank feeds, 20+ advanced reports, CSV export, Xero integration, automated reminders; 14-day free trial with no credit card."
         },
         {
           "name": "Pro Plus",
-          "price": "$35/month or $336/year (3 units) + $1.20 per additional unit",
+          "price": "$35/month or $336/year (3 units) + $1.20 per additional unit monthly, $1.00 billed annually",
           "description": "10 users; 20 bank feeds, 250 bank rules, unlimited documents, dedicated account manager."
         }
       ]
@@ -42959,7 +42979,7 @@
       "Multifamily"
     ],
     "review_count": 0,
-    "last_updated": "2026-11-02",
+    "last_updated": "2026-11-30",
     "status": "active",
     "enriched": true,
     "screenshots": [
@@ -56678,7 +56698,7 @@
     "url": "https://deepblocks.com/",
     "logo_url": "/img/logos/deepblocks.png",
     "headline": "AI site analysis with 3D massing, zoning review, and instant feasibility.",
-    "description": "Deepblocks (Deep Blocks Inc.) builds software for early-stage real estate development analysis in US cities. Its DEV product produces interactive feasibility studies: live 3D massing sits beside an editable pro forma whose return metrics update as assumptions change, with tutorials covering multifamily, condo, retail, office, hotel and industrial schemes. Studies export as branded PDFs, assumptions export to CSV, and models can be shared by link. City coverage is built on request rather than published as a map. A second product, AIM, for site selection, is listed as coming in October 2026, and further modules (market analysis, highest and best use, zoning reports, a data API) are marked coming soon. Pricing is published per month by the number of cities included, from $99.99 (about 5 cities for DEV) to $499.99, with overage billed at the standard rate.",
+    "description": "Deepblocks (Deep Blocks Inc.) builds software for early-stage real estate development analysis in US cities. Its DEV product produces interactive feasibility studies: live 3D massing sits beside an editable pro forma whose return metrics update as assumptions change, with tutorials covering multifamily, condo, retail, office, hotel and industrial schemes. Studies export as branded PDFs, assumptions export to CSV, and models can be shared by link. City coverage is built on request rather than published as a map. A second product, AIM, for site selection, is sold as a separate subscription at the same prices, and further modules (market analysis, highest and best use, zoning reports, a data API) are marked coming soon. Pricing is published per month by the number of cities included, from $99.99 (about 2 cities) to $499.99, with overage billed at the standard rate.",
     "short_description": "Development feasibility software for US cities: live 3D massing beside an editable pro forma, priced by the number of cities.",
     "tagline": "Interactive feasibility studies with 3D massing and return metrics",
     "categories": [
@@ -56746,24 +56766,24 @@
       "free_tier": false,
       "plans": [
         {
-          "name": "DEV (about 5 cities)",
+          "name": "DEV (about 2 cities)",
           "price": "$99.99/month",
-          "description": "Feasibility studies with 3D massing and pro forma; overage billed at the standard rate."
+          "description": "Feasibility studies with 3D massing and pro forma; additional usage billed at the standard rate."
         },
         {
-          "name": "DEV (about 16 cities)",
+          "name": "DEV (about 14 cities)",
           "price": "$299.99/month",
           "description": "More cities and included usage."
         },
         {
-          "name": "DEV (about 30 cities)",
+          "name": "DEV (about 25 cities)",
           "price": "$499.99/month",
           "description": "Largest published DEV tier."
         },
         {
-          "name": "AIM (coming October 2026)",
+          "name": "AIM",
           "price": "$99.99 to $499.99/month",
-          "description": "Site selection, about 3 to 24 cities by tier; listed as not yet available."
+          "description": "Site selection, sold separately from DEV; about 2, 14 or 25 cities by tier."
         }
       ]
     },
@@ -56774,7 +56794,7 @@
     ],
     "cons": [
       "US cities only, and coverage is built on request rather than published",
-      "Several modules, including AIM site selection, are still listed as coming soon",
+      "Several modules are still listed as coming soon, and AIM and DEV are separate subscriptions",
       "Plans are capped by city count, with overage billed separately"
     ],
     "deployment": [
@@ -56794,7 +56814,7 @@
       "Land"
     ],
     "review_count": 0,
-    "last_updated": "2026-10-20",
+    "last_updated": "2026-11-30",
     "status": "active",
     "enriched": true
   },
@@ -58684,7 +58704,7 @@
       "plans": [
         {
           "name": "Core",
-          "price": "US$45/month ($540 a year)",
+          "price": "US$45/month or $450 a year",
           "description": "Unlimited projects, 3D modelling, layered maps and the calculation engine, your own automations, PDF drawing sets and IFC export, view-only sharing with free viewers. Two-week free trial of Giraffe Design, no credit card."
         },
         {
@@ -58728,7 +58748,7 @@
       "Industrial"
     ],
     "review_count": 0,
-    "last_updated": "2026-11-02",
+    "last_updated": "2026-11-30",
     "status": "active",
     "enriched": true
   },
@@ -62087,13 +62107,13 @@
     ],
     "pricing": {
       "model": "Subscription",
-      "starting_price": "$99.95 for 7-day Pilot access",
+      "starting_price": "$99.95 for 5-day Pilot access",
       "free_trial": false,
       "free_tier": false,
       "plans": [
         {
           "name": "Pilot",
-          "price": "$99.95 (7 days)",
+          "price": "$99.95 (5 days)",
           "description": "Text searches, property/ownership info, APN maps, exports & reports; 250 free record exports."
         },
         {
@@ -62136,7 +62156,7 @@
       "Land"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-11-30",
     "status": "active",
     "enriched": true
   },
@@ -63375,18 +63395,26 @@
     ],
     "pricing": {
       "model": "Subscription",
-      "starting_price": "$78/month (billed annually)",
+      "starting_price": "$78/month (1 metro, billed annually)",
       "billing_options": [
         "Monthly",
         "Annual"
       ],
-      "free_trial": false,
+      "free_trial": true,
       "free_tier": false,
       "plans": [
         {
-          "name": "Privy",
+          "name": "1 Metro",
           "price": "$97/month or $78/month billed annually",
-          "description": "Comparative Search, direct MLS feeds, nationwide public records and investor activity data; 30-day money-back guarantee."
+          "description": "Comparative Search, direct MLS feeds, nationwide public records and investor activity data; 30-day money-back guarantee. 7-day free trial with no credit card."
+        },
+        {
+          "name": "5 Metros",
+          "price": "$149/month or $119/month billed annually"
+        },
+        {
+          "name": "All Metros",
+          "price": "$249/month or $199/month billed annually"
         }
       ]
     },
@@ -63396,7 +63424,7 @@
       "Investor activity heatmaps are a distinctive sourcing signal"
     ],
     "cons": [
-      "Single plan with no free tier or trial, only a 30-day money-back guarantee",
+      "No free tier, and the entry plan covers a single metro",
       "Residential focus; not built for commercial asset analysis",
       "BRRRR filters still listed as coming soon"
     ],
@@ -63415,7 +63443,7 @@
       "Residential"
     ],
     "review_count": 0,
-    "last_updated": "2026-11-02",
+    "last_updated": "2026-11-30",
     "status": "active",
     "enriched": true
   },
@@ -68490,7 +68518,7 @@
     "url": "https://homesage.ai",
     "logo_url": "/img/logos/homesage-ai.png",
     "headline": "AI property analytics and real estate APIs for US residential investment: condition scoring, renovation costs, comps and rental estimates.",
-    "description": "Homesage.ai is a residential real estate data and analytics platform sold mainly as an API, with investor-facing tools layered on top. The company says it covers more than 155 million US residential properties and analyzes MLS and off-market listings daily. Its API library offers more than 20 endpoints, including property information, investment potential, property condition, renovation cost, renovation return, flip return, long-term and short-term rental estimates, comps, a price flexibility score and a full property report. Condition assessments are produced with computer vision run on listing imagery. For non-developers there is an investment property search, full property reports, and DealFinder, a Chrome extension and mobile app that detects addresses on listing sites and pulls up a report. The company also offers a real estate MCP for connecting AI assistants to its data, and custom AI solutions for lenders, insurers and proptech firms. API plans are credit-based and published, starting at $150 a month, with a free sandbox that returns test data. Coverage is residential only, so it suits residential investors, lenders and developers rather than commercial asset teams.",
+    "description": "Homesage.ai is a residential real estate data and analytics platform sold mainly as an API, with investor-facing tools layered on top. The company says it covers more than 155 million US residential properties and analyzes MLS and off-market listings daily. Its API library offers more than 20 endpoints, including property information, investment potential, property condition, renovation cost, renovation return, flip return, long-term and short-term rental estimates, comps, a price flexibility score and a full property report. Condition assessments are produced with computer vision run on listing imagery. For non-developers there is an investment property search, full property reports, and DealFinder, a Chrome extension and mobile app that detects addresses on listing sites and pulls up a report. The company also offers a real estate MCP for connecting AI assistants to its data, and custom AI solutions for lenders, insurers and proptech firms. API plans are credit-based and published, starting at a $100 a month list price (offer prices from $75 ran until November 30, 2026), with a free sandbox that returns test data. Coverage is residential only, so it suits residential investors, lenders and developers rather than commercial asset teams.",
     "short_description": "Residential property data APIs and investor tools with AI condition scoring, renovation estimates, comps and rental projections.",
     "tagline": "Residential investment analytics, delivered by API.",
     "categories": [
@@ -68571,24 +68599,29 @@
     ],
     "pricing": {
       "model": "Subscription",
-      "starting_price": "$150/month",
+      "starting_price": "$100/month list price (Starter; offer price $75)",
       "free_trial": true,
       "free_tier": false,
       "plans": [
         {
+          "name": "Starter",
+          "price": "$100/mo list ($75 on offer)",
+          "description": "750 API credits per month; yearly billing $80/mo list ($60 on offer)."
+        },
+        {
           "name": "Small",
-          "price": "$150/mo",
-          "description": "1,250 API credits per month; $120/mo billed annually."
+          "price": "$200/mo list ($150 on offer)",
+          "description": "1,250 API credits per month; yearly billing $160/mo list ($120 on offer)."
         },
         {
           "name": "Medium",
-          "price": "$375/mo",
-          "description": "5,000 API credits per month; $300/mo billed annually."
+          "price": "$500/mo list ($375 on offer)",
+          "description": "5,000 API credits per month; yearly billing $400/mo list ($300 on offer)."
         },
         {
           "name": "Large",
-          "price": "$750/mo",
-          "description": "20,000 API credits per month; $600/mo billed annually."
+          "price": "$1,000/mo list ($750 on offer)",
+          "description": "20,000 API credits per month; yearly billing $800/mo list ($600 on offer)."
         },
         {
           "name": "Custom AI Solutions",
@@ -68626,7 +68659,7 @@
       "Residential"
     ],
     "review_count": 0,
-    "last_updated": "2026-10-03",
+    "last_updated": "2026-11-30",
     "status": "active",
     "enriched": true,
     "api": {

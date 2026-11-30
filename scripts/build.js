@@ -16,7 +16,10 @@ const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
 const BASE = 'https://cresoftware.tech';
-const YEAR = new Date().getFullYear();
+// The edition year shown in titles and headings ("Best X Alternatives (2027)"). Set by hand so the
+// bump ships together with a real refresh; also update the hand-written guides and seo_titles.
+const YEAR = 2027;
+const COPYRIGHT_YEAR = new Date().getFullYear();
 const TODAY = new Date().toISOString().slice(0, 10);
 
 // Listings marked unverifiable (dead/parked domains, unconfirmable products)
@@ -138,7 +141,15 @@ const fmtDate = d => new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { mo
 function contentHash(html) {
   const s = html.indexOf('</nav>'), e = html.lastIndexOf('<footer');
   const body = s !== -1 && e !== -1 && e > s ? html.slice(s, e) : html;
-  return crypto.createHash('sha1').update(body).digest('hex').slice(0, 16);
+  return crypto.createHash('sha1').update(maskEdition(body)).digest('hex').slice(0, 16);
+}
+// Relabeling the edition year is not a content change, so it is hashed as the year the stored hashes
+// were first computed with. Only the label forms "(2027)", "in 2027?" and "in 2027:" count.
+const HASH_YEAR = 2026;
+function maskEdition(s) {
+  return YEAR === HASH_YEAR ? s : s
+    .split(`(${YEAR})`).join(`(${HASH_YEAR})`)
+    .replace(new RegExp(` in ${YEAR}(?=[?:])`, 'g'), ` in ${HASH_YEAR}`);
 }
 function trackLastmod(urlPath, html, seedDate) {
   const hash = contentHash(html);
@@ -307,7 +318,7 @@ function footerHTML() {
           <a href="mailto:hello@cresoftware.tech">Contact</a>
         </div>
       </div>
-      <div class="footer-inner"><span>© ${YEAR} CRE Software Directory</span><span style="opacity:.6;font-size:12.5px">Independent directory of commercial real estate software.</span></div>
+      <div class="footer-inner"><span>© ${COPYRIGHT_YEAR} CRE Software Directory</span><span style="opacity:.6;font-size:12.5px">Independent directory of commercial real estate software.</span></div>
     </div>
   </footer>
   <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>`;
@@ -670,7 +681,10 @@ function renderProductPage(product) {
   };
   if (shots.length) softwareLd.screenshot = shots.map(s => BASE + s.src);
   if (pricing.starting_price) {
-    const num = String(pricing.starting_price).replace(/[^0-9.]/g, '');
+    // First US dollar figure only: "$74/month ($888/year)" is 74, and CAD, A$ or euro prices get no USD offer.
+    const sp = String(pricing.starting_price);
+    const usd = /\bCAD\b|A\$|€/.test(sp) ? null : /\$\s?([\d,]+(?:\.\d+)?)/.exec(sp);
+    const num = /^Free\b/.test(sp) ? '0' : usd ? usd[1].replace(/,/g, '') : '';
     if (num) softwareLd.offers = { "@type": "Offer", "price": num, "priceCurrency": "USD" };
   } else if (pricing.free_tier) {
     softwareLd.offers = { "@type": "Offer", "price": "0", "priceCurrency": "USD" };

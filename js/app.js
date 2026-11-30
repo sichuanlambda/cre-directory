@@ -482,7 +482,7 @@ async function initProduct() {
   }
   
   const seo = product.seo || {};
-  document.title = seo.title || `${product.title} Review 2026 | CRE Software Directory`;
+  document.title = seo.title || `${product.title} Review 2027 | CRE Software Directory`;
   setMeta('description', seo.description || `${product.title}: ${product.headline}. Compare pricing, features & alternatives.`);
   setMeta('og:title', document.title);
   setMeta('og:description', seo.description || product.headline);

@@ -17,7 +17,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "If the CoStar slice you actually use is finding sites and owners rather than lease comps, Plotzy replaces it at a fraction of the cost: AI parcel search, two-level zoning on every parcel, owner contacts and exports for $180 to $300 a month with no annual contract. It has no lease or sales comps and no market analytics, so it is a partial replacement for land and development work, not a like-for-like one."
+          "reason": "If the CoStar slice you actually use is finding sites and owners rather than lease comps, Plotzy replaces it at a fraction of the cost: AI parcel search, two-level zoning on every parcel, owner contacts and exports for $85 to $300 a month with no annual contract. It has no lease or sales comps and no market analytics, so it is a partial replacement for land and development work, not a like-for-like one."
         },
         {
           "slug": "propertyshark",
@@ -29,7 +29,7 @@
         },
         {
           "slug": "placer",
-          "reason": "Placer.ai adds something CoStar does not have: foot traffic and visitor demographics for any US location, with a genuinely useful free dashboard. Best for retail-focused teams; less relevant for pure office or industrial work."
+          "reason": "Placer.ai adds something CoStar does not have: foot traffic and visitor demographics for any US location, with free public tools for chain and industry trends, while the platform itself is quote-based. Best for retail-focused teams; less relevant for pure office or industrial work."
         },
         {
           "slug": "cherre",
@@ -39,7 +39,7 @@
       "faq": [
         {
           "question": "What is the best free alternative to CoStar?",
-          "answer": "There is no free equivalent to CoStar's full database, but two options cover meaningful pieces at no cost: Crexi offers free property search and basic listings, and CompStak's exchange gives brokers and appraisers free access to lease and sales comps in return for contributing their own deal data. Placer.ai's free dashboard adds basic foot-traffic lookups."
+          "answer": "There is no free equivalent to CoStar's full database, but two options cover meaningful pieces at no cost: Crexi offers free property search and basic listings, and CompStak's exchange gives brokers and appraisers free access to lease and sales comps in return for contributing their own deal data. Placer.ai's free public tools add basic chain and industry foot-traffic trends."
         },
         {
           "question": "Is there a cheaper alternative to CoStar for small teams?",
@@ -68,7 +68,7 @@
         },
         {
           "slug": "buildium",
-          "reason": "For residential portfolios, Buildium offers what Yardi does not: transparent published pricing from $62/month and a free trial. It is primarily residential with limited commercial features, so it fits managers who do not need Voyager's commercial depth."
+          "reason": "For residential portfolios, Buildium offers what Yardi does not: transparent published pricing from $65/month and a free trial. It is primarily residential with limited commercial features, so it fits managers who do not need Voyager's commercial depth."
         },
         {
           "slug": "doorloop",
@@ -86,11 +86,11 @@
       "faq": [
         {
           "question": "What is the best free alternative to Yardi?",
-          "answer": "Nothing free replicates Yardi Voyager. For small residential landlords, Innago is completely free with no unit limits, and TenantCloud has a free starter plan covering up to 10 leases. Neither handles the commercial accounting, investment management, or enterprise workflows Yardi covers, so free options only make sense for small, simple portfolios."
+          "answer": "Nothing free replicates Yardi Voyager. For small residential landlords, Innago is completely free with no unit limits, and TenantCloud has a free plan for listing, screening and rent collection. Neither handles the commercial accounting, investment management, or enterprise workflows Yardi covers, so free options only make sense for small, simple portfolios."
         },
         {
           "question": "Is there a cheaper alternative to Yardi for small teams?",
-          "answer": "Yes, several with transparent pricing: Buildium starts at $62/month with a free trial, DoorLoop at $69/month, and Rentec Direct runs $2-2.50/unit/month with no minimums. Note that Yardi's own Breeze tier starts around $1/unit/month, so if you like Yardi but not Voyager's complexity, compare Breeze against these before leaving the ecosystem entirely."
+          "answer": "Yes, several with transparent pricing: Buildium starts at $65/month with a free trial, DoorLoop at $2.50/unit/month ($199 minimum), and Rentec Direct from $25/month. Note that Yardi's own Breeze tier starts around $1/unit/month, so if you like Yardi but not Voyager's complexity, compare Breeze against these before leaving the ecosystem entirely."
         }
       ]
     },
@@ -99,7 +99,7 @@
       "picks": [
         {
           "slug": "buildium",
-          "reason": "The most direct alternative with transparent published pricing from $62/month and a free trial, versus AppFolio's quote-based model. It is purpose-built for residential management and scales to 15,000+ units, with Lumina AI covering communications and bill scanning."
+          "reason": "The most direct alternative with transparent published pricing from $65/month and a free trial, versus AppFolio's per-unit pricing with minimums and a quote. It is purpose-built for residential management and scales to 15,000+ units, with Lumina AI covering communications and bill scanning."
         },
         {
           "slug": "doorloop",
@@ -111,7 +111,7 @@
         },
         {
           "slug": "rentec-direct",
-          "reason": "At $2-2.50/unit/month with no minimums, free ACH payments, and US-based support, it is one of the most affordable full property management options for cost-conscious managers. The interface is more dated than AppFolio's, which is the trade-off for the price."
+          "reason": "From $25/month for up to 10 properties (Pro and PM from $50/month), free ACH payments, and US-based support, it is one of the most affordable full property management options for cost-conscious managers. The interface is more dated than AppFolio's, which is the trade-off for the price."
         },
         {
           "slug": "tenantcloud",
@@ -133,16 +133,16 @@
       "faq": [
         {
           "question": "What is the best free alternative to AppFolio?",
-          "answer": "For small landlords, Innago is completely free with no unit limits, TurboTenant's core plan is free for landlords, and TenantCloud's starter plan is free up to 10 leases. These cover rent collection, screening, and basic operations, but none approach AppFolio's automation, accounting depth, or investor reporting, so they fit self-managing landlords rather than professional management companies."
+          "answer": "For small landlords, Innago is completely free with no unit limits, TurboTenant's core plan is free for landlords, and TenantCloud's Free plan covers listing, screening and rent collection. These cover rent collection, screening, and basic operations, but none approach AppFolio's automation, accounting depth, or investor reporting, so they fit self-managing landlords rather than professional management companies."
         },
         {
           "question": "Is there a cheaper alternative to AppFolio for small teams?",
-          "answer": "Yes. AppFolio does not publish pricing, but several alternatives do: Buildium starts at $62/month with a free trial, DoorLoop at $69/month, and Rentec Direct at $2-2.50/unit/month with no minimums. For very small portfolios, RentRedi's flat rate (from $19.95/month billed annually) covers unlimited units."
+          "answer": "AppFolio lists Core from $1.49 per unit per month, with a 50 unit minimum and a minimum spend. Several alternatives have lower entry points: Buildium starts at $65/month with a free trial, DoorLoop at $2.50/unit/month ($199 minimum), and Rentec Direct from $25/month. For very small portfolios, RentRedi's flat rate (from $12/month billed annually) covers unlimited units."
         }
       ]
     },
     "buildium": {
-      "intro": "Buildium is a strong residential property management platform with transparent pricing, but its own trade-offs push some users to shop around. It is primarily residential with limited commercial property management features, pricing scales up significantly with portfolio size, and key capabilities are gated: several advanced features sit behind the $400/month Premium tier, and API access is only available on the highest plan. Small landlords paying $62/month for the Essential plan may find they use a fraction of it, while growing firms hit the tier walls.\n\nWhen switching, sort yourself into one of three groups. Very small landlords can get core rent collection and screening free elsewhere. Managers with commercial or mixed portfolios should prioritize platforms that treat commercial as first-class rather than an afterthought. And larger operations comparing Growth or Premium pricing should test whether per-unit or flat-rate models come out cheaper at their size.",
+      "intro": "Buildium is a strong residential property management platform with transparent pricing, but its own trade-offs push some users to shop around. It is primarily residential with limited commercial property management features, pricing scales up significantly with portfolio size, and key capabilities are gated: several advanced features sit behind the $400/month Premium tier, and API access is only available on the highest plan. Small landlords paying $65/month for the Essential plan may find they use a fraction of it, while growing firms hit the tier walls.\n\nWhen switching, sort yourself into one of three groups. Very small landlords can get core rent collection and screening free elsewhere. Managers with commercial or mixed portfolios should prioritize platforms that treat commercial as first-class rather than an afterthought. And larger operations comparing Growth or Premium pricing should test whether per-unit or flat-rate models come out cheaper at their size.",
       "picks": [
         {
           "slug": "appfolio",
@@ -154,19 +154,19 @@
         },
         {
           "slug": "innago",
-          "reason": "Completely free with no hidden fees or unit limits, making it the obvious move for small landlords who find even Buildium's $62/month Essential plan more than they need. The feature set is lighter than paid competitors, which is the trade."
+          "reason": "Completely free with no hidden fees or unit limits, making it the obvious move for small landlords who find even Buildium's $65/month Essential plan more than they need. The feature set is lighter than paid competitors, which is the trade."
         },
         {
           "slug": "tenantcloud",
-          "reason": "A free starter plan for up to 10 leases plus dedicated mobile apps for landlords, tenants, and owners. Good for small portfolios testing whether they need paid software at all; paid-tier pricing is less transparent than Buildium's."
+          "reason": "A free plan plus dedicated mobile apps for landlords, tenants, and owners. Good for small portfolios testing whether they need paid software at all, with paid plans from $12.42/month."
         },
         {
           "slug": "rentec-direct",
-          "reason": "At $2-2.50/unit/month with no minimum, a 100-unit portfolio costs far less than Buildium's Growth tier, and tenants get free ACH payments. The interface feels more dated, but US-based support is award-winning."
+          "reason": "At $25/month for up to 10 properties, with Pro and PM from $50/month, it starts well below Buildium's Growth tier, and tenants get free ACH payments. The interface feels more dated, but US-based support is award-winning."
         },
         {
           "slug": "rentredi",
-          "reason": "Flat-rate pricing from $19.95/month (annual) with unlimited units means costs do not scale with portfolio size, directly addressing Buildium's scaling-price complaint. Accounting is lighter than a full suite, so pair it with your bookkeeping tools."
+          "reason": "Flat-rate pricing from $12/month (annual) with unlimited units means costs do not scale with portfolio size, directly addressing Buildium's scaling-price complaint. Accounting is lighter than a full suite, so pair it with your bookkeeping tools."
         },
         {
           "slug": "hemlane",
@@ -180,11 +180,11 @@
       "faq": [
         {
           "question": "What is the best free alternative to Buildium?",
-          "answer": "Innago is the strongest free option: completely free with no unit limits and consistently praised support, covering rent collection, screening, and basic operations. TenantCloud's free starter plan (up to 10 leases) and TurboTenant's free landlord plan are also solid for very small portfolios. Expect a lighter feature set than Buildium, especially in accounting and owner reporting."
+          "answer": "Innago is the strongest free option: completely free with no unit limits and consistently praised support, covering rent collection, screening, and basic operations. TenantCloud's Free plan and TurboTenant's free landlord plan are also solid for very small portfolios. Expect a lighter feature set than Buildium, especially in accounting and owner reporting."
         },
         {
           "question": "Is there a cheaper alternative to Buildium for small teams?",
-          "answer": "Yes. Rentec Direct at $2-2.50/unit/month with no minimums undercuts Buildium for most small portfolios, and RentRedi's flat rate from $19.95/month covers unlimited units. Both are cheaper than Buildium's $62/month entry plan for small landlords, though Buildium remains competitive if you need its deeper accounting and its published, predictable tiering."
+          "answer": "Yes. Rentec Direct, from $25/month for up to 10 properties, undercuts Buildium for most small portfolios, and RentRedi's flat rate from $12/month covers unlimited units. Both are cheaper than Buildium's $65/month entry plan for small landlords, though Buildium remains competitive if you need its deeper accounting and its published, predictable tiering."
         }
       ]
     },
@@ -412,7 +412,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Choose Plotzy if your prospecting is land and development parcels rather than existing buildings: nationwide parcel search with two-level zoning filters, owner contact lookup, folders and CSV export for $180 to $300 a month, month to month, with a 7-day trial and no card. It lacks Reonomy's debt and mortgage data and is still labeled beta, so building-level investment sales teams should stay with Reonomy."
+          "reason": "Choose Plotzy if your prospecting is land and development parcels rather than existing buildings: nationwide parcel search with two-level zoning filters, owner contact lookup, folders and CSV export for $85 to $300 a month, month to month, with a free trial and no card. It lacks Reonomy's debt and mortgage data and is still labeled beta, so building-level investment sales teams should stay with Reonomy."
         },
         {
           "slug": "compstak",
@@ -514,7 +514,7 @@
         },
         {
           "slug": "buildium",
-          "reason": "For smaller residential portfolios that RealPage's enterprise pricing shuts out, Buildium publishes pricing from $62/month with a free trial and scales to 15,000+ units. It is residential-focused with lighter analytics than RealPage's revenue tools."
+          "reason": "For smaller residential portfolios that RealPage's enterprise pricing shuts out, Buildium publishes pricing from $65/month with a free trial and scales to 15,000+ units. It is residential-focused with lighter analytics than RealPage's revenue tools."
         },
         {
           "slug": "rent-manager",
@@ -528,11 +528,11 @@
       "faq": [
         {
           "question": "What is the best free alternative to RealPage?",
-          "answer": "Nothing free approaches RealPage's revenue management or analytics. For small landlords, who are outside RealPage's target market anyway, Innago is completely free with no unit limits and TenantCloud offers a free starter plan. Those cover rent collection and basic operations only. Operators who actually need multifamily revenue optimization should expect enterprise, quote-based pricing across the board."
+          "answer": "Nothing free approaches RealPage's revenue management or analytics. For small landlords, who are outside RealPage's target market anyway, Innago is completely free with no unit limits and TenantCloud offers a free plan. Those cover rent collection and basic operations only. Operators who actually need multifamily revenue optimization should expect enterprise, quote-based pricing across the board."
         },
         {
           "question": "Is there a cheaper alternative to RealPage for small operators?",
-          "answer": "Yes. RealPage is explicitly not suited to small landlords or single properties, and several alternatives publish accessible pricing: Buildium from $62/month, DoorLoop from $69/month, and Yardi Breeze from about $1/unit/month. You give up RealPage's cycle-tested revenue management and market analytics, but small portfolios rarely use that horsepower enough to justify enterprise contracts."
+          "answer": "Yes. RealPage is explicitly not suited to small landlords or single properties, and several alternatives publish accessible pricing: Buildium from $65/month, DoorLoop from $2.50/unit/month ($199 minimum), and Yardi Breeze from about $1/unit/month. You give up RealPage's cycle-tested revenue management and market analytics, but small portfolios rarely use that horsepower enough to justify enterprise contracts."
         }
       ]
     },
@@ -561,7 +561,7 @@
         },
         {
           "slug": "buildium",
-          "reason": "The step-down option for residential portfolios: transparent pricing from $62/month, a free trial, and a deep residential feature set, against MRI's opaque enterprise contracts. Commercial capabilities are limited."
+          "reason": "The step-down option for residential portfolios: transparent pricing from $65/month, a free trial, and a deep residential feature set, against MRI's opaque enterprise contracts. Commercial capabilities are limited."
         },
         {
           "slug": "stratafolio",
@@ -575,11 +575,11 @@
       "faq": [
         {
           "question": "What is the best free alternative to MRI Software?",
-          "answer": "There is no free alternative that covers MRI's commercial property management, accounting, and investment management scope. Free tools like Innago or TenantCloud's starter plan serve small residential landlords only. The realistic budget path for MRI-style needs is transparent low-cost software: Buildium from $62/month for residential, or Stratafolio (free trial) for QuickBooks-based commercial operations."
+          "answer": "There is no free alternative that covers MRI's commercial property management, accounting, and investment management scope. Free tools like Innago or TenantCloud's Free plan serve small residential landlords only. The realistic budget path for MRI-style needs is transparent low-cost software: Buildium from $65/month for residential, or Stratafolio (free trial) for QuickBooks-based commercial operations."
         },
         {
           "question": "Is there a cheaper alternative to MRI Software for small firms?",
-          "answer": "Yes. MRI's enterprise pricing is explicitly inaccessible to small firms, but Buildium publishes plans from $62/month for residential managers, DoorLoop starts at $69/month covering residential and commercial, and Stratafolio offers commercial lease management on top of QuickBooks with a free trial. Each trades MRI's breadth for published pricing and implementations measured in days or weeks rather than long enterprise timelines."
+          "answer": "Yes. MRI's enterprise pricing is explicitly inaccessible to small firms, but Buildium publishes plans from $65/month for residential managers, DoorLoop starts at $2.50/unit/month ($199 minimum) covering residential and commercial, and Stratafolio offers commercial lease management on top of QuickBooks with a free trial. Each trades MRI's breadth for published pricing and implementations measured in days or weeks rather than long enterprise timelines."
         }
       ]
     },
@@ -627,7 +627,7 @@
       ]
     },
     "placer": {
-      "intro": "Placer.ai leads location intelligence with foot traffic data traditional CRE providers cannot match, but its constraints are clear in the data: coverage is US-focused with limited international reach, premium pricing is not public and can be expensive, the mobile-panel methodology may underrepresent certain demographics, and the product is primarily useful for retail and hospitality, with less relevance for pure office or industrial work.\n\nAlternatives split into two camps. Multi-unit brands doing site selection can choose platforms that blend customer analytics, forecasting, and territory planning, sometimes trading Placer's raw foot-traffic panel for predictive modeling built on their own customer data. CRE professionals who used Placer as a general research layer may be better served by parcel, zoning, and market data tools that cover asset classes beyond retail. Price transparency is rare in this category, so use free tiers and trials, including Placer's own free dashboard, to benchmark before committing.",
+      "intro": "Placer.ai leads location intelligence with foot traffic data traditional CRE providers cannot match, but its constraints are clear in the data: coverage is US-focused with limited international reach, premium pricing is not public and can be expensive, the mobile-panel methodology may underrepresent certain demographics, and the product is primarily useful for retail and hospitality, with less relevance for pure office or industrial work.\n\nAlternatives split into two camps. Multi-unit brands doing site selection can choose platforms that blend customer analytics, forecasting, and territory planning, sometimes trading Placer's raw foot-traffic panel for predictive modeling built on their own customer data. CRE professionals who used Placer as a general research layer may be better served by parcel, zoning, and market data tools that cover asset classes beyond retail. Price transparency is rare in this category, so use free tiers and trials, including Placer's own free public tools, to benchmark before committing.",
       "picks": [
         {
           "slug": "buxton",
@@ -647,21 +647,21 @@
         },
         {
           "slug": "zoneomics",
-          "reason": "Answers a different site question, what can be built where, with the largest nationwide zoning coverage, free search, and reports from $25. Use it alongside or instead of foot traffic when regulatory feasibility is the gating factor."
+          "reason": "Answers a different site question, what can be built where, with the largest nationwide zoning coverage, and published web plans from $74 a month billed annually. Use it alongside or instead of foot traffic when regulatory feasibility is the gating factor."
         },
         {
           "slug": "Plotzy",
-          "reason": "For land acquisition and development teams, Plotzy combines AI parcel search with zoning attributes at accessible pricing ($65 Basic, $200 Pro). It is in beta with zoning coverage in select municipalities, so verify your target markets."
+          "reason": "For land acquisition and development teams, Plotzy combines AI parcel search with zoning attributes at accessible published pricing (Scout $85, Starter $180 and Production $300 a month). It is in beta with zoning coverage in select municipalities, so verify your target markets."
         }
       ],
       "faq": [
         {
           "question": "What is the best free alternative to Placer.ai?",
-          "answer": "For foot traffic specifically, there is no free alternative, and Placer's own free dashboard is genuinely useful for quick lookups, so it sets a high bar. For adjacent site-selection questions, Zoneomics offers free nationwide zoning search (with paid reports from $25). If foot traffic is essential, expect quote-based pricing everywhere; the free move is to exhaust Placer's free tier first."
+          "answer": "For foot traffic specifically, there is no free alternative to the full platform. Placer's own free public tools cover chain analysis and industry trends, and its pricing page says it does not offer free trials. For adjacent site-selection questions, Zoneomics sells zoning search from $74 a month billed annually. If foot traffic is essential, expect quote-based pricing everywhere; the free move is to exhaust Placer's public tools first."
         },
         {
           "question": "Is there a cheaper alternative to Placer.ai for small teams?",
-          "answer": "Placer's premium plans are quote-based and can be expensive, and most competitors (Buxton, SiteZeus, MapZot.AI) are also quote-priced enterprise tools. The transparently cheap options solve adjacent problems: Plotzy from $180/month for AI parcel and zoning research, and Zoneomics reports from $25 each. Small retail teams often combine Placer's free dashboard with one of these instead of paying for enterprise location intelligence."
+          "answer": "Placer's premium plans are quote-based and can be expensive, and most competitors (Buxton, SiteZeus, MapZot.AI) are also quote-priced enterprise tools. The transparently cheap options solve adjacent problems: Plotzy from $85/month for AI parcel and zoning research, and Zoneomics from $74 a month billed annually for zoning search. Small retail teams can combine Placer's free public tools with one of these instead of paying for enterprise location intelligence."
         }
       ]
     },
@@ -811,7 +811,7 @@
         },
         {
           "slug": "buildium",
-          "reason": "Buildium suits residential managers who want transparent pricing and a fast start. Plans are published at $62, $192 and $400 per month with a 14-day free trial, and it covers leasing, screening, rent collection, maintenance, accounting and owner statements, plus community associations. It is residential-first with limited commercial support, and API access is restricted to the top tier, so it will not replicate Rent Manager's integration flexibility."
+          "reason": "Buildium suits residential managers who want transparent pricing and a fast start. Plans are published at $65, $202 and $420 per month with a 14-day free trial, and it covers leasing, screening, rent collection, maintenance, accounting and owner statements, plus community associations. It is residential-first with limited commercial support, and API access is restricted to the top tier, so it will not replicate Rent Manager's integration flexibility."
         },
         {
           "slug": "doorloop",
@@ -841,7 +841,7 @@
         },
         {
           "question": "Is there a cheaper alternative to Rent Manager for small landlords?",
-          "answer": "Yes. DoorLoop starts at $69 per month on annual billing, Buildium at $62 per month, and Yardi Breeze at a $100 monthly minimum, all with published pricing and no consultation required."
+          "answer": "Yes. Buildium starts at $65 per month, Yardi Breeze at a $100 monthly minimum and DoorLoop at a $199 monthly minimum on yearly billing, all with published pricing and no consultation required."
         }
       ]
     },
@@ -850,7 +850,7 @@
       "picks": [
         {
           "slug": "buildium",
-          "reason": "Buildium is the professional-grade alternative for third-party managers. It starts at $62 per month with a 14-day trial and adds owner reporting, trust accounting, community association tools and Lumina AI for communications and bill scanning, and it scales past 15,000 units. It is residential-first with limited commercial support, and its $400 Premium tier is where the open API and full automation suite live."
+          "reason": "Buildium is the professional-grade alternative for third-party managers. It starts at $65 per month with a 14-day trial and adds owner reporting, trust accounting, community association tools and Lumina AI for communications and bill scanning, and it scales past 15,000 units. It is residential-first with limited commercial support, and its $420 Premium tier is where the open API and full automation suite live."
         },
         {
           "slug": "rentec-direct",
@@ -858,7 +858,7 @@
         },
         {
           "slug": "tenantcloud",
-          "reason": "TenantCloud is the closest budget match for landlords with fewer than 60 leases. Starter is $15 per month on annual billing for up to 10 leases, Growth is about $29 for 30 leases and Pro is $50 for 60, with unlimited properties on every plan and a 14-day trial. Plans are capped by lease count rather than units, and QuickBooks sync and property manager tools only appear on Pro and above."
+          "reason": "TenantCloud is the closest budget match for small landlords. Its Free plan covers listings, applicant screening and online rent collection; Essentials starts at $12.42 per month and adds unlimited leases and e-signatures, and Pro starts at $16.58 and adds income verification, fraud detection and automated accounting. Prices rise with the number of units, and property manager tools such as owner management and team permissions only come with Business, from $100 per month with a 14-day trial."
         },
         {
           "slug": "turbo-tenant",
@@ -880,24 +880,24 @@
         },
         {
           "question": "How much does DoorLoop cost?",
-          "answer": "Starter is $69 per month on annual billing ($99 monthly) for up to 10 units, with additional units at $3 each. Pro is $149 per month and Premium $209 per month on annual terms, and portfolios over 300 units need a custom quote."
+          "answer": "DoorLoop One is $2.50 per unit per month on yearly billing ($3.00 monthly) with a $199 monthly minimum ($239 monthly). Connect is $4.00 per unit with a $299 minimum, and the invite-only Multiply is $5.00 per unit with a $399 minimum, both on yearly billing."
         },
         {
           "question": "Which DoorLoop alternative is best for professional property managers?",
-          "answer": "Buildium, from $62 per month, is the usual step up for third-party managers who need trust accounting and owner statements. Rentec Direct's PM edition, from $50 per month, is the lower-cost alternative."
+          "answer": "Buildium, from $65 per month, is the usual step up for third-party managers who need trust accounting and owner statements. Rentec Direct's PM edition, from $50 per month, is the lower-cost alternative."
         },
         {
           "question": "Is TenantCloud cheaper than DoorLoop?",
-          "answer": "Yes for small portfolios. TenantCloud's Starter plan is $15 per month on annual billing for up to 10 leases, versus DoorLoop's $69 for up to 10 units, though TenantCloud caps plans by lease count."
+          "answer": "Yes for small portfolios. TenantCloud has a free plan, with Essentials from $12.42 per month and Pro from $16.58, versus DoorLoop's $199 monthly minimum on yearly billing. TenantCloud's prices rise with the number of units, and its property manager tools are on Business, from $100 per month."
         }
       ]
     },
     "tenantcloud": {
-      "intro": "TenantCloud is cloud property management software for landlords and small managers, with separate apps for landlords, tenants, owners and service providers. It covers online rent collection, screening, listing syndication to Apartments.com and Realtor.com, QuickBooks accounting, maintenance requests and e-signatures. Its pricing has changed. The free Starter plan that made it popular is gone; Starter is now $15 per month on annual billing, or $18 monthly, and it is capped at 10 leases. Growth allows 30 leases at about $29 per month, Pro allows 60 at $50, and Business is custom from $100, all with a 14-day trial. Those lease caps are the main reason landlords look elsewhere: a growing portfolio is forced up a tier even if it needs no new features. The lease builder, inspections and QuickBooks sync are also reserved for higher plans.\n\nThe good news is that this segment has plenty of options. Landlords who mainly want screening, leases and rent collection can get that free with no unit limit. Owners who care most about bookkeeping and tax time should choose an accounting-first tool. Flat-rate platforms remove the lease-count math entirely, and per-unit professional systems make sense once you manage for other owners.",
+      "intro": "TenantCloud is cloud property management software for landlords and small managers, with separate apps for landlords, tenants, owners and service providers. It covers online rent collection, screening, listing syndication to Apartments.com and Realtor.com, QuickBooks accounting, maintenance requests and e-signatures. Its pricing changed again: the lease-capped Starter and Growth plans are gone, and the current page lists Free at $0, Essentials from $12.42 per month, Pro from $16.58 and Business from $100, with a 14-day trial on Business. People look elsewhere because prices rise with the number of units, automated accounting and tax-ready reports need Pro, and owner management, team permissions and bank reconciliation are reserved for Business.\n\nThe good news is that this segment has plenty of options. Landlords who mainly want screening, leases and rent collection can get that free with no unit limit. Owners who care most about bookkeeping and tax time should choose an accounting-first tool. Flat-rate platforms remove the unit-count math entirely, and per-unit professional systems make sense once you manage for other owners.",
       "picks": [
         {
           "slug": "turbo-tenant",
-          "reason": "TurboTenant is the most direct swap for landlords who used TenantCloud's old free tier. Its free plan includes listing syndication, applications, TransUnion screening, rent collection and maintenance tracking with no lease cap, and paid tiers add state-specific leases and unlimited e-signatures on annual billing. It is aimed at self-managing landlords, so professional managers handling other owners' properties will outgrow it."
+          "reason": "TurboTenant is the most direct swap for landlords on TenantCloud's Free plan. Its free plan includes listing syndication, applications, TransUnion screening, rent collection and maintenance tracking with no lease cap, and paid tiers add state-specific leases and unlimited e-signatures on annual billing. It is aimed at self-managing landlords, so professional managers handling other owners' properties will outgrow it."
         },
         {
           "slug": "innago",
@@ -923,7 +923,7 @@
       "faq": [
         {
           "question": "Is TenantCloud still free?",
-          "answer": "No. TenantCloud replaced its free plan with paid tiers. Starter is $15 per month on annual billing ($18 monthly) for up to 10 leases, with a 14-day trial."
+          "answer": "Yes. TenantCloud's pricing page (checked November 30, 2026) lists a Free plan at $0 for listing rentals, screening applicants and collecting rent online. Essentials starts at $12.42 per month, Pro at $16.58 and Business at $100, with a 14-day trial on Business."
         },
         {
           "question": "What is the best free alternative to TenantCloud?",
@@ -935,7 +935,7 @@
         },
         {
           "question": "What should a landlord choose when moving into managing properties for others?",
-          "answer": "Rentec Direct's PM edition, from $50 per month, adds trust accounting and owner statements, and Buildium from $62 per month is the common next step for full third-party management."
+          "answer": "Rentec Direct's PM edition, from $50 per month, adds trust accounting and owner statements, and Buildium from $65 per month is the common next step for full third-party management."
         }
       ]
     },
@@ -952,7 +952,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Plotzy covers 150M+ parcels across 3,200+ counties, which fills PropertyShark's gaps outside New York and the major metros, and adds two-level zoning filters plus owner contact lookup for outreach. It costs more, from $180 a month, and is still labeled beta, so a single-market user who only needs occasional owner lookups will find PropertyShark cheaper."
+          "reason": "Plotzy covers 150M+ parcels across 3,200+ counties, which fills PropertyShark's gaps outside New York and the major metros, and adds two-level zoning filters plus owner contact lookup for outreach. It costs more, from $85 a month, and is still labeled beta, so a single-market user who only needs occasional owner lookups will find PropertyShark cheaper."
         },
         {
           "slug": "land-id",
@@ -1222,11 +1222,11 @@
       ]
     },
     "zoneomics": {
-      "intro": "Zoneomics is the zoning reference most CRE teams reach for first. It digitizes zoning and land use codes from thousands of cities into the largest nationwide zoning dataset, layers AI analysis on top, sells reports from $25 and certified zoning letters for closings, and exposes everything through an API. The reasons people look elsewhere are consistent: coverage is uneven, since not every city is fully digitized, the free search shows little without buying a report, per-report and per-letter costs add up for teams that check zoning every day, and it stops at the answer. Zoneomics tells you what a parcel allows; it does not help you find the next twenty parcels or reach their owners.\n\nSo start with the job. If zoning is the deliverable, you need a certified letter or a bulk code feed, the alternatives are thin and Zoneomics usually stays. If zoning is a filter on the way to a site or a prospect list, a parcel search platform with zoning attached to every record replaces it for most daily work, and a data vendor covers the pipeline case. Most land and development teams end up with one sourcing tool and Zoneomics on standby for confirmation.",
+      "intro": "Zoneomics is the zoning reference most CRE teams reach for first. It digitizes zoning and land use codes from thousands of cities into the largest nationwide zoning dataset, layers AI analysis on top, sells zoning reports and certified zoning letters for closings, and exposes everything through an API. The reasons people look elsewhere are consistent: coverage is uneven, since not every city is fully digitized, its pricing page lists no free plan, per-search overage, per-report and per-letter costs add up for teams that check zoning every day, and it stops at the answer. Zoneomics tells you what a parcel allows; it does not help you find the next twenty parcels or reach their owners.\n\nSo start with the job. If zoning is the deliverable, you need a certified letter or a bulk code feed, the alternatives are thin and Zoneomics usually stays. If zoning is a filter on the way to a site or a prospect list, a parcel search platform with zoning attached to every record replaces it for most daily work, and a data vendor covers the pipeline case. Most land and development teams end up with one sourcing tool and Zoneomics on standby for confirmation.",
       "picks": [
         {
           "slug": "Plotzy",
-          "reason": "The most direct replacement for daily zoning research: every one of Plotzy's 150M+ parcels carries a two-level zoning designation, so you filter a corridor, county or polygon by permitted use, lot size and owner type in one pass, then pull owner contacts and export the list. A Zoning AI chat covers the code questions Zoneomics reports answer. Flat pricing from $180 a month replaces per-report spend, with a 7-day trial and no card. It does not issue certified zoning letters, it is still labeled beta, and sub-level zoning depth varies by municipality."
+          "reason": "The most direct replacement for daily zoning research: every one of Plotzy's 150M+ parcels carries a two-level zoning designation, so you filter a corridor, county or polygon by permitted use, lot size and owner type in one pass, then pull owner contacts and export the list. A Zoning AI chat covers the code questions Zoneomics reports answer. Flat pricing from $85 a month replaces per-report spend, with a free trial and no card. It does not issue certified zoning letters, it is still labeled beta, and sub-level zoning depth varies by municipality."
         },
         {
           "slug": "gridics",
@@ -1252,7 +1252,7 @@
       "faq": [
         {
           "question": "Is there a free alternative to Zoneomics?",
-          "answer": "Zoneomics itself offers a free basic zoning search. Among alternatives, Plotzy provides a 7-day free trial with no credit card, and most other zoning and parcel platforms are paid or quote-based."
+          "answer": "Zoneomics's pricing page lists no free plan (checked November 30, 2026). Among alternatives, Plotzy provides a free trial with no credit card, and most other zoning and parcel platforms are paid or quote-based."
         },
         {
           "question": "Which Zoneomics alternative also provides owner contacts?",
@@ -1273,7 +1273,7 @@
       "picks": [
         {
           "slug": "Plotzy",
-          "reason": "For brokers and land teams the closest like-for-like replacement: nationwide parcel search across 150M+ parcels with two-level zoning on every record, owner contact lookup, folders and CSV export, at published month-to-month pricing of $180 to $300 and a 7-day trial with no credit card. You trade the LightBox ecosystem and environmental reports for speed and transparency. It is still labeled beta and integrations sit on the custom Scale plan."
+          "reason": "For brokers and land teams the closest like-for-like replacement: nationwide parcel search across 150M+ parcels with two-level zoning on every record, owner contact lookup, folders and CSV export, at published month-to-month pricing of $85 to $300 and a free trial with no credit card. You trade the LightBox ecosystem and environmental reports for speed and transparency. It is still labeled beta and integrations sit on the custom Scale plan."
         },
         {
           "slug": "reonomy",
@@ -1303,7 +1303,7 @@
         },
         {
           "question": "What is the cheapest LandVision alternative?",
-          "answer": "PropertyShark starts at $60 a month and LandGlide is a low-cost mobile parcel viewer. For a full prospecting workflow with zoning and owner contacts, Plotzy starts at $180 a month with a 7-day free trial."
+          "answer": "PropertyShark starts at $60 a month and LandGlide is a low-cost mobile parcel viewer. For a full prospecting workflow with zoning and owner contacts, Plotzy starts at $85 a month with a free trial."
         },
         {
           "question": "Which alternative is best for land and development sites?",
@@ -1324,7 +1324,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Plotzy is the app-first answer for brokers, land acquisition teams and developers who use parcel data to find sites rather than to feed a GIS. It searches 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, assessed value, owner type and sale date, with two-level zoning on every parcel, owner contact lookup, folders and CSV export, at $180 to $300 a month with a 7-day trial and no credit card. It is still labeled beta, sub-level zoning depth varies by municipality, owner contacts are metered and API access sits on the custom Scale plan, so it does not replace Regrid as a bulk data source."
+          "reason": "Plotzy is the app-first answer for brokers, land acquisition teams and developers who use parcel data to find sites rather than to feed a GIS. It searches 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, assessed value, owner type and sale date, with two-level zoning on every parcel, owner contact lookup, folders and CSV export, at $85 to $300 a month with a free trial and no credit card. It is still labeled beta, sub-level zoning depth varies by municipality, owner contacts are metered and API access sits on the custom Scale plan, so it does not replace Regrid as a bulk data source."
         },
         {
           "slug": "attom",
@@ -1340,7 +1340,7 @@
         },
         {
           "slug": "parcelquest",
-          "reason": "ParcelQuest is the better choice if your work is in California only: about 13 million properties across all 58 counties, updated daily from county assessors, with owner details, APN maps, recorded documents and zoning data. Access starts at $99.95 for 7 days, then $199.95 to $249.95 a month per user, with bulk data and an ArcGIS gateway on quote. Per-item fees apply for documents and exports beyond plan allowances, and it has nothing outside California."
+          "reason": "ParcelQuest is the better choice if your work is in California only: about 13 million properties across all 58 counties, updated daily from county assessors, with owner details, APN maps, recorded documents and zoning data. Access starts at $99.95 for 5 days, then $199.95 to $249.95 a month per user, with bulk data and an ArcGIS gateway on quote. Per-item fees apply for documents and exports beyond plan allowances, and it has nothing outside California."
         },
         {
           "slug": "propertyradar",
@@ -1358,7 +1358,7 @@
         },
         {
           "question": "Which Regrid alternative is best for finding development sites by zoning?",
-          "answer": "Plotzy is built for that job: search by permitted use and lot size with two-level zoning on every parcel, then look up owners and export the shortlist. It starts at $180 a month with a 7-day trial and no credit card, and it is still labeled beta."
+          "answer": "Plotzy is built for that job: search by permitted use and lot size with two-level zoning on every parcel, then look up owners and export the shortlist. It starts at $85 a month with a free trial and no credit card, and it is still labeled beta."
         },
         {
           "question": "Which alternative replaces Regrid's API or bulk parcel files?",
@@ -1391,7 +1391,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Plotzy fits ATTOM buyers whose real need is finding parcels and owners rather than licensing a feed. It searches 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, assessed value, owner type and sale date, with two-level zoning on every parcel, owner contact lookup and CSV export, at $180 to $300 a month with a 7-day trial and no credit card. It has no deeds, mortgage, comps or AVM data, owner contacts are metered, it is still labeled beta, and API access is only on the custom Scale plan, so it is not a bulk data replacement."
+          "reason": "Plotzy fits ATTOM buyers whose real need is finding parcels and owners rather than licensing a feed. It searches 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, assessed value, owner type and sale date, with two-level zoning on every parcel, owner contact lookup and CSV export, at $85 to $300 a month with a free trial and no credit card. It has no deeds, mortgage, comps or AVM data, owner contacts are metered, it is still labeled beta, and API access is only on the custom Scale plan, so it is not a bulk data replacement."
         },
         {
           "slug": "rentcast",
@@ -1409,7 +1409,7 @@
         },
         {
           "question": "Which ATTOM alternatives publish their pricing?",
-          "answer": "BatchData publishes monthly prices by record volume, from $1,000 a month for property data. RentCast publishes per-call API plans. Plotzy publishes $180 and $300 monthly plans for its parcel search application. Cotality, DataTree and LightBox are quote-based like ATTOM."
+          "answer": "BatchData publishes monthly prices by record volume, from $1,000 a month for property data. RentCast publishes per-call API plans. Plotzy publishes $85, $180 and $300 monthly plans for its parcel search application. Cotality, DataTree and LightBox are quote-based like ATTOM."
         },
         {
           "question": "Which alternative is best for commercial real estate teams?",
@@ -1434,7 +1434,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value: search 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, owner type and sale date, with two-level zoning on every parcel, owner contact lookup and CSV export. It is month to month at $180 to $300 with a 7-day trial and no credit card. It is not a residential wholesaling tool: owner contacts are metered (25 a month on Starter, 100 on Production), there are no skip-traced lists at scale, no dialer or direct mail, no comps or mortgage and equity data, and the product is still labeled beta."
+          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value: search 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, owner type and sale date, with two-level zoning on every parcel, owner contact lookup and CSV export. It is month to month at $85 to $300 with a free trial and no credit card. It is not a residential wholesaling tool: owner contacts are metered (30 a month on Starter, 50 on Production), there are no skip-traced lists at scale, no dialer or direct mail, no comps or mortgage and equity data, and the product is still labeled beta."
         },
         {
           "slug": "reonomy",
@@ -1485,7 +1485,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value: search 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, assessed value and owner type, see two-level zoning on every parcel, then look up owner contacts and export to CSV. It is month to month at $180 to $300 with a 7-day trial and no credit card. It does not cover PropertyRadar's marketing side: owner contacts are metered (25 a month on Starter, 100 on Production), there are no distress signals, mortgage data, dialer, texting or mail, and it is still labeled beta."
+          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value: search 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, assessed value and owner type, see two-level zoning on every parcel, then look up owner contacts and export to CSV. It is month to month at $85 to $300 with a free trial and no credit card. It does not cover PropertyRadar's marketing side: owner contacts are metered (30 a month on Starter, 50 on Production), there are no distress signals, mortgage data, dialer, texting or mail, and it is still labeled beta."
         },
         {
           "slug": "reonomy",
@@ -1536,7 +1536,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value. It searches 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, owner type and sale date, shows two-level zoning on every parcel, and adds owner contact lookup, folders and CSV export, month to month at $180 to $300 with a 7-day trial and no card. It does not replace BatchLeads for wholesaling: owner contacts are metered (25 a month on Starter, 100 on Production), there are no skip-traced lists at scale, no dialer, direct mail, comps or mortgage and equity data, and it is still labeled beta."
+          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value. It searches 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, owner type and sale date, shows two-level zoning on every parcel, and adds owner contact lookup, folders and CSV export, month to month at $85 to $300 with a free trial and no card. It does not replace BatchLeads for wholesaling: owner contacts are metered (30 a month on Starter, 50 on Production), there are no skip-traced lists at scale, no dialer, direct mail, comps or mortgage and equity data, and it is still labeled beta."
         },
         {
           "slug": "batchdata",
@@ -1587,7 +1587,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value. Instead of driving for distress, you search 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, owner type and sale date, see two-level zoning on every parcel, then look up owners and export to CSV, month to month at $180 to $300 with a 7-day trial and no card. It is not a house-wholesaling tool: owner contacts are metered (25 a month on Starter, 100 on Production), there are no skip-traced lists at scale, no driving app, dialer or mail, no comps or mortgage and equity data, and it is still labeled beta."
+          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value. Instead of driving for distress, you search 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, owner type and sale date, see two-level zoning on every parcel, then look up owners and export to CSV, month to month at $85 to $300 with a free trial and no card. It is not a house-wholesaling tool: owner contacts are metered (30 a month on Starter, 50 on Production), there are no skip-traced lists at scale, no driving app, dialer or mail, no comps or mortgage and equity data, and it is still labeled beta."
         },
         {
           "slug": "casafy-ai",
@@ -1669,7 +1669,7 @@
       ]
     },
     "testfit": {
-      "intro": "TestFit, from Dallas-based TestFit, Inc., is a site feasibility platform: its generative engine lays out buildings, parking and roads on a real site in 3D, with automatic takeoffs, typologies from multifamily to industrial, data centers, retail, hotels and parking, and exports to Revit, AutoCAD, SketchUp, Excel and PDF. Pricing is published: Parking Solver at $195 a month with unlimited users plus paid add-ons for zoning data, a live pro forma and an MCP connection, and the full Site Solver with generative design from $15,000 a year. The reasons people look elsewhere follow from that structure. The jump from the monthly entry plan to annual Site Solver is steep, zoning data and the pro forma cost extra on the entry plan, no free trial is listed, and the tool covers the feasibility stage only, so teams still need other software to find sites upstream and design them downstream.\n\nPick the replacement by the question you use TestFit to answer. If it is \"what massing fits here, and how does it perform for sun, wind and daylight\", an architect-oriented design tool is the closer match. If it is \"does this deal pencil\", look for massing tied to a live financial model at a monthly price. If it is \"what does the zoning allow on this lot\", a zoning capacity tool answers that without a full layout. Teams outside the US should check data coverage first. And if the hard part is finding sites worth testing, that is a parcel search job that comes before any test fit.",
+      "intro": "TestFit, from Dallas-based TestFit, Inc., is a site feasibility platform: its generative engine lays out buildings, parking and roads on a real site in 3D, with automatic takeoffs, typologies from multifamily to industrial, data centers, retail, hotels and parking, and exports to Revit, AutoCAD, SketchUp, Excel and PDF. Pricing is published: Urban Planner at $75 and Parking Solver at $195 per user per month, with paid add-ons on Parking Solver for zoning data, a live pro forma and an MCP connection, and the full Site Solver with generative design from $15,000 a year. The reasons people look elsewhere follow from that structure. The jump from the monthly entry plan to annual Site Solver is steep, zoning data and the pro forma cost extra on the entry plan, no free trial is listed, and the tool covers the feasibility stage only, so teams still need other software to find sites upstream and design them downstream.\n\nPick the replacement by the question you use TestFit to answer. If it is \"what massing fits here, and how does it perform for sun, wind and daylight\", an architect-oriented design tool is the closer match. If it is \"does this deal pencil\", look for massing tied to a live financial model at a monthly price. If it is \"what does the zoning allow on this lot\", a zoning capacity tool answers that without a full layout. Teams outside the US should check data coverage first. And if the hard part is finding sites worth testing, that is a parcel search job that comes before any test fit.",
       "picks": [
         {
           "slug": "autodesk-forma",
@@ -1681,7 +1681,7 @@
         },
         {
           "slug": "deepblocks",
-          "reason": "Deepblocks DEV produces feasibility studies for US cities with instant 3D massing next to a financial model, priced by the number of cities: $99.99 a month for about 5 cities up to $499.99 for about 30, with cities not yet built added on request within 0 to 3 business days. It suits small development teams who want massing plus numbers without a $15,000 annual contract. No free trial is listed, usage is capped by city count, and its AIM site selection product is still listed as coming soon."
+          "reason": "Deepblocks DEV produces feasibility studies for US cities with instant 3D massing next to a financial model, priced by the number of cities: $99.99 a month for about 2 cities up to $499.99 for about 25, with cities not yet built added on request within 0 to 3 business days. It suits small development teams who want massing plus numbers without a $15,000 annual contract. No free trial is listed, usage is capped by city count, and its AIM site selection product is a separate subscription at the same published prices."
         },
         {
           "slug": "archistar",
@@ -1693,17 +1693,17 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Plotzy sits upstream of a test fit: it finds the parcels worth testing. Search 150M+ parcels across 3,200+ counties by permitted use, lot size and land use with two-level zoning on every parcel, check FEMA flood layers and look up owners, then take the shortlist into a massing tool. It does not generate site plans, massing, unit counts or yield studies, it is still labeled beta, and at $180 to $300 a month it is an addition to a feasibility tool rather than a replacement for one."
+          "reason": "Plotzy sits upstream of a test fit: it finds the parcels worth testing. Search 150M+ parcels across 3,200+ counties by permitted use, lot size and land use with two-level zoning on every parcel, check FEMA flood layers and look up owners, then take the shortlist into a massing tool. It does not generate site plans, massing, unit counts or yield studies, it is still labeled beta, and at $85 to $300 a month it is an addition to a feasibility tool rather than a replacement for one."
         }
       ],
       "faq": [
         {
           "question": "How much does TestFit cost?",
-          "answer": "Parking Solver is $195 a month billed monthly with unlimited users, plus optional Site Intelligence (+$150 a month), Pro Forma (+$170) and MCP Connection (+$100) add-ons. Site Solver starts at $15,000 a year and Site Solver Portfolio at $20,000 a year, both billed annually. The pricing page does not list a free trial."
+          "answer": "Urban Planner, for district-scale massing, is $75 per user per month and Parking Solver is $195 per user per month, both billed monthly, plus optional Site Intelligence (+$150 a month), Pro Forma (+$170) and MCP Connection (+$100) add-ons. Site Solver starts at $15,000 a year and Site Solver Portfolio at $20,000 a year, both billed annually. The pricing page does not list a free trial."
         },
         {
           "question": "What is the cheapest TestFit alternative?",
-          "answer": "Giraffe Core costs US$45 a month and includes 3D modelling, layered maps and its calculation engine, after a two-week free trial. Deepblocks starts at $99.99 a month for about 5 US cities. In Australia, Archistar has a free tier that includes generative 3D design."
+          "answer": "Giraffe Core costs US$45 a month and includes 3D modelling, layered maps and its calculation engine, after a two-week free trial. Deepblocks starts at $99.99 a month for about 2 US cities. In Australia, Archistar has a free tier that includes generative 3D design."
         },
         {
           "question": "Is there a free alternative to TestFit?",
@@ -1736,7 +1736,7 @@
         },
         {
           "slug": "tenantcloud",
-          "reason": "TenantCloud bundles accounting, rent collection, screening and maintenance in plans that cap leases rather than units: Starter is $15 a month billed annually ($18 monthly) for 10 leases, with Growth and Pro raising the cap to 30 and 60 leases and Business from $100 a month, all with a 14-day trial. Full accounting with tax reports and bank reconciliation needs Pro. It fits small landlords who self-manage leasing; the lease caps are the constraint to watch."
+          "reason": "TenantCloud bundles accounting, rent collection, screening and maintenance in four plans: Free at $0, Essentials from $12.42 a month, Pro from $16.58 and Business from $100, with a 14-day trial on Business. Automated accounting and tax-ready reports need Pro, and bank reconciliation is listed on Business. It fits small landlords who self-manage leasing; prices rise with the number of units."
         },
         {
           "slug": "rentec-direct",
@@ -1967,7 +1967,7 @@
       "picks": [
         {
           "slug": "rethink-crm",
-          "reason": "Rethink is Buildout's own CRE CRM, also built on Salesforce, so it is the natural landing spot for Apto customers who want to stay with the same vendor. It covers contacts, deal pipelines, properties, listings and comps, and the Rethink+ tier adds ownership data and AI owner research fueled by Prospect by Buildout. Buildout publishes $129 a month for Rethink and $299 for Rethink+, but its page does not say whether that is per user, and there is no advertised free trial."
+          "reason": "Rethink is Buildout's own CRE CRM, also built on Salesforce, so it is the natural landing spot for Apto customers who want to stay with the same vendor. It covers contacts, deal pipelines, properties, listings and comps, and the Rethink+ tier adds ownership data and AI owner research fueled by Prospect by Buildout. Buildout no longer publishes Rethink prices: its pricing page asks for a quote, and there is no advertised free trial."
         },
         {
           "slug": "ascendixre",
@@ -1975,7 +1975,7 @@
         },
         {
           "slug": "buildout",
-          "reason": "Buildout is the broader option if you want CRM, prospecting, marketing and transaction management on one platform. It says 50,000+ brokers use it, and its Suite ties listings marketing, proposals and deal stages together with AI features. Solutions start at $125 per user per month plus platform maintenance, but detailed pricing sits behind a demo, and a full suite is more than a small team that only needs a CRM will use."
+          "reason": "Buildout is the broader option if you want CRM, prospecting, marketing and transaction management on one platform. It says 50,000+ brokers use it, and its Suite ties listings marketing, proposals and deal stages together with AI features. Its Essentials, Core and Signature packages are billed per user, but prices are quote-only, and a full suite is more than a small team that only needs a CRM will use."
         },
         {
           "slug": "clientlook",
@@ -2014,7 +2014,7 @@
       "picks": [
         {
           "slug": "buildout",
-          "reason": "Buildout is the closest all-in-one replacement: CRM and prospecting, listing marketing, proposals and transaction management on one data layer, used by 50,000+ brokers according to the company. It suits brokerages that want marketing output and deal tracking under one login. Solutions start at $125 per user per month plus platform maintenance, detailed pricing requires a demo, and there is no advertised free trial."
+          "reason": "Buildout is the closest all-in-one replacement: CRM and prospecting, listing marketing, proposals and transaction management on one data layer, used by 50,000+ brokers according to the company. It suits brokerages that want marketing output and deal tracking under one login. Its Essentials, Core and Signature packages are billed per user, prices are quote-only, and there is no advertised free trial."
         },
         {
           "slug": "ascendixre",
@@ -2026,7 +2026,7 @@
         },
         {
           "slug": "rethink-crm",
-          "reason": "Rethink is Buildout's CRE CRM built on Salesforce, at a published $129 per month, with Rethink+ at $299 per month adding ownership data, owner search, AI owner research and predictive analytics. It suits brokers who want CRM plus prospecting data in one screen. Buildout's page does not say whether those prices are per user, and marketing materials come from Buildout's separate tools."
+          "reason": "Rethink is Buildout's CRE CRM built on Salesforce, with a Rethink+ tier adding ownership data, owner search, AI owner research and predictive analytics. It suits brokers who want CRM plus prospecting data in one screen. Buildout no longer publishes prices for it, and marketing materials come from Buildout's separate tools."
         },
         {
           "slug": "prospect-by-buildout",
@@ -2258,7 +2258,7 @@
       "faq": [
         {
           "question": "Is Yardi cheaper than AppFolio?",
-          "answer": "It depends on your size. Yardi Breeze publishes pricing from $1/unit/month ($2 for Breeze Premier), which is a genuinely affordable entry point, while Yardi Voyager and AppFolio are both quote-based, so you will need sales conversations to compare enterprise costs. AppFolio is generally positioned as premium pricing for its AI capabilities."
+          "answer": "It depends on your size. Yardi Breeze publishes pricing from $1/unit/month ($2 for Breeze Premier), which is a genuinely affordable entry point, while AppFolio lists Core from $1.49 per unit per month with a 50 unit minimum and a minimum spend. Yardi Voyager is quote-based, so you will need sales conversations to compare enterprise costs."
         },
         {
           "question": "Can AppFolio handle commercial properties like Yardi does?",
@@ -2313,12 +2313,12 @@
     {
       "a": "yardi",
       "b": "buildium",
-      "verdict": "This comparison is really about how big and complicated your operation is. Buildium is purpose-built residential property management software with transparent pricing: published plans at $62, $192, and $400 per month, a free trial, and a deep feature set covering leasing, screening, accounting, maintenance, and community associations for portfolios from a handful of doors up to 15,000+ units. Yardi is a full real estate platform spanning every property type, with Breeze (from $1/unit/month) at the low end and enterprise-grade Voyager, investment management, and energy suites at the top.\n\nBuildium wins on simplicity and transparency. You can see the price, start a free trial, and be running without an implementation project; its Lumina AI handles bill scanning and communications, and it covers niches like community associations and student housing well. Its limits: it is primarily residential with thin commercial capability, and API access is locked to the $400/month Premium tier. Yardi wins the moment you need commercial management, fund accounting, investor portals, or a platform that scales into institutional territory, though Voyager brings a steep learning curve and lengthy implementations.\n\nBottom line: residential managers and landlords who want transparent pricing and fast setup pick Buildium; mixed or institutional portfolios that will grow into commercial and investment management pick Yardi.",
+      "verdict": "This comparison is really about how big and complicated your operation is. Buildium is purpose-built residential property management software with transparent pricing: published plans at $65, $202, and $420 per month, a free trial, and a deep feature set covering leasing, screening, accounting, maintenance, and community associations for portfolios from a handful of doors up to 15,000+ units. Yardi is a full real estate platform spanning every property type, with Breeze (from $1/unit/month) at the low end and enterprise-grade Voyager, investment management, and energy suites at the top.\n\nBuildium wins on simplicity and transparency. You can see the price, start a free trial, and be running without an implementation project; its Lumina AI handles bill scanning and communications, and it covers niches like community associations and student housing well. Its limits: it is primarily residential with thin commercial capability, and API access is locked to the $400/month Premium tier. Yardi wins the moment you need commercial management, fund accounting, investor portals, or a platform that scales into institutional territory, though Voyager brings a steep learning curve and lengthy implementations.\n\nBottom line: residential managers and landlords who want transparent pricing and fast setup pick Buildium; mixed or institutional portfolios that will grow into commercial and investment management pick Yardi.",
       "one_liner": "Buildium for straightforward residential management with transparent pricing; Yardi when you need commercial, investment, or enterprise scale.",
       "faq": [
         {
           "question": "Is Buildium cheaper than Yardi?",
-          "answer": "Buildium is the more transparent of the two, with published plans at $62, $192, and $400 per month and a free trial. Yardi Breeze starts at $1/unit/month, which can be cheaper for small unit counts, while Yardi Voyager is quote-based enterprise pricing. Actual cost depends on your portfolio size and the features you need."
+          "answer": "Buildium is the more transparent of the two, with published plans at $65, $202, and $420 per month and a free trial. Yardi Breeze starts at $1/unit/month, which can be cheaper for small unit counts, while Yardi Voyager is quote-based enterprise pricing. Actual cost depends on your portfolio size and the features you need."
         },
         {
           "question": "Can Buildium handle commercial properties?",
@@ -2326,23 +2326,23 @@
         },
         {
           "question": "Which is better for a small landlord, Buildium or Yardi?",
-          "answer": "Both are viable. Buildium's Essential plan at $62/month with a free trial is easy to evaluate, while Yardi Breeze's $1/unit/month can be very cheap for small portfolios. Buildium offers the deeper residential feature set; Breeze offers simplicity and a growth path into the larger Yardi ecosystem."
+          "answer": "Both are viable. Buildium's Essential plan at $65/month with a free trial is easy to evaluate, while Yardi Breeze's $1/unit/month can be very cheap for small portfolios. Buildium offers the deeper residential feature set; Breeze offers simplicity and a growth path into the larger Yardi ecosystem."
         }
       ]
     },
     {
       "a": "appfolio",
       "b": "buildium",
-      "verdict": "AppFolio and Buildium are the two most common shortlist rivals for residential property managers, and the split is fairly clean. Buildium is the accessible option: published pricing from $62/month up to $400/month for Premium, a free trial, and an all-in-one feature set spanning leasing, screening, accounting, maintenance, community associations, and student housing, serving everyone from individual landlords to 15,000+ unit portfolios. AppFolio positions itself upmarket as an AI-native 'Performance Platform' for managers from roughly 50 units to 14,000+, with agentic AI and its Realm-X Flows engine automating work across leasing, accounting, and maintenance.\n\nBuildium wins on transparency and low-end accessibility: you know the price, you can trial it, and small landlords are squarely in its target market. Its AI (Lumina) is solid for bill scanning and communications, though API access requires the Premium tier. AppFolio wins on automation ambition and unified workflow for growing professional operations, and it adds investment management tools Buildium lacks. The trade-offs are quote-based premium pricing, no published numbers, and a platform that may be more than small operators need.\n\nBottom line: individual landlords and small-to-mid residential managers pick Buildium; professional firms at 50+ units betting on AI-driven operations and investor reporting pick AppFolio.",
-      "one_liner": "Buildium wins for small landlords with transparent $62+/month pricing; AppFolio suits growth-minded firms wanting deeper AI automation.",
+      "verdict": "AppFolio and Buildium are the two most common shortlist rivals for residential property managers, and the split is fairly clean. Buildium is the accessible option: published pricing from $65/month up to $420/month for Premium, a free trial, and an all-in-one feature set spanning leasing, screening, accounting, maintenance, community associations, and student housing, serving everyone from individual landlords to 15,000+ unit portfolios. AppFolio positions itself upmarket as an AI-native 'Performance Platform' for managers from roughly 50 units to 14,000+, with agentic AI and its Realm-X Flows engine automating work across leasing, accounting, and maintenance.\n\nBuildium wins on transparency and low-end accessibility: you know the price, you can trial it, and small landlords are squarely in its target market. Its AI (Lumina) is solid for bill scanning and communications, though API access requires the Premium tier. AppFolio wins on automation ambition and unified workflow for growing professional operations, and it adds investment management tools Buildium lacks. The trade-offs are quote-based premium pricing, no published numbers, and a platform that may be more than small operators need.\n\nBottom line: individual landlords and small-to-mid residential managers pick Buildium; professional firms at 50+ units betting on AI-driven operations and investor reporting pick AppFolio.",
+      "one_liner": "Buildium wins for small landlords with transparent $65+/month pricing; AppFolio suits growth-minded firms wanting deeper AI automation.",
       "faq": [
         {
           "question": "Is AppFolio more expensive than Buildium?",
-          "answer": "AppFolio does not publish pricing; it is quote-based and generally positioned as premium for its AI capabilities. Buildium publishes plans at $62, $192, and $400 per month with a free trial. For small portfolios Buildium is the more predictable spend; at larger scale you will need an AppFolio quote to compare."
+          "answer": "AppFolio lists starting prices of $1.49 (Core), $3.20 (Plus) and $5.00 (Max) per unit per month, with minimum spends and a 50 unit minimum on Core. Buildium publishes plans at $65, $202, and $420 per month with a free trial. For small portfolios Buildium is the more predictable spend; at larger scale you will need an AppFolio quote to compare."
         },
         {
           "question": "Can I use AppFolio or Buildium as a small landlord with a few units?",
-          "answer": "Buildium is the better fit; it explicitly serves solo landlords and its Essential plan starts at $62/month with a free trial. AppFolio targets professional managers starting around 50 units, so very small portfolios are outside its sweet spot."
+          "answer": "Buildium is the better fit; it explicitly serves solo landlords and its Essential plan starts at $65/month with a free trial. AppFolio targets professional managers starting around 50 units, so very small portfolios are outside its sweet spot."
         },
         {
           "question": "Which has better AI features, AppFolio or Buildium?",
@@ -2362,7 +2362,7 @@
         },
         {
           "question": "How do AppFolio and MRI pricing compare?",
-          "answer": "Both are quote-based with no published prices, so you will need sales conversations either way. AppFolio is positioned as premium pricing for residential portfolios; MRI is enterprise pricing aimed at mid-market and large organizations. Neither offers a free trial or free tier."
+          "answer": "AppFolio lists starting prices of $1.49 (Core), $3.20 (Plus) and $5.00 (Max) per unit per month, with minimum spends, and you still buy through a quote. MRI publishes no prices; it is enterprise pricing aimed at mid-market and large organizations. Neither offers a free trial or free tier."
         },
         {
           "question": "Which is easier to adopt, AppFolio or MRI?",
@@ -2373,7 +2373,7 @@
     {
       "a": "appfolio",
       "b": "realpage",
-      "verdict": "Both of these platforms chase residential operators with heavy AI investment, but at different altitudes. AppFolio serves property management companies from about 50 units to 14,000+, wrapping property management, investment management, and agentic AI automation into one unified cloud experience. RealPage is aimed at mid-market and enterprise multifamily: OneSite property management, Knock CRM, G5 advertising, DemandX demand forecasting, utility and spend management, and its flagship AI-driven revenue management, used by some of the world's largest apartment operators.\n\nAppFolio wins on unified experience and accessibility for professional management firms; one platform, one login, with AI woven through leasing, accounting, and maintenance rather than assembled from acquisitions. RealPage wins on enterprise multifamily firepower: no one in this matchup matches its revenue optimization, market analytics footprint, and marketing stack. The trade-offs are steep on both sides. RealPage is enterprise-priced, complex to learn, and its revenue management algorithms carry active DOJ antitrust scrutiny. AppFolio is quote-based premium pricing and lacks RealPage's revenue management and market data depth.\n\nBottom line: property management companies in the tens-to-thousands of units pick AppFolio for its unified AI platform; large institutional multifamily operators who live and die by occupancy and rent optimization pick RealPage.",
+      "verdict": "Both of these platforms chase residential operators with heavy AI investment, but at different altitudes. AppFolio serves property management companies from about 50 units to 14,000+, wrapping property management, investment management, and agentic AI automation into one unified cloud experience. RealPage is aimed at mid-market and enterprise multifamily: OneSite property management, Knock CRM, G5 advertising, DemandX demand forecasting, utility and spend management, and its flagship AI-driven revenue management, used by some of the world's largest apartment operators.\n\nAppFolio wins on unified experience and accessibility for professional management firms; one platform, one login, with AI woven through leasing, accounting, and maintenance rather than assembled from acquisitions. RealPage wins on enterprise multifamily firepower: no one in this matchup matches its revenue optimization, market analytics footprint, and marketing stack. The trade-offs are steep on both sides. RealPage is enterprise-priced, complex to learn, and its revenue management algorithms carry active DOJ antitrust scrutiny. AppFolio has minimum spends and lacks RealPage's revenue management and market data depth.\n\nBottom line: property management companies in the tens-to-thousands of units pick AppFolio for its unified AI platform; large institutional multifamily operators who live and die by occupancy and rent optimization pick RealPage.",
       "one_liner": "AppFolio for unified AI-native management at mid-scale; RealPage for enterprise multifamily revenue optimization and analytics.",
       "faq": [
         {
@@ -2382,7 +2382,7 @@
         },
         {
           "question": "How much do AppFolio and RealPage cost?",
-          "answer": "Neither publishes pricing; both are quote-based with no free trial. AppFolio is positioned as premium pricing for its AI capabilities, and RealPage as enterprise pricing. Expect sales-led purchasing processes with both, and get quotes scoped to your unit count and modules."
+          "answer": "AppFolio lists starting prices of $1.49 (Core), $3.20 (Plus) and $5.00 (Max) per unit per month, with minimum spends. RealPage publishes no prices and is positioned as enterprise software. Expect sales-led purchasing processes with both, and get quotes scoped to your unit count and modules."
         },
         {
           "question": "Does AppFolio have revenue management like RealPage?",
@@ -2393,12 +2393,12 @@
     {
       "a": "buildium",
       "b": "realpage",
-      "verdict": "This is the widest gap of any pairing here; these products serve almost entirely different buyers. Buildium is residential property management software with published pricing from $62/month to $400/month, a free trial, and an all-in-one toolkit for landlords, property managers, and community association managers running anywhere from a few doors to 15,000+ units. RealPage is an enterprise multifamily platform, quote-based and sales-led, offering OneSite property management, Knock CRM, AI-driven revenue management, DemandX demand forecasting, and utility and spend management for some of the largest apartment operators in the world.\n\nBuildium wins on everything a small or mid-sized operator cares about: transparent pricing, fast self-serve setup, community association support, and features like Lumina AI bill scanning without an enterprise contract. RealPage wins on everything an institutional multifamily operator cares about: revenue optimization, market benchmarking data, fraud detection, and a marketing stack. RealPage is explicitly not suitable for small landlords, carries a steep learning curve, and its revenue management algorithms have drawn DOJ antitrust scrutiny. Buildium, for its part, cannot offer revenue management or enterprise analytics.\n\nBottom line: landlords, small-to-mid property managers, and HOA managers pick Buildium without hesitation; institutional multifamily portfolios optimizing thousands of units pick RealPage. Few buyers should genuinely be torn.",
+      "verdict": "This is the widest gap of any pairing here; these products serve almost entirely different buyers. Buildium is residential property management software with published pricing from $65/month to $420/month, a free trial, and an all-in-one toolkit for landlords, property managers, and community association managers running anywhere from a few doors to 15,000+ units. RealPage is an enterprise multifamily platform, quote-based and sales-led, offering OneSite property management, Knock CRM, AI-driven revenue management, DemandX demand forecasting, and utility and spend management for some of the largest apartment operators in the world.\n\nBuildium wins on everything a small or mid-sized operator cares about: transparent pricing, fast self-serve setup, community association support, and features like Lumina AI bill scanning without an enterprise contract. RealPage wins on everything an institutional multifamily operator cares about: revenue optimization, market benchmarking data, fraud detection, and a marketing stack. RealPage is explicitly not suitable for small landlords, carries a steep learning curve, and its revenue management algorithms have drawn DOJ antitrust scrutiny. Buildium, for its part, cannot offer revenue management or enterprise analytics.\n\nBottom line: landlords, small-to-mid property managers, and HOA managers pick Buildium without hesitation; institutional multifamily portfolios optimizing thousands of units pick RealPage. Few buyers should genuinely be torn.",
       "one_liner": "Buildium serves landlords and SMB managers with transparent pricing; RealPage serves institutional multifamily. Almost no overlap.",
       "faq": [
         {
           "question": "Is Buildium cheaper than RealPage?",
-          "answer": "Almost certainly, for the buyers who could use either. Buildium publishes plans at $62, $192, and $400 per month with a free trial. RealPage is quote-based enterprise pricing with no published numbers and no trial, and it is explicitly not aimed at small landlords or single properties."
+          "answer": "Almost certainly, for the buyers who could use either. Buildium publishes plans at $65, $202, and $420 per month with a free trial. RealPage is quote-based enterprise pricing with no published numbers and no trial, and it is explicitly not aimed at small landlords or single properties."
         },
         {
           "question": "Can Buildium do revenue management like RealPage?",
@@ -2553,8 +2553,8 @@
     {
       "a": "costar",
       "b": "placer",
-      "verdict": "CoStar and Placer.ai answer different questions about the same properties. CoStar tells you what a property is and what it trades for: ownership, tenancy, lease and sales comps, vacancy, absorption, and rent forecasts across 6 million+ US commercial properties, backed by a 1,000+ person research team. Placer.ai tells you how a location actually performs in the physical world: foot traffic trends, visitor demographics, true trade areas based on where visitors live and work, dwell time, cross-shopping behavior, and competitive benchmarking, from a de-identified mobile panel it reports at 92%+ accuracy.\n\nCoStar wins as the general-purpose CRE data platform, since no rival matches its breadth across office, industrial, retail, and multifamily or its transaction and market analytics. Placer wins for retail-oriented decisions like site selection, tenant health assessment, and trade area analysis, where lease comps alone cannot tell you whether a center is actually drawing customers. Placer also has a free dashboard tier, a rarity in CRE data, while CoStar's premium pricing and annual contracts are a known barrier for smaller firms. Placer's limits are US-focused coverage and lower relevance for pure office or industrial plays.\n\nBottom line: investors and brokers who need comps, ownership data, and market analytics need CoStar. Retail investors, site selection teams, and anyone underwriting tenant performance should use Placer, starting with the free tier. For retail acquisitions, the two are genuinely complementary.",
-      "one_liner": "CoStar covers property data and comps; Placer.ai measures real-world foot traffic. Retail buyers often want both, and Placer has a free tier.",
+      "verdict": "CoStar and Placer.ai answer different questions about the same properties. CoStar tells you what a property is and what it trades for: ownership, tenancy, lease and sales comps, vacancy, absorption, and rent forecasts across 6 million+ US commercial properties, backed by a 1,000+ person research team. Placer.ai tells you how a location actually performs in the physical world: foot traffic trends, visitor demographics, true trade areas based on where visitors live and work, dwell time, cross-shopping behavior, and competitive benchmarking, from a de-identified mobile panel it reports at 92%+ accuracy.\n\nCoStar wins as the general-purpose CRE data platform, since no rival matches its breadth across office, industrial, retail, and multifamily or its transaction and market analytics. Placer wins for retail-oriented decisions like site selection, tenant health assessment, and trade area analysis, where lease comps alone cannot tell you whether a center is actually drawing customers. Placer publishes free chain and industry tools, though the platform is quote-based with no free trial, while CoStar's premium pricing and annual contracts are a known barrier for smaller firms. Placer's limits are US-focused coverage and lower relevance for pure office or industrial plays.\n\nBottom line: investors and brokers who need comps, ownership data, and market analytics need CoStar. Retail investors, site selection teams, and anyone underwriting tenant performance should use Placer, starting with its free public tools. For retail acquisitions, the two are genuinely complementary.",
+      "one_liner": "CoStar covers property data and comps; Placer.ai measures real-world foot traffic. Retail buyers often want both.",
       "faq": [
         {
           "question": "Does Placer.ai replace CoStar for retail investors?",
@@ -2562,7 +2562,7 @@
         },
         {
           "question": "Is Placer.ai really free?",
-          "answer": "There is a genuinely useful free dashboard with basic foot traffic data and limited property lookups. Full analytics, trade area analysis, API access, and data feeds require paid Professional or Enterprise plans, which are quote-based and can be expensive."
+          "answer": "Only its public tools, such as chain analysis and industry trends. Placer.ai's pricing page says subscriptions are customized to each organization, with pricing from sales, and that it does not offer free trials (checked November 30, 2026)."
         },
         {
           "question": "Which is better for office or industrial properties?",
@@ -2573,7 +2573,7 @@
     {
       "a": "compstak",
       "b": "placer",
-      "verdict": "CompStak and Placer.ai are both alternative data plays, but they measure entirely different things. CompStak is transaction data: crowdsourced, authenticated lease and sales comps from a 35,000+ member network of appraisers and brokers, with granular detail like effective rent, TI, free rent, cap rates, and lease expirations across US markets. Placer.ai is behavioral data: foot traffic, visitor demographics, trade areas, dwell time, and cross-shopping patterns for any physical US location, drawn from a mobile panel it reports at 92%+ accuracy.\n\nCompStak wins for valuation and underwriting work, since appraisers and institutional investors use it because its effective rent detail is hard to find anywhere else, and contributors can access it free through the exchange model. Its data quality depends on member contributions and can thin out in smaller markets. Placer wins for retail-oriented questions such as whether a tenant is drawing customers, where a center's trade area really extends, and how a site compares to competitors. It offers a free dashboard tier plus a strong API, but is less relevant for pure office or industrial analysis.\n\nBottom line: this is rarely a head-to-head choice. Appraisers and lease-focused analysts need CompStak; retail investors and site selection teams need Placer. If you are underwriting a shopping center, the strongest position is CompStak for the rent roll economics and Placer for the customer traffic, and both offer free entry points worth testing first.",
+      "verdict": "CompStak and Placer.ai are both alternative data plays, but they measure entirely different things. CompStak is transaction data: crowdsourced, authenticated lease and sales comps from a 35,000+ member network of appraisers and brokers, with granular detail like effective rent, TI, free rent, cap rates, and lease expirations across US markets. Placer.ai is behavioral data: foot traffic, visitor demographics, trade areas, dwell time, and cross-shopping patterns for any physical US location, drawn from a mobile panel it reports at 92%+ accuracy.\n\nCompStak wins for valuation and underwriting work, since appraisers and institutional investors use it because its effective rent detail is hard to find anywhere else, and contributors can access it free through the exchange model. Its data quality depends on member contributions and can thin out in smaller markets. Placer wins for retail-oriented questions such as whether a tenant is drawing customers, where a center's trade area really extends, and how a site compares to competitors. It offers free public tools plus a strong API, but is less relevant for pure office or industrial analysis.\n\nBottom line: this is rarely a head-to-head choice. Appraisers and lease-focused analysts need CompStak; retail investors and site selection teams need Placer. If you are underwriting a shopping center, the strongest position is CompStak for the rent roll economics and Placer for the customer traffic, and both offer some free access worth trying first.",
       "one_liner": "CompStak delivers granular lease and sales comps; Placer.ai delivers foot traffic and trade areas. Different data for different questions.",
       "faq": [
         {
@@ -2582,7 +2582,7 @@
         },
         {
           "question": "Which has a better free option?",
-          "answer": "Both have real free paths. CompStak is free for brokers and appraisers who contribute their own comps through its exchange model, while Placer offers a free dashboard with basic foot traffic data for anyone. Enterprise access to either is quote-based."
+          "answer": "CompStak is free for brokers and appraisers who contribute their own comps through its exchange model. Placer offers free public tools such as chain analysis and industry trends, but no free trial of the platform. Enterprise access to either is quote-based."
         },
         {
           "question": "Which is more useful for office properties?",
@@ -2797,12 +2797,12 @@
     {
       "a": "doorloop",
       "b": "buildium",
-      "verdict": "DoorLoop and Buildium are both cloud property management suites that bundle rent collection, tenant screening, leasing, maintenance, and accounting. The difference is focus. DoorLoop is a newer all-in-one product that pitches fast setup and broad property-type coverage, from single-family and multifamily to mixed-use commercial, HOAs, mobile home parks, and student housing. Buildium is a long-established residential platform built for professional property managers and community association managers, serving portfolios from a few doors to more than 15,000 units.\n\nDoorLoop wins on ease of adoption and mixed portfolios. Its Starter plan is listed at $69 per month billed annually, capped at 10 units, with per-unit charges beyond the base. DoorLoop advertises data migration measured in days rather than months. It also supports CAM charges on the Pro tier, which matters if you hold small commercial or mixed-use assets alongside residential. Zapier and an open API are available for connecting other tools. The caveats: the AI assistant, workflows, and QuickBooks sync sit on Pro or higher, and per-unit pricing adds up as a portfolio grows.\n\nBuildium wins on depth for residential and association management. Published pricing starts at $62 per month for Essential, with Growth at $192 and Premium at $400. The platform includes owner reporting, community association tools, Lumina AI for bill scanning and communications, and a marketplace of integrations. The trade-offs are that commercial features are thin, API access is only on Premium, and add-on fees for eSignatures, screening, and inspections vary by tier, so total cost can climb faster than the base price suggests.\n\nPick DoorLoop if you run a smaller or mixed portfolio, want CAM support, and value quick onboarding. Pick Buildium if you manage third-party residential properties or associations at scale and need mature owner accounting and reporting.",
+      "verdict": "DoorLoop and Buildium are both cloud property management suites that bundle rent collection, tenant screening, leasing, maintenance, and accounting. The difference is focus. DoorLoop is a newer all-in-one product that pitches fast setup and broad property-type coverage, from single-family and multifamily to mixed-use commercial, HOAs, mobile home parks, and student housing. Buildium is a long-established residential platform built for professional property managers and community association managers, serving portfolios from a few doors to more than 15,000 units.\n\nDoorLoop wins on ease of adoption and mixed portfolios. DoorLoop One is listed at $2.50 per unit per month billed yearly with a $199 monthly minimum, and includes an AI Assistant. DoorLoop advertises data migration measured in days rather than months. It also supports CAM charges, which matters if you hold small commercial or mixed-use assets alongside residential. Zapier and an open API are available for connecting other tools. The caveats: the more capable AI agents sit on Connect and Multiply, the monthly minimum is steep for a small portfolio, and per-unit pricing adds up as it grows.\n\nBuildium wins on depth for residential and association management. Published pricing starts at $65 per month for Essential, with Growth at $202 and Premium at $420. The platform includes owner reporting, community association tools, Lumina AI for bill scanning and communications, and a marketplace of integrations. The trade-offs are that commercial features are thin, API access is only on Premium, and add-on fees for eSignatures, screening, and inspections vary by tier, so total cost can climb faster than the base price suggests.\n\nPick DoorLoop if you run a smaller or mixed portfolio, want CAM support, and value quick onboarding. Pick Buildium if you manage third-party residential properties or associations at scale and need mature owner accounting and reporting.",
       "one_liner": "DoorLoop suits smaller mixed portfolios that want simple setup and AI tooling; Buildium suits residential managers and association firms that need depth and published, predictable pricing.",
       "faq": [
         {
           "question": "Is DoorLoop cheaper than Buildium?",
-          "answer": "At the entry level they are close: Buildium's Essential plan starts at $62 per month and DoorLoop's Starter is $69 per month billed annually. DoorLoop's Starter is capped at 10 units and adds per-unit charges, while Buildium's price also scales with portfolio size, so compare quotes at your actual unit count."
+          "answer": "Buildium is cheaper at the entry level: Buildium's Essential plan starts at $65 per month, while DoorLoop One is $2.50 per unit per month billed yearly with a $199 monthly minimum. Buildium's price also scales with portfolio size, so compare quotes at your actual unit count."
         },
         {
           "question": "Does Buildium handle commercial properties?",
@@ -2810,7 +2810,7 @@
         },
         {
           "question": "Which one offers API access?",
-          "answer": "DoorLoop offers an open API and Zapier integration. Buildium's Open API is only available on its Premium tier, which starts at $400 per month."
+          "answer": "DoorLoop offers an open API and Zapier integration. Buildium's Open API is only available on its Premium tier, which starts at $420 per month."
         },
         {
           "question": "Do DoorLoop and Buildium offer free trials?",
@@ -2821,12 +2821,12 @@
     {
       "a": "tenantcloud",
       "b": "turbo-tenant",
-      "verdict": "TenantCloud and TurboTenant both target independent landlords who want to list vacancies, screen tenants, sign leases, and collect rent online without a full property management suite. TurboTenant is built around a free core plan and monetizes through tenant-paid screening fees and an optional Premium subscription. TenantCloud is a tiered subscription product that leans further into bookkeeping, owner reporting, and multi-role mobile apps.\n\nTurboTenant wins for landlords who want to pay nothing to get started. Listing syndication, applications, screening, rent collection, and maintenance tracking are all on the free plan. Premium adds state-specific leases, faster payouts, unlimited eSignatures, and priority support; TurboTenant's site lists it from $149 per year for up to 10 units, billed annually only. The caveats are that Premium is priced by unit band, so costs step up as you add doors, and the product is built for owners rather than managers running third-party portfolios.\n\nTenantCloud wins on accounting and structure. Its current pricing page lists Starter at $18 per month, or $15 billed annually, with unlimited units but a cap of 10 leases; Growth, Pro, and Business raise the lease cap and add lead texting, a lease builder, inspections, and state-specific forms. Separate apps for landlords, tenants, owners, and service providers make it workable for a small manager with a few owner clients. QuickBooks Online sync is a real advantage over TurboTenant for anyone who works with an accountant. The trade-offs are that no free tier appears on the current pricing page and ACH payment fees apply per transaction.\n\nPick TurboTenant if you self-manage a handful of units and want free core tools. Pick TenantCloud if you need proper books, an owner portal, or QuickBooks sync and are willing to pay a modest monthly fee.",
-      "one_liner": "TurboTenant is the better free starting point for self-managing landlords; TenantCloud suits landlords and small managers who want accounting, owner portals, and QuickBooks sync.",
+      "verdict": "TenantCloud and TurboTenant both target independent landlords who want to list vacancies, screen tenants, sign leases, and collect rent online without a full property management suite. TurboTenant is built around a free core plan and monetizes through tenant-paid screening fees and an optional Premium subscription. TenantCloud now also has a Free plan, and leans further into bookkeeping, owner reporting, and multi-role mobile apps on its paid plans.\n\nTurboTenant wins for landlords who want to pay nothing to get started. Listing syndication, applications, screening, rent collection, and maintenance tracking are all on the free plan. Premium adds state-specific leases, faster payouts, unlimited eSignatures, and priority support; TurboTenant's site lists it from $149 per year for up to 10 units, billed annually only. The caveats are that Premium is priced by unit band, so costs step up as you add doors, and the product is built for owners rather than managers running third-party portfolios.\n\nTenantCloud wins on accounting and structure. Its current pricing page lists Free at $0, Essentials from $12.42 per month with unlimited leases and e-signatures, Pro from $16.58 with income verification and automated accounting, and Business from $100 with owner management, team permissions and bank reconciliation. Separate apps for landlords, tenants, owners, and service providers make it workable for a small manager with a few owner clients. QuickBooks Online sync is a real advantage over TurboTenant for anyone who works with an accountant. The trade-offs are that prices rise with the number of units and that owner and team tools need the Business plan.\n\nPick TurboTenant if you self-manage a handful of units and want free core tools. Pick TenantCloud if you need proper books, an owner portal, or QuickBooks sync and are willing to pay for the plan that includes them.",
+      "one_liner": "TurboTenant is the better free starting point for self-managing landlords; TenantCloud also has a free plan now and suits landlords and small managers who want accounting, owner portals, and QuickBooks sync.",
       "faq": [
         {
           "question": "Is TenantCloud free?",
-          "answer": "Not on its current pricing page. TenantCloud lists its Starter plan at $18 per month, or $15 per month billed annually, limited to 10 active leases. TurboTenant is the one with a free core plan."
+          "answer": "Yes. Its current pricing page lists a Free plan for listing rentals, screening applicants and collecting rent online, with Essentials from $12.42 per month and Pro from $16.58. TurboTenant also has a free core plan."
         },
         {
           "question": "How much does TurboTenant Premium cost?",
@@ -2869,7 +2869,7 @@
     {
       "a": "matterport",
       "b": "iguide",
-      "verdict": "Matterport and iGUIDE both turn a physical walkthrough into a 3D virtual tour with floor plans, but they start from different priorities. Matterport is a spatial data platform sold as a subscription, with capture from its own cameras, supported 360 cameras, or a smartphone, and outputs aimed at marketing, facilities documentation, and design coordination. iGUIDE, made by Planitar, pairs its proprietary PLANIX lidar camera with a per-project processing service whose core output is a measured floor plan, with the tour as a companion.\n\nMatterport wins on reach and flexibility. It is the recognized standard for listing tours and integrates with LoopNet, Zillow, Realtor.com, and VTS, so a broker's marketing team can publish without extra steps. The free tier covers one active space, and paid tiers scale by active spaces, with Starter listed from $9.99 per month billed annually on Matterport's plans page. Enterprise plans add SSO, an API, and unlimited spaces for corporate portfolios. The caveats: the best results still call for dedicated camera hardware, hosting fees accumulate across a large portfolio, and models are cloud-dependent.\n\niGUIDE wins when the deliverable is the floor plan. Captures produce ANSI-compliant plans with a stated 0.5 percent measurement uncertainty, plus room-by-room measurements, and export to DWG, RVT, ESX, and Xactimate formats used by appraisers, insurers, and architects. Pricing is per project, with iGUIDE Instant at $7.99 USD and Standard packages from $48 CAD, with no subscription and no hosting fee, and users own their data. The trade-off is hardware: you either buy the PLANIX camera, listed at $3,499 CAD, or hire an iGUIDE Pro, which makes it a poor fit for occasional users.\n\nPick Matterport for marketing-led tours, broad camera support, and a portfolio you want to keep online indefinitely. Pick iGUIDE for appraisal, insurance, or construction workflows where measured drawings and one-time project pricing matter more than the tour.",
+      "verdict": "Matterport and iGUIDE both turn a physical walkthrough into a 3D virtual tour with floor plans, but they start from different priorities. Matterport is a spatial data platform sold as a subscription, with capture from its own cameras, supported 360 cameras, or a smartphone, and outputs aimed at marketing, facilities documentation, and design coordination. iGUIDE, made by Planitar, pairs its proprietary PLANIX lidar camera with a per-project processing service whose core output is a measured floor plan, with the tour as a companion.\n\nMatterport wins on reach and flexibility. It is the recognized standard for listing tours and integrates with LoopNet, Zillow, Realtor.com, and VTS, so a broker's marketing team can publish without extra steps. The free tier covers one active space, and paid tiers scale by active spaces, with Starter listed from $9.99 per month billed annually on Matterport's plans page. Enterprise plans add SSO, an API, and unlimited spaces for corporate portfolios. The caveats: the best results still call for dedicated camera hardware, hosting fees accumulate across a large portfolio, and models are cloud-dependent.\n\niGUIDE wins when the deliverable is the floor plan. Captures produce ANSI-compliant plans with a stated 0.5 percent measurement uncertainty, plus room-by-room measurements, and export to DWG, RVT, ESX, and Xactimate formats used by appraisers, insurers, and architects. Pricing is per project, with iGUIDE RADIX at $6.99 CAD per 75 scans and Standard packages from $48 CAD, with no subscription and no hosting fee, and users own their data. The trade-off is hardware: you either buy the PLANIX camera, listed at $3,499 CAD, or hire an iGUIDE Pro, which makes it a poor fit for occasional users.\n\nPick Matterport for marketing-led tours, broad camera support, and a portfolio you want to keep online indefinitely. Pick iGUIDE for appraisal, insurance, or construction workflows where measured drawings and one-time project pricing matter more than the tour.",
       "one_liner": "Matterport is the default for immersive 3D marketing tours across any camera; iGUIDE is the better choice when accurate, exportable floor plans and pay-per-project pricing matter more.",
       "faq": [
         {
@@ -2942,7 +2942,7 @@
       "a": "Plotzy",
       "b": "zoneomics",
       "one_liner": "Zoneomics is the deeper zoning reference with certified letters and the widest code coverage; Plotzy turns zoning into a parcel search with owner contacts, so it wins for sourcing sites rather than confirming one.",
-      "verdict": "Plotzy and Zoneomics both digitize zoning, but they sell different jobs. Zoneomics is a zoning data company: it aggregates codes from thousands of cities into the largest nationwide zoning dataset, sells reports from $25 and certified zoning letters, offers a free basic search, and exposes the data through an API. Plotzy is a parcel research platform: 150M+ parcels across 3,200+ counties, each carrying a two-level zoning designation, with filters for permitted use, lot size, owner type and sale date, plus owner contact lookup, folders and CSV export. Plotzy publishes flat monthly pricing of $180 or $300 with a 7-day trial.\n\nZoneomics wins when the question is what exactly this code allows at this address. Its city-level depth, report format and certified letters are what lenders, attorneys and closing checklists expect, and the API suits teams that want zoning inside their own systems. Coverage is the caveat on both sides, and Zoneomics remains the reference point that any parcel platform's sub-level zoning is measured against.\n\nPlotzy wins when zoning is a filter, not the deliverable. Find every parcel zoned for a use inside a corridor or county, screen by lot size and owner type, then pull contacts and export the list; Zoneomics does none of the list building or outreach. For a team running searches daily, a flat subscription is cheaper than per-report spend, while an occasional single-report buyer pays less on Zoneomics. Plotzy is still labeled beta and its sub-level zoning depth varies by municipality.\n\nThe rule: source with Plotzy, confirm with Zoneomics. Many land teams keep both, using Plotzy to build the list and a Zoneomics report or letter on the one parcel that goes to contract.",
+      "verdict": "Plotzy and Zoneomics both digitize zoning, but they sell different jobs. Zoneomics is a zoning data company: it aggregates codes from thousands of cities into the largest nationwide zoning dataset, sells web plans from $74 a month billed annually, zoning reports and certified zoning letters, and exposes the data through an API. Plotzy is a parcel research platform: 150M+ parcels across 3,200+ counties, each carrying a two-level zoning designation, with filters for permitted use, lot size, owner type and sale date, plus owner contact lookup, folders and CSV export. Plotzy publishes flat monthly pricing of $85, $180 or $300 with a free trial.\n\nZoneomics wins when the question is what exactly this code allows at this address. Its city-level depth, report format and certified letters are what lenders, attorneys and closing checklists expect, and the API suits teams that want zoning inside their own systems. Coverage is the caveat on both sides, and Zoneomics remains the reference point that any parcel platform's sub-level zoning is measured against.\n\nPlotzy wins when zoning is a filter, not the deliverable. Find every parcel zoned for a use inside a corridor or county, screen by lot size and owner type, then pull contacts and export the list; Zoneomics does none of the list building or outreach. For a team running searches daily, a flat subscription is cheaper than per-search overage and per-report spend. Plotzy is still labeled beta and its sub-level zoning depth varies by municipality.\n\nThe rule: source with Plotzy, confirm with Zoneomics. Many land teams keep both, using Plotzy to build the list and a Zoneomics report or letter on the one parcel that goes to contract.",
       "faq": [
         {
           "question": "Does Plotzy provide certified zoning letters?",
@@ -2950,7 +2950,7 @@
         },
         {
           "question": "Which is cheaper, Plotzy or Zoneomics?",
-          "answer": "For occasional lookups Zoneomics is cheaper: basic search is free and reports start at $25. For daily research Plotzy's flat $180 or $300 a month usually costs less than accumulating per-report fees."
+          "answer": "At the entry level they are close: Zoneomics Essentials is $888 a year ($74 a month) for 25 searches a month, and Plotzy Scout is $85 a month, or $935 a year, for 300 parcel lookups. For daily research Plotzy's included lookups usually cost less than Zoneomics's $2.50 to $4.25 per-search overage."
         },
         {
           "question": "Can Plotzy replace Zoneomics for site selection?",
@@ -2962,7 +2962,7 @@
       "a": "Plotzy",
       "b": "landvision",
       "one_liner": "LightBox Vision is the enterprise mapping platform with the deeper data ecosystem; Plotzy does the same core job of finding parcels and owners with zoning filters, published pricing and a trial you can start today.",
-      "verdict": "Plotzy and LightBox Vision, the platform formerly sold as LandVision, both put nationwide parcels, ownership and zoning on a map so you can find sites and the people who own them. LightBox Vision comes from LightBox, a large CRE data company, and ties parcels to its wider datasets through the LightBox ID, with report ordering inside the platform and annual contracts priced on quote. Plotzy is a younger, AI-first platform covering 150M+ parcels across 3,200+ counties with two-level zoning on every record, owner contact lookup, folders and CSV export, priced month to month at $180 or $300 with a 7-day trial and no credit card.\n\nLightBox Vision wins for enterprise teams. If you already buy environmental, valuation or other LightBox products, want multi-seat administration, or need authoritative datasets and in-platform report ordering for due diligence, its breadth and ecosystem are the reason to accept the price and the procurement cycle. Its feature set is deep, and that depth is what large brokerages and lenders pay for.\n\nPlotzy wins on speed and clarity. Pricing is published, there is no annual contract, and a broker or land team can be searching within minutes of starting the trial. Zoning is a first-class filter rather than a layer, so finding parcels by permitted use is a single query, and owner contacts and exports live in the same workflow. The trade-offs are honest: Plotzy is still labeled beta, sub-level zoning depth varies by municipality, and API access and custom integrations sit on the custom Scale plan.\n\nPick LightBox Vision if you are an enterprise buyer who values the ecosystem more than the price. Pick Plotzy if you are a broker, developer or land team that wants to find parcels and owners this week at a cost you can see.",
+      "verdict": "Plotzy and LightBox Vision, the platform formerly sold as LandVision, both put nationwide parcels, ownership and zoning on a map so you can find sites and the people who own them. LightBox Vision comes from LightBox, a large CRE data company, and ties parcels to its wider datasets through the LightBox ID, with report ordering inside the platform and annual contracts priced on quote. Plotzy is a younger, AI-first platform covering 150M+ parcels across 3,200+ counties with two-level zoning on every record, owner contact lookup, folders and CSV export, priced month to month at $85, $180 or $300 with a free trial and no credit card.\n\nLightBox Vision wins for enterprise teams. If you already buy environmental, valuation or other LightBox products, want multi-seat administration, or need authoritative datasets and in-platform report ordering for due diligence, its breadth and ecosystem are the reason to accept the price and the procurement cycle. Its feature set is deep, and that depth is what large brokerages and lenders pay for.\n\nPlotzy wins on speed and clarity. Pricing is published, there is no annual contract, and a broker or land team can be searching within minutes of starting the trial. Zoning is a first-class filter rather than a layer, so finding parcels by permitted use is a single query, and owner contacts and exports live in the same workflow. The trade-offs are honest: Plotzy is still labeled beta, sub-level zoning depth varies by municipality, and API access and custom integrations sit on the custom Scale plan.\n\nPick LightBox Vision if you are an enterprise buyer who values the ecosystem more than the price. Pick Plotzy if you are a broker, developer or land team that wants to find parcels and owners this week at a cost you can see.",
       "faq": [
         {
           "question": "Is LandVision still available?",
@@ -2970,7 +2970,7 @@
         },
         {
           "question": "How much does Plotzy cost compared to LightBox Vision?",
-          "answer": "Plotzy publishes month-to-month pricing: $180 for Starter and $300 for Production, with a custom Scale plan. LightBox Vision does not publish pricing and is typically sold on annual terms."
+          "answer": "Plotzy publishes month-to-month pricing: $85 for Scout, $180 for Starter and $300 for Production, with a custom Scale plan. LightBox Vision does not publish pricing and is typically sold on annual terms."
         },
         {
           "question": "Which has better zoning data?",
@@ -2982,7 +2982,7 @@
       "a": "Plotzy",
       "b": "reonomy",
       "one_liner": "Reonomy is the property intelligence choice for existing commercial buildings, with ownership unmasking and debt data; Plotzy is the parcel and zoning choice for land and development sourcing at a lower, published price.",
-      "verdict": "Plotzy and Reonomy both help CRE professionals find properties and reach owners, but they start from different objects. Reonomy, an Altus Group business, builds connected records for commercial buildings: ownership unmasked through LLCs and trusts, debt and mortgage maturity, transaction history, 200+ search filters and predictive signals for likely sellers, with API and bulk feeds for enterprise. Plotzy starts from the parcel: 150M+ parcels across 3,200+ counties with a two-level zoning designation on each, filters for permitted use, lot size, owner type and sale date, owner contact lookup, folders and CSV export.\n\nReonomy wins for investment sales and lending work on standing assets. If the play is finding the owner of a specific office or industrial building, spotting loans coming due, or working a market of existing properties with debt signals, its data depth is the product, and the free trial lets you test it on your market. Plans start at $400 a month on an annual subscription.\n\nPlotzy wins for land, development sites and zoning-driven search. Reonomy has little to say about what a parcel is zoned for; Plotzy makes that the first filter and follows it with owner contacts and exports for outreach. It is priced month to month at $180 or $300, offers a 7-day trial with no card, and suits solo brokers and small land teams that would not clear Reonomy's price. It has no debt or mortgage data, is thinner on building-level attributes, and is still labeled beta.\n\nDecision rule: buildings and debt, Reonomy; parcels and zoning, Plotzy. Brokerages that do both often run each for its half.",
+      "verdict": "Plotzy and Reonomy both help CRE professionals find properties and reach owners, but they start from different objects. Reonomy, an Altus Group business, builds connected records for commercial buildings: ownership unmasked through LLCs and trusts, debt and mortgage maturity, transaction history, 200+ search filters and predictive signals for likely sellers, with API and bulk feeds for enterprise. Plotzy starts from the parcel: 150M+ parcels across 3,200+ counties with a two-level zoning designation on each, filters for permitted use, lot size, owner type and sale date, owner contact lookup, folders and CSV export.\n\nReonomy wins for investment sales and lending work on standing assets. If the play is finding the owner of a specific office or industrial building, spotting loans coming due, or working a market of existing properties with debt signals, its data depth is the product, and the free trial lets you test it on your market. Plans start at $400 a month on an annual subscription.\n\nPlotzy wins for land, development sites and zoning-driven search. Reonomy has little to say about what a parcel is zoned for; Plotzy makes that the first filter and follows it with owner contacts and exports for outreach. It is priced month to month at $85, $180 or $300, offers a free trial with no card, and suits solo brokers and small land teams that would not clear Reonomy's price. It has no debt or mortgage data, is thinner on building-level attributes, and is still labeled beta.\n\nDecision rule: buildings and debt, Reonomy; parcels and zoning, Plotzy. Brokerages that do both often run each for its half.",
       "faq": [
         {
           "question": "Does Plotzy have debt and mortgage data like Reonomy?",
@@ -2994,7 +2994,7 @@
         },
         {
           "question": "How do the prices compare?",
-          "answer": "Plotzy publishes $180 and $300 monthly plans with a 7-day free trial and no annual contract. Reonomy starts at $400 a month on an annual subscription, with a free trial available."
+          "answer": "Plotzy publishes $85, $180 and $300 monthly plans with a free trial and no annual contract. Reonomy starts at $400 a month on an annual subscription, with a free trial available."
         }
       ]
     },
@@ -3002,7 +3002,7 @@
       "a": "Plotzy",
       "b": "regrid",
       "one_liner": "Regrid is the parcel dataset you pipe into your own GIS and applications; Plotzy is the finished research application on top of nationwide parcels, with zoning filters and owner contacts, for teams without a data engineer.",
-      "verdict": "Plotzy and Regrid both rest on nationwide parcel data, and that is where the similarity ends. Regrid sells standardized parcel data covering 100% of US parcels, with optional building footprints, standardized zoning and daily ownership updates, delivered by API, tiles, feature services or bulk files on quote-based pricing. It is a data product; the value shows up when it lands inside your own tools. Plotzy is an application: 150M+ parcels across 3,200+ counties, updated bi-weekly, with a two-level zoning designation on every parcel, filters for permitted use, lot size, owner type and sale date, a Zoning AI chat, owner contact lookup, folders and CSV export, at $180 or $300 a month.\n\nRegrid wins when you have GIS analysts or engineers and a stack to feed. A proptech product, a lender's underwriting system or a national retailer's internal site-selection model wants complete, standardized parcels with daily ownership refresh, and Regrid's delivery options fit that. It is the wrong purchase for a broker who wants answers on a screen.\n\nPlotzy wins for everyone who needs research, not raw data. There is nothing to integrate, zoning is already attached and searchable, owner contact lookup turns parcels into prospects, and the 7-day trial with no card means a solo broker or land team is productive the same day. Plotzy is not a data feed; API access sits on the custom Scale plan, the product is still labeled beta, and sub-level zoning depth varies by municipality.\n\nDecision rule: if the buyer is a data team, Regrid. If the buyer is a person who needs to find parcels and call owners this week, Plotzy.",
+      "verdict": "Plotzy and Regrid both rest on nationwide parcel data, and that is where the similarity ends. Regrid sells standardized parcel data covering 100% of US parcels, with optional building footprints, standardized zoning and daily ownership updates, delivered by API, tiles, feature services or bulk files on quote-based pricing. It is a data product; the value shows up when it lands inside your own tools. Plotzy is an application: 150M+ parcels across 3,200+ counties, updated bi-weekly, with a two-level zoning designation on every parcel, filters for permitted use, lot size, owner type and sale date, a Zoning AI chat, owner contact lookup, folders and CSV export, at $85, $180 or $300 a month.\n\nRegrid wins when you have GIS analysts or engineers and a stack to feed. A proptech product, a lender's underwriting system or a national retailer's internal site-selection model wants complete, standardized parcels with daily ownership refresh, and Regrid's delivery options fit that. It is the wrong purchase for a broker who wants answers on a screen.\n\nPlotzy wins for everyone who needs research, not raw data. There is nothing to integrate, zoning is already attached and searchable, owner contact lookup turns parcels into prospects, and the free trial with no card means a solo broker or land team is productive the same day. Plotzy is not a data feed; API access sits on the custom Scale plan, the product is still labeled beta, and sub-level zoning depth varies by municipality.\n\nDecision rule: if the buyer is a data team, Regrid. If the buyer is a person who needs to find parcels and call owners this week, Plotzy.",
       "faq": [
         {
           "question": "Can I get Plotzy data through an API?",
@@ -3014,7 +3014,7 @@
         },
         {
           "question": "Which is cheaper?",
-          "answer": "Plotzy publishes month-to-month pricing from $180. Regrid pricing is quote-based and depends on coverage, enrichments and delivery method, and it usually requires engineering time to use."
+          "answer": "Plotzy publishes month-to-month pricing from $85. Regrid pricing is quote-based and depends on coverage, enrichments and delivery method, and it usually requires engineering time to use."
         }
       ]
     },
@@ -3046,19 +3046,19 @@
       "a": "appfolio",
       "b": "doorloop",
       "one_liner": "AppFolio suits established managers with 50+ units who want deep automation; DoorLoop suits smaller portfolios that want published pricing and a fast start.",
-      "verdict": "AppFolio and DoorLoop cover the same ground, accounting, leasing, maintenance, payments and tenant and owner portals, but they are sized for different businesses. AppFolio is a public company with a mature platform sold in three plans (Core, Plus and Max), built around its Realm-X AI and workflow engine and aimed at professional management companies. DoorLoop is a younger, Miami-based product that sells self-serve plans to landlords and small to mid-sized managers across residential, commercial, HOA, student and affordable portfolios.\n\nThe clearest difference is how you buy. DoorLoop publishes its prices: Starter is $69 a month billed yearly ($99 month to month) for up to 10 units, Pro is $149 and Premium is $209 on yearly billing, with portfolios over 300 units pushed to a demo. AppFolio lists its plans but not its prices, and its Core plan carries a 50 unit minimum plus a minimum monthly spend. If you manage 12 doors, AppFolio is not really on the table.\n\nAppFolio wins once the operation is large enough to need standardized processes. Its workflow automation, AI leasing and communication tools, investment management add-on and reporting depth are built for teams with dedicated accounting, leasing and maintenance staff. The caveats are quote-based pricing, onboarding that takes real effort, and features that a small team will pay for without using.\n\nDoorLoop wins on speed and transparency. Setup is quick, QuickBooks sync and listing syndication come with the Pro plan, and support is a selling point. The caveats: AI features and workflows sit on Pro and above, the base plans cover a limited number of units before per-unit charges apply, and it has less depth for very large or institutional portfolios.\n\nChoose AppFolio if you run a management company with 50 or more units, expect to grow, and want automation and reporting that scale. Choose DoorLoop if you are a landlord or a smaller manager who wants to see the price up front, be live in days and keep the software simple. Managers sitting between 50 and 200 units should demo both and compare the total quoted cost against DoorLoop Pro or Premium.",
+      "verdict": "AppFolio and DoorLoop cover the same ground, accounting, leasing, maintenance, payments and tenant and owner portals, but they are sized for different businesses. AppFolio is a public company with a mature platform sold in three plans (Core, Plus and Max), built around its Realm-X AI and workflow engine and aimed at professional management companies. DoorLoop is a younger, Miami-based product that sells self-serve plans to landlords and small to mid-sized managers across residential, commercial, HOA, student and affordable portfolios.\n\nThe clearest difference is how you buy. DoorLoop sells three plans: One at $2.50 per unit per month billed yearly with a $199 monthly minimum, Connect at $4.00 with a $299 minimum, and the invite-only Multiply at $5.00. AppFolio now lists starting prices too, $1.49 per unit per month for Core, $3.20 for Plus and $5.00 for Max, but Core carries a 50 unit minimum plus a minimum monthly spend and you buy through a quote. If you manage 12 doors, AppFolio is not really on the table.\n\nAppFolio wins once the operation is large enough to need standardized processes. Its workflow automation, AI leasing and communication tools, investment management add-on and reporting depth are built for teams with dedicated accounting, leasing and maintenance staff. The caveats are minimum spends and a quote-based purchase, onboarding that takes real effort, and features that a small team will pay for without using.\n\nDoorLoop wins on speed and transparency. Setup is quick, an AI Assistant is included from DoorLoop One, and support is a selling point. The caveats: the more capable AI agents sit on Connect and Multiply, monthly minimums apply, and it has less depth for very large or institutional portfolios.\n\nChoose AppFolio if you run a management company with 50 or more units, expect to grow, and want automation and reporting that scale. Choose DoorLoop if you are a landlord or a smaller manager who wants to see the price up front, be live in days and keep the software simple. Managers sitting between 50 and 200 units should demo both and compare the total quoted cost against DoorLoop One or Connect.",
       "faq": [
         {
           "question": "Is DoorLoop cheaper than AppFolio?",
-          "answer": "For small portfolios, almost certainly, and it is the only one of the two you can price without a sales call. DoorLoop publishes plans from $69 a month on yearly billing for up to 10 units. AppFolio does not publish prices and applies minimum spend and unit requirements."
+          "answer": "Not per unit. AppFolio lists Core from $1.49 per unit per month and DoorLoop One is $2.50 billed yearly with a $199 monthly minimum. But AppFolio applies its own minimum spend and a 50 unit minimum on Core, so for small portfolios DoorLoop is usually the cheaper way in."
         },
         {
           "question": "What is the minimum number of units for AppFolio?",
-          "answer": "AppFolio states that its Core plan has a 50 unit minimum and a minimum monthly spend, and that minimums also apply to Plus and Max. DoorLoop has no comparable minimum and sells a Starter plan for up to 10 units."
+          "answer": "AppFolio states that its Core plan has a 50 unit minimum and a minimum monthly spend, and that minimums also apply to Plus and Max. DoorLoop has monthly minimums too: $199 on DoorLoop One, $299 on Connect and $399 on Multiply with yearly billing."
         },
         {
           "question": "Does DoorLoop handle commercial properties?",
-          "answer": "Yes. DoorLoop markets itself to residential, commercial, mixed-use, HOA, student and affordable housing portfolios, and its Pro plan includes CAM charges. AppFolio also supports commercial properties, though both are used primarily for residential management."
+          "answer": "Yes. DoorLoop markets itself to residential, commercial, mixed-use, HOA, student and affordable housing portfolios, and supports CAM charges. AppFolio also supports commercial properties, though both are used primarily for residential management."
         }
       ]
     },
@@ -3086,11 +3086,11 @@
       "a": "buildium",
       "b": "rent-manager",
       "one_liner": "Buildium is the easier, transparently priced choice for residential and association managers; Rent Manager is the customizable choice for mixed portfolios with complex accounting.",
-      "verdict": "Buildium and Rent Manager are both long-established systems for small and mid-sized property managers, and they tend to appear on the same shortlists. Buildium, a RealPage company, is a cloud product purpose-built for residential managers and community associations, with a clean interface and three published plans. Rent Manager, from London Computer Systems in Cincinnati, is a highly configurable platform that handles residential, commercial, HOA, self-storage and mixed portfolios, and is known for accounting depth and customization.\n\nBuildium wins on ease and price clarity. Its Essential, Growth and Premium plans start at $62, $192 and $400 a month, with a 14-day trial that needs no credit card. Most teams can run it without a dedicated administrator. The caveats: it is primarily residential, the open API sits on the Premium plan, live phone support starts at Growth, and per-transaction fees for eSignatures and bank transfers are higher on the lower plans.\n\nRent Manager wins on flexibility. It runs cash and accrual books at the same time, ships with more than 450 reports, lets you add user-defined fields and custom workflows, and offers an open API and a large integration network. Commercial features such as CAM handling and its support for storage and manufactured housing make it a better fit for mixed portfolios. The caveats: pricing is by quote across its Basic, Plus and Premium bundles, setup takes longer because there is more to configure, and the interface feels more traditional than newer cloud products.\n\nA useful rule of thumb is how much your processes deviate from the norm. If you manage standard residential leases and associations and want software that works out of the box, Buildium will be faster to value. If you have unusual fee structures, several property types, or an accounting team that wants control over the general ledger and reporting, Rent Manager rewards the extra setup.\n\nChoose Buildium if you are a residential or association manager who values a short learning curve and published prices. Choose Rent Manager if you manage commercial, storage or mixed portfolios, or if customization and accounting control matter more than simplicity.",
+      "verdict": "Buildium and Rent Manager are both long-established systems for small and mid-sized property managers, and they tend to appear on the same shortlists. Buildium, a RealPage company, is a cloud product purpose-built for residential managers and community associations, with a clean interface and three published plans. Rent Manager, from London Computer Systems in Cincinnati, is a highly configurable platform that handles residential, commercial, HOA, self-storage and mixed portfolios, and is known for accounting depth and customization.\n\nBuildium wins on ease and price clarity. Its Essential, Growth and Premium plans start at $65, $202 and $420 a month, with a 14-day trial that needs no credit card. Most teams can run it without a dedicated administrator. The caveats: it is primarily residential, the open API sits on the Premium plan, live phone support starts at Growth, and per-transaction fees for eSignatures and bank transfers are higher on the lower plans.\n\nRent Manager wins on flexibility. It runs cash and accrual books at the same time, ships with more than 450 reports, lets you add user-defined fields and custom workflows, and offers an open API and a large integration network. Commercial features such as CAM handling and its support for storage and manufactured housing make it a better fit for mixed portfolios. The caveats: pricing is by quote across its Basic, Plus and Premium bundles, setup takes longer because there is more to configure, and the interface feels more traditional than newer cloud products.\n\nA useful rule of thumb is how much your processes deviate from the norm. If you manage standard residential leases and associations and want software that works out of the box, Buildium will be faster to value. If you have unusual fee structures, several property types, or an accounting team that wants control over the general ledger and reporting, Rent Manager rewards the extra setup.\n\nChoose Buildium if you are a residential or association manager who values a short learning curve and published prices. Choose Rent Manager if you manage commercial, storage or mixed portfolios, or if customization and accounting control matter more than simplicity.",
       "faq": [
         {
           "question": "How much do Buildium and Rent Manager cost?",
-          "answer": "Buildium publishes three plans starting at $62 (Essential), $192 (Growth) and $400 (Premium) per month, with the price rising by unit count. Rent Manager does not publish prices: its Basic, Plus and Premium bundles are sold by quote."
+          "answer": "Buildium publishes three plans starting at $65 (Essential), $202 (Growth) and $420 (Premium) per month, with the price rising by unit count. Rent Manager does not publish prices: its Basic, Plus and Premium bundles are sold by quote."
         },
         {
           "question": "Which is better for commercial property management?",
@@ -3106,7 +3106,7 @@
       "a": "buildium",
       "b": "propertyware",
       "one_liner": "Two RealPage products for different managers: Buildium for small residential and association portfolios, Propertyware for scaled single-family rental operators.",
-      "verdict": "Buildium and Propertyware are sister products inside RealPage, which makes the choice mostly about portfolio type rather than vendor. Buildium serves residential managers and community associations of almost any size, starting with small portfolios. Propertyware is built specifically for single-family rental managers running hundreds or thousands of scattered homes, often across several markets, and leans into customization and an open API.\n\nPricing shows who each is for. Buildium publishes Essential, Growth and Premium plans starting at $62, $192 and $400 a month, with a 14-day free trial. Propertyware publishes per-unit pricing of $1, $1.50 and $2 per unit per month for Basic, Plus and Premium, but with monthly minimums of $250, $350 and $450 and an implementation fee of twice the monthly subscription. A manager with 40 doors pays far less on Buildium. A manager with 600 homes should price both.\n\nBuildium wins for smaller and more varied residential businesses. It is quicker to set up, handles associations as well as rentals, and includes resident services and AI-assisted communications on higher plans. The caveats: the open API is limited to Premium, eSignature and bank transfer fees are higher on Essential, and it offers less scope for custom fields and portfolio-level structures than Propertyware.\n\nPropertyware wins for single-family specialists at scale. Custom fields, dashboards and reports, two-way API access, multi-location management and add-ons such as maintenance and leasing contact centers are designed around the operational pattern of dispersed homes and many owners. The caveats: the minimums and implementation fee make it poor value for small portfolios, the interface is older in feel, and it is not aimed at multifamily communities or associations.\n\nChoose Buildium if you manage under a few hundred units, run associations, or want to be live quickly at a predictable entry price. Choose Propertyware if single-family rentals are your core business, you have several hundred homes or more, and you want to shape the system around your own processes. Because both sit under RealPage, it is reasonable to ask the sales team which they would recommend for your unit count and why.",
+      "verdict": "Buildium and Propertyware are sister products inside RealPage, which makes the choice mostly about portfolio type rather than vendor. Buildium serves residential managers and community associations of almost any size, starting with small portfolios. Propertyware is built specifically for single-family rental managers running hundreds or thousands of scattered homes, often across several markets, and leans into customization and an open API.\n\nPricing shows who each is for. Buildium publishes Essential, Growth and Premium plans starting at $65, $202 and $420 a month, with a 14-day free trial. Propertyware publishes per-unit pricing of $1, $1.50 and $2 per unit per month for Basic, Plus and Premium, but with monthly minimums of $250, $350 and $450 and an implementation fee of twice the monthly subscription. A manager with 40 doors pays far less on Buildium. A manager with 600 homes should price both.\n\nBuildium wins for smaller and more varied residential businesses. It is quicker to set up, handles associations as well as rentals, and includes resident services and AI-assisted communications on higher plans. The caveats: the open API is limited to Premium, eSignature and bank transfer fees are higher on Essential, and it offers less scope for custom fields and portfolio-level structures than Propertyware.\n\nPropertyware wins for single-family specialists at scale. Custom fields, dashboards and reports, two-way API access, multi-location management and add-ons such as maintenance and leasing contact centers are designed around the operational pattern of dispersed homes and many owners. The caveats: the minimums and implementation fee make it poor value for small portfolios, the interface is older in feel, and it is not aimed at multifamily communities or associations.\n\nChoose Buildium if you manage under a few hundred units, run associations, or want to be live quickly at a predictable entry price. Choose Propertyware if single-family rentals are your core business, you have several hundred homes or more, and you want to shape the system around your own processes. Because both sit under RealPage, it is reasonable to ask the sales team which they would recommend for your unit count and why.",
       "faq": [
         {
           "question": "Are Buildium and Propertyware owned by the same company?",
@@ -3118,7 +3118,7 @@
         },
         {
           "question": "Which is better for a small landlord?",
-          "answer": "Buildium. Its Essential plan starts at $62 a month and has a free trial. Propertyware's monthly minimums mean it only makes financial sense once you manage a few hundred single-family homes."
+          "answer": "Buildium. Its Essential plan starts at $65 a month and has a free trial. Propertyware's monthly minimums mean it only makes financial sense once you manage a few hundred single-family homes."
         }
       ]
     },
@@ -3378,7 +3378,7 @@
       "faq": [
         {
           "question": "Which is cheaper, Apers or Altyst?",
-          "answer": "Altyst starts at $12 a month for five deals; Apers Basic is $19 a month for 100 credits and Pro is $99 a month for 1,000 credits. Both publish an Enterprise tier on request."
+          "answer": "Altyst starts at $12 a month for five deals; Apers Basic is $19 a month for 100 credits, Pro is $99 for 1,000 credits and Max is $399 for 5,000. Both publish an Enterprise tier on request."
         },
         {
           "question": "Can either model affordable housing deals?",
@@ -3517,12 +3517,12 @@
     {
       "a": "testfit",
       "b": "deepblocks",
-      "one_liner": "TestFit generates editable site plans and massing across many building types, with published plans from $195 a month to $15,000+ a year; Deepblocks pairs 3D massing with a live pro forma for US cities from $99.99 a month.",
-      "verdict": "TestFit and Deepblocks both answer the developer's first question about a site: what fits here, and does it pencil? Both pair 3D massing with financial outputs and both now publish prices. The difference is how far each goes on the design side versus the numbers, and how much each costs to get going.\n\nTestFit is the more mature design engine. Its generative tool produces an AI-generated site plan with 3D massing that you then edit, across multifamily, single-family, industrial, data centers, retail, hotels and parking, with automatic takeoffs for parking, infrastructure and earthwork. The Site Intelligence add-on layers zoning, flood, wetland, soil and utility data onto the site, and the Pro Forma add-on keeps the model live-linked to the plan. Designs push to Revit and export to AutoCAD, SketchUp, Excel and PDF. Parking Solver is $195 a month with unlimited users, while the full Site Solver starts at $15,000 a year and the Portfolio tier at $20,000. The caveats: the jump to Site Solver is large, the data layers are US datasets, and no free trial is stated.\n\nDeepblocks is lighter and cheaper. Its DEV product shows live 3D massing beside an editable pro forma whose returns update as you change assumptions, with tutorials for multifamily, condo, retail, office, hotel and industrial schemes, and exports to branded PDF and CSV. Coverage is US cities only, built on request, and plans are priced by the number of cities, from $99.99 a month for about five to $499.99 for about thirty. The caveats: coverage is not published as a map, several modules (including the AIM site selection product) are still listed as coming soon, and its design tools are simpler than TestFit's generative layouts.\n\nChoose TestFit if you need detailed, editable site plans across many building types, especially parking-heavy or industrial schemes, and will hand the result to an architect in Revit. Choose Deepblocks if you mainly need quick massing-plus-returns studies in a handful of US cities at a low monthly cost.",
+      "one_liner": "TestFit generates editable site plans and massing across many building types, with published plans from $75 per user per month to $15,000+ a year; Deepblocks pairs 3D massing with a live pro forma for US cities from $99.99 a month.",
+      "verdict": "TestFit and Deepblocks both answer the developer's first question about a site: what fits here, and does it pencil? Both pair 3D massing with financial outputs and both now publish prices. The difference is how far each goes on the design side versus the numbers, and how much each costs to get going.\n\nTestFit is the more mature design engine. Its generative tool produces an AI-generated site plan with 3D massing that you then edit, across multifamily, single-family, industrial, data centers, retail, hotels and parking, with automatic takeoffs for parking, infrastructure and earthwork. The Site Intelligence add-on layers zoning, flood, wetland, soil and utility data onto the site, and the Pro Forma add-on keeps the model live-linked to the plan. Designs push to Revit and export to AutoCAD, SketchUp, Excel and PDF. Urban Planner is $75 and Parking Solver is $195 per user per month, while the full Site Solver starts at $15,000 a year and the Portfolio tier at $20,000. The caveats: the jump to Site Solver is large, the data layers are US datasets, and no free trial is stated.\n\nDeepblocks is lighter and cheaper. Its DEV product shows live 3D massing beside an editable pro forma whose returns update as you change assumptions, with tutorials for multifamily, condo, retail, office, hotel and industrial schemes, and exports to branded PDF and CSV. Coverage is US cities only, built on request, and plans are priced by the number of cities, from $99.99 a month for about two to $499.99 for about twenty-five. The caveats: coverage is not published as a map, several modules are still listed as coming soon, the AIM site selection product is a separate subscription, and its design tools are simpler than TestFit's generative layouts.\n\nChoose TestFit if you need detailed, editable site plans across many building types, especially parking-heavy or industrial schemes, and will hand the result to an architect in Revit. Choose Deepblocks if you mainly need quick massing-plus-returns studies in a handful of US cities at a low monthly cost.",
       "faq": [
         {
           "question": "How much do TestFit and Deepblocks cost?",
-          "answer": "TestFit publishes Parking Solver at $195 a month, Site Solver from $15,000 a year and Site Solver Portfolio from $20,000 a year. Deepblocks DEV runs $99.99 to $499.99 a month depending on how many cities are included."
+          "answer": "TestFit publishes Urban Planner at $75 and Parking Solver at $195 per user per month, Site Solver from $15,000 a year and Site Solver Portfolio from $20,000 a year. Deepblocks DEV runs $99.99 to $499.99 a month depending on how many cities are included."
         },
         {
           "question": "Do they work outside the US?",
