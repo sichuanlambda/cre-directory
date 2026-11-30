@@ -1,0 +1,15 @@
+{
+  "tool_name": "Violyx",
+  "website": "https://violyx.com/",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "Property Management, Data & Analytics",
+  "description": "Search any US address and see the public property records on file, with dates and status.",
+  "pricing": "",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "Violyx puts the public records for a US property in one report, grouped by type, with each record's source, date and status. Coverage varies by location, and an empty result is not an all-clear.",
+  "screenshot_urls": "",
+  "submitted_at": "2026-11-30T20:55:16.979Z",
+  "source": "web-form",
+  "status": "pending"
+}
