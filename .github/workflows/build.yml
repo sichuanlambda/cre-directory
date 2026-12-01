@@ -5,6 +5,8 @@ on:
     paths:
       - 'data/**'
       - 'scripts/build.js'
+# One build at a time, so two approvals cannot write products.json over each other.
+concurrency: build
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -12,14 +14,21 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main # the tip, so a queued build includes what the one before it committed
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Merge approved vendor changes
+        run: node scripts/portal-apply.mjs
       - run: node scripts/build.js
       - name: Commit regenerated pages
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || git commit -m "Rebuild generated pages [skip ci]"
-          git push
+          git diff --cached --quiet && exit 0
+          git commit -m "Rebuild generated pages [skip ci]"
+          # New submissions land on main often; replay on top of them instead of failing.
+          for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase origin main; done
+          exit 1

@@ -5,6 +5,18 @@ let CATEGORIES = {};
 const COLORS = ['#4361ee','#e74c3c','#2ecc71','#f39c12','#9b59b6','#1abc9c','#e67e22','#3498db','#e91e63','#00bcd4'];
 const BASE_URL = 'https://cresoftware.tech';
 
+// Product text is placed into the page as HTML below, so markup is neutralised once, where data loads.
+// Links must be http(s) or site paths.
+function safeData(v, key) {
+  if (typeof v === 'string') {
+    if (/url$|^src$/.test(key || '') && v && !/^(https?:\/\/|\/(?!\/))/i.test(v)) return '';
+    return v.replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  if (Array.isArray(v)) return v.map(x => safeData(x, key));
+  if (v && typeof v === 'object') return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, safeData(x, k)]));
+  return v;
+}
+
 function getColor(str) {
   let h = 0;
   for (let i = 0; i < str.length; i++) h = str.charCodeAt(i) + ((h << 5) - h);
@@ -199,7 +211,7 @@ async function loadData() {
     fetch('data/products.json'),
     fetch('data/categories.json')
   ]);
-  PRODUCTS = (await pRes.json()).filter(p => p.status !== 'unverifiable');
+  PRODUCTS = safeData(await pRes.json()).filter(p => p.status !== 'unverifiable');
   CATEGORIES = await cRes.json();
 }
 
@@ -1051,7 +1063,7 @@ async function initNavSearch() {
   async function ensure() {
     if (!loaded) {
       const res = await fetch('/data/products.json');
-      loaded = (await res.json()).filter(p => p.status !== 'unverifiable');
+      loaded = safeData(await res.json()).filter(p => p.status !== 'unverifiable');
     }
     return loaded;
   }

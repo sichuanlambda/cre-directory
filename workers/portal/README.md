@@ -1,0 +1,74 @@
+# Vendor portal
+
+Vendors sign in with a code sent to their email, then submit or manage their listing. Every change is
+reviewed before it goes live. It is a separate Cloudflare Worker from `cre-submit`, so the public form
+keeps working whatever happens here.
+
+## For vendors
+
+Built for one product per person. A second one is under Account.
+
+- **Overview:** what state the listing is in, the badge, the last 30 days, what is missing.
+- **Edit:** saves as they type. Changes go through review and the live listing stays up meanwhile. While
+  something is in review they can keep editing and send updates.
+- **Analytics:** impressions, listing views and clicks to their website, per week. An impression is a view of
+  any page the product appears on (`data/portal/refs.json`, written by the build).
+- **Badges:** Listed, plus one unlocked for every guide that ranks them (No. 1, Top 3, Top 5, Top 10), with a
+  check that one is on their homepage.
+- **Questions for our reviewers:** a private thread about one submission. Both sides get an email.
+- **Ask our editors:** for the parts we write (pros, cons, guides).
+
+## For reviewers (`/admin`)
+
+Queue, access requests, editorial requests, the old form's submissions, people, activity and health.
+Approve all or some of the fields and images, fix the wording first, ask for changes, or decline.
+
+## How a change reaches the site
+
+    vendor sends for review (a working copy keeps their later edits apart)
+      ->  reviewer sees live vs proposed, for exactly what was sent
+      ->  approve: one commit adds data/portal/approved/<id>.json and any images
+            ->  Build workflow: scripts/portal-apply.mjs checks it again and merges it, then build.js
+            ->  vendor is emailed that it is live, with the listing and badge links
+            ->  anything they had not sent yet becomes their next draft
+
+- **Vendors can propose:** the fields in `FIELDS` in `shared/listing.mjs`, a logo and screenshots.
+- **Only we write:** pros, cons, rankings, Featured placement, verification, status, page address.
+- **Access:** an email on the listing's own domain gets edit access at once. Everyone else waits for a
+  reviewer. Free mail and builder hosts never count as proof.
+- **New listings** need an independent source plus at least two pros and two cons from the reviewer.
+- **An approval covers the version that was on screen.** If the vendor sends an update or the live
+  listing changes first, it is refused and the reviewer sees the new comparison.
+- `js/app.js` makes product text safe where data loads, and the portal refuses `< > \`` and hidden
+  characters when saving, approving and publishing. Keep both.
+
+## Analytics
+
+`js/listing-stats.js` runs on the site only when `data/site.json` has a portal address. A view counts
+once a person has spent a few seconds on the page and done something, once a day. No cookies, nothing about
+visitors is stored. Numbers start the day the portal goes live.
+
+## Try it locally
+
+    node workers/portal/test/preview.mjs --seed   # portal :8790, site :8792, mail at :8790/dev/outbox
+    node workers/portal/test/e2e.mjs              # full test run, also on every pull request
+
+Both use a scratch copy and a stand-in GitHub. Reviewer sign-in is admin@cresoftware.test.
+
+## Go live
+
+Needs an email sender that can send from a domain we control (Resend, with its DNS records added).
+
+    ./workers/portal/setup.sh
+
+It signs in to Cloudflare, adds the tables, deploys, and asks for each secret. Then open `/admin`, check
+Health, try one edit, and put the address in `data/site.json` in a pull request. That switches on the links
+from product pages, the footer and the submit page, and the counter.
+
+To stop it: empty `portal_url`, then `npx wrangler delete --name cre-portal`. The site is not affected.
+
+## Records
+
+Accounts, drafts and counts live in the private D1 database `cre-submissions`, next to the old
+`submissions` table. The repo only ever receives listing facts: no emails, names or notes. People can
+download their information or delete their account. `/privacy` says what is kept and for how long.
