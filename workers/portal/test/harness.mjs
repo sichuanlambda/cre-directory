@@ -8,6 +8,11 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// The database commands block this process for seconds, long enough for the server to close an idle
+// connection. Let that close be seen before the next request, so it never goes out on a dead socket.
+const rawFetch = globalThis.fetch;
+globalThis.fetch = async (...a) => { await new Promise(r => setTimeout(r, 10)); await new Promise(r => setImmediate(r)); return rawFetch(...a); };
+
 export const PORTAL = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const REPO = path.join(PORTAL, '..', '..');
 const git = (cwd, ...a) => execFileSync('git', a, { cwd, encoding: 'utf8', maxBuffer: 1 << 28 }).trim();
