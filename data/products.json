@@ -6900,11 +6900,11 @@
       }
     ],
     "company": {
-      "name": "Matterport, Inc.",
+      "name": "Matterport (CoStar Group)",
       "founded": 2011,
       "headquarters": "Sunnyvale, CA",
       "employees": "1,000+",
-      "funding": "Public (NASDAQ: MTTR)"
+      "funding": "Acquired by CoStar Group (February 2025)"
     },
     "categories": [
       "CRM & Marketing",
@@ -6925,7 +6925,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-02-17",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": true,
     "domain": "matterport.com",
@@ -7428,7 +7428,7 @@
       "Various city platforms"
     ],
     "company": {
-      "name": "OpenCounter",
+      "name": "Accela (acquired OpenCounter in 2024)",
       "founded": 2012,
       "headquarters": "San Francisco, CA",
       "employees": "20-50",
@@ -7453,7 +7453,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "opencounter.com",
@@ -8201,6 +8201,10 @@
           {
             "name": "Saved Searches",
             "description": "Revisit saved searches at no credit cost."
+          },
+          {
+            "name": "Opportunity Zone Filter",
+            "description": "Filter parcels by Opportunity Zone and see the flag on each one. Uses the 2018 zones; the 2027 tracts are being added."
           }
         ]
       },
@@ -8217,7 +8221,11 @@
           },
           {
             "name": "Zoning AI Chat",
-            "description": "Ask zoning questions in plain language instead of reading the ordinance."
+            "description": "Ask zoning questions in plain language and get answers that cite the section and subsection of the ordinance."
+          },
+          {
+            "name": "AI Workflows",
+            "description": "Custom builds that run zoning analysis and feasibility across many parcels, with the code section cited. Scoped on a call, outside the self-serve plans."
           }
         ]
       },
@@ -12333,7 +12341,7 @@
       "Rentler"
     ],
     "company": {
-      "name": "TenantCloud",
+      "name": "TenantCloud (acquired by TurboTenant)",
       "founded": 2014,
       "headquarters": "Beverly Hills, CA",
       "employees": "50-100",
@@ -12356,7 +12364,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "tenantcloud.com",
@@ -12389,7 +12397,9 @@
     "enriched": true,
     "enrichedAt": "2026-02-17T22:41:18.753065Z",
     "primary_category": "property-management",
-    "logo_url_source": "https://logo.clearbit.com/tenantcloud.com"
+    "logo_url_source": "https://logo.clearbit.com/tenantcloud.com",
+    "status_note": "TurboTenant acquired TenantCloud (announced August 18, 2026). TurboTenant says accounts are moving over, the old login is read only, and screening reports, past applications, maintenance requests and messages did not transfer.",
+    "status": "acquired"
   },
   {
     "title": "The Broker List",
@@ -12792,21 +12802,24 @@
     ],
     "pricing": {
       "model": "Subscription",
-      "starting_price": null,
+      "starting_price": "$167/user/month",
       "billing_options": [],
       "free_trial": false,
       "free_tier": false,
       "plans": [
         {
-          "name": "Standard",
-          "price": "Contact for pricing",
-          "period": "per appraiser/month",
-          "features": [
-            "Database",
-            "Report templates",
-            "Data integrations",
-            "Assignment tracking"
-          ]
+          "name": "Essentials",
+          "price": "$167/user/month",
+          "description": "Annual contract."
+        },
+        {
+          "name": "Professional",
+          "price": "$417/user/month",
+          "description": "Annual contract."
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom"
         }
       ]
     },
@@ -12866,7 +12879,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "valcre.com",
@@ -18798,7 +18811,7 @@
   {
     "title": "Skyline",
     "slug": "skyline",
-    "url": "https://www.skyline.com",
+    "url": "https://www.skyline.ai",
     "logo_url": "/img/logos/skyline.png",
     "headline": "Property management software for commercial real estate.",
     "description": "Skyline AI was an AI-powered commercial real estate investment platform founded in 2017 that used machine learning models over data from more than 300 sources to analyze roughly 400,000 U.S. multifamily properties. JLL acquired Skyline AI in August 2021 and integrated its technology into JLL's platform to forecast property values and identify investment opportunities. The product is no longer available standalone.",
@@ -19034,7 +19047,7 @@
       "founded": 2004,
       "headquarters": "Seattle, WA",
       "employees": "4000+",
-      "funding": "Public company (NASDAQ: RDFN)"
+      "funding": "Acquired by Rocket Companies (July 2025)"
     },
     "categories": [
       "Listing Services"
@@ -21062,7 +21075,7 @@
       "kvCORE"
     ],
     "company": {
-      "name": "Remine (acquired by Inside Real Estate)",
+      "name": "Remine (PLACE)",
       "founded": 2015,
       "headquarters": "Austin, TX",
       "employees": "",
@@ -23045,14 +23058,14 @@
     ],
     "pricing": {
       "model": "Per unit/month",
-      "starting_price": null,
+      "starting_price": "Free; paid plans from $30/month for one unit",
       "billing_options": [],
-      "free_trial": false,
-      "free_tier": false,
+      "free_trial": true,
+      "free_tier": true,
       "plans": [
         {
           "name": "Basic",
-          "price": "$2/unit/month",
+          "price": "$28/month plus $2/unit",
           "period": "monthly",
           "features": [
             "Rent collection",
@@ -23063,7 +23076,7 @@
         },
         {
           "name": "Essential",
-          "price": "$20/unit/month",
+          "price": "$28/month plus $20/unit",
           "period": "monthly",
           "features": [
             "Everything in Basic",
@@ -23074,7 +23087,7 @@
         },
         {
           "name": "Complete",
-          "price": "$68/unit/month",
+          "price": "$28/month plus $58/unit",
           "period": "monthly",
           "features": [
             "Everything in Essential",
@@ -23143,7 +23156,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "hemlane.com",
@@ -26537,7 +26550,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "floored.com",
@@ -26550,7 +26563,9 @@
       "Retail"
     ],
     "primary_category": "crm-marketing",
-    "logo_url_source": "https://logo.clearbit.com/floored.com"
+    "logo_url_source": "https://logo.clearbit.com/floored.com",
+    "status_note": "CBRE acquired Floored in 2017. floored.com no longer resolves, so we removed the link.",
+    "status": "defunct"
   },
   {
     "title": "CRE Data Extractor",
@@ -26891,56 +26906,154 @@
     "logo_url_source": "https://logo.clearbit.com/mustwants.com"
   },
   {
-    "title": "Deal Nav",
+    "title": "DealNav",
     "slug": "deal-nav",
     "url": "https://www.deal-nav.com",
     "logo_url": "/img/logos/deal-nav.png",
-    "headline": "A simple and affordable CRM and Deal Management tool for high-value real estate deals and contacts.",
-    "description": "DealNav appears to be a CRE deal navigation platform. The website loaded but returned minimal content during research, suggesting it may be a minimal landing page or early-stage product. Limited information is available about the platform's current features.",
-    "short_description": "A simple and affordable CRM and Deal Management tool for high-value real estate deals and contacts.",
+    "headline": "Map-based CRM tracking deals, contacts and follow-ups as pins, with county parcel records and AI connections.",
+    "description": "DealNav is a web-based, map-based CRM for real estate acquisitions and brokerage teams, including developers, brokers and deal teams. Deals, contacts and follow-ups appear as pins on one map, and status, priority, tags and reminders can be updated from a deal's pin. Turning on parcel lines lets a user click a lot to see its county record, such as owner, mailing address, acreage, zoning and last sale, then create a tracked deal with the owner added as a contact. Deals can be viewed as a list, Kanban board or pipeline report, data can be imported from spreadsheets and exported to Excel, and Gmail and Outlook email can be synced. ChatGPT, Claude or another AI agent can be connected to query deals and contacts, log calls and notes and set reminders, and a public API is available, on every plan. Plans are Basic at $59 a month or $600 a year with 25 parcel lookups a month, Pro at $99 a month or $999 a year with unlimited lookups under fair use, and a custom Enterprise plan, each starting with a 14-day free trial.",
+    "short_description": "Map-based CRM for real estate acquisitions and brokerage teams, with county parcel records and ChatGPT and Claude connections.",
     "target_audience": {
-      "roles": [],
-      "company_sizes": [],
+      "roles": [
+        "Acquisitions Teams",
+        "Brokers",
+        "Developers",
+        "Real Estate Investors"
+      ],
+      "company_sizes": [
+        "Solo",
+        "Small",
+        "Mid-Market"
+      ],
       "property_types": [
-        "Commercial"
+        "Commercial",
+        "Land",
+        "Residential"
       ]
     },
     "feature_groups": [
       {
-        "name": "Deal Navigation",
+        "name": "Map and Parcels",
         "features": [
           {
-            "name": "CRE Deal Tools",
-            "description": "Deal navigation tools for CRE (minimal details available from website)."
+            "name": "Deal and Contact Map",
+            "description": "Deals, contacts and follow-ups shown as priority pins on one map."
+          },
+          {
+            "name": "County Parcel Records",
+            "description": "Parcel lines show owner, mailing address, acreage, zoning and last sale for a lot."
+          },
+          {
+            "name": "One-Click Deal Creation",
+            "description": "Turns a parcel into a tracked deal with the owner added as a contact."
+          }
+        ]
+      },
+      {
+        "name": "Pipeline and Follow-Up",
+        "features": [
+          {
+            "name": "Deal Views",
+            "description": "Deals as a list, Kanban board or pipeline report."
+          },
+          {
+            "name": "Contacts",
+            "description": "Contacts linked to deals, including LLC and entity contacts."
+          },
+          {
+            "name": "Reminders",
+            "description": "Follow-up reminders by email and text."
+          }
+        ]
+      },
+      {
+        "name": "Data and Collaboration",
+        "features": [
+          {
+            "name": "Spreadsheet Import and Export",
+            "description": "Imports from spreadsheets and exports to Excel."
+          },
+          {
+            "name": "Email Sync",
+            "description": "Gmail and Outlook email sync."
+          },
+          {
+            "name": "Team Datasets",
+            "description": "Shared datasets with view-only or edit access."
+          }
+        ]
+      },
+      {
+        "name": "AI and API",
+        "features": [
+          {
+            "name": "ChatGPT and Claude Connection",
+            "description": "Lets an AI assistant query deals and contacts, log calls and notes and set reminders; the user controls what it can see and change."
+          },
+          {
+            "name": "Public API",
+            "description": "API access included on every plan."
           }
         ]
       }
     ],
     "pricing": {
       "model": "Subscription",
-      "starting_price": null,
-      "billing_options": [],
-      "free_trial": false,
+      "starting_price": "$59/month",
+      "free_trial": true,
       "free_tier": false,
-      "plans": []
+      "plans": [
+        {
+          "name": "Basic",
+          "price": "$59/month or $600/year",
+          "description": "25 parcel lookups a month."
+        },
+        {
+          "name": "Pro",
+          "price": "$99/month or $999/year",
+          "description": "Unlimited parcel lookups, subject to fair use."
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom",
+          "description": "Team seats with roles, multiple datasets, dedicated account manager, onboarding and data migration."
+        }
+      ]
     },
-    "screenshots": [],
-    "video_url": null,
-    "pros": [],
-    "cons": [
-      "Website returned minimal content",
-      "Limited product information available"
+    "screenshots": [
+      {
+        "src": "/img/screenshots/deal-nav/1.webp",
+        "caption": "DealNav homepage with deals plotted on a map",
+        "source_url": "https://www.deal-nav.com",
+        "captured": "2026-11-29"
+      }
     ],
-    "integrations": [],
+    "video_url": null,
+    "pros": [
+      "Plan prices are published, with a 14-day free trial",
+      "Parcel records and deal tracking live on the same map",
+      "ChatGPT and Claude connection and a public API are included on every plan",
+      "Imports from spreadsheets and exports to Excel"
+    ],
+    "cons": [
+      "Basic plan caps parcel lookups at 25 a month",
+      "Parcel fields come from county records, so coverage depends on the county",
+      "Map-first design is narrower than a general-purpose CRM with marketing tools",
+      "Small company with limited independent review volume"
+    ],
+    "integrations": [
+      "Gmail",
+      "Outlook",
+      "ChatGPT",
+      "Claude"
+    ],
     "company": {
       "name": "DealNav",
-      "founded": 0,
-      "headquarters": "",
-      "employees": "",
-      "funding": ""
+      "headquarters": "Cos Cob, CT"
     },
     "categories": [
       "CRM & Marketing",
+      "AI & Automation",
       "Broker Tools"
     ],
     "deployment": [
@@ -26957,18 +27070,27 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-11-29",
     "is_verified": false,
     "is_featured": false,
     "domain": "deal-nav.com",
     "pricing_model": "Subscription",
     "is_free": false,
-    "tagline": "A simple and affordable CRM and Deal Management tool for high-value real estate deals and contacts.",
+    "tagline": "Map-based CRM for real estate acquisitions and brokerage teams.",
     "property_types": [
-      "Commercial"
+      "Commercial",
+      "Land",
+      "Residential"
     ],
     "primary_category": "crm-marketing",
-    "logo_url_source": "https://logo.clearbit.com/deal-nav.com"
+    "logo_url_source": "https://logo.clearbit.com/deal-nav.com",
+    "api": {
+      "access": [
+        "Public API",
+        "AI assistant connection (ChatGPT, Claude)"
+      ],
+      "how": "Included on every plan; docs URL not found"
+    }
   },
   {
     "title": "Appraisal Inbox",
@@ -32048,7 +32170,7 @@
         "AI real estate"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "lobbycre.ai",
@@ -32061,7 +32183,9 @@
     "enriched": true,
     "enrichedAt": "2026-02-19T09:15:00.000000+00:00",
     "primary_category": "investment-valuation",
-    "logo_url_source": "https://logo.clearbit.com/lobbycre.ai"
+    "logo_url_source": "https://logo.clearbit.com/lobbycre.ai",
+    "status_note": "As of December 1, 2026, lobbycre.ai does not resolve, so we removed the link. We found no announcement of a shutdown or acquisition.",
+    "status": "defunct"
   },
   {
     "title": "CommissionTrac",
@@ -32156,7 +32280,7 @@
       }
     ],
     "company": {
-      "name": "CommissionTrac",
+      "name": "Yardi (acquired CommissionTrac in 2020)",
       "founded": 2015,
       "headquarters": "Austin, TX",
       "employees": "10-20",
@@ -32180,7 +32304,7 @@
         "brokerage accounting"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "commissiontrac.com",
@@ -32702,14 +32826,15 @@
     "slug": "occupier",
     "url": "https://www.occupier.com",
     "logo_url": "/img/logos/occupier.png",
-    "headline": "Lease management and transaction management for corporate tenants.",
-    "description": "Occupier is a tenant-focused lease management and real estate transaction management platform designed for corporate occupiers and tenant rep brokers. Unlike landlord-side platforms, Occupier helps tenants manage their lease portfolios, track critical dates, collaborate on real estate decisions, and optimize their lease obligations. The platform covers lease abstraction, critical date tracking, transaction management, approval workflows, and lease accounting compliance for organizations managing multiple office, retail, or industrial leases.",
-    "short_description": "Lease management and transaction management for corporate tenants.",
+    "headline": "Lease administration, lease accounting and deal management for commercial tenants, with AI lease abstraction.",
+    "description": "Occupier is lease management software for commercial tenants rather than landlords. Real estate teams use Lease Administration for critical date tracking and portfolio visibility, while finance teams use Lease Accounting, which generates ASC 842 and IFRS 16 calculations, journal entries and disclosure reports. AI Lease Abstraction extracts critical dates, rent terms and more than 120 named clauses from lease documents, flags low-confidence values and has a person verify critical data before it goes live. Deal Management tracks new locations and renewals from site search through signed lease, with side-by-side site comparison, LOI and proposal rounds, approvals, and invited access for brokers, legal and finance. Occupier targets retail, restaurant, fitness, franchise, healthcare and corporate tenants, and describes teams with 20 leases to a few hundred as its fit. It is sold as Basic, Professional and Enterprise plans priced per lease and per module, with a minimum of 20 active leases and unlimited users. Pricing is by quote, and a free product tour is offered. Most teams go live in 4 to 6 weeks.",
+    "short_description": "Lease administration, lease accounting and AI lease abstraction for commercial tenants, with ASC 842 and IFRS 16 journal entries.",
     "target_audience": {
       "roles": [
         "Corporate Real Estate Manager",
-        "Tenant Rep Broker",
-        "Lease Administrator"
+        "Lease Administrator",
+        "Finance and Accounting Teams",
+        "Tenant Rep Broker"
       ],
       "company_sizes": [
         "Mid-Market",
@@ -32718,76 +32843,82 @@
       "property_types": [
         "Commercial",
         "Office",
-        "Retail"
+        "Retail",
+        "Restaurant",
+        "Healthcare"
       ]
     },
     "feature_groups": [
       {
-        "name": "Lease Management",
+        "name": "Lease Administration",
         "features": [
-          {
-            "name": "Lease Portfolio Dashboard",
-            "description": "Centralized view of all lease obligations with key dates, costs, and renewal options."
-          },
-          {
-            "name": "Lease Abstraction",
-            "description": "Extract and organize key lease terms from documents into structured data."
-          },
           {
             "name": "Critical Date Tracking",
-            "description": "Automated alerts for renewals, expirations, and option exercise deadlines."
+            "description": "Alerts for renewals, expirations and option deadlines."
           },
           {
-            "name": "ASC 842 Compliance",
-            "description": "Lease accounting compliance tools for balance sheet reporting."
+            "name": "AI Lease Abstraction",
+            "description": "Extracts critical dates, rent terms and 120+ named clauses, with human verification of critical data."
+          },
+          {
+            "name": "Portfolio Visibility",
+            "description": "One view of leases, costs and key dates for real estate and finance teams."
           }
         ]
       },
       {
-        "name": "Transaction Management",
+        "name": "Lease Accounting",
         "features": [
           {
-            "name": "Deal Pipeline",
-            "description": "Track new leases, renewals, and dispositions through approval stages."
+            "name": "ASC 842 and IFRS 16",
+            "description": "Calculations, journal entries and disclosure reports generated from lease data."
           },
           {
-            "name": "Approval Workflows",
-            "description": "Multi-level approval workflows for lease decisions and transactions."
-          },
-          {
-            "name": "Document Management",
-            "description": "Centralized lease document storage with version tracking and sharing."
+            "name": "ERP Export",
+            "description": "Journal entries formatted for the ERP, with a pre-built NetSuite integration on Enterprise."
           }
         ]
       },
       {
-        "name": "Analytics & Reporting",
+        "name": "Deal Management",
         "features": [
           {
-            "name": "Portfolio Analytics",
-            "description": "Analyze total occupancy costs, lease expiration schedules, and portfolio optimization."
+            "name": "Site Selection",
+            "description": "Compares candidate sites and existing locations on rent, square footage, TI, CAM and key terms."
           },
           {
-            "name": "Financial Reporting",
-            "description": "Generate reports for finance, legal, and executive stakeholders."
+            "name": "Lease Negotiations",
+            "description": "Keeps LOI and proposal rounds, drafts and approvals in one deal record."
           },
           {
-            "name": "Collaboration Tools",
-            "description": "Multi-stakeholder collaboration for real estate decisions across departments."
+            "name": "Broker and Team Access",
+            "description": "Invites brokers, legal and finance to specific deals only."
           }
         ]
       }
     ],
     "pricing": {
-      "model": "Subscription",
+      "model": "Quote-based",
       "starting_price": null,
-      "billing_options": [
-        "Monthly",
-        "Annual"
-      ],
-      "free_trial": true,
+      "free_trial": false,
       "free_tier": false,
-      "plans": []
+      "plans": [
+        {
+          "name": "Basic",
+          "price": "Quote",
+          "description": "Priced per lease and per module; minimum 20 active leases, unlimited users."
+        },
+        {
+          "name": "Professional",
+          "price": "Quote",
+          "description": "Marked most popular on the vendor site; priced per lease and per module."
+        },
+        {
+          "name": "Enterprise",
+          "price": "Quote",
+          "description": "Adds NetSuite integration, SSO and custom ERP integrations."
+        }
+      ]
     },
     "screenshots": [
       {
@@ -32805,41 +32936,29 @@
     ],
     "video_url": null,
     "pros": [
-      "Purpose-built for tenant/occupier side, unique positioning",
-      "ASC 842 compliance integrated into lease management",
-      "Strong transaction and approval workflow features",
-      "Collaborative platform for cross-functional real estate teams"
+      "Built for the tenant side, with lease administration, accounting and deal tracking in one platform",
+      "Generates ASC 842 and IFRS 16 journal entries and disclosure reports",
+      "AI abstraction links each value to its source and has a person verify critical data",
+      "Unlimited users on every plan"
     ],
     "cons": [
-      "Pricing not publicly available",
-      "Smaller company, less market recognition",
-      "Not suitable for landlord-side operations",
-      "Limited market data compared to CoStar or Reonomy"
+      "Pricing is quote-only, per lease and per module",
+      "Not suited to landlord-side operations",
+      "Minimum of 20 active leases, and implementation services are quoted separately",
+      "NetSuite integration and SSO are Enterprise-only"
     ],
     "integrations": [
-      {
-        "name": "Slack",
-        "category": "Communication"
-      },
-      {
-        "name": "Microsoft Teams",
-        "category": "Communication"
-      },
-      {
-        "name": "DocuSign",
-        "category": "eSigning"
-      }
+      "NetSuite"
     ],
     "company": {
       "name": "Occupier, Inc.",
       "founded": 2018,
-      "headquarters": "New York, NY",
-      "employees": "20-50",
-      "funding": "$15M+"
+      "headquarters": "New York, NY"
     },
     "categories": [
       "Property Management",
-      "Accounting & Finance"
+      "Accounting & Finance",
+      "AI & Automation"
     ],
     "deployment": [
       "Cloud"
@@ -32855,17 +32974,19 @@
         "ASC 842"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-11-29",
     "is_verified": false,
     "is_featured": false,
     "domain": "occupier.com",
-    "pricing_model": "Subscription",
+    "pricing_model": "Quote-based",
     "is_free": false,
-    "tagline": "Lease management and transaction management for corporate tenants.",
+    "tagline": "Lease management and accounting for commercial tenants.",
     "property_types": [
       "Commercial",
       "Office",
-      "Retail"
+      "Retail",
+      "Restaurant",
+      "Healthcare"
     ],
     "enriched": true,
     "enrichedAt": "2026-02-19T09:15:00.000000+00:00",
@@ -32953,13 +33074,19 @@
     ],
     "pricing": {
       "model": "Enterprise",
-      "starting_price": null,
+      "starting_price": "$39,782 per 12 months (Lease Management Essentials, AWS Marketplace)",
       "billing_options": [
         "Annual"
       ],
       "free_trial": false,
       "free_tier": false,
-      "plans": []
+      "plans": [
+        {
+          "name": "Maximo Lease Management Essentials",
+          "price": "$39,782 per 12 months",
+          "description": "AWS Marketplace listing sold by IBM Software: one production environment, up to 20 users. Larger packages cost more."
+        }
+      ]
     },
     "screenshots": [
       {
@@ -33026,7 +33153,7 @@
         "facility management software"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "ibm.com",
@@ -33040,7 +33167,8 @@
     "enriched": true,
     "enrichedAt": "2026-02-19T09:15:00.000000+00:00",
     "primary_category": "workplace-space-management",
-    "logo_url_source": "https://logo.clearbit.com/ibm.com"
+    "logo_url_source": "https://logo.clearbit.com/ibm.com",
+    "status_note": "IBM stopped taking TRIRIGA orders on January 28, 2026 and ends base support on September 30, 2027. It names IBM Maximo Real Estate and Facilities as the upgrade path."
   },
   {
     "title": "Corrigo",
@@ -35450,7 +35578,19 @@
     "pricing": {
       "model": "Subscription",
       "free_trial": false,
-      "free_tier": false
+      "free_tier": false,
+      "starting_price": "$649/year",
+      "plans": [
+        {
+          "name": "Appraiser membership",
+          "price": "$649/year"
+        },
+        {
+          "name": "Company membership",
+          "price": "$849/year",
+          "description": "2 licenses, $49 for each extra license."
+        }
+      ]
     },
     "pros": [
       "Backed by First American, with a long history in the appraisal industry",
@@ -35479,7 +35619,7 @@
       "Residential"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-01",
     "status": "active",
     "enriched": true
   },
@@ -36308,7 +36448,25 @@
     "pricing": {
       "model": "Subscription",
       "free_trial": true,
-      "free_tier": false
+      "free_tier": false,
+      "starting_price": "$49/month",
+      "plans": [
+        {
+          "name": "Silver",
+          "price": "$49/month",
+          "description": "Per signing appraiser."
+        },
+        {
+          "name": "Gold",
+          "price": "$69/month",
+          "description": "Per signing appraiser."
+        },
+        {
+          "name": "Platinum",
+          "price": "$99/month",
+          "description": "Per signing appraiser."
+        }
+      ]
     },
     "pros": [
       "Complete report-writing toolkit: comps, images, sketching, and signatures in one suite",
@@ -36336,7 +36494,7 @@
       "Residential"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-01",
     "status": "active",
     "enriched": true
   },
@@ -39272,14 +39430,19 @@
     ],
     "pricing": {
       "model": "Subscription",
-      "starting_price": "$89/month",
+      "starting_price": "$99/month",
       "free_trial": true,
       "free_tier": false,
       "plans": [
         {
-          "name": "Single User Unlimited",
-          "price": "$89/month",
-          "description": "Unlimited use for one appraiser; Express and Pro versions offered, multi-user and annual pricing by inquiry."
+          "name": "Core",
+          "price": "$99/month",
+          "description": "Per appraiser."
+        },
+        {
+          "name": "Complete",
+          "price": "$149/month",
+          "description": "Per appraiser."
         }
       ]
     },
@@ -39309,7 +39472,7 @@
       "Residential"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-01",
     "status": "active",
     "enriched": true
   },
@@ -43580,9 +43743,10 @@
       "Residential"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-01",
     "status": "active",
-    "enriched": true
+    "enriched": true,
+    "status_note": "Bilt acquired the Livly technology platform (announced September 15, 2026). Livly communities are migrating to Bilt."
   },
   {
     "title": "Lodgify",
@@ -46247,7 +46411,20 @@
     "pricing": {
       "model": "Subscription",
       "free_trial": true,
-      "free_tier": false
+      "free_tier": false,
+      "starting_price": "$199/month (billed annually)",
+      "plans": [
+        {
+          "name": "Regional",
+          "price": "$299/month, or $199/month billed annually",
+          "description": "3 counties monthly, 5 counties on annual billing, with a monthly allowance of owner contact credits."
+        },
+        {
+          "name": "National",
+          "price": "$499/month, or $349/month billed annually",
+          "description": "Larger allowance of owner contact credits."
+        }
+      ]
     },
     "pros": [
       "Predictive seller scoring focuses outreach rather than raw data dumps",
@@ -46278,7 +46455,7 @@
       "Multifamily"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-01",
     "status": "active",
     "enriched": true
   },
@@ -46594,9 +46771,10 @@
       "Commercial"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
-    "status": "active",
-    "enriched": true
+    "last_updated": "2026-12-01",
+    "status": "defunct",
+    "enriched": true,
+    "status_note": "As of December 1, 2026, quantumlisting.com did not load or redirected to an unrelated site, so we removed the link. We found no announcement and could not confirm whether the service still operates."
   },
   {
     "title": "Radix Underwriting",
@@ -53623,9 +53801,27 @@
       }
     ],
     "pricing": {
-      "model": "Quote-based",
+      "model": "Subscription",
       "free_trial": false,
-      "free_tier": false
+      "free_tier": false,
+      "starting_price": "$400/month (plus setup fee)",
+      "plans": [
+        {
+          "name": "Syndication / SPV",
+          "price": "$400/month",
+          "description": "$2,000 setup, 4 SPVs. Attorney fees extra."
+        },
+        {
+          "name": "Customizable Fund",
+          "price": "From $600/month",
+          "description": "$8,500 setup and training. Attorney fees extra."
+        },
+        {
+          "name": "Premium",
+          "price": "$700/month",
+          "description": "5 SPVs. Attorney fees extra."
+        }
+      ]
     },
     "pros": [
       "Customizable Fund structure supports multiple deals and asset classes in a single vehicle",
@@ -53646,14 +53842,14 @@
     "domain": "avestorinc.com",
     "is_verified": false,
     "is_featured": false,
-    "pricing_model": "Quote-based",
+    "pricing_model": "Subscription",
     "is_free": false,
     "property_types": [
       "Commercial",
       "Multifamily"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-01",
     "status": "active",
     "enriched": true
   },
@@ -64347,24 +64543,28 @@
       "free_tier": false,
       "plans": [
         {
-          "name": "Lite",
+          "name": "Construction Lending: Lite",
           "price": "$120 per draw",
           "description": "Document management, budget tracking, draw approval workflows."
         },
         {
-          "name": "Standard",
+          "name": "Construction Lending: Standard",
           "price": "$170 per draw",
           "description": "Adds automated rules, basic project management and an inspector portal."
         },
         {
-          "name": "Premium",
+          "name": "Construction Lending: Premium",
           "price": "$215 per draw",
           "description": "Adds advanced project management, cash flow projections, HUD forms and a borrower portal."
         },
         {
-          "name": "Homebuilder",
-          "price": "Custom",
-          "description": "Revolving facilities, priced to the portfolio."
+          "name": "Construction Lending: Homebuilder",
+          "price": "Custom"
+        },
+        {
+          "name": "Development",
+          "price": "$375, $595 or $840 per project per month",
+          "description": "For developers, billed annually, $15,000 minimum annual contract. Pre-development projects are free."
         }
       ]
     },
@@ -64395,7 +64595,7 @@
       "Multifamily"
     ],
     "review_count": 0,
-    "last_updated": "2026-10-22",
+    "last_updated": "2026-12-01",
     "status": "active",
     "enriched": true
   },
@@ -71338,5 +71538,1940 @@
     "last_updated": "2026-10-23",
     "status": "active",
     "enriched": true
+  },
+  {
+    "title": "Ceviche",
+    "slug": "ceviche",
+    "url": "https://www.ceviche.ai",
+    "domain": "ceviche.ai",
+    "headline": "Splits fund invoices across management company, funds and SPVs by approved rules and posts entries to the GL.",
+    "tagline": "Fund expense allocation for fund finance teams.",
+    "short_description": "Allocates fund expenses across the management company, funds and SPVs by approved rules and posts journal entries to the GL.",
+    "description": "Ceviche is fund expense allocation software for fund finance teams at private equity, venture capital, private credit and real estate funds with multi-entity structures. It connects to the expense and AP tools a firm already uses, including Ramp, Bill.com, Brex, Expensify and SAP Concur, reads each invoice, and splits it across the management company, the GP, the funds and any SPVs using rules the team sets and approves. It then produces journal entries for the general ledger (QuickBooks Online, NetSuite or Sage Intacct), bills each fund for its share, and attaches the backup for every allocation, so a list of expenses charged to each fund can be pulled with its pro-rata methodology. It works alongside existing fund administrators, which keep the official books. Ceviche is sold as one annual subscription priced on entity structure and allocation setup, with no implementation fee, no per-user charge and no link to assets under management. Exact pricing is given at the end of a free sandbox. The product is general to fund finance rather than specific to real estate.",
+    "categories": [
+      "Accounting & Finance",
+      "Investment & Valuation",
+      "AI & Automation"
+    ],
+    "primary_category": "accounting-finance",
+    "target_audience": {
+      "roles": [
+        "Fund CFOs",
+        "Controllers",
+        "Chief Compliance Officers",
+        "Fund Administrators"
+      ],
+      "company_sizes": [
+        "Small",
+        "Mid-Market"
+      ],
+      "property_types": [
+        "Multi-Asset"
+      ]
+    },
+    "property_types": [
+      "Multi-Asset"
+    ],
+    "feature_groups": [
+      {
+        "name": "Allocation",
+        "features": [
+          {
+            "name": "Rule-Based Splits",
+            "description": "Divides each invoice across the management company, GP, funds and SPVs using rules the finance team approves."
+          },
+          {
+            "name": "Invoice Intake",
+            "description": "Reads invoices from connected expense and AP tools such as Ramp, Bill.com, Brex, Expensify and SAP Concur."
+          }
+        ]
+      },
+      {
+        "name": "Accounting",
+        "features": [
+          {
+            "name": "GL Posting",
+            "description": "Produces journal entries for QuickBooks Online, NetSuite or Sage Intacct."
+          },
+          {
+            "name": "Fund Billing",
+            "description": "Bills each fund for its share so the management company can be reimbursed more often."
+          }
+        ]
+      },
+      {
+        "name": "Audit Support",
+        "features": [
+          {
+            "name": "Backup Per Allocation",
+            "description": "Attaches the pro-rata breakdown and methodology behind each allocated expense."
+          },
+          {
+            "name": "Expense Reporting",
+            "description": "Pulls a detailed list of expenses charged to each fund when regulators or LPs ask."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Quote-based",
+      "starting_price": null,
+      "free_trial": true,
+      "free_tier": false,
+      "plans": []
+    },
+    "pricing_model": "Quote-based",
+    "is_free": false,
+    "pros": [
+      "Pricing structure is stated plainly: one annual subscription, no implementation fee, no per-user charge, not based on AUM",
+      "Connects to common AP tools and general ledgers and works alongside existing fund administrators",
+      "Every allocation carries its backup and methodology for audit and regulator requests",
+      "Free sandbox before any pricing commitment"
+    ],
+    "cons": [
+      "Pricing is quote-only, given at the end of the sandbox",
+      "Built for fund finance in general; no real estate-specific features or case studies are published",
+      "Not a fund administrator or payment system, so it complements rather than replaces existing fund accounting",
+      "Young company, founded around 2023, with a limited public track record"
+    ],
+    "company": {
+      "name": "Ceviche, Inc.",
+      "founded": 2023,
+      "headquarters": "New York, NY"
+    },
+    "integrations": [
+      "Ramp",
+      "Bill.com",
+      "Brex",
+      "Expensify",
+      "SAP Concur",
+      "QuickBooks Online",
+      "NetSuite",
+      "Sage Intacct"
+    ],
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "last_updated": "2026-11-29",
+    "logo_url": "/img/logos/ceviche.png",
+    "is_verified": false,
+    "is_featured": false,
+    "review_count": 0,
+    "enriched": true,
+    "screenshots": [
+      {
+        "src": "/img/screenshots/ceviche/1.webp",
+        "caption": "Ceviche homepage introducing fund expense allocation",
+        "source_url": "https://www.ceviche.ai",
+        "captured": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/crex-os/1.webp",
+        "caption": "CREx OS homepage with the asset manager task view",
+        "source_url": "https://crexsoftware.com",
+        "captured": "2026-11-29"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-11-29",
+    "seo": {},
+    "title": "CREx OS",
+    "slug": "crex-os",
+    "url": "https://crexsoftware.com",
+    "domain": "crexsoftware.com",
+    "headline": "Consolidates property manager data into one owner-level portfolio record for CRE owners.",
+    "tagline": "One portfolio record across property managers.",
+    "short_description": "Brings financials, rent rolls and debt from outside property managers into one owner-level view, with Starter and Connected tiers.",
+    "description": "CREx OS is a data and reporting layer for commercial real estate owners and asset managers whose properties are run by outside property managers. It consolidates financials, rent rolls, leasing, budgets, debt and valuations from different managers into one owner-level portfolio view, mapped to a single owner chart of accounts, with business plan and debt terms kept next to the operating data. It receives data from property manager systems such as Yardi, MRI, RealPage and Entrata, as well as files and other agreed sources. CREx OS underpins CREx Intelligence, the vendor's AI product. Two tiers are described. Starter covers five properties and one working user, with customer-uploaded files, self-setup and email support, and can grow to eleven properties. Connected uses automated manager feeds maintained by CREx, with each feed covering ten properties, two working users and two readers. Dollar prices are not published and both tiers are quoted in a proposal. The site mentions an MCP connection to AI tools, which buyers are advised to confirm for their own setup. Eligible accounts get a named CREx operator.",
+    "categories": [
+      "Investment & Valuation",
+      "Data & Analytics",
+      "AI & Automation"
+    ],
+    "primary_category": "investment-valuation",
+    "target_audience": {
+      "roles": [
+        "Asset Managers",
+        "Owners",
+        "Investment Managers",
+        "Portfolio Managers"
+      ],
+      "company_sizes": [
+        "Small",
+        "Mid-Market",
+        "Enterprise"
+      ],
+      "property_types": [
+        "Office",
+        "Retail",
+        "Industrial",
+        "Multifamily"
+      ]
+    },
+    "property_types": [
+      "Office",
+      "Retail",
+      "Industrial",
+      "Multifamily"
+    ],
+    "feature_groups": [
+      {
+        "name": "Data Consolidation",
+        "features": [
+          {
+            "name": "Manager Feeds",
+            "description": "Direct feeds from each property manager with agreed delivery and refresh expectations."
+          },
+          {
+            "name": "Owner Chart of Accounts",
+            "description": "One reporting chart of accounts with review of mapping differences."
+          },
+          {
+            "name": "Portfolio Record",
+            "description": "Financials, rent rolls, leasing, budgets, debt and valuations in one view."
+          }
+        ]
+      },
+      {
+        "name": "Service",
+        "features": [
+          {
+            "name": "Gap Ownership",
+            "description": "Defined responsibilities for source data gaps and manager follow-up."
+          },
+          {
+            "name": "Named Operator",
+            "description": "Eligible accounts get a named CREx operator."
+          },
+          {
+            "name": "AI Connection",
+            "description": "Mentions an MCP connection to AI tools such as Claude and ChatGPT, to be confirmed per setup."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Quote-based",
+      "starting_price": null,
+      "free_trial": false,
+      "free_tier": false,
+      "plans": []
+    },
+    "pricing_model": "Quote-based",
+    "is_free": false,
+    "pros": [
+      "Normalizes data from several property managers into one owner view",
+      "Two clear entry tiers with stated property and user limits",
+      "Names the major property management systems it receives data from",
+      "Gives owners a defined process for source gaps and manager follow-up"
+    ],
+    "cons": [
+      "Dollar prices are not published; both tiers are quoted in a proposal",
+      "Starter caps at eleven properties across at most three property management companies",
+      "Public API or MCP documentation was not found; the MCP connection is described only in general terms",
+      "Company identity and team are not clearly shown on its own site"
+    ],
+    "company": {
+      "name": "CREx Software",
+      "headquarters": "New York, NY"
+    },
+    "integrations": [
+      "Yardi",
+      "MRI Software",
+      "RealPage",
+      "Entrata"
+    ],
+    "logo_url": "/img/logos/crex-os.png"
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/duxre/1.webp",
+        "caption": "Duxre marketplace search showing for-sale listings",
+        "source_url": "https://marketplace.duxre.com",
+        "captured": "2026-11-29"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-11-29",
+    "seo": {},
+    "title": "Duxre",
+    "slug": "duxre",
+    "url": "https://marketplace.duxre.com",
+    "domain": "marketplace.duxre.com",
+    "headline": "Commercial real estate listing marketplace where brokers publish sale and lease listings on a free tier.",
+    "tagline": "Broker-first CRE listing marketplace.",
+    "short_description": "CRE listing marketplace for for-sale and for-lease properties, with a free Ignite account and AI Brief summaries on listings.",
+    "description": "Duxre Marketplace is a commercial real estate listing marketplace for properties for sale and for lease across office, industrial, retail, multifamily, healthcare, hospitality and land. Visitors can search with filters, sorting and a map view, and each listing shows the asking price, location and listing broker or firm. Brokers can upload an offering memorandum or flyer to create a listing, and Duxre generates an AI Brief, a cited summary that the broker approves, designed to be readable by AI tools. Inquiries go into the broker's own CRM. The marketplace sits within Duxre's broader broker platform, which also lists a CRM, deal management, email engine and custom websites. Brokers can list for free through a no-card Ignite account; paid plans are mentioned but their prices and contents are not shown publicly. Duxre Inc. is based in Santa Monica, California, and Commercial Observer describes it as founded in 2020.",
+    "categories": [
+      "Listing Services",
+      "Broker Tools"
+    ],
+    "primary_category": "listing-services",
+    "target_audience": {
+      "roles": [
+        "Brokers",
+        "Listing Agents",
+        "Buyers",
+        "Investors",
+        "Tenants"
+      ],
+      "company_sizes": [
+        "Solo",
+        "Small",
+        "Mid-Market",
+        "Enterprise"
+      ],
+      "property_types": [
+        "Office",
+        "Industrial",
+        "Retail",
+        "Multifamily",
+        "Healthcare",
+        "Hospitality",
+        "Land"
+      ]
+    },
+    "property_types": [
+      "Office",
+      "Industrial",
+      "Retail",
+      "Multifamily",
+      "Healthcare",
+      "Hospitality",
+      "Land"
+    ],
+    "feature_groups": [
+      {
+        "name": "Listings",
+        "features": [
+          {
+            "name": "Free Broker Listings",
+            "description": "Brokers can list properties for sale or lease through a free Ignite account."
+          },
+          {
+            "name": "OM to Listing",
+            "description": "Upload an offering memorandum or flyer to create a listing."
+          },
+          {
+            "name": "Search and Map",
+            "description": "Filters, sorting and a map view across property types."
+          }
+        ]
+      },
+      {
+        "name": "AI and CRM",
+        "features": [
+          {
+            "name": "AI Brief",
+            "description": "Cited summary of each listing that the broker approves."
+          },
+          {
+            "name": "Inquiry Routing",
+            "description": "Inquiries and contacts go into the broker's own CRM."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Freemium",
+      "starting_price": "$0",
+      "free_trial": false,
+      "free_tier": true,
+      "plans": [
+        {
+          "name": "Ignite",
+          "price": "$0",
+          "description": "Free broker account with no credit card required; listing is free."
+        }
+      ]
+    },
+    "pricing_model": "Freemium",
+    "is_free": false,
+    "pros": [
+      "Free broker listings with no credit card",
+      "Listings can be created from an existing OM or flyer",
+      "Broker approves the AI Brief on each listing",
+      "Inquiries go to the broker's own CRM"
+    ],
+    "cons": [
+      "Paid plan prices and contents are not published",
+      "Marketplace and AI Brief are recent launches, so the track record is short",
+      "Listing exposure depends on its own marketplace audience, which is not independently reported",
+      "Broker-oriented; buyers and tenants get search only, with no deal tools"
+    ],
+    "company": {
+      "name": "Duxre Inc.",
+      "founded": 2020,
+      "headquarters": "Santa Monica, CA"
+    },
+    "integrations": [],
+    "logo_url": "/img/logos/duxre.png"
+  },
+  {
+    "screenshots": [],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-11-29",
+    "seo": {},
+    "title": "Fifth Dimension",
+    "slug": "fifth-dimension",
+    "url": "https://www.fifthdimensionai.com",
+    "domain": "fifthdimensionai.com",
+    "headline": "AI platform for deal teams, asset managers and portfolio managers, from underwriting to reporting.",
+    "tagline": "Cited AI for commercial real estate investment work.",
+    "short_description": "AI platform for real estate investors covering deal screening, IC memos, asset reporting and portfolio analysis, with cited sources.",
+    "description": "Fifth Dimension is an AI platform for commercial real estate investors, built around deal teams, asset managers and portfolio managers. It connects to a firm's own systems and documents, then produces work with the source of each answer cited. Deal teams use it to screen deals and move from a data room to an investment committee memo. Asset managers use it to keep property performance current and produce reports and board decks. Portfolio managers run scenario analysis and look for credit risk across a fund. Scheduled agents can run recurring tasks such as weekly pipeline screens, and the product works through email or a web app. The vendor lists integrations with Microsoft 365 applications, Snowflake, Databricks, Salesforce, Intapp DealCloud, DocuSign, NetSuite and data providers including S&P Global Market Intelligence, Preqin and MSCI. Named customers include BXP, Realty Income and Peachtree Group. The London-based company, founded in 2023, raised a $26M Series A in 2026. Pricing is not published and starts with a demo request.",
+    "categories": [
+      "AI & Automation",
+      "Investment & Valuation",
+      "Data & Analytics"
+    ],
+    "primary_category": "ai-automation",
+    "target_audience": {
+      "roles": [
+        "Deal Teams",
+        "Asset Managers",
+        "Portfolio Managers",
+        "Fund Managers"
+      ],
+      "company_sizes": [
+        "Mid-Market",
+        "Enterprise"
+      ],
+      "property_types": [
+        "Office",
+        "Retail",
+        "Industrial",
+        "Multifamily",
+        "Mixed-Use"
+      ]
+    },
+    "property_types": [
+      "Office",
+      "Retail",
+      "Industrial",
+      "Multifamily",
+      "Mixed-Use"
+    ],
+    "feature_groups": [
+      {
+        "name": "Deal Teams",
+        "features": [
+          {
+            "name": "Deal Screening",
+            "description": "Screens incoming deals against a fund's stated thesis and criteria."
+          },
+          {
+            "name": "IC Memos",
+            "description": "Moves from data room documents to cited investment committee memos."
+          },
+          {
+            "name": "Data Room Watches",
+            "description": "Scheduled agents that monitor data rooms and pipelines."
+          }
+        ]
+      },
+      {
+        "name": "Asset and Portfolio Management",
+        "features": [
+          {
+            "name": "Asset Reporting",
+            "description": "Keeps asset performance current and drafts reports and board decks."
+          },
+          {
+            "name": "Scenario Analysis",
+            "description": "Runs scenarios across a fund or portfolio."
+          },
+          {
+            "name": "Credit Risk Spotting",
+            "description": "Flags credit risks across a portfolio."
+          }
+        ]
+      },
+      {
+        "name": "Platform",
+        "features": [
+          {
+            "name": "Cited Answers",
+            "description": "Each answer links back to the source document or system it came from."
+          },
+          {
+            "name": "Email and Web Access",
+            "description": "Used through email or a web app."
+          },
+          {
+            "name": "System Connections",
+            "description": "Connects to Microsoft 365, data warehouses, document storage and market data providers."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Quote-based",
+      "starting_price": null,
+      "free_trial": false,
+      "free_tier": false,
+      "plans": []
+    },
+    "pricing_model": "Quote-based",
+    "is_free": false,
+    "pros": [
+      "Answers cite their sources, which helps reviewers check the work",
+      "Spans deal screening through asset and portfolio reporting",
+      "Broad list of named system and data-provider integrations",
+      "Backed by a 2026 Series A and named institutional customers"
+    ],
+    "cons": [
+      "No published pricing; access starts with a demo request",
+      "Efficiency and accuracy figures on the site are vendor claims, not independently verified",
+      "Company is about three years old, with a short track record",
+      "Aimed at institutional investors; likely heavier than small owners need"
+    ],
+    "company": {
+      "name": "Fifth Dimension",
+      "founded": 2023,
+      "headquarters": "London, UK"
+    },
+    "integrations": [
+      "Microsoft Excel",
+      "Microsoft Outlook",
+      "Microsoft Teams",
+      "Microsoft SharePoint",
+      "Snowflake",
+      "Databricks",
+      "Salesforce",
+      "DocuSign",
+      "NetSuite",
+      "Intapp DealCloud",
+      "S&P Global Market Intelligence",
+      "Preqin",
+      "MSCI"
+    ],
+    "logo_url": "/img/logos/fifth-dimension.png"
+  },
+  {
+    "screenshots": [],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-11-29",
+    "seo": {},
+    "title": "GoAccess",
+    "slug": "goaccess",
+    "url": "https://www.goaccess.com",
+    "domain": "goaccess.com",
+    "logo_url": "/img/logos/goaccess.png",
+    "headline": "Visitor management and gate access control for HOAs and gated communities.",
+    "tagline": "Guest passes and gate check-in for HOAs.",
+    "short_description": "Guest passes, gatehouse check-in, license plate recognition and access reports for HOAs and gated communities, sold by custom quote.",
+    "description": "GoAccess is a visitor management and access control platform for homeowners associations and gated communities, operated by GoAccess LLC. Residents invite guests on web, iOS or Android using permanent, temporary, recurring or one-time passes, including QR passes that can be saved to Apple Wallet or Google Wallet. Gate staff search and check in expected guests, can capture photo, plate and driver license data with supported equipment, and see banned visitors before opening the gate. Managers handle households and staff permissions, set arrival alerts and export visitor, access and activity reports to CSV. The wider product line includes license plate recognition, amenity access, GoVendor for contractors, GoRental for lease records, GoPatrol and GoEnforce. Pricing is not published; GoAccess prepares a scope-based proposal covering software, access points, equipment, installation, migration and support, and offers a demo on request. There is no free trial.",
+    "categories": [
+      "Property Management",
+      "Tenant Experience"
+    ],
+    "primary_category": "property-management",
+    "target_audience": {
+      "roles": [
+        "HOA Boards",
+        "Community Managers",
+        "Gate Security Staff",
+        "Residents"
+      ],
+      "company_sizes": [
+        "Small",
+        "Mid-Market"
+      ],
+      "property_types": [
+        "HOA",
+        "Gated Community",
+        "Residential"
+      ]
+    },
+    "property_types": [
+      "HOA",
+      "Gated Community",
+      "Residential"
+    ],
+    "feature_groups": [
+      {
+        "name": "Resident Guest Access",
+        "features": [
+          {
+            "name": "Guest Passes",
+            "description": "Permanent, temporary, recurring and one-time passes created on web, iOS or Android."
+          },
+          {
+            "name": "Wallet QR Passes",
+            "description": "Single-use QR passes with a PIN that can be saved to Apple Wallet or Google Wallet."
+          },
+          {
+            "name": "Phone Registration",
+            "description": "Guests can be registered by phone through an automated call-in line."
+          }
+        ]
+      },
+      {
+        "name": "Gatehouse",
+        "features": [
+          {
+            "name": "Check-In",
+            "description": "Search and check in expected guests, with photo, plate and license capture on supported equipment."
+          },
+          {
+            "name": "Banned Visitor Lists",
+            "description": "Community-wide and household-level lists shown to gate staff."
+          },
+          {
+            "name": "License Plate Recognition",
+            "description": "Plate recognition where configured, with an optional plate requirement before admission."
+          }
+        ]
+      },
+      {
+        "name": "Management",
+        "features": [
+          {
+            "name": "Reports",
+            "description": "Visitor, access and activity reports exportable to CSV."
+          },
+          {
+            "name": "Alerts and Permissions",
+            "description": "Arrival alerts by email, text or push, and household and staff permission controls."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Quote-based",
+      "starting_price": null,
+      "free_trial": false,
+      "free_tier": false,
+      "plans": []
+    },
+    "pricing_model": "Quote-based",
+    "is_free": false,
+    "pros": [
+      "Covers resident invitations, gatehouse check-in and reporting in one platform",
+      "Native iOS app on the App Store alongside web and Android access",
+      "Passes work with Apple Wallet and Google Wallet",
+      "Guided onboarding and U.S.-based support, per the vendor"
+    ],
+    "cons": [
+      "Pricing is by custom proposal only; no published rates or free trial",
+      "Scope-based quotes can include hardware, installation and migration, so total cost is hard to compare in advance",
+      "Focused on HOAs and gated communities; not a general property management system",
+      "Little independent coverage beyond the App Store listing and competitor comparison articles"
+    ],
+    "company": {
+      "name": "GoAccess LLC"
+    },
+    "integrations": [
+      "Apple Wallet",
+      "Google Wallet",
+      "GoVendor",
+      "GoRental"
+    ]
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/ingenious-build/1.webp",
+        "caption": "INGENIOUS.BUILD homepage with the project stakeholder diagram",
+        "source_url": "https://www.ingenious.build",
+        "captured": "2026-11-29"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-11-29",
+    "seo": {},
+    "title": "INGENIOUS.BUILD",
+    "slug": "ingenious-build",
+    "url": "https://www.ingenious.build",
+    "domain": "ingenious.build",
+    "headline": "Construction project management for owners, developers, GCs and trades, with built-in AI and an MCP server.",
+    "tagline": "Connected construction workspaces for owners and builders.",
+    "short_description": "Cloud construction management for owners, developers and contractors, covering financials, project management and administration.",
+    "description": "INGENIOUS.BUILD is cloud construction management software that links the companies on a project, from pre-construction through closeout. It covers project financials (budgets, commitments, forecasts, change orders and pay applications), project management (schedules, tasks, daily logs and documents), construction administration (RFIs, submittals, punch lists and closeout) and capital planning across a portfolio. Each company works in its own workspace with role-based permissions while shared project data stays connected. It is aimed at owners and developers, owner's reps, general contractors, specialty trades, and architects and engineers, and it offers iOS and Android apps. Built-in AI is available to every user, and a native MCP server on the Pro plan lets compatible AI assistants read project data the user is authorized to see. It syncs two-way with several accounting and property systems. It is sold per user on an annual contract with a five-user minimum, unlimited projects and free external collaborators; Capital Planning, Custom Reporting and Dedicated Support are paid add-ons.",
+    "categories": [
+      "Construction & Development",
+      "AI & Automation"
+    ],
+    "primary_category": "construction-development",
+    "target_audience": {
+      "roles": [
+        "Owners",
+        "Developers",
+        "Owner's Representatives",
+        "General Contractors",
+        "Specialty Trades",
+        "Architects and Engineers"
+      ],
+      "company_sizes": [
+        "Small",
+        "Mid-Market",
+        "Enterprise"
+      ],
+      "property_types": [
+        "Commercial",
+        "Multifamily",
+        "Mixed-Use"
+      ]
+    },
+    "property_types": [
+      "Commercial",
+      "Multifamily",
+      "Mixed-Use"
+    ],
+    "feature_groups": [
+      {
+        "name": "Project Controls",
+        "features": [
+          {
+            "name": "Project Financials",
+            "description": "Budgets, commitments, forecasts, change orders and pay applications."
+          },
+          {
+            "name": "Capital Planning",
+            "description": "Portfolio-level capital planning, sold as a separate module."
+          }
+        ]
+      },
+      {
+        "name": "Construction Administration",
+        "features": [
+          {
+            "name": "RFIs and Submittals",
+            "description": "Track RFIs, submittals, punch lists and closeout in one place."
+          },
+          {
+            "name": "Schedules and Daily Logs",
+            "description": "Schedules, tasks, daily logs and documents shared across project companies."
+          }
+        ]
+      },
+      {
+        "name": "AI and Integrations",
+        "features": [
+          {
+            "name": "Built-in AI",
+            "description": "AI features available to every user, including invited collaborators."
+          },
+          {
+            "name": "MCP Server",
+            "description": "Lets compatible AI assistants read authorized project data; included in the Pro plan."
+          },
+          {
+            "name": "Accounting Sync",
+            "description": "Two-way sync with QuickBooks, Sage Intacct, Yardi Voyager, Dynamics 365 and Xero."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Per user, annual",
+      "starting_price": null,
+      "free_trial": false,
+      "free_tier": false,
+      "plans": []
+    },
+    "pricing_model": "Per user, annual",
+    "is_free": false,
+    "pros": [
+      "Built for owners and developers as well as contractors, with capital planning in the suite",
+      "Unlimited projects, and external collaborators are free on projects they are invited to",
+      "Two-way sync with QuickBooks, Sage Intacct, Yardi Voyager, Dynamics 365 and Xero",
+      "Native MCP server for connecting AI assistants to project data"
+    ],
+    "cons": [
+      "Per-user rates are not published; they appear only in a calculator or demo",
+      "Annual contract with a five-user minimum, which is a lot for very small teams",
+      "MCP server is limited to the Pro plan, and Capital Planning, Custom Reporting and Dedicated Support cost extra",
+      "Broad suite aimed at commercial and multifamily work, so it may be more than a small residential builder needs"
+    ],
+    "company": {
+      "name": "IngeniousIO, Inc. (INGENIOUS.BUILD)",
+      "headquarters": "Nashville, TN"
+    },
+    "integrations": [
+      "QuickBooks",
+      "Sage Intacct",
+      "Yardi Voyager",
+      "Microsoft Dynamics 365 Business Central",
+      "Microsoft Dynamics 365 Finance & Operations",
+      "Xero"
+    ],
+    "api": {
+      "access": [
+        "MCP server"
+      ],
+      "how": "Included in the Pro plan; connects Claude, ChatGPT, Gemini and other MCP-compatible tools with the user's permissions preserved"
+    },
+    "logo_url": "/img/logos/ingenious-build.png"
+  },
+  {
+    "title": "IRIS",
+    "slug": "iris",
+    "url": "https://www.irisplatform.nl",
+    "domain": "irisplatform.nl",
+    "headline": "Forecasts annual store revenue for a candidate site with an 80% prediction interval and shows network impact.",
+    "tagline": "Store revenue forecasting and site selection for retail networks.",
+    "short_description": "Forecasts store revenue for a candidate location with an 80% prediction interval and shows the effect on your existing network.",
+    "description": "IRIS, from The Big Data Company in Utrecht, Netherlands, is store revenue forecasting and site selection software for retail chains, franchise networks and quick-service restaurant expansion teams. For a candidate location it forecasts annual revenue with an 80% prediction interval, maps catchments by drive time and travel mode, and shows how an opening, relocation or closure affects existing stores through cannibalisation analysis. Users can compare scenarios side by side, run whitespot analysis to find gaps in a network, and ask an AI agent questions about their estate. Market data is built and hosted in the EU. Pricing is published per market per year in EUR, excluding VAT: IRIS Market at EUR 6,000 a year for site scoring on standard European data without revenue forecasts, IRIS Studio at EUR 9,000 a year plus a one-off build of EUR 12,000 to 24,000, and IRIS from EUR 16,000 a year plus a build of EUR 24,000 to 60,000. A four-week Validation Sprint costs EUR 12,000. A REST API and an MCP server are included.",
+    "categories": [
+      "Site Selection",
+      "Data & Analytics"
+    ],
+    "primary_category": "site-selection",
+    "target_audience": {
+      "roles": [
+        "Network Planners",
+        "Expansion Managers",
+        "Real Estate Managers",
+        "Franchise Developers"
+      ],
+      "company_sizes": [
+        "Mid-Market",
+        "Enterprise"
+      ],
+      "property_types": [
+        "Retail",
+        "Restaurant / QSR"
+      ]
+    },
+    "property_types": [
+      "Retail",
+      "Restaurant / QSR"
+    ],
+    "feature_groups": [
+      {
+        "name": "Forecasting",
+        "features": [
+          {
+            "name": "Revenue Forecast",
+            "description": "Annual revenue forecast for a candidate store with an 80% prediction interval."
+          },
+          {
+            "name": "Out-of-Sample Validation",
+            "description": "Forecasts are tested on the customer's own stores through a Validation Sprint before commitment."
+          }
+        ]
+      },
+      {
+        "name": "Network Analysis",
+        "features": [
+          {
+            "name": "Catchment Analysis",
+            "description": "Maps reachable areas by drive time and travel mode."
+          },
+          {
+            "name": "Cannibalisation and Impact",
+            "description": "Shows the effect of openings, relocations and closures on existing sites."
+          },
+          {
+            "name": "Whitespot Analysis",
+            "description": "Identifies gaps in coverage across a network."
+          }
+        ]
+      },
+      {
+        "name": "Planning and Access",
+        "features": [
+          {
+            "name": "Scenario Comparison",
+            "description": "Compares openings, relocations and closures side by side."
+          },
+          {
+            "name": "AI Agent",
+            "description": "Answers questions about the user's network."
+          },
+          {
+            "name": "REST API and MCP",
+            "description": "Programmatic access to the platform and data export."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Subscription",
+      "starting_price": "EUR 6,000/year (per market, excl. VAT)",
+      "free_trial": false,
+      "free_tier": false,
+      "plans": [
+        {
+          "name": "IRIS Market",
+          "price": "EUR 6,000/year",
+          "description": "Site scoring and ranking on standard European data, 1 seat; no revenue forecast. Europe and Turkey only."
+        },
+        {
+          "name": "IRIS Studio",
+          "price": "EUR 9,000/year + EUR 12,000 to 24,000 one-off build",
+          "description": "Adds a revenue forecast calibrated to your sales data, 3 seats."
+        },
+        {
+          "name": "IRIS",
+          "price": "From EUR 16,000/year + EUR 24,000 to 60,000 one-off build",
+          "description": "Adds catchment logic built for your estate and a written accuracy commitment with a first-year refund if targets are missed, 5 seats."
+        }
+      ]
+    },
+    "pricing_model": "Subscription",
+    "is_free": false,
+    "pros": [
+      "Per-market annual prices are published in EUR, including build fees and seat counts",
+      "Forecasts come with a stated 80% prediction interval and are validated on the customer's own stores",
+      "Includes cannibalisation, whitespot and scenario tools in one platform",
+      "REST API and MCP server are included"
+    ],
+    "cons": [
+      "Europe-focused; the entry tier covers Europe and Turkey only and US coverage is not stated",
+      "Built for retail and restaurant networks, not for commercial real estate brokers or investors",
+      "No free trial; the forecasting tiers need a paid build and validation",
+      "Little independent coverage beyond data partner Locatus; customer references come from the vendor"
+    ],
+    "company": {
+      "name": "The Big Data Company",
+      "founded": 2018,
+      "headquarters": "Utrecht, Netherlands"
+    },
+    "integrations": [],
+    "api": {
+      "access": [
+        "REST API",
+        "MCP server"
+      ],
+      "how": "Included with the platform; tier availability and public docs not confirmed"
+    },
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "last_updated": "2026-11-29",
+    "logo_url": "/img/logos/iris.png",
+    "is_verified": false,
+    "is_featured": false,
+    "review_count": 0,
+    "enriched": true,
+    "screenshots": [
+      {
+        "src": "/img/screenshots/iris/1.webp",
+        "caption": "IRIS homepage with a sample revenue forecast for an Amsterdam location",
+        "source_url": "https://www.irisplatform.nl",
+        "captured": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/karmen/1.webp",
+        "caption": "Karmen homepage with a construction schedule on screen",
+        "source_url": "https://karmenai.com",
+        "captured": "2026-11-29"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-11-29",
+    "seo": {},
+    "title": "Karmen",
+    "slug": "karmen",
+    "url": "https://karmenai.com",
+    "domain": "karmenai.com",
+    "headline": "AI scheduling assistant for construction that builds baseline schedules from project documents.",
+    "tagline": "AI scheduling co-pilot for construction.",
+    "short_description": "Y Combinator-backed AI assistant that builds construction baseline schedules from project documents and updates them as projects change.",
+    "description": "Karmen is an AI scheduling assistant for construction project managers. It builds a baseline schedule from project documents and updates it as the project changes, with the aim of cutting the manual work of creating and maintaining schedules. Y Combinator's profile and launch post also describe it as handling documentation tasks such as invoice approvals, RFI management and change order tracking by linking to a team's emails and texts, and a third-party profile lists contract review and change detection among its workflows. It is aimed at construction project managers, general contractors and owners who want to automate paperwork. The company is a two-person team from the Fall 2024 Y Combinator batch, founded by Jonas Ebrahimi and Naman Wahi. Pricing is not published on its website, and the site offers little public detail on supported file formats or integrations, so buyers would need to contact the company to confirm fit, cost and how schedules export to the tools their teams already use.",
+    "categories": [
+      "Construction & Development",
+      "AI & Automation"
+    ],
+    "primary_category": "construction-development",
+    "target_audience": {
+      "roles": [
+        "Project Managers",
+        "General Contractors",
+        "Owners"
+      ],
+      "company_sizes": [
+        "Small",
+        "Mid-Market"
+      ],
+      "property_types": [
+        "Commercial"
+      ]
+    },
+    "property_types": [
+      "Commercial"
+    ],
+    "feature_groups": [
+      {
+        "name": "Scheduling",
+        "features": [
+          {
+            "name": "Baseline Schedule Generation",
+            "description": "Builds a baseline construction schedule from project documents."
+          },
+          {
+            "name": "Schedule Updates",
+            "description": "Updates the schedule as the project changes."
+          }
+        ]
+      },
+      {
+        "name": "Project Admin",
+        "features": [
+          {
+            "name": "Document Workflows",
+            "description": "Described by YC as automating invoice approvals, RFI management and change order tracking."
+          },
+          {
+            "name": "Contract Review and Change Detection",
+            "description": "Listed by a third-party profile as supported workflows."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Quote-based",
+      "starting_price": null,
+      "free_trial": false,
+      "free_tier": false,
+      "plans": []
+    },
+    "pricing_model": "Quote-based",
+    "is_free": false,
+    "pros": [
+      "Generates a first-draft schedule from the documents a project already has",
+      "Backed by Y Combinator (Fall 2024 batch)",
+      "Focused on a single pain point, construction scheduling",
+      "Founders are named and publicly identifiable"
+    ],
+    "cons": [
+      "New company, founded in 2024, with a thin track record",
+      "No published pricing; a quote or demo is needed",
+      "No public list of integrations or supported schedule formats",
+      "Little independent coverage or customer reviews beyond YC and AEC directories"
+    ],
+    "company": {
+      "name": "Karmen",
+      "founded": 2024
+    },
+    "integrations": [],
+    "logo_url": "/img/logos/karmen.png"
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/re-deal-tracker/1.webp",
+        "caption": "RE Deal Tracker homepage with the commission deal screen",
+        "source_url": "https://redealtracker.com",
+        "captured": "2026-11-29"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-11-29",
+    "seo": {},
+    "title": "RE Deal Tracker",
+    "slug": "re-deal-tracker",
+    "url": "https://redealtracker.com",
+    "domain": "redealtracker.com",
+    "logo_url": "/img/logos/re-deal-tracker.png",
+    "headline": "Commission accounting and deal tracking software for commercial real estate brokerages.",
+    "tagline": "Commission accounting for CRE brokerages.",
+    "short_description": "Enter each lease or sale once to split commissions, bill installments, track collections and pay out salespeople and co-brokers.",
+    "description": "RE Deal Tracker is web-based commission accounting software for commercial real estate brokerages, from Dataware Systems, a software company that says it has been in business since 1973. Brokerage owners, office managers and bookkeepers enter each lease or sale once; the software splits the commission among salespeople, co-brokers and the house, prepares an invoice for each installment, and tracks what has been billed, paid and is past due. It shows what each salesperson and co-broker is owed and has been paid, and includes a Disbursement Health check for missing payouts. A renewal report is on every plan, while Office and Enterprise add Lease Radar, a pipeline board, phone and tablet access for agents, and a QuickBooks Online sync. All plans export to Excel and PDF. Plans are Solo from $149 per month billed annually, Office at $499 per month billed annually for up to 10 users, and Enterprise on request. There is no free trial, but the vendor offers a 90-day money-back guarantee.",
+    "categories": [
+      "Accounting & Finance",
+      "Broker Tools"
+    ],
+    "primary_category": "accounting-finance",
+    "target_audience": {
+      "roles": [
+        "Brokerage Owners",
+        "Office Managers",
+        "Bookkeepers",
+        "Brokers"
+      ],
+      "company_sizes": [
+        "Solo",
+        "Small",
+        "Mid-Market"
+      ],
+      "property_types": [
+        "Commercial",
+        "Office",
+        "Retail",
+        "Industrial"
+      ]
+    },
+    "property_types": [
+      "Commercial",
+      "Office",
+      "Retail",
+      "Industrial"
+    ],
+    "feature_groups": [
+      {
+        "name": "Billing and Collections",
+        "features": [
+          {
+            "name": "Installment Invoicing",
+            "description": "Creates an invoice for each commission installment, ready to print or email."
+          },
+          {
+            "name": "Payment Tracking",
+            "description": "Shows what is billed, paid and past due for each deal."
+          }
+        ]
+      },
+      {
+        "name": "Commission Payouts",
+        "features": [
+          {
+            "name": "Commission Splits",
+            "description": "Splits each deal among salespeople, co-brokers and the house."
+          },
+          {
+            "name": "Payout Tracking",
+            "description": "Shows what each salesperson and co-broker is owed and has been paid."
+          },
+          {
+            "name": "Disbursement Health",
+            "description": "Flags missing payouts."
+          }
+        ]
+      },
+      {
+        "name": "Renewals and Pipeline",
+        "features": [
+          {
+            "name": "Renewal Report",
+            "description": "Lists upcoming renewals, on every plan."
+          },
+          {
+            "name": "Lease Radar",
+            "description": "Days-left countdown that can turn a renewal into a pipeline card, on Office and Enterprise."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Subscription",
+      "starting_price": "$149/month billed annually",
+      "free_trial": false,
+      "free_tier": false,
+      "plans": [
+        {
+          "name": "Solo",
+          "price": "$149/month billed annually",
+          "description": "Entry plan."
+        },
+        {
+          "name": "Office",
+          "price": "$499/month billed annually",
+          "description": "Up to 10 users, QuickBooks Online sync, Lease Radar, mobile access for agents."
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom",
+          "description": "Contact the vendor."
+        }
+      ]
+    },
+    "pricing_model": "Subscription",
+    "is_free": false,
+    "pros": [
+      "Published subscription prices for Solo and Office plans",
+      "Built specifically for CRE brokerage commission splits and installment billing",
+      "QuickBooks Online sync on Office and Enterprise",
+      "90-day money-back guarantee and a no-sign-up walkthrough"
+    ],
+    "cons": [
+      "No independent reviews or press found; coverage is limited to the vendor and directory listings",
+      "No free trial or free tier",
+      "QuickBooks Online sync and agent mobile access are limited to Office and Enterprise plans",
+      "Not a full accounting system; it is meant to sit alongside existing accounting software and CRM"
+    ],
+    "company": {
+      "name": "Dataware Systems",
+      "founded": 1973
+    },
+    "integrations": [
+      "QuickBooks Online"
+    ]
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/sites-usa-regis-online/1.webp",
+        "caption": "Sites USA homepage introducing REGIS Online mapping",
+        "source_url": "https://sitesusa.com",
+        "captured": "2026-11-29"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-11-29",
+    "seo": {},
+    "title": "Sites USA REGIS Online",
+    "slug": "sites-usa-regis-online",
+    "url": "https://sitesusa.com",
+    "domain": "sitesusa.com",
+    "logo_url": "/img/logos/sites-usa-regis-online.png",
+    "headline": "Web-based mapping and demographic software for commercial real estate site selection and market research.",
+    "tagline": "CRE mapping, demographics and site selection.",
+    "short_description": "Browser-based CRE mapping with demographics, traffic, mobile data and listings, sold as tiered subscriptions with unlimited reports.",
+    "description": "REGIS Online is the commercial real estate mapping and site selection product from Sites USA, a Chandler, Arizona GIS company that says it has offered mapping and demographic software since 1992. Users map competition, demographic trends and their own data for any U.S. location, run trade-area and demographic reports, and build custom-styled maps and reports for marketing. Higher tiers add modules such as Void Analysis, Market Optimization and Market Match, plus data including traffic counts, mobile data and active listings. The vendor says there are no credits, so maps and reports are unlimited during a subscription. It is aimed at brokers, brand site-selection teams and other CRE professionals. REGIS Online is sold as Starter, Standard and Plus subscriptions. Prices are not published, and buyers are directed to book a demo or call the company. The site also references a commercial real estate API, but its details are not public.",
+    "categories": [
+      "Site Selection",
+      "Data & Analytics",
+      "Broker Tools"
+    ],
+    "primary_category": "site-selection",
+    "target_audience": {
+      "roles": [
+        "Brokers",
+        "Site Selection Analysts",
+        "Retail Real Estate Teams",
+        "Market Researchers"
+      ],
+      "company_sizes": [
+        "Small",
+        "Mid-Market",
+        "Enterprise"
+      ],
+      "property_types": [
+        "Retail",
+        "Office",
+        "Industrial",
+        "Land"
+      ]
+    },
+    "property_types": [
+      "Retail",
+      "Office",
+      "Industrial",
+      "Land"
+    ],
+    "feature_groups": [
+      {
+        "name": "Mapping and Analysis",
+        "features": [
+          {
+            "name": "Nationwide Mapping",
+            "description": "Maps competition, demographics and custom data for any U.S. location."
+          },
+          {
+            "name": "Trade Areas",
+            "description": "Defines trade areas and produces unlimited demographic reports."
+          },
+          {
+            "name": "Void Analysis",
+            "description": "Finds gaps in a market where a brand or category is missing, on Standard and Plus plans."
+          }
+        ]
+      },
+      {
+        "name": "Data Layers",
+        "features": [
+          {
+            "name": "Traffic Counts",
+            "description": "Traffic counts, with time-of-day detail on Standard and above."
+          },
+          {
+            "name": "Mobile Data",
+            "description": "Mobile-based activity data for market and site comparison."
+          },
+          {
+            "name": "Active Listings",
+            "description": "Shows active property listings on the map, on the Plus plan."
+          }
+        ]
+      },
+      {
+        "name": "Reporting",
+        "features": [
+          {
+            "name": "Custom Maps and Reports",
+            "description": "Styled maps and demographic reports for client and marketing use."
+          },
+          {
+            "name": "AI Report Summaries",
+            "description": "Generated summaries of reports, on Standard and above."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Quote-based",
+      "starting_price": null,
+      "free_trial": false,
+      "free_tier": false,
+      "plans": []
+    },
+    "pricing_model": "Quote-based",
+    "is_free": false,
+    "pros": [
+      "Long-running vendor: Sites USA says it has offered mapping software since 1992",
+      "Unlimited maps and demographic reports with no credits, per the vendor",
+      "Three published plan tiers with a clear feature ladder from Starter to Plus",
+      "Covers demographics, traffic, mobile data and listings in one browser-based tool"
+    ],
+    "cons": [
+      "Prices are not published; buyers must book a demo or call",
+      "No free trial or free tier is listed",
+      "Focused on mapping and market data; it is not a CRM or deal management system",
+      "Little independent coverage or third-party reviews"
+    ],
+    "company": {
+      "name": "Sites USA",
+      "founded": 1992,
+      "headquarters": "Chandler, Arizona"
+    },
+    "integrations": []
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/spacebase/1.webp",
+        "caption": "Spacebase homepage with the lease summary dashboard",
+        "source_url": "https://spacebaseapp.com",
+        "captured": "2026-11-29"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-11-29",
+    "seo": {},
+    "title": "Spacebase",
+    "slug": "spacebase",
+    "url": "https://spacebaseapp.com",
+    "domain": "spacebaseapp.com",
+    "headline": "Lease accounting and lease administration software with ASC 842, IFRS 16 and GASB 87 workflows.",
+    "tagline": "Lease accounting and administration in one platform.",
+    "short_description": "Cloud lease accounting and lease administration for finance and real estate teams, supporting ASC 842, IFRS 16 and GASB 87.",
+    "description": "Spacebase is cloud software for lease accounting and lease administration, sold as two modules that customers can use separately or together. The accounting module handles month-end close, journal entries, disclosures and reports under ASC 842, IFRS 16 and GASB 87, covering operating, finance and short-term leases. The administration module centralizes lease documents, critical dates, custom alerts and location-level views. An AI feature abstracts key terms such as dates, rent, options and clauses from uploaded leases using OCR and links back to the source page, and a conversational assistant answers portfolio questions. It supports multiple entities and currencies, approval workflows and role-based access, and the company says it holds SOC 1 Type II certification. Spacebase syncs with ERPs including NetSuite, Oracle and SAP, and exchanges data through an API, SFTP or exports configured by the customer. It is aimed at corporate finance, accounting and real estate teams managing dozens to hundreds of leases across industries. Pricing is not published and is quoted after a demo, based on portfolio size and scope.",
+    "categories": [
+      "Accounting & Finance",
+      "Property Management",
+      "Legal & Compliance"
+    ],
+    "primary_category": "accounting-finance",
+    "target_audience": {
+      "roles": [
+        "CFOs",
+        "Controllers",
+        "Accounting Teams",
+        "Corporate Real Estate Managers"
+      ],
+      "company_sizes": [
+        "Mid-Market",
+        "Enterprise"
+      ],
+      "property_types": [
+        "Office",
+        "Retail",
+        "Industrial",
+        "Land"
+      ]
+    },
+    "property_types": [
+      "Office",
+      "Retail",
+      "Industrial",
+      "Land"
+    ],
+    "feature_groups": [
+      {
+        "name": "Lease Accounting",
+        "features": [
+          {
+            "name": "Standards Coverage",
+            "description": "Supports ASC 842, IFRS 16 and GASB 87 with operating, finance and short-term lease classifications."
+          },
+          {
+            "name": "Month-End Close",
+            "description": "Produces journal entries, disclosures and reports, including ROU asset and lease liability calculations."
+          },
+          {
+            "name": "Multi-Entity",
+            "description": "Handles multiple entities, SPVs and multi-currency consolidation."
+          }
+        ]
+      },
+      {
+        "name": "Lease Administration",
+        "features": [
+          {
+            "name": "Lease Repository",
+            "description": "Centralizes lease documents, obligations and location-level views."
+          },
+          {
+            "name": "Critical Date Alerts",
+            "description": "Custom alerts for dates and options tracked in the lease record."
+          },
+          {
+            "name": "Approval Workflows",
+            "description": "Review controls shared across accounting, real estate and AP teams."
+          }
+        ]
+      },
+      {
+        "name": "AI and Data",
+        "features": [
+          {
+            "name": "Lease Abstraction",
+            "description": "OCR-based extraction of dates, rent, options and clauses with citations to the source lease page."
+          },
+          {
+            "name": "Portfolio Assistant",
+            "description": "Conversational agent for portfolio questions and custom report exports."
+          },
+          {
+            "name": "ERP Sync",
+            "description": "Syncs with NetSuite, Oracle and SAP, with API, SFTP or report-based exchange."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Quote-based",
+      "starting_price": null,
+      "free_trial": false,
+      "free_tier": false,
+      "plans": []
+    },
+    "pricing_model": "Quote-based",
+    "is_free": false,
+    "pros": [
+      "Covers lease accounting and lease administration in one product, usable as separate modules",
+      "Supports ASC 842, IFRS 16 and GASB 87, including government reporting",
+      "AI abstraction cites the source page of the lease",
+      "Named ERP syncs for NetSuite, Oracle and SAP"
+    ],
+    "cons": [
+      "Pricing is not published and requires a demo request",
+      "ERP connection details differ between sources, so confirm whether data reaches your ERP by native sync, API, SFTP or file export",
+      "Built for lease accounting; not a full property management or transaction tool",
+      "Public API documentation could not be confirmed, so integration depth is unclear before a sales conversation"
+    ],
+    "company": {
+      "name": "Spacebase, Inc.",
+      "founded": 2015
+    },
+    "integrations": [
+      "NetSuite",
+      "Oracle",
+      "SAP",
+      "Sage Intacct",
+      "QuickBooks"
+    ],
+    "logo_url": "/img/logos/spacebase.png"
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/tactic/1.webp",
+        "caption": "Tactic homepage with the workplace assistant preview",
+        "source_url": "https://www.gettactic.com",
+        "captured": "2026-11-29"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-11-29",
+    "seo": {},
+    "title": "Tactic",
+    "slug": "tactic",
+    "url": "https://www.gettactic.com",
+    "domain": "gettactic.com",
+    "headline": "Workplace management software for desk and room booking, visitors, moves and space planning.",
+    "tagline": "Desk booking and workplace operations on one floor plan.",
+    "short_description": "Workplace platform combining desk and room booking, visitor management, requests and move planning on a live floor plan.",
+    "description": "Tactic is workplace management software that puts desk and room booking, visitor management, workplace requests and space planning on a single live floor plan. Employees book desks or rooms, see who plans to be in the office and check in from a mobile app, Slack or Microsoft Teams, while facilities teams manage seating plans, neighborhoods, move requests and relocations. Workplace analytics report on desk and room utilization and demand. Room bookings sync with Outlook and Google Calendar, and identity options include Microsoft Entra ID, Okta, Workday and Rippling through SAML and SCIM. The vendor also offers an AI assistant called Tessa and says Tactic is available inside ChatGPT, Claude and Microsoft Copilot. It states SOC 2 Type II documentation is available. Tactic is aimed at workplace, facilities, corporate real estate, IT and people teams running hybrid or multi-location offices. Products are modular and sold by subscription. Pricing is not listed as fixed plans; an online estimator gives a rough figure and the final price depends on scope, integrations and onboarding.",
+    "categories": [
+      "Workplace & Space Management",
+      "Tenant Experience",
+      "Data & Analytics"
+    ],
+    "primary_category": "workplace-space-management",
+    "target_audience": {
+      "roles": [
+        "Workplace Managers",
+        "Facilities Managers",
+        "Corporate Real Estate Teams",
+        "IT Teams",
+        "People Operations"
+      ],
+      "company_sizes": [
+        "Small",
+        "Mid-Market",
+        "Enterprise"
+      ],
+      "property_types": [
+        "Office"
+      ]
+    },
+    "property_types": [
+      "Office"
+    ],
+    "feature_groups": [
+      {
+        "name": "Booking",
+        "features": [
+          {
+            "name": "Desk Management",
+            "description": "Flexible booking, assigned seats, neighborhoods and desk inventory."
+          },
+          {
+            "name": "Rooms and Services",
+            "description": "Single or multi-room bookings with catering, AV and layout options."
+          },
+          {
+            "name": "Visitor Management",
+            "description": "Invites, check-in and host notifications."
+          }
+        ]
+      },
+      {
+        "name": "Space Planning",
+        "features": [
+          {
+            "name": "Floor Plans",
+            "description": "Live floor plans with capacity views for seating and relocations."
+          },
+          {
+            "name": "Move Management",
+            "description": "Move requests and planned changes managed alongside daily office use."
+          },
+          {
+            "name": "Office Days",
+            "description": "Shows which colleagues plan to be in the office."
+          }
+        ]
+      },
+      {
+        "name": "Operations and Analytics",
+        "features": [
+          {
+            "name": "Workplace Requests",
+            "description": "Requests, services and routing with assigned ownership."
+          },
+          {
+            "name": "Utilization Analytics",
+            "description": "Reports on desk use, demand and room use."
+          },
+          {
+            "name": "Tessa AI",
+            "description": "Conversational assistant for finding spaces and workplace information."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Quote-based",
+      "starting_price": null,
+      "free_trial": false,
+      "free_tier": false,
+      "plans": []
+    },
+    "pricing_model": "Quote-based",
+    "is_free": false,
+    "pros": [
+      "Covers booking, visitors, requests and move planning in one product",
+      "Calendar, Slack, Teams and SSO/SCIM integrations are documented",
+      "SOC 2 Type II documentation available",
+      "Modular, so teams can buy only the products they need"
+    ],
+    "cons": [
+      "No fixed published plans; pricing needs the estimator or a demo",
+      "The one published estimate (desk booking for 150 employees) is described by the vendor as rough",
+      "Focused on offices; not a broader property management or leasing platform",
+      "Public API documentation could not be found"
+    ],
+    "company": {
+      "name": "Tactic"
+    },
+    "integrations": [
+      "Microsoft Outlook",
+      "Google Calendar",
+      "Slack",
+      "Microsoft Teams",
+      "Microsoft Entra ID",
+      "Okta",
+      "Workday",
+      "Rippling"
+    ],
+    "logo_url": "/img/logos/tactic.png"
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/titleman/1.webp",
+        "caption": "Titleman homepage with the Signals market screen",
+        "source_url": "https://titleman.ai",
+        "captured": "2026-11-29"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-11-29",
+    "seo": {},
+    "title": "Titleman",
+    "slug": "titleman",
+    "url": "https://titleman.ai",
+    "domain": "titleman.ai",
+    "headline": "AI platform for commercial real estate teams covering deal sourcing, underwriting and review.",
+    "tagline": "AI underwriting and deal workflow for CRE firms.",
+    "short_description": "AI platform that sources deals, underwrites and checks models for investors, lenders, brokers and developers, sold by demo.",
+    "description": "Titleman describes itself as an operating system for commercial real estate, with AI that connects to a team's inbox and files and works across acquisitions, capital and debt, development, leasing, asset management, dispositions, market research, legal and finance. Its Signals feature finds and ranks deals and refinancing opportunities, such as loans maturing in a given metro, and its Underwriting feature checks deal models against the property file, public records and market data and recomputes formulas from their inputs. Navigation on the site lists investors, lenders, brokers, developers, owners and asset managers, corporate real estate teams and real estate counsel as audiences. The vendor states that customer files are kept separate and not used to train models, and that outputs are drafts for a licensed professional to review. Pricing is not published; the site offers a light version sign-up and a demo request, and there is an Android app on Google Play with an iOS version listed as coming soon.",
+    "categories": [
+      "AI & Automation",
+      "Investment & Valuation",
+      "Lending & Debt"
+    ],
+    "primary_category": "ai-automation",
+    "target_audience": {
+      "roles": [
+        "Investors",
+        "Lenders",
+        "Brokers",
+        "Developers",
+        "Asset Managers",
+        "Real Estate Counsel"
+      ],
+      "company_sizes": [
+        "Small",
+        "Mid-Market",
+        "Enterprise"
+      ],
+      "property_types": [
+        "Commercial"
+      ]
+    },
+    "property_types": [
+      "Commercial"
+    ],
+    "feature_groups": [
+      {
+        "name": "Deal Sourcing",
+        "features": [
+          {
+            "name": "Signals",
+            "description": "Finds and ranks deals and refinancing opportunities, such as loans maturing in a metro."
+          },
+          {
+            "name": "Property Record",
+            "description": "Combines public records and market data with a team's own files."
+          }
+        ]
+      },
+      {
+        "name": "Underwriting",
+        "features": [
+          {
+            "name": "Model Checking",
+            "description": "Checks deal models against the property file, public records and market data."
+          },
+          {
+            "name": "Formula Recompute",
+            "description": "Recomputes model formulas from their inputs."
+          },
+          {
+            "name": "Run Logging",
+            "description": "Each run is logged with who, what and when."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Quote-based",
+      "starting_price": null,
+      "free_trial": false,
+      "free_tier": false,
+      "plans": []
+    },
+    "pricing_model": "Quote-based",
+    "is_free": false,
+    "pros": [
+      "Covers sourcing, underwriting and model checking in one platform",
+      "Connects to a team's existing inbox and files",
+      "States that customer files are kept separate and not used to train models",
+      "Logs each run with who, what and when"
+    ],
+    "cons": [
+      "Young company; the domain dates from 2025, so the track record is thin",
+      "Pricing is not published; access is by demo or a light version sign-up",
+      "Few independent reviews of underwriting accuracy, and specific integrations are not listed on the main page",
+      "Broad scope across many CRE functions, and outputs are drafts that need professional review"
+    ],
+    "company": {
+      "name": "Titleman Inc",
+      "headquarters": "New York, NY"
+    },
+    "integrations": [],
+    "logo_url": "/img/logos/titleman.png"
+  },
+  {
+    "screenshots": [],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-11-29",
+    "seo": {},
+    "title": "Wheelhouse",
+    "slug": "wheelhouse",
+    "url": "https://www.usewheelhouse.com",
+    "domain": "usewheelhouse.com",
+    "logo_url": "/img/logos/wheelhouse.png",
+    "headline": "Dynamic pricing and revenue management for short- and mid-term rental portfolios.",
+    "tagline": "Rental pricing, comp sets and market analytics.",
+    "short_description": "Revenue management for short- and mid-term rentals: dynamic pricing, comp sets and market reports, with a free tier and an MCP server.",
+    "description": "Wheelhouse is a revenue management platform for short- and mid-term rentals, vacation homes and similar lodging, serving portfolios from one listing to more than 1,000. It sets nightly prices using market data and configurable rules, lets teams group listings into Sets to benchmark against competitors or other markets, and publishes market reports covering occupancy projections, supply and historical performance. Pricing can sync daily to connected systems, and the vendor says it connects to more than 40 software tools. Wheelhouse also offers a revenue management API and an MCP server that lets AI assistants read and change account settings; the MCP is currently a free beta. The product is aimed at property managers, hosts and revenue managers rather than commercial landlords. Pricing is published: a free account, Pro Flex at 1 percent of revenue with a $2.99 monthly minimum, Pro Flat per listing per month, Dynamic Sets per set, and custom Enterprise pricing.",
+    "categories": [
+      "Data & Analytics",
+      "Property Management"
+    ],
+    "primary_category": "data-analytics",
+    "target_audience": {
+      "roles": [
+        "Revenue Managers",
+        "Property Managers",
+        "Short-Term Rental Hosts",
+        "Vacation Rental Operators"
+      ],
+      "company_sizes": [
+        "Solo",
+        "Small",
+        "Mid-Market",
+        "Enterprise"
+      ],
+      "property_types": [
+        "Short-Term Rental",
+        "Vacation Rental",
+        "Corporate Housing",
+        "Hospitality"
+      ]
+    },
+    "property_types": [
+      "Short-Term Rental",
+      "Vacation Rental",
+      "Corporate Housing",
+      "Hospitality"
+    ],
+    "feature_groups": [
+      {
+        "name": "Pricing",
+        "features": [
+          {
+            "name": "Dynamic Pricing",
+            "description": "Sets nightly prices from market data and custom rules, with unlimited updates and rates for key dates."
+          },
+          {
+            "name": "Price Calendar",
+            "description": "Forward-looking pricing for 18 months that can sync to a calendar."
+          },
+          {
+            "name": "Portfolio Controls",
+            "description": "Portfolio view, filtering, tags, version history, notes and alerts."
+          }
+        ]
+      },
+      {
+        "name": "Market Analytics",
+        "features": [
+          {
+            "name": "Market Reports",
+            "description": "Occupancy projections, available supply and historical performance by market."
+          },
+          {
+            "name": "Dynamic Sets",
+            "description": "Comp sets and benchmarking of a portfolio against competitive or multi-market sets."
+          },
+          {
+            "name": "Navigator",
+            "description": "Map-based tool for exploring listings with 18 filter categories, included with Dynamic Sets."
+          }
+        ]
+      },
+      {
+        "name": "Developer Access",
+        "features": [
+          {
+            "name": "Revenue Management API",
+            "description": "API for pricing and performance data, currently in beta."
+          },
+          {
+            "name": "MCP Server",
+            "description": "Lets AI assistants read and update a Wheelhouse account; free beta."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Freemium",
+      "starting_price": "Free; paid plans from a $2.99/month minimum",
+      "free_trial": false,
+      "free_tier": true,
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "description": "Link listings, view a market report and test settings; no credit card or setup fee."
+        },
+        {
+          "name": "Pro Flex",
+          "price": "1% of revenue",
+          "description": "$2.99 minimum monthly fee, billed at reservation time; discounts for 50+ listings through sales."
+        },
+        {
+          "name": "Pro Flat",
+          "price": "$19.99/listing/month",
+          "description": "$16.99 per listing for 10 to 49 listings; contact sales for 50+."
+        },
+        {
+          "name": "Dynamic Sets",
+          "price": "$12.99/set/month",
+          "description": "Comp set benchmarking, includes Navigator."
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom",
+          "description": "Custom pricing for large portfolios."
+        }
+      ]
+    },
+    "pricing_model": "Freemium",
+    "is_free": false,
+    "pros": [
+      "Published pricing, including a free account with no credit card",
+      "Choice of revenue-share or flat per-listing pricing",
+      "Market reports and comp sets alongside pricing",
+      "Public API documentation and an MCP server for AI assistants"
+    ],
+    "cons": [
+      "Built for short- and mid-term rentals, not for commercial real estate owners or brokers",
+      "The revenue management API is a beta that will become a paid product, and the MCP is also a beta",
+      "Revenue-share pricing grows with portfolio income; large portfolios must negotiate",
+      "Named integrations sit on a separate page, so supported systems should be checked before buying"
+    ],
+    "company": {
+      "name": "Wheelhouse",
+      "headquarters": "San Francisco, California"
+    },
+    "integrations": [],
+    "api": {
+      "access": [
+        "REST API",
+        "MCP server"
+      ],
+      "docs_url": "https://docs.usewheelhouse.com/",
+      "mcp_docs_url": "https://docs.usewheelhouse.com/rm/mcp",
+      "how": "RM API keys from account settings; MCP uses OAuth sign-in. MCP is a free beta and the RM API is to become paid."
+    }
   }
 ]

@@ -1,0 +1,15 @@
+{
+  "tool_name": "Agent Barn",
+  "website": "https://agentbarn.dev",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "",
+  "description": "Open-source control plane for AI agents, on your own Kubernetes cluster",
+  "pricing": "Agent Barn is an open-source (Apache-2.0) control plane for AI agents. Your team talks to agents in Slack, Teams, Telegram, Discord or email, agents work across Jira, GitHub, Confluence and more, and every conversation, tool call, log and cost is recorded. It runs agent runtimes like Hermes and OpenClaw on your own Kubernetes cluster, deployed with Helm.",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "Agent Barn is an open-source (Apache-2.0) control plane for AI agents. Your team talks to agents in Slack, Teams, Telegram, Discord or email, agents work across Jira, GitHub, Confluence and more, and every conversation, tool call, log and cost is recorded. It runs agent runtimes like Hermes and OpenClaw on your own Kubernetes cluster, deployed with Helm.",
+  "screenshot_urls": "",
+  "submitted_at": "2026-11-30T18:28:10.223Z",
+  "source": "web-form",
+  "status": "pending"
+}

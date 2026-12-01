@@ -1,27 +1,27 @@
 # CRE Software Directory
 
-> Independent, editorially maintained directory of 514 commercial real estate (CRE) software tools across 16 categories, with buyer's guides, ranked alternatives guides, and head-to-head comparisons. Listings are researched from vendor documentation and public sources. Featured placements are labeled as paid and never change editorial content. No star ratings or user reviews are published.
+> Independent, editorially maintained directory of 528 commercial real estate (CRE) software tools across 16 categories, with buyer's guides, ranked alternatives guides, and head-to-head comparisons. Listings are researched from vendor documentation and public sources. Featured placements are labeled as paid and never change editorial content. No star ratings or user reviews are published.
 
 Site: https://cresoftware.tech
 Contact: hello@cresoftware.tech
-Last content update: 2026-11-30
+Last content update: 2026-12-01
 
 ## Categories
-- [Data & Analytics software](https://cresoftware.tech/categories/data-analytics/): 156 tools. Market research, benchmarking, and portfolio analytics platforms that turn raw property data into actionable insights. Track comps, forecast trends, and make smarter investment decisions.
-- [Property Management software](https://cresoftware.tech/categories/property-management/): 123 tools. End-to-end platforms for managing commercial properties, from lease administration and rent collection to maintenance coordination and tenant communications. Compare tools built for portfolios of every size.
-- [CRM & Marketing software](https://cresoftware.tech/categories/crm-marketing/): 119 tools. CRM systems and marketing platforms purpose-built for commercial real estate. Manage broker relationships, automate outreach, track deal pipelines, and nurture tenant and investor leads.
-- [Investment & Valuation software](https://cresoftware.tech/categories/investment-valuation/): 109 tools. Underwriting, financial modeling, and deal analysis tools for acquisitions, dispositions, and fund management. Build pro formas, stress-test assumptions, and present to investors with confidence.
-- [AI & Automation software](https://cresoftware.tech/categories/ai-automation/): 107 tools. AI-powered tools transforming CRE workflows, from automated document extraction and lease abstraction to predictive analytics and intelligent property matching.
-- [Broker Tools software](https://cresoftware.tech/categories/broker-tools/): 100 tools. Deal management, commission tracking, and workflow tools designed for commercial brokers and brokerage firms. Streamline listings, proposals, and transaction coordination.
-- [Construction & Development software](https://cresoftware.tech/categories/construction-development/): 82 tools. Project management, budgeting, and coordination tools for ground-up development and major renovations. Track timelines, manage contractors, and keep builds on budget.
-- [Accounting & Finance software](https://cresoftware.tech/categories/accounting-finance/): 82 tools. Accounting, budgeting, and financial reporting platforms tailored for commercial real estate. Handle complex fund structures, property-level P&L, and investor distributions.
-- [Site Selection software](https://cresoftware.tech/categories/site-selection/): 47 tools. Location intelligence and site analysis platforms for retailers, restaurants, and corporate occupiers. Evaluate demographics, traffic patterns, and competitive landscapes before signing a lease.
-- [Listing Services software](https://cresoftware.tech/categories/listing-services/): 35 tools. Commercial listing platforms and marketing tools for advertising available spaces. Syndicate listings, generate lead traffic, and connect landlords with prospective tenants.
-- [Lending & Debt software](https://cresoftware.tech/categories/lending-debt/): 26 tools. Loan origination, debt marketplaces, servicing, and borrower intelligence for real estate lenders, brokers, and investors. From CRE loan origination systems to construction draw administration and private lending platforms.
-- [Legal & Compliance software](https://cresoftware.tech/categories/legal-compliance/): 25 tools. Lease review, contract management, and regulatory compliance tools for commercial real estate. Automate abstraction, track obligations, and reduce legal risk across your portfolio.
-- [Tenant Experience software](https://cresoftware.tech/categories/tenant-experience/): 21 tools. Platforms that improve the tenant journey, from building access and amenity booking to community engagement and service requests. Increase retention and justify premium rents.
-- [Crowdfunding & Investing software](https://cresoftware.tech/categories/crowdfunding-investing/): 19 tools. Platforms connecting real estate sponsors with investors. Manage fundraising, investor relations, distributions, and regulatory compliance for syndications and funds.
-- [Workplace & Space Management software](https://cresoftware.tech/categories/workplace-space-management/): 17 tools. Workspace planning, space utilization, and facility management.
+- [Data & Analytics software](https://cresoftware.tech/categories/data-analytics/): 168 tools. Market research, benchmarking, and portfolio analytics platforms that turn raw property data into actionable insights. Track comps, forecast trends, and make smarter investment decisions.
+- [Property Management software](https://cresoftware.tech/categories/property-management/): 126 tools. End-to-end platforms for managing commercial properties, from lease administration and rent collection to maintenance coordination and tenant communications. Compare tools built for portfolios of every size.
+- [CRM & Marketing software](https://cresoftware.tech/categories/crm-marketing/): 122 tools. CRM systems and marketing platforms purpose-built for commercial real estate. Manage broker relationships, automate outreach, track deal pipelines, and nurture tenant and investor leads.
+- [AI & Automation software](https://cresoftware.tech/categories/ai-automation/): 116 tools. AI-powered tools transforming CRE workflows, from automated document extraction and lease abstraction to predictive analytics and intelligent property matching.
+- [Investment & Valuation software](https://cresoftware.tech/categories/investment-valuation/): 113 tools. Underwriting, financial modeling, and deal analysis tools for acquisitions, dispositions, and fund management. Build pro formas, stress-test assumptions, and present to investors with confidence.
+- [Broker Tools software](https://cresoftware.tech/categories/broker-tools/): 103 tools. Deal management, commission tracking, and workflow tools designed for commercial brokers and brokerage firms. Streamline listings, proposals, and transaction coordination.
+- [Accounting & Finance software](https://cresoftware.tech/categories/accounting-finance/): 88 tools. Accounting, budgeting, and financial reporting platforms tailored for commercial real estate. Handle complex fund structures, property-level P&L, and investor distributions.
+- [Construction & Development software](https://cresoftware.tech/categories/construction-development/): 84 tools. Project management, budgeting, and coordination tools for ground-up development and major renovations. Track timelines, manage contractors, and keep builds on budget.
+- [Site Selection software](https://cresoftware.tech/categories/site-selection/): 50 tools. Location intelligence and site analysis platforms for retailers, restaurants, and corporate occupiers. Evaluate demographics, traffic patterns, and competitive landscapes before signing a lease.
+- [Listing Services software](https://cresoftware.tech/categories/listing-services/): 36 tools. Commercial listing platforms and marketing tools for advertising available spaces. Syndicate listings, generate lead traffic, and connect landlords with prospective tenants.
+- [Legal & Compliance software](https://cresoftware.tech/categories/legal-compliance/): 30 tools. Lease review, contract management, and regulatory compliance tools for commercial real estate. Automate abstraction, track obligations, and reduce legal risk across your portfolio.
+- [Lending & Debt software](https://cresoftware.tech/categories/lending-debt/): 27 tools. Loan origination, debt marketplaces, servicing, and borrower intelligence for real estate lenders, brokers, and investors. From CRE loan origination systems to construction draw administration and private lending platforms.
+- [Tenant Experience software](https://cresoftware.tech/categories/tenant-experience/): 26 tools. Platforms that improve the tenant journey, from building access and amenity booking to community engagement and service requests. Increase retention and justify premium rents.
+- [Workplace & Space Management software](https://cresoftware.tech/categories/workplace-space-management/): 22 tools. Workspace planning, space utilization, and facility management.
+- [Crowdfunding & Investing software](https://cresoftware.tech/categories/crowdfunding-investing/): 20 tools. Platforms connecting real estate sponsors with investors. Manage fundraising, investor relations, distributions, and regulatory compliance for syndications and funds.
 - [Energy & Sustainability software](https://cresoftware.tech/categories/energy-sustainability/): 10 tools. Energy management, utility benchmarking, ESG reporting, and decarbonization software for buildings. Track consumption, comply with ordinances like LL97, plan retrofits, and report portfolio sustainability performance.
 
 ## Buyer's guides
@@ -29,25 +29,63 @@ Last content update: 2026-11-30
 - [Agent-Ready CRE Data: APIs and MCP Servers for AI Agents (2027)](https://cresoftware.tech/guides/agent-ready-cre-data.html)
 - [Best AI & Automation software for CRE](https://cresoftware.tech/guides/ai-automation.html)
 - [Best AI Lease Abstraction Software for CRE (2027)](https://cresoftware.tech/guides/ai-lease-abstraction-software.html)
+- [Best AI Leasing Assistants for Multifamily and Property Operators](https://cresoftware.tech/guides/ai-leasing-assistants.html)
+- [Best AI Software for Offering Memorandums, BOVs and Deal Decks](https://cresoftware.tech/guides/ai-offering-memorandum-software.html)
 - [Best AI Underwriting Software for CRE (2027)](https://cresoftware.tech/guides/ai-underwriting-software.html)
 - [Best Broker Tools software for CRE](https://cresoftware.tech/guides/broker-tools.html)
+- [Best Building Operations and CMMS Software for Commercial Property](https://cresoftware.tech/guides/building-operations-cmms-software.html)
 - [Best Building Performance Standards (BPS) and Emissions Compliance Software](https://cresoftware.tech/guides/building-performance-standards-software.html)
 - [Best CAM Reconciliation Software for Commercial Landlords](https://cresoftware.tech/guides/cam-reconciliation-software.html)
+- [The Best Appraisal Software for Appraisers, Firms and Lender Review Desks](https://cresoftware.tech/guides/commercial-appraisal-software.html)
 - [Best Construction & Development software for CRE](https://cresoftware.tech/guides/construction-development.html)
+- [Best Construction Draw Management Software for Lenders and Developers](https://cresoftware.tech/guides/construction-draw-management-software.html)
+- [Best Construction Permit Software for Developers, GCs and Retailers](https://cresoftware.tech/guides/construction-permit-software.html)
+- [Best Back Office Software for Commercial Real Estate Brokerages](https://cresoftware.tech/guides/cre-brokerage-back-office-software.html)
 - [Best CRE Debt Management Software for the 2027 Maturity Wall](https://cresoftware.tech/guides/cre-debt-management-software.html)
 - [Best CRE Loan Origination, Servicing and Monitoring Software for the Maturity Wall](https://cresoftware.tech/guides/cre-loan-servicing-software.html)
+- [CRE Software Contract Terms Compared: Renewal, Notice, Price and Data](https://cresoftware.tech/guides/cre-software-contract-terms.html)
+- [What Public Agencies Pay for CRE Software](https://cresoftware.tech/guides/cre-software-public-contract-prices.html)
 - [Best CRM & Marketing software for CRE](https://cresoftware.tech/guides/crm-marketing.html)
 - [Best Crowdfunding & Investing software for CRE](https://cresoftware.tech/guides/crowdfunding-investing.html)
 - [Best Data & Analytics software for CRE](https://cresoftware.tech/guides/data-analytics.html)
 - [Best Investment & Valuation software for CRE](https://cresoftware.tech/guides/investment-valuation.html)
+- [The Best Investor Portal Software for Sponsors, Syndicators and Fund Managers](https://cresoftware.tech/guides/investor-portal-software.html)
+- [The 7 Best Lease Accounting Software Options for ASC 842, IFRS 16 and GASB 87](https://cresoftware.tech/guides/lease-accounting-software.html)
 - [Best Legal & Compliance software for CRE](https://cresoftware.tech/guides/legal-compliance.html)
 - [Best Listing Services software for CRE](https://cresoftware.tech/guides/listing-services.html)
+- [Opportunity Zones 2.0 Explained: New Tracts, New Rules and the Software That Helps](https://cresoftware.tech/guides/opportunity-zones-2027-software-and-data.html)
 - [Best Property Management software for CRE](https://cresoftware.tech/guides/property-management.html)
+- [Best Property Owner Lookup Software for Brokers and Land Buyers](https://cresoftware.tech/guides/property-owner-lookup-software.html)
 - [Best Property Tax Management and Appeal Software for CRE Portfolios](https://cresoftware.tech/guides/property-tax-appeal-software.html)
 - [Best Site Selection software for CRE](https://cresoftware.tech/guides/site-selection.html)
+- [How to Switch Property Management Software: Timing, Data, Trust Accounts and a 16-Week Plan](https://cresoftware.tech/guides/switch-property-management-software.html)
 - [Best Tenant Experience software for CRE](https://cresoftware.tech/guides/tenant-experience.html)
 - [Best Workplace & Space Management software for CRE](https://cresoftware.tech/guides/workplace-space-management.html)
 - [Best Year-End Close and 1099 Software for Property Managers and Landlords](https://cresoftware.tech/guides/year-end-1099-software-property-managers.html)
+- [Best Zoning and Feasibility Software for Land Buyers and Developers](https://cresoftware.tech/guides/zoning-feasibility-software.html)
+
+## Reference data
+- [CRE software price index](https://cresoftware.tech/prices/): Every published price in the directory, and how many vendors publish one.
+- [Free CRE software](https://cresoftware.tech/free-software/): Tools with a free plan or a free trial, by category.
+- [Who owns your CRE software](https://cresoftware.tech/who-owns-cre-software/): Parent companies, acquisitions and renames, with sources.
+- [CRE software APIs and MCP servers](https://cresoftware.tech/api-directory/): Which products document an API, a data feed or an MCP server.
+- [CRE deadline calendar](https://cresoftware.tech/cre-deadlines/): Tax, energy, safety and filing dates through 2027, with a calendar file.
+- [What is new](https://cresoftware.tech/whats-new/): New listings, ownership changes and guides.
+
+## Free tools and calculators
+- [All free tools](https://cresoftware.tech/free-tools/)
+- [CRE software finder](https://cresoftware.tech/free-tools/cre-software-finder/): Filter 500+ commercial real estate software tools by job, role, company size, property type, price and integrations, with the reason each one matched.
+- [Property management software cost calculator](https://cresoftware.tech/free-tools/property-management-software-cost-calculator/): Compare published monthly prices for AppFolio, Buildium, DoorLoop, Yardi Breeze, Propertyware and others at your unit count, with minimums and setup fees.
+- [Software RFP and demo question builder](https://cresoftware.tech/free-tools/software-rfp-builder/): Build a software RFP or demo script for commercial real estate in minutes: questions on fit, price, data, security, AI and rollout, ready for Excel or email.
+- [Software vendor scorecard](https://cresoftware.tech/free-tools/vendor-scorecard/): Score software vendors against weighted criteria, see whether the result depends on your weights, and download the comparison. Free, no sign-up.
+- [CRE software stack checker](https://cresoftware.tech/free-tools/software-stack-checker/): Add the CRE software you use to see overlapping tools, listed integrations, products with the same owner and what the stack costs each year.
+- [Contract renewal and notice date calculator](https://cresoftware.tech/free-tools/contract-renewal-calculator/): Find the last day to stop an auto-renewing software contract, what missing it costs, and add review and notice dates to your calendar.
+- [Rent roll analyzer](https://cresoftware.tech/free-tools/rent-roll-analyzer/): Paste a rent roll to get occupancy, WALT, expirations by year, tenant concentration and a list of errors. Runs in your browser; nothing is uploaded.
+- [CRE loan sizing calculator](https://cresoftware.tech/free-tools/cre-loan-sizing-calculator/): Size a commercial mortgage by DSCR, loan to value and debt yield, see which test limits the loan, the refinance gap and how the rate changes it.
+- [Net effective rent calculator](https://cresoftware.tech/free-tools/net-effective-rent-calculator/): Compare two lease offers by net effective rent, with free rent, tenant improvements, commissions and present value for both landlord and tenant.
+- [CAM reconciliation calculator](https://cresoftware.tech/free-tools/cam-reconciliation-calculator/): Work out a tenant's CAM balance with pro rata share, gross-up, caps on controllable expenses, admin fee, base year or expense stop, step by step.
+- [ASC 842 lease liability calculator](https://cresoftware.tech/free-tools/lease-liability-calculator/): Calculate the lease liability, right-of-use asset and yearly schedule for a property lease under ASC 842, for operating and finance leases. Free.
+- [NYC Local Law 97 penalty calculator](https://cresoftware.tech/free-tools/ll97-penalty-calculator/): Estimate NYC Local Law 97 emissions, limits and penalties for 2024 to 2029 and 2030 to 2034 from annual energy use, with the city's own factors.
 
 ## Alternatives guides
 - [All alternatives guides](https://cresoftware.tech/alternatives/)
@@ -94,7 +132,7 @@ Last content update: 2026-11-30
 - [Best RentCast alternatives](https://cresoftware.tech/alternatives/rentcast/): RentCast is a rent estimate and property data service for US rentals.
 - [Best ResMan alternatives](https://cresoftware.tech/alternatives/resman/): ResMan is a cloud property management platform for conventional multifamily and affordable housing operators, part of Inhabit (formerly Inhabit IQ) since August 2021 and still based in Plano, Texas.
 - [Best Stessa alternatives](https://cresoftware.tech/alternatives/stessa/): Stessa is a free-to-start bookkeeping and portfolio tracking app for rental property investors, part of Roofstock, with full-service management available through Mynd.
-- [Best TenantCloud alternatives](https://cresoftware.tech/alternatives/tenantcloud/): TenantCloud is cloud property management software for landlords and small managers, with separate apps for landlords, tenants, owners and service providers.
+- [Best TenantCloud alternatives](https://cresoftware.tech/alternatives/tenantcloud/): Update, December 2026: TurboTenant acquired TenantCloud in August 2026 and is moving its accounts over, so treat TenantCloud as part of TurboTenant.
 - [Best TestFit alternatives](https://cresoftware.tech/alternatives/testfit/): TestFit, from Dallas-based TestFit, Inc., is a site feasibility platform: its generative engine lays out buildings, parking and roads on a real site in 3D, with automatic takeoffs, typologies from…
 - [Best Trepp alternatives](https://cresoftware.tech/alternatives/trepp/): Trepp provides data, analytics and technology for structured finance, commercial real estate and banking, and it is the long-standing reference source for CMBS deal and loan surveillance.
 - [Best Visual Lease alternatives](https://cresoftware.tech/alternatives/visuallease/): Visual Lease is an enterprise lease administration and lease accounting platform covering the full lease lifecycle plus ASC 842, IFRS 16 and GASB 87 compliance for both real estate and equipment…
@@ -177,39 +215,42 @@ Last content update: 2026-11-30
 
 ## Browse by integration
 - [All integration hubs](https://cresoftware.tech/integrations/)
-- [CRE software that integrates with Yardi](https://cresoftware.tech/integrations/yardi/): 19 tools
+- [CRE software that integrates with Yardi](https://cresoftware.tech/integrations/yardi/): 20 tools
 - [CRE software that integrates with Zillow](https://cresoftware.tech/integrations/zillow/): 16 tools
+- [CRE software that integrates with Salesforce](https://cresoftware.tech/integrations/salesforce/): 12 tools
 - [CRE software that integrates with DocuSign](https://cresoftware.tech/integrations/docusign/): 12 tools
-- [CRE software that integrates with Salesforce](https://cresoftware.tech/integrations/salesforce/): 11 tools
+- [CRE software that integrates with MRI Software](https://cresoftware.tech/integrations/mri-software/): 11 tools
 - [CRE software that integrates with TransUnion](https://cresoftware.tech/integrations/transunion/): 11 tools
-- [CRE software that integrates with MRI Software](https://cresoftware.tech/integrations/mri-software/): 10 tools
-- [CRE software that integrates with SAP](https://cresoftware.tech/integrations/sap/): 9 tools
+- [CRE software that integrates with QuickBooks](https://cresoftware.tech/integrations/quickbooks/): 11 tools
+- [CRE software that integrates with SAP](https://cresoftware.tech/integrations/sap/): 10 tools
+- [CRE software that integrates with RealPage](https://cresoftware.tech/integrations/realpage/): 10 tools
 - [CRE software that integrates with Excel](https://cresoftware.tech/integrations/excel/): 9 tools
-- [CRE software that integrates with RealPage](https://cresoftware.tech/integrations/realpage/): 9 tools
 - [CRE software that integrates with Realtor.com](https://cresoftware.tech/integrations/realtor-com/): 9 tools
-- [CRE software that integrates with QuickBooks](https://cresoftware.tech/integrations/quickbooks/): 9 tools
 - [CRE software that integrates with Apartments.com](https://cresoftware.tech/integrations/apartments-com/): 8 tools
+- [CRE software that integrates with Entrata](https://cresoftware.tech/integrations/entrata/): 7 tools
 - [CRE software that integrates with Plaid](https://cresoftware.tech/integrations/plaid/): 7 tools
+- [CRE software that integrates with Snowflake](https://cresoftware.tech/integrations/snowflake/): 6 tools
+- [CRE software that integrates with Oracle](https://cresoftware.tech/integrations/oracle/): 6 tools
 - [CRE software that integrates with ARGUS](https://cresoftware.tech/integrations/argus/): 6 tools
 - [CRE software that integrates with Microsoft 365](https://cresoftware.tech/integrations/microsoft-365/): 6 tools
-- [CRE software that integrates with Entrata](https://cresoftware.tech/integrations/entrata/): 6 tools
 - [CRE software that integrates with Zapier](https://cresoftware.tech/integrations/zapier/): 6 tools
+- [CRE software that integrates with Quickbooks Online](https://cresoftware.tech/integrations/quickbooks-online/): 6 tools
+- [CRE software that integrates with Workday](https://cresoftware.tech/integrations/workday/): 6 tools
+- [CRE software that integrates with NetSuite](https://cresoftware.tech/integrations/netsuite/): 6 tools
 - [CRE software that integrates with Appfolio](https://cresoftware.tech/integrations/appfolio/): 6 tools
-- [CRE software that integrates with Snowflake](https://cresoftware.tech/integrations/snowflake/): 5 tools
-- [CRE software that integrates with Oracle](https://cresoftware.tech/integrations/oracle/): 5 tools
 - [CRE software that integrates with Power BI](https://cresoftware.tech/integrations/power-bi/): 5 tools
 - [CRE software that integrates with VTS](https://cresoftware.tech/integrations/vts/): 5 tools
 - [CRE software that integrates with CoStar](https://cresoftware.tech/integrations/costar/): 5 tools
+- [CRE software that integrates with Microsoft Excel](https://cresoftware.tech/integrations/microsoft-excel/): 5 tools
+- [CRE software that integrates with Microsoft Outlook](https://cresoftware.tech/integrations/microsoft-outlook/): 5 tools
 - [CRE software that integrates with Stripe](https://cresoftware.tech/integrations/stripe/): 5 tools
-- [CRE software that integrates with Workday](https://cresoftware.tech/integrations/workday/): 5 tools
 - [CRE software that integrates with Trulia](https://cresoftware.tech/integrations/trulia/): 5 tools
 - [CRE software that integrates with Rent Manager](https://cresoftware.tech/integrations/rent-manager/): 5 tools
 - [CRE software that integrates with Autodesk](https://cresoftware.tech/integrations/autodesk/): 4 tools
-- [CRE software that integrates with Microsoft Excel](https://cresoftware.tech/integrations/microsoft-excel/): 4 tools
-- [CRE software that integrates with Quickbooks Online](https://cresoftware.tech/integrations/quickbooks-online/): 4 tools
 - [CRE software that integrates with Hotpads](https://cresoftware.tech/integrations/hotpads/): 4 tools
 - [CRE software that integrates with Buildium](https://cresoftware.tech/integrations/buildium/): 4 tools
 - [CRE software that integrates with Follow Up Boss](https://cresoftware.tech/integrations/follow-up-boss/): 4 tools
+- [CRE software that integrates with Sage Intacct](https://cresoftware.tech/integrations/sage-intacct/): 4 tools
 
 ## Product pages
 Every listed product has a page at https://cresoftware.tech/products/<slug>/ with an overview, pricing model, pros and cons, target audience, integrations, and FAQ. The full URL list is in https://cresoftware.tech/sitemap.xml.

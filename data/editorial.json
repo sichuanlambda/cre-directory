@@ -115,7 +115,7 @@
         },
         {
           "slug": "tenantcloud",
-          "reason": "A free starter plan (up to 10 leases) makes it the easy off-ramp for small landlords who find AppFolio complex or expensive, with autopay that the company says cuts late payments by 90%. Paid-tier pricing is less transparent."
+          "reason": "A free starter plan (up to 10 leases) makes it the easy off-ramp for small landlords who find AppFolio complex or expensive, with autopay that the company says cuts late payments by 90%. Paid-tier pricing is less transparent. TurboTenant acquired it in August 2026 and accounts are moving over, so check TurboTenant first."
         },
         {
           "slug": "rent-manager",
@@ -158,7 +158,7 @@
         },
         {
           "slug": "tenantcloud",
-          "reason": "A free plan plus dedicated mobile apps for landlords, tenants, and owners. Good for small portfolios testing whether they need paid software at all, with paid plans from $12.42/month."
+          "reason": "A free plan plus dedicated mobile apps for landlords, tenants, and owners. Good for small portfolios testing whether they need paid software at all, with paid plans from $12.42/month. TurboTenant acquired it in August 2026 and accounts are moving over, so check TurboTenant first."
         },
         {
           "slug": "rentec-direct",
@@ -858,7 +858,7 @@
         },
         {
           "slug": "tenantcloud",
-          "reason": "TenantCloud is the closest budget match for small landlords. Its Free plan covers listings, applicant screening and online rent collection; Essentials starts at $12.42 per month and adds unlimited leases and e-signatures, and Pro starts at $16.58 and adds income verification, fraud detection and automated accounting. Prices rise with the number of units, and property manager tools such as owner management and team permissions only come with Business, from $100 per month with a 14-day trial."
+          "reason": "TenantCloud is the closest budget match for small landlords. Its Free plan covers listings, applicant screening and online rent collection; Essentials starts at $12.42 per month and adds unlimited leases and e-signatures, and Pro starts at $16.58 and adds income verification, fraud detection and automated accounting. Prices rise with the number of units, and property manager tools such as owner management and team permissions only come with Business, from $100 per month with a 14-day trial. TurboTenant acquired it in August 2026 and accounts are moving over, so check TurboTenant first."
         },
         {
           "slug": "turbo-tenant",
@@ -893,7 +893,7 @@
       ]
     },
     "tenantcloud": {
-      "intro": "TenantCloud is cloud property management software for landlords and small managers, with separate apps for landlords, tenants, owners and service providers. It covers online rent collection, screening, listing syndication to Apartments.com and Realtor.com, QuickBooks accounting, maintenance requests and e-signatures. Its pricing changed again: the lease-capped Starter and Growth plans are gone, and the current page lists Free at $0, Essentials from $12.42 per month, Pro from $16.58 and Business from $100, with a 14-day trial on Business. People look elsewhere because prices rise with the number of units, automated accounting and tax-ready reports need Pro, and owner management, team permissions and bank reconciliation are reserved for Business.\n\nThe good news is that this segment has plenty of options. Landlords who mainly want screening, leases and rent collection can get that free with no unit limit. Owners who care most about bookkeeping and tax time should choose an accounting-first tool. Flat-rate platforms remove the unit-count math entirely, and per-unit professional systems make sense once you manage for other owners.",
+      "intro": "Update, December 2026: TurboTenant acquired TenantCloud in August 2026 and is moving its accounts over, so treat TenantCloud as part of TurboTenant. TenantCloud is cloud property management software for landlords and small managers, with separate apps for landlords, tenants, owners and service providers. It covers online rent collection, screening, listing syndication to Apartments.com and Realtor.com, QuickBooks accounting, maintenance requests and e-signatures. Its pricing changed again: the lease-capped Starter and Growth plans are gone, and the current page lists Free at $0, Essentials from $12.42 per month, Pro from $16.58 and Business from $100, with a 14-day trial on Business. People look elsewhere because prices rise with the number of units, automated accounting and tax-ready reports need Pro, and owner management, team permissions and bank reconciliation are reserved for Business.\n\nThe good news is that this segment has plenty of options. Landlords who mainly want screening, leases and rent collection can get that free with no unit limit. Owners who care most about bookkeeping and tax time should choose an accounting-first tool. Flat-rate platforms remove the unit-count math entirely, and per-unit professional systems make sense once you manage for other owners.",
       "picks": [
         {
           "slug": "turbo-tenant",
@@ -1736,7 +1736,7 @@
         },
         {
           "slug": "tenantcloud",
-          "reason": "TenantCloud bundles accounting, rent collection, screening and maintenance in four plans: Free at $0, Essentials from $12.42 a month, Pro from $16.58 and Business from $100, with a 14-day trial on Business. Automated accounting and tax-ready reports need Pro, and bank reconciliation is listed on Business. It fits small landlords who self-manage leasing; prices rise with the number of units."
+          "reason": "TenantCloud bundles accounting, rent collection, screening and maintenance in four plans: Free at $0, Essentials from $12.42 a month, Pro from $16.58 and Business from $100, with a 14-day trial on Business. Automated accounting and tax-ready reports need Pro, and bank reconciliation is listed on Business. It fits small landlords who self-manage leasing; prices rise with the number of units. TurboTenant acquired it in August 2026 and accounts are moving over, so check TurboTenant first."
         },
         {
           "slug": "rentec-direct",
@@ -2821,7 +2821,7 @@
     {
       "a": "tenantcloud",
       "b": "turbo-tenant",
-      "verdict": "TenantCloud and TurboTenant both target independent landlords who want to list vacancies, screen tenants, sign leases, and collect rent online without a full property management suite. TurboTenant is built around a free core plan and monetizes through tenant-paid screening fees and an optional Premium subscription. TenantCloud now also has a Free plan, and leans further into bookkeeping, owner reporting, and multi-role mobile apps on its paid plans.\n\nTurboTenant wins for landlords who want to pay nothing to get started. Listing syndication, applications, screening, rent collection, and maintenance tracking are all on the free plan. Premium adds state-specific leases, faster payouts, unlimited eSignatures, and priority support; TurboTenant's site lists it from $149 per year for up to 10 units, billed annually only. The caveats are that Premium is priced by unit band, so costs step up as you add doors, and the product is built for owners rather than managers running third-party portfolios.\n\nTenantCloud wins on accounting and structure. Its current pricing page lists Free at $0, Essentials from $12.42 per month with unlimited leases and e-signatures, Pro from $16.58 with income verification and automated accounting, and Business from $100 with owner management, team permissions and bank reconciliation. Separate apps for landlords, tenants, owners, and service providers make it workable for a small manager with a few owner clients. QuickBooks Online sync is a real advantage over TurboTenant for anyone who works with an accountant. The trade-offs are that prices rise with the number of units and that owner and team tools need the Business plan.\n\nPick TurboTenant if you self-manage a handful of units and want free core tools. Pick TenantCloud if you need proper books, an owner portal, or QuickBooks sync and are willing to pay for the plan that includes them.",
+      "verdict": "Update, December 2026: TurboTenant acquired TenantCloud in August 2026 and is moving its accounts over, so treat TenantCloud as part of TurboTenant. TenantCloud and TurboTenant both target independent landlords who want to list vacancies, screen tenants, sign leases, and collect rent online without a full property management suite. TurboTenant is built around a free core plan and monetizes through tenant-paid screening fees and an optional Premium subscription. TenantCloud now also has a Free plan, and leans further into bookkeeping, owner reporting, and multi-role mobile apps on its paid plans.\n\nTurboTenant wins for landlords who want to pay nothing to get started. Listing syndication, applications, screening, rent collection, and maintenance tracking are all on the free plan. Premium adds state-specific leases, faster payouts, unlimited eSignatures, and priority support; TurboTenant's site lists it from $149 per year for up to 10 units, billed annually only. The caveats are that Premium is priced by unit band, so costs step up as you add doors, and the product is built for owners rather than managers running third-party portfolios.\n\nTenantCloud wins on accounting and structure. Its current pricing page lists Free at $0, Essentials from $12.42 per month with unlimited leases and e-signatures, Pro from $16.58 with income verification and automated accounting, and Business from $100 with owner management, team permissions and bank reconciliation. Separate apps for landlords, tenants, owners, and service providers make it workable for a small manager with a few owner clients. QuickBooks Online sync is a real advantage over TurboTenant for anyone who works with an accountant. The trade-offs are that prices rise with the number of units and that owner and team tools need the Business plan.\n\nPick TurboTenant if you self-manage a handful of units and want free core tools. Pick TenantCloud if you need proper books, an owner portal, or QuickBooks sync and are willing to pay for the plan that includes them.",
       "one_liner": "TurboTenant is the better free starting point for self-managing landlords; TenantCloud also has a free plan now and suits landlords and small managers who want accounting, owner portals, and QuickBooks sync.",
       "faq": [
         {

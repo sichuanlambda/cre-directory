@@ -38,6 +38,22 @@ Commit the regenerated output along with the data change.
 
 `data/stacks.json` holds one entry per role with three tiers (`start`, `add`, `skip`). Each item names a product slug, the job it covers, alternatives, and a `cost` with `monthly_usd` (normalized from the vendor's published price, or `null` when sold by quote), the `basis` of that figure, the `checked` date and the vendor `source` URL (`"listing"` when the vendor site blocks automated checks). `from: true` marks a starting price. The lean total is the start tier; the fuller total adds the add tier and drops any start item an add item `replaces`. Text fields can use `{{lean}}` / `{{full}}` (or `{{lean:<role>}}`) and the build fills in the current totals. After a rebuild, run `node scripts/check-stacks.js` to recompute every total from the data and compare it with the generated pages.
 
+## Guides written as data
+
+`data/guides/<slug>.json` becomes `guides/<slug>.html` (`scripts/pages/json-guides.js`). The file holds the TL;DR, sections, ranked picks, FAQ, method and numbered sources. Text uses `**bold**`, `[label](url)` and `[^3]` for a citation. `photo` names an existing key in `data/photos.json`. The guide is registered, linked in the footer, sitemap and llms.txt, and ranked picks feed the Top badges. Check one with `node scripts/check-guides.js <slug>`. Rank only tools whose own pages could be read, cite every fact, and publish no price the vendor does not publish.
+
+## Free tools
+
+`data/free-tools.json` holds the copy for `/free-tools/` and each tool page (`scripts/pages/free-tools.js`). The code is `js/tools/<slug>.js`: a declarative tool has `fields` and a pure `calc()`, which the build also runs to print a worked example; a custom tool has `mount()`. `js/tools/kit.js` draws the form, results, CSV and calendar files. Run `node scripts/test-tools.js` after any change. Dated data: `pm-pricing-data.js` (vendor prices, checked December 1, 2026), `contract-terms-data.js` (public terms), `ll97-data.js` (NYC rule).
+
+## Reference pages
+
+`scripts/pages/reference-pages.js` builds `/prices/`, `/free-software/`, `/api-directory/`, `/whats-new/` (with `feed.xml`), `/guides/` and `/workspace/` from the product data, `/who-owns-cre-software/` from `data/ownership.json` and `/cre-deadlines/` from `data/deadlines.json`. It also writes `data/tool-index.json`, the small product file the finder, stack checker and workspace load.
+
+## Workspace and reader accounts
+
+`js/workspace.js` runs on every page. It keeps saved tools, notes, prices, renewal dates and calculator runs in the visitor's browser. Reader accounts are off until `accounts_url` is set in `data/site.json`; then every page also loads `js/accounts.js`, which adds emailed-code sign-in and sync on `/workspace/`.
+
 ## Hand-maintained pages
 
 - `index.html` (homepage), `market-map.html`, `compare.html`, `submit.html`

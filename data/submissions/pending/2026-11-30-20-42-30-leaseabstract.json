@@ -1,0 +1,15 @@
+{
+  "tool_name": "LeaseAbstract",
+  "website": "https://camlease.hanzilla.co",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "Property Management, Accounting & Finance",
+  "description": "100% browser-local commercial lease abstracting, CAM reconciliation, base-year expense stop & pro-rata share audit workbench.",
+  "pricing": "",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "Runs completely client-side so lease schedules never leave the browser. Informational modeling tool only; not legal or CPA advice.",
+  "screenshot_urls": "",
+  "submitted_at": "2026-11-30T20:42:30.705Z",
+  "source": "web-form",
+  "status": "pending"
+}

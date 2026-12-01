@@ -1,0 +1,15 @@
+{
+  "tool_name": "CostSegSheet",
+  "website": "https://costseg.hanzilla.co",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "Investment & Valuation, Accounting & Finance",
+  "description": "100% browser-local commercial real estate cost segregation, MACRS bonus depreciation, Form 3115 §481(a) catch-up & exit recapture calculator.",
+  "pricing": "",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "Zero cloud uploads—all property basis schedules run client-side. Informational calculation tool only; not CPA or engineering cost-segregation advice. Open-source CLI: https://github.com/hanzili/irs-cost-segregation-macrs-form3115-cli",
+  "screenshot_urls": "",
+  "submitted_at": "2026-11-30T20:42:20.700Z",
+  "source": "web-form",
+  "status": "pending"
+}
