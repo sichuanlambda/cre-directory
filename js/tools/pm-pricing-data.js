@@ -1,0 +1,46 @@
+/* Published property management software prices, read from each vendor's own pricing page on the date shown.
+   cost(units, yearly) returns the monthly price. floor: the vendor says "starting at" or applies a minimum it does not publish. */
+(function (root, x) { if (typeof module === 'object' && module.exports) module.exports = x; else root.CREPM = x; })(this, (function () {
+  const C = '2026-12-01';
+  const tier = (rows, u) => rows.find(r => u <= r[0])[1];
+  const tt = { ess: [[10, 149], [30, 199], [60, 299], [Infinity, 349]], pro: [[10, 199], [30, 399], [60, 699], [Infinity, 999]] };
+  const P = [];
+  const add = (slug, name, plan, types, url, cost, o) => P.push({ slug, name, plan, types, url, cost, checked: C, ...o });
+  const R = ['residential'], CM = ['commercial'], A = ['association'];
+  add('innago', 'Innago', 'Free', R, 'https://innago.com/pricing/', () => 0, { note: 'No subscription. Fees on some payments and screening.' });
+  add('stessa', 'Stessa', 'Essentials', R, 'https://www.stessa.com/pricing/', () => 0, { note: 'For owners, not third-party managers.' });
+  add('stessa', 'Stessa', 'Manage', R, 'https://www.stessa.com/pricing/', (u, y) => y ? 12 : 15, { note: 'For owners, not third-party managers.' });
+  add('stessa', 'Stessa', 'Pro', R, 'https://www.stessa.com/pricing/', (u, y) => y ? 28 : 35, { note: 'For owners, not third-party managers.' });
+  add('rentredi', 'RentRedi', 'All features', R, 'https://rentredi.com/pricing', (u, y) => y ? 12 : 29.95, { note: 'Flat price, unlimited units.' });
+  add('tenantcloud', 'TenantCloud', 'Essentials', R, 'https://www.tenantcloud.com/pricing', u => tier(tt.ess, u) / 12, { yearlyOnly: true, note: 'Yearly price by units managed.' });
+  add('tenantcloud', 'TenantCloud', 'Pro', R, 'https://www.tenantcloud.com/pricing', u => tier(tt.pro, u) / 12, { yearlyOnly: true, note: 'Yearly price by units managed.' });
+  add('tenantcloud', 'TenantCloud', 'Business', R, 'https://www.tenantcloud.com/pricing', () => 100, { floor: true, manager: true, note: 'Starting price. Built for property managers.' });
+  add('turbo-tenant', 'TurboTenant', 'Essentials', R, 'https://www.turbotenant.com/pricing/', u => tier(tt.ess, u) / 12, { yearlyOnly: true, note: 'Yearly price by units managed.' });
+  add('turbo-tenant', 'TurboTenant', 'Pro', R, 'https://www.turbotenant.com/pricing/', u => tier(tt.pro, u) / 12, { yearlyOnly: true, note: 'Yearly price by units managed.' });
+  add('landlord-studio', 'Landlord Studio', 'Pro', R, 'https://www.landlordstudio.com/pricing', (u, y) => (y ? 12 : 15) + Math.max(0, u - 3) * (y ? 1 : 1.2), { note: '3 units included.' });
+  add('landlord-studio', 'Landlord Studio', 'Pro Plus', R, 'https://www.landlordstudio.com/pricing', (u, y) => (y ? 28 : 35) + Math.max(0, u - 3) * (y ? 1 : 1.2), { note: '3 units included.' });
+  add('rentec-direct', 'Rentec Direct', 'Starter', R, 'https://www.rentecdirect.com/pricing', () => 25, { max: 10, note: 'For 10 or fewer properties.' });
+  add('rentec-direct', 'Rentec Direct', 'Pro or PM', R, 'https://www.rentecdirect.com/pricing', () => 50, { floor: true, manager: true, note: 'Starts at this price and rises with units.' });
+  add('hemlane', 'Hemlane', 'Basic', R, 'https://www.hemlane.com/pricing/', u => 28 + 2 * u, { note: '$28 platform fee plus $2 a unit.' });
+  add('hemlane', 'Hemlane', 'Essential', R, 'https://www.hemlane.com/pricing/', u => 28 + 20 * u, { note: 'Adds a repair coordinator. $28 platform fee plus $20 a unit.' });
+  add('yardi', 'Yardi Breeze', 'Breeze, residential', R, 'https://www.yardibreeze.com/residential-features/', u => Math.max(100, u), { yearlyOnly: true, manager: true, note: '$1 a unit, $100 minimum, annual agreement.' });
+  add('yardi', 'Yardi Breeze', 'Breeze Premier, residential', R, 'https://www.yardibreeze.com/residential-features/', u => Math.max(400, u), { yearlyOnly: true, floor: true, manager: true, note: 'From $1 a unit, $400 minimum. Terms apply.' });
+  add('yardi', 'Yardi Breeze', 'Breeze, commercial', CM, 'https://www.yardibreeze.com/residential-features/', u => Math.max(200, 2 * u), { yearlyOnly: true, manager: true, note: '$2 a unit, $200 minimum, annual agreement.' });
+  add('yardi', 'Yardi Breeze', 'Breeze Premier, associations', A, 'https://www.yardibreeze.com/residential-features/', u => Math.max(400, u), { yearlyOnly: true, manager: true, note: '$1 a unit, $400 minimum, annual agreement.' });
+  add('buildium', 'Buildium', 'Essential', ['residential', 'association'], 'https://www.buildium.com/pricing/', () => 65, { floor: true, manager: true, note: 'Starting price. Rises with units.' });
+  add('buildium', 'Buildium', 'Growth', ['residential', 'association'], 'https://www.buildium.com/pricing/', () => 202, { floor: true, manager: true, note: 'Starting price. Rises with units.' });
+  add('buildium', 'Buildium', 'Premium', ['residential', 'association'], 'https://www.buildium.com/pricing/', () => 420, { floor: true, manager: true, note: 'Starting price. Rises with units.' });
+  add('propertyware', 'Propertyware', 'Basic', R, 'https://www.propertyware.com/pricing/', u => Math.max(250, u), { manager: true, setup: u => 2 * Math.max(250, u), note: '$1 a unit, $250 minimum. Setup fee is twice the monthly price.' });
+  add('propertyware', 'Propertyware', 'Plus', R, 'https://www.propertyware.com/pricing/', u => Math.max(350, 1.5 * u), { manager: true, setup: u => 2 * Math.max(350, 1.5 * u), note: '$1.50 a unit, $350 minimum. Setup fee is twice the monthly price.' });
+  add('propertyware', 'Propertyware', 'Premium', R, 'https://www.propertyware.com/pricing/', u => Math.max(450, 2 * u), { manager: true, setup: u => 2 * Math.max(450, 2 * u), note: '$2 a unit, $450 minimum. Setup fee is twice the monthly price.' });
+  add('doorloop', 'DoorLoop', 'One', ['residential', 'commercial', 'association'], 'https://www.doorloop.com/pricing', u => 2.5 * Math.min(u, 100) + 1.5 * Math.max(0, u - 100), { floor: true, yearlyOnly: true, manager: true, note: 'From $2.50 a unit, as low as $1.50 above 100. A minimum spend applies that the page does not state.' });
+  add('doorloop', 'DoorLoop', 'Connect', ['residential', 'commercial', 'association'], 'https://www.doorloop.com/pricing', u => 4 * u, { floor: true, yearlyOnly: true, manager: true, note: 'From $4 a unit. A minimum spend applies that the page does not state.' });
+  add('rentvine', 'Rentvine', 'Platform', R, 'https://www.rentvine.com/pricing', u => 1.5 * u, { floor: true, manager: true, note: 'As low as $1.50 a unit.' });
+  add('appfolio', 'AppFolio', 'Core', ['residential', 'commercial', 'association'], 'https://www.appfolio.com/pricing', u => 1.49 * u, { floor: true, min: 50, manager: true, note: 'From $1.49 a unit. 50 unit minimum and a minimum spend apply.' });
+  add('appfolio', 'AppFolio', 'Plus', ['residential', 'commercial', 'association'], 'https://www.appfolio.com/pricing', u => 3.2 * u, { floor: true, min: 50, manager: true, note: 'From $3.20 a unit. Minimum spend and units apply.' });
+  add('appfolio', 'AppFolio', 'Max', ['residential', 'commercial', 'association'], 'https://www.appfolio.com/pricing', u => 5 * u, { floor: true, min: 50, manager: true, note: 'From $5.00 a unit. Minimum spend and units apply.' });
+  add('stratafolio', 'STRATAFOLIO', 'Essential', CM, 'https://stratafolio.com/pricing/', u => 160 + 2 * Math.max(0, u - 5), { yearlyOnly: true, note: '5 units included, $2 each after. Works with QuickBooks Online.' });
+  add('stratafolio', 'STRATAFOLIO', 'Professional', CM, 'https://stratafolio.com/pricing/', u => 190 + 4 * Math.max(0, u - 5), { yearlyOnly: true, note: '5 units included, $4 each after.' });
+  add('stratafolio', 'STRATAFOLIO', 'Enterprise', CM, 'https://stratafolio.com/pricing/', u => 230 + 6 * Math.max(0, u - 5), { yearlyOnly: true, note: '5 units included, $6 each after.' });
+  return { plans: P, checked: C, quoteOnly: ['Rent Manager', 'ResMan', 'Entrata', 'RealPage', 'MRI Software', 'Yardi Voyager'] };
+})());

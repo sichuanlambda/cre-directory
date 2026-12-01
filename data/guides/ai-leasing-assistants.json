@@ -1,0 +1,508 @@
+{
+ "kind": "buyers",
+ "short": "AI Leasing Assistants",
+ "category": "ai-automation",
+ "photo": "ai-automation",
+ "seo_title": "Best AI Leasing Assistants for Multifamily Operators",
+ "seo_description": "Compare AI leasing assistants for multifamily: chat, text, email and voice, tours, renewals and delinquency. Includes FCC, HUD and state AI disclosure rules.",
+ "h1": "Best AI Leasing Assistants for Multifamily and Property Operators",
+ "published": "2026-12-01",
+ "tldr": "For multifamily operators that want one independent AI agent across chat, text, email and voice, start with EliseAI or Funnel's Fenix. If your property management system already includes an agent, price AppFolio's Realm-X Leasing Performer, Entrata's Leasing AI or RealPage's AI Leasing Agent first, because they work inside your own data. Respage suits teams that also want marketing and reputation tools. Almost no vendor publishes AI pricing. The rules matter: the FCC treats AI-generated voices as artificial voices under the TCPA, so consent applies to AI voice calls, and state disclosure laws are arriving.",
+ "intro": [
+  "An AI leasing assistant answers prospects when staff cannot: after hours, during tours and on every channel at once. The better ones book tours, follow up, and then carry on into renewals, maintenance requests and late rent. The category is crowded. Property management suites now ship their own agents, and independent vendors sell agents that connect to whichever system you run.",
+  "This guide is for multifamily operators first. Commercial landlords are covered at the end, with a candid note: nearly every tool here was built for apartments. It lists what each vendor says its product does, who owns it, and what is published about price, then summarizes the legal rules that touch AI voice, fair housing and chatbot disclosure, with links to the official text. It is desk research, not legal advice."
+ ],
+ "before": [
+  {
+   "h2": "Suite-Native AI vs Independent Agents",
+   "blocks": [
+    {
+     "p": "The first choice is where the agent lives."
+    },
+    {
+     "ul": [
+      "**Suite-native AI** runs inside your property management or CRM system. AppFolio, Entrata and RealPage (with its Knock CRM) sell agents this way. The upside is direct access to unit availability, pricing and the resident ledger. The downside is lock-in: the agent works with the suite that sells it.",
+      "**Independent agents** connect to many systems. EliseAI, Funnel, Respage and Zuma fall here. You can keep your current system, and you can switch agents later. The downside is another contract and an integration to maintain. One vendor page we read says not all products work with all integrations, so ask which functions your system supports."
+     ]
+    },
+    {
+     "note": "If you already run Entrata, AppFolio or RealPage, get a price for the built-in agent before you evaluate an independent one. If you run something else, the independent agents are the main path."
+    }
+   ]
+  },
+  {
+   "h2": "What to Look For",
+   "blocks": [
+    {
+     "ul": [
+      "**Channels.** Chat, text, email and voice, with one thread per prospect. Ask whether voice is native or a separate product.",
+      "**Tour booking.** Does it write to the onsite calendar and the guest card in your CRM?",
+      "**Handoff.** When a prospect needs a person, how fast does staff get the conversation, and with full history?",
+      "**Resident work.** Renewals, maintenance intake and delinquency conversations. Ask which are included and which cost extra.",
+      "**Disclosure.** Does the agent say it is an AI? Can you set the wording? Entrata's own page says renters often mistake its agent for a real person, which is a selling point and also a disclosure question [^18].",
+      "**Guardrails.** Fair housing controls, escalation rules and logs you can audit.",
+      "**Pricing form.** Per unit per month is common. Ask for a written quote for your unit count and what voice and resident modules add."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "The Rules That Touch an AI Leasing Agent",
+   "blocks": [
+    {
+     "p": "This is what official pages say, not advice. Rules change, and state rules differ. Confirm each point with counsel for your states."
+    },
+    {
+     "h3": "Phone Calls and Texts: The FCC Ruling"
+    },
+    {
+     "p": "On February 8, 2024 the FCC released a declaratory ruling confirming that the Telephone Consumer Protection Act's limits on an artificial or prerecorded voice cover current AI technologies that generate human voices [^1]. Calls that use them need the prior express consent of the called party, unless there is an emergency purpose or an exemption [^1]. If such a call includes an advertisement or telemarketing, the ruling says the rules require prior express written consent [^1]. Artificial voice messages must also state at the start the identity of the business responsible for the call [^1]. For a leasing team, the practical point is that an AI voice agent placing outbound calls to prospects is subject to these rules, so record how consent was obtained and keep opt-outs honored."
+    },
+    {
+     "p": "In August 2024 the FCC also proposed rules that would require callers to disclose when a call is AI-generated [^2]. We found no final rule, so check the FCC docket for CG 23-362 before relying on this either way."
+    },
+    {
+     "h3": "Fair Housing and HUD Guidance"
+    },
+    {
+     "p": "On May 2, 2024 HUD released two guidance documents saying the Fair Housing Act applies to tenant screening and to housing advertising, including when AI and algorithms are used [^3]. The status has changed. On April 6, 2026 HUD published a notice that its Office of Fair Housing and Equal Opportunity withdrew a list of guidance documents effective September 17, 2025, and the list includes the April 29, 2024 guidance on advertising through digital platforms [^4]. The notice says these documents should not be relied on as authoritative [^4]. It also says any actions that do not comply with the text of the Fair Housing Act continue to be subject to enforcement [^4]."
+    },
+    {
+     "p": "The May 2024 tenant screening guidance is not on that FHEO list, and it is not on the separate list of guidance that HUD's Office of General Counsel withdrew effective September 25, 2025 [^5]. We could not confirm its current status on HUD's website, so treat it as unconfirmed and ask counsel. The law itself has not changed: an AI agent that answers prospects differently by protected class, or steers them, is a fair housing risk whatever guidance is in force."
+    },
+    {
+     "h3": "State AI Disclosure Laws"
+    },
+    {
+     "p": "**Utah.** S.B. 226, effective May 7, 2025, says a supplier that uses generative AI to interact with an individual in a consumer transaction must disclose that it is AI and not a human if the individual asks clearly [^6]. A clear and conspicuous disclosure at the start and throughout is a safe harbor [^6]. It is not a defense that generative AI made the violative statement [^6]. Fines run up to $2,500 per violation [^6]. The Artificial Intelligence Policy Act it extends is set to be repealed on July 1, 2027 unless changed [^6]. Check Utah's site for later amendments."
+    },
+    {
+     "p": "**Colorado.** The 2024 Colorado AI Act was repealed and replaced by S.B. 26-189, signed on May 14, 2026 [^7]. The new law covers automated decision-making technology used in consequential decisions, a term that includes housing, and requires clear notice at the point of interaction, and developer duties start January 1, 2027 [^7]. A leasing agent that only answers questions and books tours may sit outside this law. One that ranks, screens or declines applicants may not. A separate act, H.B. 26-1263, takes effect January 1, 2027 and requires operators of publicly accessible conversational AI services to disclose that the service is AI [^8]. Whether a website leasing chat is covered is a question for counsel."
+    },
+    {
+     "p": "**California.** California has a bot disclosure law, but the Legislature's website could not be read, so we could not verify its current text and do not summarize it. Read it on the official site."
+    },
+    {
+     "note": "A simple policy that covers most of this: tell every prospect at the start that they are talking to an AI assistant, offer a human on request, get and log consent before AI voice calls or texts, and keep screening decisions out of the agent."
+    }
+   ]
+  }
+ ],
+ "table": {
+  "columns": [
+   "Tool",
+   "Type",
+   "Channels stated",
+   "Resident work stated",
+   "Published pricing"
+  ],
+  "rows": [
+   [
+    "[EliseAI](/products/eliseai/)",
+    "Independent",
+    "Text, email, chat, voice",
+    "Renewals, maintenance, payments, delinquency",
+    "Quote"
+   ],
+   [
+    "[Funnel](/products/funnel-leasing/)",
+    "CRM plus AI (Fenix)",
+    "Email, SMS, chat, voice",
+    "Rent reminders, renewals, work orders",
+    "Quote"
+   ],
+   [
+    "[AppFolio Realm-X Leasing Performer](/products/appfolio/)",
+    "Suite-native",
+    "Prospect communication, tours, guest cards",
+    "Not stated on leasing page",
+    "Suite plans from $1.49 per unit per month; agent price not stated"
+   ],
+   [
+    "[Entrata Leasing AI](/products/entrata/)",
+    "Suite-native",
+    "Text, email, SMS, voice, chat",
+    "Renewals AI and Payments AI listed as separate products",
+    "Quote"
+   ],
+   [
+    "[RealPage AI Leasing Agent](/products/realpage/)",
+    "Suite-native",
+    "Chat, voice, text, email",
+    "Separate resident agent",
+    "Quote"
+   ],
+   [
+    "[Respage](/products/respage/)",
+    "Independent",
+    "Chatbot and AI leasing agent",
+    "Retention and survey tools",
+    "Quote"
+   ],
+   [
+    "[Knock](/products/knock/)",
+    "CRM plus AI",
+    "Chat, text, email, voice",
+    "Not stated on AI page",
+    "Quote"
+   ]
+  ],
+  "note": "Based on vendor pages read in December 2026. Quote means the vendor does not publish a price for the AI product."
+ },
+ "picks_h2": "The 7 Best AI Leasing Assistants",
+ "picks_intro": "Ranked for multifamily operators choosing an agent that answers leads and then handles renewals and collections. See also the existing comparisons of [EliseAI and Funnel](/compare/eliseai-vs-funnel-leasing/) and [EliseAI and Respage](/compare/eliseai-vs-respage/).",
+ "picks": [
+  {
+   "slug": "eliseai",
+   "name": "EliseAI",
+   "best_for": "Operators that want an independent agent across leasing and resident work, including voice",
+   "paras": [
+    "EliseAI sells an assistant across text, email, chat and voice [^9]. Its VoiceAI product books tours, answers after-hours calls, handles resident calls for maintenance, renewals and rent payments, and places outbound calls to remind prospects of tours [^10]. It logs calls in its own CRM and escalates complex calls to onsite staff [^10]. Its menu also lists AI-guided tours, renewals and delinquency [^9]. The vendor says it is SOC 2 Type II verified [^10].",
+    "The company states it raised $350M at a $4B valuation [^9]. It is private. The site notes that not all products are available with all integrations, so confirm your system on a demo [^9].",
+    "Pricing is not published. Expect to pay separately for modules such as voice."
+   ],
+   "good": [
+    "Covers chat, text, email and voice",
+    "Resident work: renewals, maintenance, rent",
+    "Outbound calls for tour reminders",
+    "SOC 2 Type II stated"
+   ],
+   "bad": [
+    "No published pricing",
+    "Some products depend on your integration",
+    "Voice is subject to TCPA consent rules",
+    "Ownership is venture-backed, so check roadmap and terms"
+   ],
+   "pricing": "Quote on request. None published."
+  },
+  {
+   "slug": "funnel-leasing",
+   "name": "Funnel (Fenix)",
+   "best_for": "Operators that want a renter-focused CRM and an AI layer on the same platform",
+   "paras": [
+    "Funnel describes itself as the first multifamily AI front-office-only platform and says it powers 2 million units [^20]. Its AI, Fenix, includes Prospect AI across email, SMS, chat and voice, which books tours and hands off to staff when a conversation needs a person, and a Voice AI for first-line and after-hours calls [^11]. Resident AI covers rent reminders, renewal options and work order creation from calls [^11].",
+    "Funnel also sells the CRM, applications and fraud checks, and a resident portal [^20]. That is an advantage if you want to replace a CRM, and a drawback if you only want an agent for your existing CRM.",
+    "Pricing is not published."
+   ],
+   "good": [
+    "Prospect and resident AI in one platform",
+    "Hands off to staff on request",
+    "Includes CRM, applications and resident portal",
+    "Voice AI for first-line and after-hours calls"
+   ],
+   "bad": [
+    "No published pricing",
+    "Best value if you adopt the CRM too",
+    "Voice triggers TCPA consent duties",
+    "Scoped to multifamily"
+   ],
+   "pricing": "Quote on request. None published."
+  },
+  {
+   "slug": "appfolio",
+   "name": "AppFolio Realm-X Leasing Performer",
+   "best_for": "AppFolio customers who want an agent inside their system",
+   "paras": [
+    "AppFolio describes the Leasing Performer as an agentic AI built into its platform that manages prospect communication across the lead-to-lease process [^16]. It says the agent replies to inbound leads within minutes, schedules tours, sends follow-ups and updates guest cards [^16].",
+    "AppFolio publishes suite prices: Core from $1.49 per unit per month with a 50-unit minimum, Plus from $3.20, and Max from $5.00, all with minimum spend [^17]. The pricing page does not say which plan includes the Leasing Performer, and the leasing CRM is listed under Max [^17]. Ask for the agent's cost in writing.",
+    "It is only useful if you run AppFolio."
+   ],
+   "good": [
+    "Built into AppFolio, so it works from your own data",
+    "Published suite price floors",
+    "Tour scheduling and guest card updates",
+    "One vendor for data and AI"
+   ],
+   "bad": [
+    "Works only with AppFolio",
+    "Agent price and plan not stated",
+    "Resident-side work not listed on the leasing page",
+    "Suite plans carry minimums"
+   ],
+   "pricing": "Suite plans start at $1.49 (Core), $3.20 (Plus) and $5.00 (Max) per unit per month with minimums. Leasing agent price not stated."
+  },
+  {
+   "slug": "entrata",
+   "name": "Entrata Leasing AI",
+   "best_for": "Entrata customers, including those with commercial space in the same system",
+   "paras": [
+    "Entrata's Leasing AI, powered by ELI+, automates the lead-to-lease workflow [^18]. It answers by text, email, SMS, voice and chat on the ILS or the community website, and the page says it can translate 30+ languages [^18]. Entrata also lists Renewals AI and Payments AI as separate products [^18].",
+    "The page says renters often mistake ELI for a real person [^18]. Set a clear disclosure so that does not become a legal problem.",
+    "Entrata lists a Commercial solution for offices, retail and mixed-use [^18], but its Leasing AI page describes apartment leasing. Ask Entrata whether the agent handles commercial leasing."
+   ],
+   "good": [
+    "Built into Entrata with an activity log",
+    "Voice, text, email and chat",
+    "Separate renewal and payment agents",
+    "Multilingual"
+   ],
+   "bad": [
+    "Works inside Entrata only",
+    "No published pricing",
+    "Commercial use not described on the Leasing AI page",
+    "Natural voice raises disclosure duties"
+   ],
+   "pricing": "Quote on request. None published."
+  },
+  {
+   "slug": "realpage",
+   "name": "RealPage AI Leasing Agent",
+   "best_for": "RealPage and OneSite customers, and operators on RealPage's Knock CRM",
+   "paras": [
+    "RealPage says its AI Leasing Agent responds around the clock by chat, voice, text and email [^14]. It sells separate agents for residents, operations and finance [^14]. RealPage's site lists Knock CRM among its products [^15].",
+    "RealPage sells many other products, so ask for the AI agent as a separate line in your quote.",
+    "Pricing is not published."
+   ],
+   "good": [
+    "Chat, voice, text and email",
+    "Separate resident, operations and finance agents",
+    "Works with RealPage's CRM",
+    "Large vendor with a broad suite"
+   ],
+   "bad": [
+    "Best inside the RealPage family",
+    "No published pricing",
+    "Resident and other agents are separate products",
+    "Suite lock-in"
+   ],
+   "pricing": "Quote on request. None published."
+  },
+  {
+   "slug": "respage",
+   "name": "Respage",
+   "best_for": "Teams that want AI leasing plus marketing, reputation and surveys from one vendor",
+   "paras": [
+    "Respage sells an AI leasing agent and chatbot alongside websites, reputation tools, social and ad management, surveys and a leasing CRM [^12]. It says it is built for multifamily and serves 10k communities, and that go-live can take as little as 5 business days [^12].",
+    "It is the best fit if marketing is part of what you are trying to fix. For a pure voice agent, EliseAI or Funnel list more detail on calls. See our comparison of [EliseAI and Respage](/compare/eliseai-vs-respage/).",
+    "Pricing is not published."
+   ],
+   "good": [
+    "AI leasing plus marketing and reputation",
+    "Quick go-live claimed",
+    "Multifamily-only focus",
+    "Retention and survey tools"
+   ],
+   "bad": [
+    "No published pricing",
+    "Voice and resident work less detailed on the pages read",
+    "Broader platform than some buyers need",
+    "Vendor-stated numbers are not independently checked"
+   ],
+   "pricing": "Quote on request. None published."
+  },
+  {
+   "slug": "knock",
+   "name": "Knock",
+   "best_for": "Knock CRM users who want an AI agent inside the CRM",
+   "paras": [
+    "Knock's AI page introduces an AI Leasing Agent built into Knock CRM that handles chat, text, email and voice [^13]. A customer quote on the page calls it the RealPage AI Leasing Agent integrated into Knock [^13], and RealPage's site lists Knock CRM as one of its products [^15]. Knock's own page does not state who owns it.",
+    "Knock, Inc. lists a Seattle address on its site [^13].",
+    "Pricing is not published. If you want the AI agent without the Knock CRM, look at RealPage's agent instead."
+   ],
+   "good": [
+    "Agent built into Knock CRM",
+    "Chat, text, email and voice",
+    "Staff can take over conversations",
+    "Case study on voice results"
+   ],
+   "bad": [
+    "No published pricing",
+    "Ownership not stated on Knock's page",
+    "Overlaps with RealPage's agent",
+    "Tied to Knock CRM"
+   ],
+   "pricing": "Quote on request. None published."
+  }
+ ],
+ "after": [
+  {
+   "h2": "Also Worth Knowing",
+   "blocks": [
+    {
+     "p": "Zuma is not listed in this directory. It sells an AI assistant named Kelsey for leasing and collections, backed by its own human team available around the clock, and it connects to Yardi, Entrata or Knock for leasing [^19]. Its pricing page says it is a per-unit, per-month subscription on 30-day terms, free for 30 days, with no dollar figure shown [^19]. Collections AI handles delinquency conversations [^19]. Rentgrata is also not listed here. It connects prospects with resident ambassadors for questions and adds AI-driven insights, so it is a referral and engagement tool rather than a leasing agent [^21]."
+    }
+   ]
+  },
+  {
+   "h2": "For Commercial Landlords",
+   "blocks": [
+    {
+     "p": "Nearly every agent above was built for apartments. Respage says it is exclusively multifamily [^12], and Funnel calls itself a multifamily platform [^20]. Entrata is the exception in that it lists a Commercial solution, but its Leasing AI page does not describe office or retail leasing [^18]. If you lease commercial space, expect to use a general chat and scheduling agent or a CRM workflow instead, and ask any vendor to show a commercial deployment before you sign."
+    }
+   ]
+  },
+  {
+   "h2": "How to Choose",
+   "blocks": [
+    {
+     "ul": [
+      "**Pick your suite's agent** if you run AppFolio, Entrata or RealPage. Ask for the AI line item.",
+      "**Pick EliseAI** if you want one independent agent for leasing and resident calls and your system is supported.",
+      "**Pick Funnel** if you want to replace the CRM and add AI at the same time.",
+      "**Pick Respage** if marketing, reviews and surveys are part of the same problem.",
+      "**Ask about Zuma** if you want a human team behind the AI and are willing to buy outside the directory.",
+      "**Whatever you pick,** turn on a clear AI disclosure, log consent for voice and text, and keep fair housing review in the loop."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Questions to Ask in a Demo",
+   "blocks": [
+    {
+     "ol": [
+      "Does the agent tell prospects it is an AI, and can we set the wording?",
+      "How is consent captured and logged for calls and texts?",
+      "What happens when a prospect asks for a human, and how fast does staff see the full thread?",
+      "Which of renewals, maintenance and delinquency are included, and which cost extra?",
+      "What is the price per unit per month for our unit count, in writing?",
+      "How does the agent avoid steering or treating prospects differently by protected class?",
+      "Which systems does it integrate with, and which functions work with ours?"
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What We Could Not Check",
+   "blocks": [
+    {
+     "p": "Yardi, Buildium, ShowMojo, TenantTurner and Hyro could not be read, and we found no page we could verify for LeaseHawk. We therefore do not rank them. California's bot disclosure law could not be read on the official site. HUD's current hosting of the May 2024 screening guidance was not confirmed."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does the FCC treat AI voice agents as robocalls?",
+   "a": "Yes, in effect. In a February 2024 ruling the FCC confirmed that the TCPA's rules on artificial or prerecorded voices cover current AI technologies that generate human voices. Calls that use them need the called party's prior express consent unless an emergency or exemption applies. Marketing calls need prior express written consent."
+  },
+  {
+   "q": "Is HUD's AI guidance still in force?",
+   "a": "Part of it has been withdrawn. HUD's fair housing office withdrew its April 2024 guidance on digital advertising, effective September 17, 2025. The May 2024 tenant screening guidance is not on that list, but we could not confirm its current status. The Fair Housing Act itself still applies to AI used in leasing."
+  },
+  {
+   "q": "Do I have to tell prospects they are talking to an AI?",
+   "a": "It depends on the state. Utah requires disclosure if a consumer clearly asks whether they are talking to AI, and offers a safe harbor for clear disclosure at the start. Colorado's 2026 laws start January 1, 2027. A simple practice that covers most cases is to disclose the AI at the start of every conversation."
+  },
+  {
+   "q": "Which AI leasing assistant publishes its price?",
+   "a": "None of the AI agents here publish a price. AppFolio publishes suite plans from $1.49 per unit per month, but its pricing page does not say which plan includes the Leasing Performer. Zuma says its pricing is per unit per month with a free 30 days and shows no figure."
+  },
+  {
+   "q": "Should I use my property management system's AI or an independent one?",
+   "a": "Price the built-in agent first if you run AppFolio, Entrata or RealPage, since it works from your own data. If you run another system, or you want to switch later without changing your system, an independent agent such as EliseAI or Funnel is the main path."
+  },
+  {
+   "q": "Can an AI leasing assistant work for commercial properties?",
+   "a": "Most were built for apartments. Entrata lists a commercial solution but its Leasing AI page describes apartment leasing. Ask vendors for a commercial customer reference before buying."
+  }
+ ],
+ "method": "Researched in December 2026. We read the product pages of EliseAI, Funnel, Respage, Knock, RealPage, AppFolio, Entrata and Zuma, and the primary legal texts: the FCC declaratory ruling and proposed rules, HUD's May 2024 release, two Federal Register notices of guidance withdrawals, Utah S.B. 226 as enrolled, and Colorado's bill pages for S.B. 26-189 and H.B. 26-1263. The sites for Yardi, Buildium, ShowMojo, TenantTurner and Hyro, and California's legislative site, could not be read, so those products are not ranked and California's bot disclosure law is not summarized. We found no page to verify for LeaseHawk. Rentgrata is described as a referral tool, not ranked. HUD's current hosting of the May 2024 tenant screening guidance was not confirmed. These are desk findings, not product tests, and not legal advice. Prices are only those vendors publish.",
+ "sources": [
+  {
+   "title": "FCC 24-17 Declaratory Ruling, Implications of Artificial Intelligence Technologies on Protecting Consumers from Unwanted Robocalls and Robotexts",
+   "url": "https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf",
+   "detail": "FCC, released February 8, 2024"
+  },
+  {
+   "title": "FCC 24-84 Notice of Proposed Rulemaking and Notice of Inquiry on AI-generated calls",
+   "url": "https://docs.fcc.gov/public/attachments/FCC-24-84A1.pdf",
+   "detail": "FCC, released August 8, 2024"
+  },
+  {
+   "title": "HUD Issues Fair Housing Act Guidance on Applications of Artificial Intelligence",
+   "url": "https://archives.hud.gov/news/2024/pr24-098.cfm",
+   "detail": "HUD news release 24-098, May 2, 2024"
+  },
+  {
+   "title": "Notification of Withdrawal of Fair Housing and Equal Opportunity Guidance Documents",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/04/06/2026-06624.txt",
+   "detail": "Federal Register, April 6, 2026, HUD"
+  },
+  {
+   "title": "Notice of the Withdrawal of OGC Guidance Documents",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/07/17/2026-14432.txt",
+   "detail": "Federal Register, July 17, 2026, HUD"
+  },
+  {
+   "title": "Utah S.B. 226 Artificial Intelligence Consumer Protection Amendments, enrolled",
+   "url": "https://le.utah.gov/Session/2025/bills/enrolled/SB0226.pdf",
+   "detail": "Utah Legislature, 2025 General Session"
+  },
+  {
+   "title": "SB26-189 Automated Decision-Making Technology",
+   "url": "https://leg.colorado.gov/bills/sb26-189",
+   "detail": "Colorado General Assembly, signed May 14, 2026"
+  },
+  {
+   "title": "HB26-1263 conversational artificial intelligence service",
+   "url": "https://leg.colorado.gov/bills/hb26-1263",
+   "detail": "Colorado General Assembly, 2026 session"
+  },
+  {
+   "title": "EliseAI",
+   "url": "https://eliseai.com",
+   "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "EliseAI VoiceAI",
+   "url": "https://eliseai.com/voiceai",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Funnel Fenix virtual leasing agent",
+   "url": "https://funnelleasing.com/products/virtual-leasing-agent/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Respage",
+   "url": "https://respage.com",
+   "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "Knock AI Solutions",
+   "url": "https://www.knockcrm.com/ai-solutions/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "RealPage AI Leasing Agent",
+   "url": "https://www.realpage.com/solutions/lumina-ai-workforce/ai-leasing-agent/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "RealPage products",
+   "url": "https://www.realpage.com/",
+   "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "AppFolio marketing and leasing",
+   "url": "https://www.appfolio.com/property-manager/marketing-leasing",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "AppFolio pricing",
+   "url": "https://www.appfolio.com/pricing",
+   "detail": "Vendor pricing page, read December 2026"
+  },
+  {
+   "title": "Entrata Leasing AI",
+   "url": "https://www.entrata.com/products/leasing-ai",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Zuma pricing",
+   "url": "https://getzuma.com/pricing",
+   "detail": "Vendor pricing page, read December 2026"
+  },
+  {
+   "title": "Funnel",
+   "url": "https://funnelleasing.com",
+   "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "Rentgrata",
+   "url": "https://www.rentgrata.com/",
+   "detail": "Vendor homepage, read December 2026"
+  }
+ ]
+}

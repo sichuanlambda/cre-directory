@@ -1,0 +1,505 @@
+{
+ "kind": "buyers",
+ "short": "Building Operations & CMMS",
+ "category": "property-management",
+ "photo": "property-management",
+ "seo_title": "Best Building Operations and CMMS Software for CRE",
+ "seo_description": "Compare building operations and CMMS software for commercial property managers: tenant requests, work orders, COIs, vendors. Owners and prices checked.",
+ "h1": "Best Building Operations and CMMS Software for Commercial Property",
+ "published": "2026-12-01",
+ "tldr": "For offices and mixed commercial buildings with tenants who submit requests, start with Prism by Building Engines (owned by JLL). Facilio is the pick for portfolios that want AI agents on intake and vendor follow-up. Corrigo and ServiceChannel suit multi-site retail and restaurant networks with large contractor pools. UpKeep and Limble are general maintenance tools for small teams, and only UpKeep publishes prices ($24 and $55 per user per month). Planon and Archibus are enterprise workplace platforms for corporate owners. MRI Angus is a landlord tool we could not rank because MRI's product pages could not be read. Almost every tool here sells by quote.",
+ "intro": [
+  "A property or facility manager at a commercial building runs several jobs at once. Tenants report problems. Technicians complete preventive maintenance. Engineers walk inspection rounds. Vendors need current certificates of insurance before they touch the building. Someone has to keep the equipment history so the next capital decision rests on facts. Software sold as a CMMS, a building operations platform or an IWMS claims to cover some or all of this, and the labels overlap.",
+  "This guide splits the field by the job you are hiring for, then covers seven ranked tools: who owns each one, what the vendor's pages say it does, and what is published about price. Most pricing is by quote, so use the comparison to build a shortlist of three. It is desk research, not a test of the products."
+ ],
+ "before": [
+  {
+   "h2": "Four Kinds of Software Sold as Building Operations",
+   "blocks": [
+    {
+     "p": "The tools below fall into four groups. Picking the right group matters more than picking the right brand."
+    },
+    {
+     "ul": [
+      "**Landlord and tenant-request systems.** Built for multi-tenant buildings. Tenants submit requests, staff run work orders, inspections and preventive maintenance, and vendor and tenant insurance certificates are tracked. Prism by Building Engines belongs here, and MRI Angus is discussed under Also Worth Knowing.",
+      "**General CMMS.** Built for maintenance teams that own the equipment: work orders, preventive maintenance schedules, parts and asset records. Facilio, UpKeep and Limble sit here, with Facilio aimed at real estate and facilities more directly than the other two.",
+      "**Multi-site vendor networks.** Built for brands with many stores or restaurants that dispatch outside contractors and approve their invoices. Corrigo and ServiceChannel are the main names.",
+      "**Enterprise IWMS.** Built for corporate owners and occupiers that also manage space, leases, projects and energy. Planon and Archibus belong here, and they take the longest to implement."
+     ]
+    },
+    {
+     "note": "A tenant-request system is not a substitute for a vendor network, and a general CMMS usually is not a substitute for either. If your building has tenants and outside contractors, check both columns in the table below before you book demos."
+    }
+   ]
+  },
+  {
+   "h2": "What to Look For",
+   "blocks": [
+    {
+     "ul": [
+      "**Tenant request intake.** A portal or app where tenants log and track requests, with status updates back to them.",
+      "**Certificates of insurance.** Tracking and expiry alerts for vendor and tenant COIs. Ask who chases missing certificates and whether it is software or a service.",
+      "**Preventive maintenance and inspections.** Recurring schedules, checklists and rounds that create work orders when something fails.",
+      "**Vendor management.** Contracts, not-to-exceed limits, invoice approval and a way to score contractors.",
+      "**Asset history.** Equipment records tied to work orders and cost, so repair-or-replace calls use real history.",
+      "**Integrations.** Accounting, access control, tenant apps and building automation. Ask for the list in writing.",
+      "**Ownership and roadmap.** Several tools here changed hands in the last five years. Ask what is planned under the current owner."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Who Owns What",
+   "blocks": [
+    {
+     "table": {
+      "columns": [
+       "Product",
+       "Owner today, per official pages",
+       "Notes"
+      ],
+      "rows": [
+       [
+        "Prism by Building Engines",
+        "JLL (JLL Technologies unit)",
+        "JLL closed the purchase on November 30, 2021 for about $300 million in cash [^1]. JLL's site now sells it as Prism by Building Engines [^2]."
+       ],
+       [
+        "Corrigo",
+        "JLL (JLL Technologies)",
+        "Sold on JLL's own site [^3]."
+       ],
+       [
+        "ServiceChannel",
+        "Fortive",
+        "Fortive completed the purchase on August 24, 2021 [^6]. Fortive's 10-K for 2025 still lists ServiceChannel as a brand [^7]."
+       ],
+       [
+        "Archibus",
+        "Eptura",
+        "Archibus, Inc. was renamed Eptura, Inc. on November 21, 2022 [^16]. Eptura announced FedRAMP authorization for Archibus in May 2025 [^17]."
+       ],
+       [
+        "UpKeep",
+        "Independent, with a new growth investor",
+        "Accel-KKR announced a strategic growth investment on May 21, 2026 [^12]."
+       ],
+       [
+        "Limble",
+        "Not stated on its pages",
+        "Limble bought FM360's professional services business on October 1, 2026 [^14]."
+       ],
+       [
+        "Facilio",
+        "Not stated on its pages",
+        "We found no acquisition."
+       ],
+       [
+        "Planon",
+        "Not stated on the pages we read",
+        "Describes itself as a world leader in building management software [^15]."
+       ]
+      ],
+      "note": "Owner status checked in December 2026. Ask each vendor to confirm in writing before signing."
+     }
+    }
+   ]
+  }
+ ],
+ "table": {
+  "columns": [
+   "Tool",
+   "Type",
+   "Best for",
+   "Tenant requests",
+   "COIs and vendors",
+   "Published pricing"
+  ],
+  "rows": [
+   [
+    "[Prism by Building Engines](/products/building-engines/)",
+    "Landlord and tenant requests",
+    "Multi-tenant office, retail and industrial",
+    "Web and mobile app",
+    "COI management and vendor contracts",
+    "Quote"
+   ],
+   [
+    "[Facilio](/products/facilio/)",
+    "General CMMS and CAFM",
+    "Portfolios wanting AI intake and dispatch",
+    "Stakeholder portals on Essential plan",
+    "Vendor management and RFQs on Enterprise plan",
+    "Quote"
+   ],
+   [
+    "[Corrigo](/products/corrigo/)",
+    "Multi-site CMMS and vendor network",
+    "Enterprise multi-site operators",
+    "Not detailed on page read",
+    "70K+ provider network, vendor compliance",
+    "Quote"
+   ],
+   [
+    "[ServiceChannel](/products/servicechannel/)",
+    "Multi-site vendor network",
+    "Retail and restaurant brands",
+    "Location work orders",
+    "Contractor marketplace and scoring",
+    "Quote"
+   ],
+   [
+    "[UpKeep](/products/upkeep/)",
+    "General CMMS",
+    "Small maintenance teams",
+    "Portal on Professional plan and up",
+    "Vendors can update tagged work orders by public link",
+    "$24 and $55 per user per month"
+   ],
+   [
+    "[Limble](/products/limble-cmms/)",
+    "General CMMS",
+    "Mid-size teams, PM-heavy",
+    "Request portal on every plan",
+    "Vendor and PO management from Premium+",
+    "Calculator, no figure shown"
+   ],
+   [
+    "[Planon](/products/planon/)",
+    "Enterprise IWMS",
+    "Corporate owners and occupiers",
+    "Not detailed on pages read",
+    "Not detailed on pages read",
+    "Quote"
+   ]
+  ],
+  "note": "Based on vendor pages read in December 2026. A cell that says not confirmed means the vendor page could not be read or was silent, not that the feature is missing."
+ },
+ "picks_h2": "The 7 Best Building Operations and CMMS Tools",
+ "picks_intro": "Ranked for commercial property and facility managers who run buildings with tenants, vendors and equipment. A tool ranked lower can still be the right call if your situation matches its group.",
+ "picks": [
+  {
+   "slug": "building-engines",
+   "name": "Prism by Building Engines",
+   "best_for": "Multi-tenant office, retail and industrial buildings that need tenant requests, inspections and COIs in one place",
+   "paras": [
+    "This is the closest match to the job as a landlord describes it. JLL's product page lists tenant requests by web or mobile app, work order tracking, preventive maintenance, inspection rounds with reusable templates, and SLA targets in reporting. It also lists vendor contracts, invoice handling and certificate of insurance management on one platform [^2]. The page names office, retail and industrial as property types [^2].",
+    "Ownership is the main thing to know. JLL bought Building Engines in 2021 for about $300 million and said the product would keep its name [^1]. JLL's own pages now call it Prism by Building Engines [^2].",
+    "The JLL page describes features but gives no price or plan structure."
+   ],
+   "good": [
+    "Tenant requests, inspections, work orders and COIs listed together",
+    "Vendor not-to-exceed limits and invoice handling",
+    "Names office, retail and industrial property types",
+    "Backed by a large owner with a stated plan to keep the product"
+   ],
+   "bad": [
+    "No published pricing",
+    "Owned by JLL, which also sells real estate services",
+    "Feature depth by plan is not stated on JLL's page",
+    "Product naming has changed (Building Engines to Prism)"
+   ],
+   "pricing": "Quote on request. No plan or price on JLL's product page."
+  },
+  {
+   "slug": "facilio",
+   "name": "Facilio",
+   "best_for": "Commercial portfolios and FM service providers that want AI agents on intake, dispatch and invoices",
+   "paras": [
+    "Facilio sells a CMMS and CAFM plus remote monitoring, energy and refrigerant compliance, with an AI agent suite called Atom [^9]. The agents listed include service intake, dispatch, vendor coordination, invoice processing and building compliance [^9]. Facilio says the intake agent turns calls, emails and messages into prioritised work orders [^9]. The site has separate pages for commercial portfolios and retail [^9].",
+    "Pricing has three tiers. Standard covers work orders, service requests, preventive maintenance and mobile access. Essential adds inspections, inventory, procurement and tenant and stakeholder portals. Enterprise adds vendor management and RFQs, compliance controls and SSO [^10]. All three are by custom quote [^10].",
+    "Facilio is not a landlord tool by origin, so test the tenant portal against your own request flow, and ask where COI tracking lives, because the pricing page does not name it."
+   ],
+   "good": [
+    "AI agents for intake, dispatch, vendor follow-up and invoice checks",
+    "Tenant and stakeholder portals on the middle tier",
+    "Retail, refrigerant and commercial portfolio pages",
+    "Three clear plan tiers"
+   ],
+   "bad": [
+    "No published prices",
+    "COI tracking not named on the pricing page",
+    "AI agent results are vendor-reported",
+    "Ownership and funding not stated on its site"
+   ],
+   "pricing": "Custom quote on all three tiers (Standard, Essential, Enterprise). No figures published."
+  },
+  {
+   "slug": "corrigo",
+   "name": "Corrigo",
+   "best_for": "Enterprise operators with many sites and a large outside contractor base",
+   "paras": [
+    "JLL sells Corrigo as a cloud CMMS for work orders, assets and vendor coordination. Its page cites a network of 70K+ service providers with vendor scoring, and it lists vendor compliance automation among its features [^3]. The industries listed include restaurants, grocery, retail and data centers [^3]. That makes it closer to ServiceChannel than to a building-management tool for a single multi-tenant office.",
+    "JLL says pricing is typically quote-based and depends on scale, users, integrations and service level [^3]. It also says a standard multi-site rollout with SSO and CAFM or ERP integrations typically takes 8 to 20 weeks [^3]. Plan for that timeline.",
+    "JLL owns both Corrigo and Prism by Building Engines. Ask which one JLL recommends for your building type and why."
+   ],
+   "good": [
+    "Large contractor network with scoring",
+    "Vendor compliance automation",
+    "Documented enterprise rollout timeline",
+    "Managed services available from JLL"
+   ],
+   "bad": [
+    "No published pricing",
+    "Rollout of 8 to 20 weeks for multi-site",
+    "Aimed at multi-site operators more than single multi-tenant buildings",
+    "Overlaps with JLL's own Building Engines product"
+   ],
+   "pricing": "Quote-based, per JLL. No figures published."
+  },
+  {
+   "slug": "servicechannel",
+   "name": "ServiceChannel",
+   "best_for": "Retail, restaurant and branded multi-site operators that dispatch outside contractors",
+   "paras": [
+    "ServiceChannel pairs a work order platform with a marketplace of service providers. Its site says it is trusted by 600+ leading brands and describes visibility into assets, work orders and risks across locations [^8]. It sells refrigerant tracking as a separate capability [^8].",
+    "Fortive completed its purchase of ServiceChannel on August 24, 2021 [^6]. Fortive's 10-K for 2025 still lists it as a brand in the Intelligent Operating Solutions segment [^7], so we found no sale since.",
+    "It fits a retailer with hundreds of stores better than a landlord with ten office buildings. Ask how tenant-initiated requests are handled if you are the landlord."
+   ],
+   "good": [
+    "Built around contractor dispatch and invoices",
+    "Refrigerant tracking",
+    "Stable parent that still lists it in its latest annual report",
+    "Serves many large brands"
+   ],
+   "bad": [
+    "No published pricing",
+    "Built for brands, not landlords with tenants",
+    "Tenant and COI features not described on the pages read",
+    "Priced and sold as an enterprise deployment"
+   ],
+   "pricing": "Quote on request. None published."
+  },
+  {
+   "slug": "upkeep",
+   "name": "UpKeep",
+   "best_for": "Small maintenance teams that want published per-user prices and a quick start",
+   "paras": [
+    "UpKeep publishes plan prices. Essential is $24 per user per month and Premium is $55 per user per month [^11]. Essential includes unlimited work orders and locations [^11]. Professional and Enterprise are by quote [^11]. The page does not say whether the listed rates assume annual billing.",
+    "The external request portal starts on the Professional plan, so a building that needs tenants to submit requests cannot rely on the two priced tiers [^11]. Enterprise adds multi-site support, workflow automation, SSO and API access [^11].",
+    "On May 21, 2026 UpKeep announced a strategic growth investment from Accel-KKR [^12]. UpKeep says more than 400,000 people in 60 countries use it [^12]. It is a general maintenance product, so check COI tracking and tenant billing against your needs."
+   ],
+   "good": [
+    "Per-user prices published for two plans",
+    "Unlimited work orders and locations from the entry plan",
+    "Large user base reported by the company",
+    "Entry plan aimed at teams leaving paper and spreadsheets"
+   ],
+   "bad": [
+    "Tenant request portal not on the priced tiers",
+    "Not built for landlords or COIs",
+    "Per-user pricing grows with the team",
+    "New investor, so ownership is changing"
+   ],
+   "pricing": "Essential $24 per user per month. Premium $55 per user per month. Professional and Enterprise by quote."
+  },
+  {
+   "slug": "limble-cmms",
+   "name": "Limble",
+   "best_for": "Mid-size maintenance teams that run a lot of preventive maintenance and want vendor and PO tools",
+   "paras": [
+    "Limble sells three tiers: Standard, Premium+ and Enterprise. Standard includes unlimited work orders, recurring preventive maintenance and a work request portal on every plan [^13]. Premium+ adds vendor and purchase order management and meter-based scheduling, and Enterprise adds multi-location tools [^13]. Prices come from an online calculator, and the page shows no dollar figure [^13].",
+    "On October 1, 2026 Limble announced it bought the professional services business of FM360, a facility management implementation firm, which adds implementation help to its own offer [^14].",
+    "Limble is a maintenance tool, not a landlord platform. Confirm how tenant users, COIs and tenant billing work in a demo."
+   ],
+   "good": [
+    "Request portal on every plan",
+    "Vendor and PO management from the middle tier",
+    "Implementation services expanded in 2026",
+    "Plan tiers clearly compared"
+   ],
+   "bad": [
+    "No price shown without the calculator",
+    "Not built for COIs or tenant billing",
+    "Vendor features not on the entry plan",
+    "Ownership not stated on pricing pages"
+   ],
+   "pricing": "By online calculator. No figure published on the pricing page."
+  },
+  {
+   "slug": "planon",
+   "name": "Planon",
+   "best_for": "Corporate owners and occupiers that want one platform for maintenance, space, real estate and energy",
+   "paras": [
+    "Planon describes itself as the recognized world leader in smart sustainable building management software [^15]. Its pages list topics including CMMS, IWMS, CAFM and enterprise asset management, and commercial real estate modules for portfolio, property and development management [^15].",
+    "It is an enterprise platform, so expect a longer implementation than for any tool above. Planon's pages that we read did not describe tenant request portals or COI tracking, so ask for both in a demo.",
+    "Archibus is the other large IWMS in the directory. Eptura owns it. Archibus, Inc. was renamed Eptura, Inc. in November 2022, and Eptura announced FedRAMP authorization for Archibus in 2025 [^16,17]. See the [Archibus listing](/products/archibus/) if you want to compare the two."
+   ],
+   "good": [
+    "Covers maintenance, space, real estate and energy in one platform",
+    "Commercial real estate modules",
+    "Suits corporate occupiers with complex portfolios",
+    "Names CMMS, IWMS and enterprise asset management as topics it covers"
+   ],
+   "bad": [
+    "No published pricing",
+    "Heavy implementation for a building-operations job",
+    "Tenant and COI features not described on pages read",
+    "Owner not stated on pages read"
+   ],
+   "pricing": "Quote on request. None published."
+  }
+ ],
+ "after": [
+  {
+   "h2": "Also Worth Knowing",
+   "blocks": [
+    {
+     "p": "MRI Angus is MRI Software's building operations platform for commercial owners. MRI bought Angus Systems, a Toronto provider, and announced it in January 2022 [^4]. An MRI executive told Commercial Observer that Angus is particularly strong in retail and commercial [^4]. MRI's App Store listing says one list shows tenant, equipment and inspection work orders, the app works offline, and users can search a directory of employees, tenants, vendors and equipment [^5]. MRI's product pages could not be read, so we cannot confirm its full feature list, COI tracking or pricing, and we have not ranked it. If you run MRI software, ask MRI for a demo and a written price."
+    }
+   ]
+  },
+  {
+   "h2": "How to Choose",
+   "blocks": [
+    {
+     "ul": [
+      "**Pick Prism by Building Engines** if you are a landlord with tenants who submit requests and you need COIs next to work orders. If you already run MRI software, ask MRI to demonstrate MRI Angus too.",
+      "**Pick Facilio** if you want AI agents on intake and vendor follow-up and can accept a quote-based CMMS.",
+      "**Pick Corrigo or ServiceChannel** if you operate a branded network of stores or restaurants and dispatch many outside contractors.",
+      "**Pick UpKeep** if your team is small and published per-user prices matter. Check which plan holds the request portal.",
+      "**Pick Limble** if preventive maintenance volume is high and you want vendor and PO tools without an enterprise project.",
+      "**Pick Planon or Archibus** only if workplace, space and real estate management are part of the job."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Questions to Ask Before You Sign",
+   "blocks": [
+    {
+     "ol": [
+      "Which plan includes the tenant request portal, and what does a tenant see?",
+      "Who tracks vendor and tenant insurance certificates, and how are expiries handled?",
+      "What does it cost for 50 users and 200 users, in writing, with annual and monthly terms?",
+      "What integrations are included, and which cost extra?",
+      "Who owns the company, and what is the roadmap for this product?",
+      "How long did the last rollout of our size take, and can we speak to that customer?"
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What We Could Not Confirm",
+   "blocks": [
+    {
+     "p": "MRI's product pages, the Building Engines site, Corrigo's JLL Technologies site and Eptura's product pages could not be read. For Prism and Corrigo we used JLL's own pages. We did not confirm Archibus feature detail, Planon tenant features, or any ServiceChannel insurance tracking. Treat anything marked not confirmed in the table as a question for the vendor."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the difference between a CMMS and building operations software?",
+   "a": "A CMMS tracks maintenance work, assets and parts for a team that owns the equipment. Building operations software for landlords adds tenant request portals, tenant and vendor insurance tracking, and tenant communication. Prism by Building Engines is in the second group. UpKeep and Limble are in the first. Facilio sits between them."
+  },
+  {
+   "q": "Does UpKeep publish its prices?",
+   "a": "Yes, for two plans. UpKeep lists Essential at $24 per user per month and Premium at $55 per user per month. Professional and Enterprise are by quote. The external request portal starts on Professional, which matters if tenants submit requests."
+  },
+  {
+   "q": "Is Building Engines still sold under that name?",
+   "a": "JLL's site now presents the product as Prism by Building Engines. JLL bought Building Engines in November 2021 for about $300 million and said at the time the name would stay."
+  },
+  {
+   "q": "Who owns Corrigo and ServiceChannel?",
+   "a": "JLL sells Corrigo through JLL Technologies. Fortive completed its purchase of ServiceChannel in August 2021, and Fortive's 2025 annual report still lists the brand. Confirm current ownership with each vendor before you sign."
+  },
+  {
+   "q": "Which CMMS tracks vendor certificates of insurance?",
+   "a": "Of the tools here, JLL's Prism page says it manages COIs, and Corrigo's page lists vendor compliance automation. For UpKeep, Limble and Facilio, ask where COIs are tracked. MRI Angus is not ranked because MRI's pages could not be read."
+  },
+  {
+   "q": "Is Facilio a good choice for a commercial landlord?",
+   "a": "It is a credible option. Facilio has pages for commercial portfolios and tenant and stakeholder portals on its middle plan, plus AI agents for intake and dispatch. It is quote-based and not built landlord-first, so test it against your tenant request flow before you commit."
+  }
+ ],
+ "method": "Researched in December 2026 from vendor product and pricing pages, JLL and Fortive press releases and filings, Eptura's customer FAQ and a FedRAMP press release, and an App Store listing. For each product we checked features, published price and current ownership. The product pages for MRI Software, Building Engines, Corrigo on JLL Technologies' own site, Archibus and Eptura could not be read, so claims about them rest on JLL's own pages, Eptura's FAQ and press release, the MRI Angus App Store listing and Commercial Observer. A product whose claims rested only on outside sources was not ranked. These are desk findings, not product tests. Prices are only those a vendor publishes today, copied from its pricing page.",
+ "sources": [
+  {
+   "title": "JLL closes acquisition of Building Engines for $300 million",
+   "url": "https://www.jll.com/en-us/newsroom/jll-closes-acquisition-of-building-engines",
+   "detail": "JLL, November 30, 2021"
+  },
+  {
+   "title": "Prism by Building Engines",
+   "url": "https://www.jll.com/en-us/products/prism.html",
+   "detail": "JLL product page, read December 2026"
+  },
+  {
+   "title": "Corrigo CMMS",
+   "url": "https://www.jll.com/corrigo",
+   "detail": "JLL product page, read December 2026"
+  },
+  {
+   "title": "MRI Software Acquires Toronto-Based Angus Systems",
+   "url": "https://commercialobserver.com/2022/01/mri-software-angus-systems",
+   "detail": "Commercial Observer, January 19, 2022"
+  },
+  {
+   "title": "MRI Angus on the App Store",
+   "url": "https://apps.apple.com/us/app/mri-angus/id1658862000",
+   "detail": "Apple App Store listing, developer MRI Software"
+  },
+  {
+   "title": "Fortive Announces Completion of ServiceChannel Acquisition",
+   "url": "https://investors.fortive.com/news-events/press-releases/detail/76/fortive-announces-completion-of-servicechannel-acquisition",
+   "detail": "Fortive, September 1, 2021"
+  },
+  {
+   "title": "Fortive Form 10-K for fiscal year 2025",
+   "url": "https://investors.fortive.com/sec-filings/all-sec-filings/content/0001659166-26-000007/0001659166-26-000007.pdf",
+   "detail": "SEC filing, February 2026"
+  },
+  {
+   "title": "ServiceChannel",
+   "url": "https://servicechannel.com",
+   "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "Facilio",
+   "url": "https://facilio.com",
+   "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "Facilio pricing",
+   "url": "https://facilio.com/pricing",
+   "detail": "Vendor pricing page, read December 2026"
+  },
+  {
+   "title": "UpKeep pricing",
+   "url": "https://upkeep.com/pricing/",
+   "detail": "Vendor pricing page, read December 2026"
+  },
+  {
+   "title": "UpKeep Announces Strategic Growth Investment from Accel-KKR",
+   "url": "https://www.accel-kkr.com/upkeep-announces-strategic-growth-investment-from-accel-kkr/",
+   "detail": "Accel-KKR, May 21, 2026"
+  },
+  {
+   "title": "Limble pricing plans",
+   "url": "https://limble.com/pricing/",
+   "detail": "Vendor pricing page, read December 2026"
+  },
+  {
+   "title": "Limble Acquires FM360's Professional Services Business",
+   "url": "https://www.manufacturingdive.com/press-release/20261001-limble-acquires-fm360s-professional-services-business-names-founder-john/",
+   "detail": "Limble press release, October 1, 2026"
+  },
+  {
+   "title": "About Planon",
+   "url": "https://planonsoftware.com/us/about-us/",
+   "detail": "Vendor page, read December 2026"
+  },
+  {
+   "title": "Eptura legal entity restructure customer FAQs",
+   "url": "https://knowledge.eptura.com/@api/deki/files/39046/Legal_Entity_Restructure_-_Customer_FAQs_Oct_2023.pdf?revision=1",
+   "detail": "Eptura, October 2023"
+  },
+  {
+   "title": "Eptura Achieves FedRAMP Authorization for its Integrated Workplace Management System",
+   "url": "https://www.silicon.co.uk/press-release/eptura-achieves-fedramp-authorization-for-its-integrated-workplace-management-system",
+   "detail": "Business Wire release carried by Silicon UK, May 1, 2025"
+  }
+ ]
+}

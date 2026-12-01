@@ -32,7 +32,12 @@ const photoVars = ph => ` style="--photo:url('${ph.src}');--photo-sm:url('${ph.s
 // Social cards (img/og/, made by scripts/og-images.sh) and image metadata for photos.
 const DEFAULT_OG = { url: `${BASE}/css/og-image.png`, alt: 'CRE Software Directory: find and compare commercial real estate software', width: 1200, height: 630 };
 const ogCard = (file, alt) => fs.existsSync(path.join(ROOT, file)) ? { url: `${BASE}/${file}`, alt, width: 1200, height: 630 } : null;
-const photoOg = key => PHOTOS[key] ? ogCard(`img/og/${key}.jpg`, PHOTOS[key].alt) : null;
+// Guides written as data (data/guides/*.json) reuse an editorial photo named in the file.
+const { loadGuides, renderGuide, inline } = require('./pages/json-guides.js');
+const GUIDE_JSON = loadGuides(ROOT);
+const PHOTO_KEY = {};
+for (const g of GUIDE_JSON) if (!PHOTOS[g.slug] && PHOTOS[g.photo]) { PHOTOS[g.slug] = PHOTOS[g.photo]; PHOTO_KEY[g.slug] = g.photo; }
+const photoOg = key => PHOTOS[key] ? ogCard(`img/og/${PHOTO_KEY[key] || key}.jpg`, PHOTOS[key].alt) : null;
 const photoLd = ph => ({ "@context": "https://schema.org", "@type": "ImageObject", "contentUrl": BASE + ph.src, "url": BASE + ph.src, "width": 1600, "height": 900,
   "caption": ph.alt, "description": ph.alt, "creditText": `${ph.photographer} / Unsplash`, "creator": { "@type": "Person", "name": ph.photographer, "url": ph.photographer_url },
   "copyrightNotice": ph.photographer, "license": "https://unsplash.com/license", "acquireLicensePage": ph.photo_url });
@@ -165,8 +170,25 @@ function saveLastmod() {
   fs.writeFileSync(LASTMOD_FILE, '{\n' + keys.map(k => `  ${JSON.stringify(k)}: ${JSON.stringify(LASTMOD[k])}`).join(',\n') + '\n}\n');
 }
 
+// ---------- analytics tags (generated pages and guides written as data) ----------
+const ANALYTICS_HTML = `<!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZX9EKESMLP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-ZX9EKESMLP');
+  </script>
+  <!-- Privacy-friendly analytics by Plausible -->
+  <script async src="https://plausible.io/js/pa-u69uN_qYKpZ5mUTg4gO0Z.js"></script>
+  <script>
+    window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+    plausible.init()
+  </script>`;
+
 // ---------- editorial helpers ----------
-const guideFiles = () => fs.existsSync(path.join(ROOT, 'guides')) ? fs.readdirSync(path.join(ROOT, 'guides')).filter(f => f.endsWith('.html')).sort() : [];
+// guides/index.html is the hub, not a guide.
+const guideFiles = () => fs.existsSync(path.join(ROOT, 'guides')) ? fs.readdirSync(path.join(ROOT, 'guides')).filter(f => f.endsWith('.html') && f !== 'index.html').sort() : [];
 const guideFor = catSlug => fs.existsSync(path.join(ROOT, 'guides', `${catSlug}.html`)) ? `/guides/${catSlug}.html` : null;
 // Topic guides cover one job across categories (e.g. AI underwriting). Each names a short label for
 // the footer and the category whose editorial feeds its related-reading block.
@@ -180,7 +202,9 @@ const TOPIC_GUIDES = {
   'year-end-1099-software-property-managers': { name: 'Year-End Close & 1099', category: 'accounting-finance' },
   'property-tax-appeal-software': { name: 'Property Tax Appeals', category: 'accounting-finance' },
   'building-performance-standards-software': { name: 'BPS & Emissions Compliance', category: 'energy-sustainability' },
+  ...Object.fromEntries(GUIDE_JSON.map(g => [g.slug, { name: g.short, category: g.category }])),
 };
+for (const g of GUIDE_JSON) fs.writeFileSync(path.join(ROOT, 'guides', `${g.slug}.html`), renderGuide(g, { ROOT, BASE, CATEGORIES, productBySlug: Object.fromEntries(PRODUCTS.map(p => [p.slug, p])), ANALYTICS: ANALYTICS_HTML }));
 const guideHTML = f => fs.readFileSync(path.join(ROOT, 'guides', f), 'utf8');
 const guideH1 = f => { const m = /<h1[^>]*>([\s\S]*?)<\/h1>/.exec(guideHTML(f)); return m ? stripTags(m[1]).replace(/&amp;/g, '&').trim() : f.replace('.html', ''); };
 const guideName = f => { const s = f.replace('.html', ''); const c = categoryBySlug(s); return c ? c.name : TOPIC_GUIDES[s] ? TOPIC_GUIDES[s].name : s; };
@@ -269,6 +293,7 @@ function navHTML(active) {
         ${link('/', 'Directory', 'directory')}
         ${link('/market-map.html', 'Market Map', 'map')}
         ${link('/compare.html', 'Compare', 'compare')}
+        ${link('/free-tools/', 'Free Tools', 'tools')}
         ${link('/submit.html', 'Submit a Tool', 'submit')}
         ${link('/advertise.html', 'Advertise', 'advertise')}
       </div>
@@ -284,7 +309,9 @@ function footerHTML() {
     .map(f => ({ name: guideName(f), f }))
     .sort((a, b) => a.name.localeCompare(b.name))
     .map(g => `<a href="/guides/${g.f}">${esc(g.name)}</a>`).join('')
+    + `<a href="/guides/"><strong>All guides →</strong></a>`
     + ((STACKS.roles || []).length ? `<a href="/starter-stacks/"><strong>Starter stacks by role →</strong></a>` : '');
+  const toolLinks = FREE_TOOLS.DATA.tools.map(t => `<a href="${FREE_TOOLS.toolPath(t.slug)}">${esc(t.name)}</a>`).join('') + REF_PAGES.list.filter(p => p.path !== '/guides/').map(p => `<a href="${p.path}">${esc(p.name)}</a>`).join('');
   const altLinks = altsSorted().slice(0, 12).map(x => `<a href="${alternativesPath(x.slug)}">${esc(x.product.title)} alternatives</a>`).join('')
     + `<a href="/alternatives/"><strong>All alternatives guides →</strong></a>`;
   const cmpLinks = cmpEntries().slice(0, 8).map(x => `<a href="${comparePath(x.cmp.a, x.cmp.b)}">${esc(x.A.title)} vs ${esc(x.B.title)}</a>`).join('')
@@ -296,6 +323,7 @@ function footerHTML() {
         <div class="footer-col"><h4>Buyer's Guides</h4>${guideLinks}</div>
         <div class="footer-col"><h4>Alternatives</h4>${altLinks}</div>
         <div class="footer-col"><h4>Comparisons</h4>${cmpLinks}</div>
+        <div class="footer-col"><h4><a href="/free-tools/" style="color:inherit">Free Tools</a></h4>${toolLinks}</div>
         <div class="footer-col"><h4>CRE Software Directory</h4>
           <a href="/about.html">About & methodology</a>
           <a href="/submit.html">Submit a tool</a>
@@ -303,6 +331,7 @@ function footerHTML() {
           <a href="/compare.html">Compare tools</a>
           <a href="/market-map.html">Market map</a>
           <a href="/integrations/">Browse by integration</a>
+          <a href="/workspace/">Your workspace</a>
           <a href="/llms.txt">llms.txt</a>
           <a href="mailto:hello@cresoftware.tech">Contact</a>
         </div>
@@ -310,7 +339,9 @@ function footerHTML() {
       <div class="footer-inner"><span>© ${YEAR} CRE Software Directory</span><span style="opacity:.6;font-size:12.5px">Independent directory of commercial real estate software.</span></div>
     </div>
   </footer>
-  <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>`;
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
+  <script defer src="/js/workspace.js?v=${ASSET_VERSION}"></script>${ACCOUNTS_URL ? `
+  <script defer src="/js/accounts.js?v=${ASSET_VERSION}" data-accounts="${esc(ACCOUNTS_URL)}"></script>` : ''}`;
 }
 
 const ORG_LD = { "@context": "https://schema.org", "@type": "Organization", "name": "CRE Software Directory", "url": BASE, "logo": `${BASE}/img/apple-touch-icon.png`, "email": "hello@cresoftware.tech" };
@@ -330,20 +361,7 @@ function headHTML({ title, description, canonical, ogType = 'website', og = null
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css">
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZX9EKESMLP"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-ZX9EKESMLP');
-  </script>
-  <!-- Privacy-friendly analytics by Plausible -->
-  <script async src="https://plausible.io/js/pa-u69uN_qYKpZ5mUTg4gO0Z.js"></script>
-  <script>
-    window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
-    plausible.init()
-  </script>
+  ${ANALYTICS_HTML}
   ${ld}`;
 }
 
@@ -369,6 +387,16 @@ function faqHTMLBlock(faq, heading = 'Frequently Asked Questions') {
 function faqLd(faq) {
   return { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faq.map(f => ({ "@type": "Question", "name": f.question, "acceptedAnswer": { "@type": "Answer", "text": f.answer } })) };
 }
+
+// ---------- free tools and reference pages ----------
+// Reader accounts are off until accounts_url is set in data/site.json. While it is empty no page loads the
+// sign-in code, and the workspace stays on the visitor's device.
+const ACCOUNTS_URL = (fs.existsSync(path.join(ROOT, 'data/site.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/site.json'), 'utf8')).accounts_url || '' : '').replace(/\/$/, '');
+// A short hash of the new script and style files, so a deploy never mixes old and new copies.
+const ASSET_VERSION = crypto.createHash('sha1').update(['css/tools.css', 'js/workspace.js', 'js/accounts.js'].concat(fs.readdirSync(path.join(ROOT, 'js/tools')).sort().map(f => `js/tools/${f}`)).map(f => fs.readFileSync(path.join(ROOT, f))).join('\n')).digest('hex').slice(0, 8);
+const PAGE_CTX = { ROOT, BASE, YEAR, PRODUCTS, CATEGORIES, LASTMOD, STACKS, PHOTOS, TOPIC_GUIDES, guideJson: GUIDE_JSON, assetVersion: ASSET_VERSION, esc, inline, headHTML, navHTML, footerHTML, faqHTMLBlock, faqLd, updatedLine, guideH1, guideName, guideFiles, productPath, categoryPath, primaryCatOf, badSlug, fmtDate, stackPath: s => stackPath(s), referencePages: () => REF_PAGES.list };
+const REF_PAGES = require('./pages/reference-pages.js')(PAGE_CTX);
+const FREE_TOOLS = require('./pages/free-tools.js')(PAGE_CTX);
 
 // ---------- product pages ----------
 // "Deciding on X?" box: the product's own alternatives guide, its head-to-head pages, and
@@ -853,6 +881,12 @@ function renderCategoryPage(slug, cat) {
       </div>
     </div>
   </section>`;
+  })()}
+  ${(() => {
+    // Free tools and data-written guides that belong to this category.
+    const tools = FREE_TOOLS.DATA.tools.filter(t => t.categories.includes(slug)), topics = Object.keys(TOPIC_GUIDES).filter(g => TOPIC_GUIDES[g].category === slug && fs.existsSync(path.join(ROOT, 'guides', `${g}.html`)));
+    const parts = [topics.length ? `<strong>Guides by job:</strong> ${topics.map(g => `<a href="/guides/${g}.html">${esc(TOPIC_GUIDES[g].name)}</a>`).join(' · ')}` : '', tools.length ? `<strong>Free tools:</strong> ${tools.map(t => `<a href="${FREE_TOOLS.toolPath(t.slug)}">${esc(t.name)}</a>`).join(' · ')}` : ''].filter(Boolean);
+    return parts.length ? `<div class="container" style="margin-top:8px">${parts.map(p => `<p style="font-size:15px;margin:0 0 8px">${p}</p>`).join('')}</div>` : '';
   })()}
   <section class="section">
     <div class="container">
@@ -1569,7 +1603,7 @@ let GUIDE_PICKS = null;
 function guidePicks() {
   if (GUIDE_PICKS) return GUIDE_PICKS;
   GUIDE_PICKS = {};
-  for (const f of fs.readdirSync(path.join(ROOT, 'guides')).filter(f => f.endsWith('.html')).sort()) {
+  for (const f of guideFiles()) {
     const html = guideHTML(f);
     const heads = [...html.matchAll(/<h3[^>]*>\s*(\d+)\.\s/g)];
     heads.forEach((m, i) => {
@@ -1587,7 +1621,7 @@ function guidePicks() {
   return GUIDE_PICKS;
 }
 // One row per guide that has a ranked list, for the badges page.
-const rankedGuides = () => { const seen = {}; for (const f of fs.readdirSync(path.join(ROOT, 'guides')).filter(f => f.endsWith('.html')).sort()) { const n = [...guideHTML(f).matchAll(/<h3[^>]*>\s*(\d+)\.\s/g)].length; if (n) seen[f] = { guide: f.replace('.html', ''), name: guideName(f), total: n }; } return Object.values(seen).sort((a, b) => a.name.localeCompare(b.name)); };
+const rankedGuides = () => { const seen = {}; for (const f of guideFiles()) { const n = [...guideHTML(f).matchAll(/<h3[^>]*>\s*(\d+)\.\s/g)].length; if (n) seen[f] = { guide: f.replace('.html', ''), name: guideName(f), total: n }; } return Object.values(seen).sort((a, b) => a.name.localeCompare(b.name)); };
 const badgeEligible = p => p && !badSlug(p.slug) && !['unverifiable', 'defunct'].includes(p.status) && !p.not_software;
 const topPlacement = p => (badgeEligible(p) && guidePicks()[p.slug]) || null;
 
@@ -1752,6 +1786,9 @@ function renderSitemap() {
   altEntries().forEach(x => add(alternativesPath(x.slug), '0.7'));
   cmpEntries().forEach(x => add(comparePath(x.cmp.a, x.cmp.b), '0.7'));
   if ((STACKS.roles || []).length) { add(stackPath(), '0.7'); STACKS.roles.forEach(r => add(stackPath(r.slug), '0.7')); }
+  add('/free-tools/', '0.8');
+  FREE_TOOLS.DATA.tools.forEach(t => add(FREE_TOOLS.toolPath(t.slug), '0.8'));
+  REF_PAGES.list.forEach(p => add(p.path, '0.8'));
   add('/market-map.html', '0.6');
   add('/compare.html', '0.6');
   add('/integrations/', '0.6');
@@ -1784,6 +1821,13 @@ ${cats.map(c => line(`${c.name} software`, categoryPath(c.slug), `${c.product_co
 
 ## Buyer's guides
 ${guideFiles().map(f => { const cs = f.replace('.html', ''); const c = categoryBySlug(cs); return line(c ? `Best ${c.name} software for CRE` : guideH1(f), `/guides/${f}`); }).join('\n')}
+
+## Reference data
+${REF_PAGES.list.filter(p => p.path !== '/guides/').map(p => line(p.name, p.path, p.text)).join('\n')}
+
+## Free tools and calculators
+${line('All free tools', '/free-tools/')}
+${FREE_TOOLS.DATA.tools.map(t => line(t.name, FREE_TOOLS.toolPath(t.slug), t.seo_description)).join('\n')}
 
 ## Alternatives guides
 ${line('All alternatives guides', '/alternatives/')}
@@ -1851,6 +1895,9 @@ for (const role of STACKS.roles || []) {
   stackCount++;
 }
 if (stackCount) writePage(stackPath(), renderStacksHub());
+const FREE_PAGES = FREE_TOOLS.pages();
+for (const [p, html] of FREE_PAGES) writePage(p, html);
+REF_PAGES.writeIndex();
 const BADGES = writeBadges();
 writePage('/badges/', renderBadgesPage());
 
@@ -1956,6 +2003,22 @@ function injectHomeStacks() {
 }
 injectHomeStacks();
 
+// Homepage: free tools and the newest guides.
+function injectHomeTools() {
+  const picks = ['cre-software-finder', 'property-management-software-cost-calculator', 'rent-roll-analyzer', 'cre-loan-sizing-calculator', 'contract-renewal-calculator', 'software-rfp-builder'].map(s => FREE_TOOLS.DATA.tools.find(t => t.slug === s)).filter(Boolean);
+  const guides = GUIDE_JSON.slice().sort((a, b) => b.published.localeCompare(a.published) || (a.kind === b.kind ? a.short.localeCompare(b.short) : a.kind === 'explainer' ? -1 : 1)).slice(0, 8);
+  return injectBetween('index.html', '<!-- HOME-TOOLS:START -->', '<!-- HOME-TOOLS:END -->', `
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px">
+        ${picks.map(t => `<a class="product-card product-card-link" href="${FREE_TOOLS.toolPath(t.slug)}" style="display:block"><h3 style="margin:0 0 6px;font-size:16px">${esc(t.name)}</h3><div class="tagline">${esc(t.card)}</div></a>`).join('\n        ')}
+      </div>
+      <p style="margin:16px 0 0;font-size:14px"><a href="/free-tools/">See all free tools and reference pages →</a></p>
+      <h3 style="margin:32px 0 10px;font-size:18px">New guides</h3>
+      ${linkList(guides.map(g => `<a href="/guides/${g.slug}.html">${esc(g.h1)}</a>`))}
+      <p style="margin:8px 0 0;font-size:14px"><a href="/guides/">All guides →</a></p>
+      `);
+}
+injectHomeTools();
+
 function injectHomeAlternatives() {
   return injectBetween('index.html', '<!-- HOME-ALTERNATIVES:START -->', '<!-- HOME-ALTERNATIVES:END -->', `
       ${altChipsHTML()}
@@ -1977,6 +2040,7 @@ function guideRelatedHTML(catSlug) {
     ce.cmps = own.concat(ce.cmps.filter(x => !own.some(o => o.cmp === x.cmp)));
   }
   const stacks = (STACKS.roles || []).filter(r => (r.guides || []).includes(catSlug));
+  const tools = FREE_TOOLS.DATA.tools.filter(t => t.guides.includes(catSlug) || t.categories.includes(catSlug));
   const browse = `<p style="font-size:14px;margin:12px 0 0"><a href="${categoryPath(cat.slug)}">Browse all ${esc(cat.name)} software →</a> · <a href="/alternatives/">All alternatives guides</a> · <a href="/compare.html">All comparisons</a></p>`;
   return `
 <div style="max-width:800px;margin:0 auto;padding:0 20px 32px">
@@ -1987,6 +2051,7 @@ function guideRelatedHTML(catSlug) {
       ${ce.cmps.length ? `<div><h3>Head-to-head comparisons</h3>${linkList(ce.cmps.map(cmpLink))}</div>` : ''}${stacks.length ? `
       <div><h3>Starter software stacks</h3>${linkList(stacks.map(r => `<a href="${stackPath(r.slug)}">Starter stack for ${esc(r.noun)}</a>`).concat([`<a href="${stackPath()}">All starter stacks by role</a>`]))}</div>` : ''}
     </div>
+    ${tools.length ? `<p style="font-size:14.5px;margin:12px 0 0"><strong>Free tools:</strong> ${tools.map(t => `<a href="${FREE_TOOLS.toolPath(t.slug)}">${esc(t.name)}</a>`).join(' · ')}</p>` : ''}
     ${browse}
   </div>
 </div>
@@ -2093,6 +2158,10 @@ for (const [file, urlPath] of HAND_PAGES) {
   if (stamped !== html) fs.writeFileSync(abs, stamped);
 }
 
+// Reference pages read the dates recorded above, so they are written last.
+const REF_OUT = REF_PAGES.pages();
+for (const [p, html] of REF_OUT) writePage(p, html);
+
 // ---------- legacy redirects ----------
 // GitHub Pages cannot send a 301, so each retired URL in data/redirects.json gets a stub page
 // with a canonical + instant refresh to its new home (search engines treat that as a redirect).
@@ -2156,4 +2225,4 @@ fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), renderSitemap());
 fs.writeFileSync(path.join(ROOT, 'llms.txt'), renderLlmsTxt());
 saveLastmod();
 
-console.log(`Built ${productCount} product pages, ${categoryCount} category pages, ${altCount} alternatives pages + hub, ${cmpCount} comparison pages, ${HUBS.length} integration hubs, ${stackCount} starter stacks + hub, ${popCount} popular comparisons on compare.html, ${footerCount} shared footers, ${BADGES.files} badges for ${BADGES.products} products (${BADGES.top} with a Top badge), sitemap.xml, llms.txt`);
+console.log(`Built ${productCount} product pages, ${categoryCount} category pages, ${altCount} alternatives pages + hub, ${cmpCount} comparison pages, ${HUBS.length} integration hubs, ${stackCount} starter stacks + hub, ${popCount} popular comparisons on compare.html, ${footerCount} shared footers, ${BADGES.files} badges for ${BADGES.products} products (${BADGES.top} with a Top badge), ${FREE_PAGES.length} free tool pages, ${REF_OUT.length} reference pages, ${GUIDE_JSON.length} guides from data, sitemap.xml, llms.txt`);

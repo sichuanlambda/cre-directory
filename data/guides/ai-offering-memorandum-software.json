@@ -1,0 +1,428 @@
+{
+ "kind": "buyers",
+ "short": "AI Offering Memorandums",
+ "category": "crm-marketing",
+ "photo": "crm-marketing",
+ "seo_title": "AI Offering Memorandum Software for CRE Brokers",
+ "seo_description": "Compare AI tools that draft CRE offering memorandums, BOVs, flyers and pitch decks: inputs, export formats, data sources, brand control, price and error checks.",
+ "h1": "Best AI Software for Offering Memorandums, BOVs and Deal Decks",
+ "published": "2026-12-01",
+ "tldr": "For a broker who wants OMs, BOVs, flyers and listing sites from one tool, IntellCRE and Buildout are the broadest. Both take rent rolls and T-12s. Buildout also flags discrepancies in them. Henry fits teams that want pitch decks and underwriting prepared for them, with human review. CREOP and CREBuilder are lower-cost template builders with published prices and light AI. Altyst, Cactus and Minervian underwrite deals but do not write OMs. IntellCRE, Buildout and Henry publish no prices; CREOP and CREBuilder do.[^1,5,8,11]",
+ "intro": [
+  "An offering memorandum has two jobs: show the property well, and get the numbers right. AI helps with the first quickly. The second is where a broker still has to look. A wrong rent, a mismatched T-12 or a stale demographic radius ends up in front of buyers with your name on it.",
+  "This guide compares the tools that draft CRE marketing documents, and separates them from tools that only underwrite. For each, it states what the AI does, what you feed it, how you export, where its comps and demographics come from, how much you control the brand, what it costs, and how it handles mistakes. All of it comes from vendor pages and one news report read in December 2026. Nothing was tested hands on, and vendor claims are marked as such."
+ ],
+ "before": [
+  {
+   "h2": "What to Check Before You Buy",
+   "blocks": [
+    {
+     "ul": [
+      "**Inputs.** Does it read your rent roll and T-12 files, or do you type numbers into forms? IntellCRE says you upload rent rolls, T-12s and operating statements and can bring your own Excel model.[^2] Buildout says its AI reads T12s and rent rolls.[^5]",
+      "**Exports.** PDF is common. PowerPoint or print-ready files matter if your firm edits in other tools. Few vendors list formats; the table below shows what each states.",
+      "**Data sources.** Ask who supplies comps, demographics and maps, and what radius is the default. CREOP names Esri for demographics.[^10] Most others do not name a source.",
+      "**Brand control.** You want your logo, fonts, colors and legal disclaimers locked. IntellCRE and Buildout both say disclaimers are part of the brand setup.[^1][^5]",
+      "**Error handling.** Look for discrepancy flags, source tags on numbers, and whether a person reviews output. The best answer is that numbers come from a fixed formula, not from the language model.",
+      "**Price.** Many vendors publish nothing. Treat a missing price as a sales call."
+     ]
+    },
+    {
+     "note": "Every OM needs a human check against source documents. Treat AI drafts as a first pass, and have the broker of record review the final numbers, claims and disclaimers. This guide is not legal advice."
+    }
+   ]
+  },
+  {
+   "h2": "How the Tools Compare on the Details",
+   "blocks": [
+    {
+     "table": {
+      "columns": [
+       "Tool",
+       "What the AI does",
+       "Inputs",
+       "Exports it states",
+       "Comps and demographics",
+       "Error handling"
+      ],
+      "rows": [
+       [
+        "[IntellCRE](/products/intellcre/)",
+        "Drafts OMs, BOVs, decks, flyers, sites, flipbooks",
+        "Rent roll, T-12, operating statements, your Excel model, comps[^2]",
+        "PDF, print-ready PDF, flipbook, PPT, website[^2]",
+        "Says 140M records nationwide; source not named[^3]",
+        "Documents tied to your model's numbers[^1]"
+       ],
+       [
+        "[Buildout](/products/buildout/)",
+        "Drafts OMs, proposals, BOVs, flyers, emails",
+        "Deal record, T12s, rent rolls, property docs[^5]",
+        "Not stated",
+        "Not stated",
+        "Flags T12 and rent roll discrepancies[^5]"
+       ],
+       [
+        "[Henry](/products/henry/)",
+        "Builds decks, underwriting, research, buyer lists",
+        "A sentence and a rent roll; past decks and deals[^8]",
+        "Editable decks, Excel model; formats not stated[^8]",
+        "Cited market data; sources not named[^8]",
+        "Cites sources; staff curate decks[^8]"
+       ],
+       [
+        "[CREOP](/products/creop/)",
+        "Writes location summaries; templates do the rest",
+        "Property facts and your financials[^10]",
+        "PDF and website; flipbook[^11]",
+        "Esri demographics[^10]",
+        "Charts calculate from your inputs"
+       ],
+       [
+        "[CREBuilder](/products/crebuilder/)",
+        "Address autofill, OM builder",
+        "Address, photos, financials[^12]",
+        "PDF on Pro[^13]",
+        "Autofill where data is available[^12]",
+        "Not stated"
+       ]
+      ],
+      "note": "All entries are vendor statements. Blank cells mean the pages we read did not say."
+     }
+    }
+   ]
+  }
+ ],
+ "table": {
+  "columns": [
+   "Tool",
+   "Best for",
+   "Output types",
+   "Published pricing"
+  ],
+  "rows": [
+   [
+    "[IntellCRE](/products/intellcre/)",
+    "Brokers wanting OMs, BOVs and sites from your Excel model",
+    "OMs, BOVs, decks, flyers, sites, flipbooks",
+    "Not published"
+   ],
+   [
+    "[Buildout](/products/buildout/)",
+    "Teams already running CRM and listings",
+    "OMs, proposals, BOVs, flyers, sites, emails",
+    "Packages, no figures"
+   ],
+   [
+    "[Henry](/products/henry/)",
+    "Teams that want decks and underwriting prepared with review",
+    "Pitch decks, underwriting, buyer lists",
+    "Book a call"
+   ],
+   [
+    "[CREOP](/products/creop/)",
+    "Solo brokers who want a low flat price",
+    "OMs, BOVs, flyers, lease brochures, sites",
+    "$72 to $89 a month"
+   ],
+   [
+    "[CREBuilder](/products/crebuilder/)",
+    "Trying a builder free before paying",
+    "OMs, teasers, flyers, sites, deal rooms",
+    "Free; Pro from $69 a month"
+   ]
+  ],
+  "note": "Ranked by breadth of AI-drafted documents and how much each vendor says about inputs and checks."
+ },
+ "picks_h2": "The 5 Best AI Tools for CRE Offering Memorandums",
+ "picks_intro": "Ranking reflects how directly the tool drafts marketing documents, what the vendor says about inputs and checks, and how much of the price is public.",
+ "picks": [
+  {
+   "slug": "intellcre",
+   "best_for": "Brokers who want OMs, BOVs, flyers, sites and flipbooks from one set of numbers.",
+   "paras": [
+    "IntellCRE says a user uploads property data, the AI combines it with market intelligence and applies the brand, and the platform produces OMs, BOVs, proposals and pitch decks, brochures, listing websites and flipbooks.[^1] The FAQ says you bring your own data: rent rolls, T-12s and operating statements, your comps and your Excel model.[^2]",
+    "It states exports of downloadable PDF, print-ready PDF, online flipbook, PPT and a property website from the same content.[^2] Comps come from your library plus the vendor's data. Its own comparison page claims 140M records nationwide, without naming where they come from.[^3] It says deal data is not used to train AI models shared with other customers.[^4]"
+   ],
+   "good": [
+    "Widest output list: OMs, BOVs, decks, brochures, sites, flipbooks.[^1]",
+    "Your model feeds every document, which keeps the numbers consistent.[^1]",
+    "Export formats stated, including PPT.[^2]"
+   ],
+   "bad": [
+    "No published price; the pricing page showed none.",
+    "Does not say it flags errors in uploaded rent rolls or T-12s.",
+    "Comp data source not named. Claims about a competitor on its comparison page are the vendor's own."
+   ],
+   "pricing": "Not published. The comparison page mentions a free trial; the home page offers a call.[^3]"
+  },
+  {
+   "slug": "buildout",
+   "best_for": "Brokerages that want OMs built from the same record as their CRM and listings.",
+   "paras": [
+    "Buildout's AI reads property documents and the deal record, drafts OMs, proposals, BOVs, brochures, flyers and listing emails, and puts your logo, fonts, colors and disclaimers in place.[^5] You then edit the document directly. The vendor says it flags T12 and rent roll discrepancies before they reach the document.[^5] That is the clearest error check in this group.",
+    "Buildout also syndicates to 18 or more listing sites and builds property websites.[^5] It does not state export formats or its demographics source. Riverside called Buildout its portfolio company in January 2022.[^7]"
+   ],
+   "good": [
+    "Discrepancy flagging on T12s and rent rolls.[^5]",
+    "Edit the document itself; branding stays locked.[^5]",
+    "OM, website, syndication and email from one record.[^5]"
+   ],
+   "bad": [
+    "Pricing is by package with no figures.[^6]",
+    "Heavy if you only want OMs.",
+    "No export formats or demographics source stated."
+   ],
+   "pricing": "Not published. Essentials, Core and Signature each say to request pricing.[^6]"
+  },
+  {
+   "slug": "henry",
+   "best_for": "Teams that want pitch decks and underwriting prepared quickly, with staff review.",
+   "paras": [
+    "Henry is a deck and deal-prep tool more than an OM tool. From a sentence and a rent roll it builds the underwriting in Excel, picks comps from your firm's database, writes the analysis and produces a pitch deck on your brand.[^8] It says every figure cites its source and that its team curates every deck before it reaches your client.[^8]",
+    "Upstarts Media reported in July 2026 that Henry raised a $16.5 million Series A and described a median turnaround under four hours, with about 30 minutes of human review.[^9] The site does not state export formats. It lists SOC 2 Type II certification and a two-week onboarding.[^8]",
+    "For a head-to-head view, see [Henry vs IntellCRE](/compare/henry-vs-intellcre/)."
+   ],
+   "good": [
+    "Cited figures and staff curation address accuracy.[^8]",
+    "Excel model syncs to the deck.[^8]",
+    "Decks follow your firm's fonts, layout and past style.[^8]"
+   ],
+   "bad": [
+    "Quote only; book a call.[^8]",
+    "Does not name OMs among its outputs; it lists decks, writeups and data rooms.[^8]",
+    "Export formats and data sources are not named."
+   ],
+   "pricing": "Not published. Book a call."
+  },
+  {
+   "slug": "creop",
+   "best_for": "Solo brokers and small teams who want branded templates at a flat price.",
+   "paras": [
+    "CREOP builds OMs, BOVs, flyers, lease brochures and property websites from templates. AI is used for an auto-generated location summary and for writing help via ChatGPT.[^11][^10] The charts and financials calculate from the numbers you enter, including T-12, in-place and pro forma views.[^10]",
+    "Demographics come from Esri and are included in every plan. The default radii are 1, 3 and 5 miles and can be changed.[^10] The pricing page lists video links in PDFs and websites, flipbooks and deal rooms.[^11]"
+   ],
+   "good": [
+    "Esri demographics included at no extra charge.[^10]",
+    "Published flat pricing.[^11]",
+    "Unlimited OMs, BOVs and flyers on every plan.[^11]"
+   ],
+   "bad": [
+    "AI is limited to text; you enter the financials.[^10]",
+    "Does not describe checks on your inputs.",
+    "Export formats beyond PDF and website not stated."
+   ],
+   "pricing": "$89 a month, starting with $267 for the first 3 months; $72 a month billed yearly ($864); team rates $57 to $72 per user a month. Flipbooks are $29 on the monthly plan.[^11]"
+  },
+  {
+   "slug": "crebuilder",
+   "best_for": "Brokers who want to try an OM builder free before paying.",
+   "paras": [
+    "CREBuilder builds an OM and property website from an address, then adds photos and financials. Building facts, demographics and maps fill in where data is available.[^12] The site does not describe AI features, so treat it as a template builder with autofill, not an AI writer.",
+    "The free Starter plan gives 3 documents and an online preview only, with no PDF download. PDF export, share links and property websites require Pro.[^13] It includes a CRM, email blasts and NDA deal rooms.[^12]"
+   ],
+   "good": [
+    "Free plan to test layouts.[^13]",
+    "Address autofill for building facts and maps.[^12]",
+    "Pro price is published.[^13]"
+   ],
+   "bad": [
+    "No AI features described.",
+    "Autofill depends on data being available; verify every value.[^12]",
+    "PDF only export stated."
+   ],
+   "pricing": "Starter free (3 documents, no PDF). Pro $89 a month, or $69 a month billed yearly ($828). Extra broker seats are $49 a month billed monthly or $38 billed annually.[^13]"
+  }
+ ],
+ "after": [
+  {
+   "h2": "Underwriting Tools That Read OMs but Do Not Write Them",
+   "blocks": [
+    {
+     "p": "Several AI tools in the directory turn OMs, rent rolls and T-12s into models. They are useful for checking a document before it goes out, or for screening a competing listing. They do not produce a marketing OM."
+    },
+    {
+     "ul": [
+      "**Altyst.** Reads OMs, rent rolls and T-12s; tags every value with where it came from and sends disagreements to you before the model.[^14] Excel, PDF and PowerPoint exports. Individual $12 a month for 5 deals, Professional $24 for 15 deals, Team $99 for 5 seats and 75 deals.[^15]",
+      "**Cactus.** Extracts figures from the OM, rent roll and T-12 and keeps source references with numbers. It says no AI is used in the calculations.[^16] Pay as you go from $35 per credit.[^17]",
+      "**Minervian AI.** AI proposes assumptions; a deterministic engine does the cash flow math, with Excel output. Free tier with 5 lifetime deals; CRE Pro $25 per seat a month.[^18][^19]"
+     ]
+    },
+    {
+     "p": "**SharpLaunch** builds listing sites and syncs lead data to your CRM rather than writing OMs, with plans from $399 a month billed annually.[^20][^21] Two other listed tools are not assessed: Corefact sells postcards and direct mail for agents,[^22] and the TheAnalyst Pro and Intapp TermSheet sites blocked automated access."
+    }
+   ]
+  },
+  {
+   "h2": "A Review Routine for AI-Drafted OMs",
+   "blocks": [
+    {
+     "ol": [
+      "Tie the rent roll to the T-12 and to the pro forma. Differences should be explained in the document.",
+      "Recompute the cap rate and NOI from the source files, not from the draft.",
+      "Check every comp and demographic radius against the source and date.",
+      "Confirm the disclaimers and confidentiality language with the broker of record or counsel.",
+      "Keep the source files with the OM so a buyer question can be answered."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "How to Choose",
+   "blocks": [
+    {
+     "ul": [
+      "**Pick IntellCRE** if you want the broadest set of documents from your own Excel model.",
+      "**Pick Buildout** if OMs should come from the same record as your CRM and you value discrepancy flags.",
+      "**Pick Henry** if you want a team to prepare decks and underwriting and review the result.",
+      "**Pick CREOP** if you want a flat monthly price and Esri demographics.",
+      "**Pick CREBuilder** if you want to test an OM builder free.",
+      "**Add Altyst, Cactus or Minervian** only to check numbers; they do not write OMs."
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the best AI tool for writing a commercial real estate offering memorandum?",
+   "a": "IntellCRE and Buildout state the widest AI-drafted outputs, including OMs, BOVs and flyers. IntellCRE works from your own Excel model and rent roll, and Buildout flags discrepancies in T12s and rent rolls.[^1][^5]"
+  },
+  {
+   "q": "What files do I need to feed an AI OM tool?",
+   "a": "Usually a rent roll, a T-12 or operating statement, photos, and an Excel model or comps. IntellCRE lists rent rolls, T-12s and operating statements, and Buildout's AI reads T12s, rent rolls and property documents.[^2][^5]"
+  },
+  {
+   "q": "Can AI tools export an OM to PowerPoint or PDF?",
+   "a": "IntellCRE states PDF, print-ready PDF, flipbook and PPT exports.[^2] CREBuilder exports PDF on its Pro plan.[^13] Buildout and Henry do not state export formats on the pages we read."
+  },
+  {
+   "q": "Do AI OM tools make mistakes with rent rolls and numbers?",
+   "a": "They can. Buildout says it flags T12 and rent roll discrepancies before they reach the document.[^5] Altyst tags values with their source, and Cactus says its calculations use fixed formulas, not AI.[^14][^16] Always check the final numbers against source files."
+  },
+  {
+   "q": "How much does AI offering memorandum software cost?",
+   "a": "Published prices: CREOP from $72 to $89 a month, CREBuilder Pro from $69 a month, SharpLaunch from $399 a month billed annually. IntellCRE, Buildout and Henry do not publish figures.[^11][^13][^21]"
+  },
+  {
+   "q": "Where do AI OM tools get comps and demographics?",
+   "a": "CREOP uses Esri for demographics.[^10] IntellCRE says it holds 140M records nationwide but does not name the source.[^3] Henry says each figure cites its source.[^8] Ask each vendor which provider and date range feed your document."
+  },
+  {
+   "q": "Is Henry or IntellCRE better for OMs?",
+   "a": "IntellCRE lists OMs and BOVs as outputs. Henry lists decks, writeups and underwriting and has staff review its decks.[^1][^8] See the [Henry vs IntellCRE comparison](/compare/henry-vs-intellcre/) for a side-by-side view."
+  }
+ ],
+ "method": "Desk research in December 2026. We read vendor home, FAQ, security and pricing pages, a Riverside press release and one news report on Henry. We listed prices only where the vendor publishes them. Export formats, data sources and error handling are included only where a page states them; blanks mean the page was silent. TheAnalyst Pro and Intapp's TermSheet pages blocked automated access, so they are not assessed. IntellCRE's pricing page showed no figures. We did not test any product, and vendor claims about accuracy are unverified. Confirm features and prices before buying.",
+ "sources": [
+  {
+   "title": "IntellCRE home page",
+   "url": "https://intellcre.com",
+   "detail": "IntellCRE, accessed December 2026"
+  },
+  {
+   "title": "IntellCRE FAQ",
+   "url": "https://intellcre.com/faq/",
+   "detail": "IntellCRE, accessed December 2026"
+  },
+  {
+   "title": "IntellCRE: Henry AI alternative",
+   "url": "https://intellcre.com/henry-ai-alternative/",
+   "detail": "IntellCRE, accessed December 2026"
+  },
+  {
+   "title": "IntellCRE Security and Trust Center",
+   "url": "https://intellcre.com/security-trust",
+   "detail": "IntellCRE, accessed December 2026"
+  },
+  {
+   "title": "Buildout marketing platform",
+   "url": "https://www.buildout.com/platform/marketing",
+   "detail": "Buildout, accessed December 2026"
+  },
+  {
+   "title": "Buildout pricing and packages",
+   "url": "https://www.buildout.com/pricing",
+   "detail": "Buildout, accessed December 2026"
+  },
+  {
+   "title": "Riverside adds latest investment to commercial real estate software platform",
+   "url": "https://riversidecompany.com/currents/riverside-adds-latest-investment-to-commercial-real-estate-software-platform",
+   "detail": "The Riverside Company, January 19, 2022"
+  },
+  {
+   "title": "Henry home page and FAQ",
+   "url": "https://www.henry.ai",
+   "detail": "Henry AI, Inc., accessed December 2026"
+  },
+  {
+   "title": "Meet the AI startup winning over real estate's toughest customers",
+   "url": "https://www.upstartsmedia.com/p/startup-henry-ai-real-estate-series-a",
+   "detail": "Upstarts Media, July 29, 2026"
+  },
+  {
+   "title": "CREOP home page",
+   "url": "https://creop.com",
+   "detail": "CREOP, accessed December 2026"
+  },
+  {
+   "title": "CREOP plans and prices",
+   "url": "https://creop.com/pricing",
+   "detail": "CREOP, accessed December 2026"
+  },
+  {
+   "title": "CREBuilder home page",
+   "url": "https://www.crebuilder.com",
+   "detail": "CREBuilder, accessed December 2026"
+  },
+  {
+   "title": "CREBuilder pricing",
+   "url": "https://www.crebuilder.com/pricing",
+   "detail": "CREBuilder, accessed December 2026"
+  },
+  {
+   "title": "Altyst home page",
+   "url": "https://altyst.ai",
+   "detail": "Altyst, accessed December 2026"
+  },
+  {
+   "title": "Altyst pricing",
+   "url": "https://altyst.ai/pricing",
+   "detail": "Altyst, accessed December 2026"
+  },
+  {
+   "title": "Cactus home page",
+   "url": "https://www.trycactus.com",
+   "detail": "Cactus, accessed December 2026"
+  },
+  {
+   "title": "Cactus pricing",
+   "url": "https://www.trycactus.com/pricing",
+   "detail": "Cactus, accessed December 2026"
+  },
+  {
+   "title": "Minervian AI home page",
+   "url": "https://minervianai.com",
+   "detail": "Minervian AI, accessed December 2026"
+  },
+  {
+   "title": "Minervian AI pricing",
+   "url": "https://minervianai.com/pricing",
+   "detail": "Minervian AI, accessed December 2026"
+  },
+  {
+   "title": "SharpLaunch home page",
+   "url": "https://www.sharplaunch.com",
+   "detail": "SharpLaunch, accessed December 2026"
+  },
+  {
+   "title": "SharpLaunch pricing",
+   "url": "https://www.sharplaunch.com/pricing",
+   "detail": "SharpLaunch, accessed December 2026"
+  },
+  {
+   "title": "Corefact home page",
+   "url": "https://www.corefact.com",
+   "detail": "Corefact, accessed December 2026"
+  }
+ ]
+}

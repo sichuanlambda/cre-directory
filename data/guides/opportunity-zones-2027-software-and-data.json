@@ -1,0 +1,561 @@
+{
+ "kind": "explainer",
+ "short": "Opportunity Zones 2.0",
+ "category": "site-selection",
+ "photo": "land",
+ "seo_title": "Opportunity Zones 2.0: Rules, Tract Data and Software",
+ "seo_description": "The new Opportunity Zone map starts January 1, 2027: what Treasury designated, what changed, year-end deadlines, official tract data and software.",
+ "h1": "Opportunity Zones 2.0 Explained: New Tracts, New Rules and the Software That Helps",
+ "published": "2026-12-01",
+ "tldr": "The new map is final. On November 5, 2026 Treasury designated 6,576 census tracts, 2,594 of them rural, effective January 1, 2027 through December 31, 2036.[^2,3] The old zones do not end this year: they run through December 31, 2028, or December 31, 2027 in Puerto Rico.[^4] From January 1, a new investment gets five years of deferral, a 10 percent basis step-up (30 percent in a rural fund) and a 10-year exclusion capped at year 30.[^1] The tightest deadline is December 31, 2026 for projects in old zones that are not on the new list. Get tracts from Treasury's workbook: no listed product we could check says it has loaded the 2027 tracts.",
+ "intro": [
+  "This guide is for developers and investors who need to know which rules apply to a deal that closes around January 1, 2027, where the official tract list is, and which software can help. Everything was checked on December 1, 2026.",
+  "It is not tax, legal or investment advice. Parts of the new law still have no final rules, and the IRS was taking comments until November 23, 2026.[^12] Confirm every point with your own tax adviser."
+ ],
+ "before": [
+  {
+   "h2": "Where the Redesignation Stands",
+   "blocks": [
+    {
+     "p": "Every step in the first round is done."
+    },
+    {
+     "table": {
+      "columns": [
+       "Date",
+       "What happened"
+      ],
+      "rows": [
+       [
+        "July 4, 2025",
+        "Public Law 119-21 made the incentive permanent, with new designations every ten years.[^1]"
+       ],
+       [
+        "April 6, 2026",
+        "Treasury published 25,332 eligible tracts, 8,334 of them rural.[^3]"
+       ],
+       [
+        "July 1 to October 28, 2026",
+        "Nomination window: 90 days, plus a 30-day extension for states that asked.[^2]"
+       ],
+       [
+        "November 5, 2026",
+        "Treasury announced that all 6,576 nominated tracts were designated, across all 50 states, the territories and DC.[^3]"
+       ],
+       [
+        "November 13, 2026",
+        "IRS released Notice 2026-67, the list it must follow, with an ID for each zone.[^2,34]"
+       ],
+       [
+        "January 1, 2027",
+        "New zones take effect. They end December 31, 2036.[^2]"
+       ],
+       [
+        "December 31, 2028",
+        "Old (2018) zones end, except Puerto Rico, which ends December 31, 2027.[^4]"
+       ]
+      ],
+      "note": "Treasury also found 130 more eligible tracts, 28 of them rural, that were not on the April list.[^2,3]"
+     }
+    },
+    {
+     "p": "A state could nominate up to 25 percent of its eligible tracts, or 25 tracts if it had fewer than 100 eligible ones.[^5] We counted the rows in Notice 2026-67 and got the same 6,576 and 2,594 that Treasury announced, across 56 jurisdictions. HUD's page says 6,575.[^16]"
+    },
+    {
+     "table": {
+      "columns": [
+       "State",
+       "2027 zones",
+       "Rural"
+      ],
+      "rows": [
+       [
+        "California",
+        "620",
+        "106"
+       ],
+       [
+        "Texas",
+        "608",
+        "184"
+       ],
+       [
+        "New York",
+        "430",
+        "124"
+       ],
+       [
+        "Florida",
+        "342",
+        "98"
+       ],
+       [
+        "Ohio",
+        "260",
+        "96"
+       ],
+       [
+        "Illinois",
+        "240",
+        "78"
+       ]
+      ],
+      "note": "Largest six, from our count of the appendix to Notice 2026-67. Agency pages agree where we could check: California GO-Biz (620), the Texas Governor (608, in 106 counties), Ohio (260) and New Mexico (65).[^19,18,21,20]"
+     }
+    }
+   ]
+  },
+  {
+   "h2": "The Tighter Eligibility Test",
+   "blocks": [
+    {
+     "p": "The old test borrowed the New Markets Tax Credit definition: a poverty rate of at least 20 percent, or median family income at or below 80 percent of the area or state figure.[^6] The new law writes its own, narrower test.[^1]"
+    },
+    {
+     "ul": [
+      "**Income route.** Median family income of no more than 70 percent of the metro figure, or of the statewide figure outside a metro area.[^1]",
+      "**Poverty route.** A poverty rate of at least 20 percent, and median family income of no more than 125 percent of the same benchmark.[^1]",
+      "**No more contiguous tracts.** A tract can no longer qualify only because it sits next to one that does.[^1]",
+      "**Puerto Rico.** The old blanket designation is repealed. The island now gets the same 25 percent limit as everyone else.[^5]"
+     ]
+    },
+    {
+     "p": "Eligibility was measured with 2020 to 2024 American Community Survey data.[^2]"
+    }
+   ]
+  },
+  {
+   "h2": "What an Investor Gets, Old Rules and New",
+   "blocks": [
+    {
+     "table": {
+      "columns": [
+       "",
+       "Invested by December 31, 2026",
+       "Invested on or after January 1, 2027"
+      ],
+      "rows": [
+       [
+        "Deferral ends",
+        "Sale or exchange, another inclusion event, or December 31, 2026, whichever is first[^4]",
+        "Sale or exchange, another inclusion event, or five years after the investment, whichever is first[^4]"
+       ],
+       [
+        "Basis step-up",
+        "10 percent at 5 years, 15 percent in total at 7 years[^7]",
+        "10 percent at 5 years. No 7-year step[^1]"
+       ],
+       [
+        "Rural fund step-up",
+        "None",
+        "30 percent at 5 years[^1]"
+       ],
+       [
+        "10-year hold",
+        "Basis steps up to market value at sale[^7]",
+        "Same, but frozen at market value 30 years after the investment[^1]"
+       ]
+      ],
+      "note": "The old step-ups are out of reach for money invested now, because the deferred gain is taxed on December 31, 2026 whatever the holding period."
+     }
+    },
+    {
+     "p": "A simple illustration: a $1,000,000 gain put into a regular fund in March 2027 and held is taxed in 2032 on $900,000, as long as the investment is worth at least that much. In a rural fund it would be $700,000."
+    },
+    {
+     "h3": "What rural means, and the 50 percent rule"
+    },
+    {
+     "p": "A rural area is anywhere outside a city or town of more than 50,000 people and any urbanized area next to one.[^1] A qualified rural opportunity fund must hold at least 90 percent of its assets in property in zones made up entirely of rural area.[^1] Each 2027 zone carries an ID that starts with R for rural or N for non-rural, so you do not have to work it out.[^2]"
+    },
+    {
+     "p": "To count as substantially improved, additions to a building's basis must exceed 100 percent of its starting basis within 30 months. In an entirely rural zone the bar is 50 percent.[^8] That change took effect on July 4, 2025 and already applies in 3,309 of the 2018 zones that Treasury classed as rural.[^8] Land under a building used in the business generally does not have to be improved, but unimproved or minimally improved land does.[^7]"
+    }
+   ]
+  },
+  {
+   "h2": "Money and Projects That Straddle December 31, 2026",
+   "blocks": [
+    {
+     "p": "Notice 2026-40 sets out the transition rules Treasury plans to propose. Four situations come up most."
+    },
+    {
+     "ul": [
+      "**You already hold a fund investment.** The remaining deferred gain is included in the tax year that contains December 31, 2026. You cannot roll that same gain into a new fund. You keep the right to the 10-year election if you go on meeting the rules.[^4]",
+      "**You realized a gain in 2026 but have not invested it.** If you invest on or after January 1, 2027 and inside your 180 days, the new rules apply.[^4] By our count, a direct gain realized on July 6, 2026 reaches day 180 on January 1, 2027. Partners and S corporation shareholders can have later start dates.[^7]",
+      "**You own a project in an old zone.** Property bought on time can go on treating an expired zone as a zone through December 31, 2047 for the use test.[^4]",
+      "**You want to buy more property in an old zone that is not on the new list.** Property acquired after December 31, 2026 generally cannot qualify. There are two exceptions: ordinary replacements, and purchases under a written working capital plan.[^4]"
+     ]
+    },
+    {
+     "note": "**The year-end test for old-zone projects.** The working capital exception needs all of this: a written plan adopted by December 31, 2026, at least 10 percent of the plan's estimated capital received by the business by that date, and at least 5 percent spent by that date. Amounts required under a binding agreement signed before January 1, 2027 count as spent. Later purchases must follow the plan.[^4]"
+    },
+    {
+     "p": "New zones have a trap of their own. Business property must be bought after the zone's applicable start date, which is January 1, 2027.[^1,4] Buying the land or building in December 2026 because the tract is on the new list can therefore put the property on the wrong side of the line. Ask counsel before closing early."
+    },
+    {
+     "p": "Watch for wrong dates. An article on Cotality's site, for example, says the current map expires on December 31, 2026.[^28] Notice 2026-40 gives December 31, 2028.[^4]"
+    }
+   ]
+  },
+  {
+   "h2": "Reporting and Penalties",
+   "blocks": [
+    {
+     "p": "Fund reporting is now a legal duty with a daily penalty. It applies to tax years that begin after July 4, 2025, so for a calendar-year fund the first year covered is 2026.[^1]"
+    },
+    {
+     "ul": [
+      "**Funds (section 6039K).** An annual electronic return with total assets and zone property on each test date, the NAICS code and census tract for each business, owned and leased property values, approximate housing units, and employee counts in ranges.[^1]",
+      "**Businesses below the fund (section 6039L).** A written statement that gives the fund what it needs to file.[^1]",
+      "**Investors.** A statement from the fund when they dispose of an interest, plus their own Form 8997 for the year.[^1,35]",
+      "**Zone IDs.** The ID in Notice 2026-67 is the identifier to use in these reports.[^2]"
+     ]
+    },
+    {
+     "table": {
+      "columns": [
+       "Fund return due in",
+       "Per day",
+       "Cap per return",
+       "Cap for a large fund",
+       "If disregard is intentional"
+      ],
+      "rows": [
+       [
+        "2027[^10]",
+        "$510",
+        "$10,000",
+        "$51,000 if gross assets exceed $10,230,000",
+        "$2,550 a day, capped at $51,000 or $255,000"
+       ],
+       [
+        "2028[^11]",
+        "$520",
+        "$10,000",
+        "$52,000 if gross assets exceed $10,560,000",
+        "$2,640 a day, capped at $52,000 or $264,000"
+       ]
+      ],
+      "note": "These are the penalties for failing to file a complete and correct return. The separate penalty for missing the 90 percent asset test still applies."
+     }
+    },
+    {
+     "p": "The detailed reporting rules are proposed, not final. They were published on September 11, 2026, would put the new data on an updated Form 8996, would require a fund to certify by its first return, and reserve the rural fund rules for later.[^9] We found no final version as of December 1, 2026."
+    }
+   ]
+  },
+  {
+   "h2": "Official Tract Data and Maps",
+   "blocks": [
+    {
+     "ul": [
+      "**The list.** [Treasury's workbook](https://home.treasury.gov/system/files/131/OZ2-Designations-2027-Data-Transparency-10302026.xlsx) has one row per tract: the 11-digit tract number, zone ID, state, county and rural status.[^15] Notice 2026-67 is the same list in PDF and is what the IRS follows. Treasury says its web page cannot be relied on to support a return position.[^2,14]",
+      "**The map.** The [CDFI Fund page](https://www.cdfifund.gov/opportunity-zones) links to the full list and to the map of zones in its CIMS mapping system.[^13]",
+      "**Address to tract.** The CDFI Fund will not confirm a single property. It points people to the Census Bureau's online geocoder to find the tract, then to the list.[^13]",
+      "**State files.** California publishes a workbook and an interactive map of its tracts. Texas posts a map and a PDF list. Ohio published a map layer built from Treasury's file.[^19,18,21]"
+     ]
+    },
+    {
+     "p": "Two data traps cause most errors. First, the two maps use different tract lines. The 2018 zones are frozen on 2010 census boundaries,[^8,17] and the 2027 list uses 2020 census tract numbers.[^2] Mixing the two will mislabel parcels. Second, Connecticut tracts are listed under planning regions (codes that start 09110, for example) and not the former counties, so a join on county-based codes will drop them.[^2]"
+    }
+   ]
+  }
+ ],
+ "after": [
+  {
+   "h2": "What Software Can and Cannot Do Today",
+   "blocks": [
+    {
+     "p": "We read the public pages of listed parcel, mapping and fund tools for a statement that the 2027 tracts are loaded. None of the pages we could read makes one. That may change within weeks, so ask for a test: pick three tracts from the Treasury workbook, one of them rural, and have the vendor show them."
+    },
+    {
+     "table": {
+      "columns": [
+       "Tool",
+       "What its site says",
+       "2027 tracts stated?"
+      ],
+      "rows": [
+       [
+        "[Regrid](/products/regrid/)",
+        "A zone flag and a zone tract number defined as of December 2018. It also has a 2020 census tract field on parcels that can be queried by API[^22]",
+        "No. The 2020 tract field is the one to join to the Treasury list"
+       ],
+       [
+        "[PropertyRadar](/products/propertyradar/)",
+        "Build a zone list by typing census tracts into a filter. Its help text still points to the 2018 IRS notice[^23]",
+        "No. You supply the tracts"
+       ],
+       [
+        "[Reonomy](/products/reonomy/)",
+        "Filters by zone across 8,764 zones, the 2018 map. Notes that new zones take effect January 1, 2027[^24]",
+        "No"
+       ],
+       [
+        "[LandGate](/products/landgate/)",
+        "Announced a zone layer on June 22, before the new tracts were named[^25]",
+        "Not stated"
+       ],
+       [
+        "[Land id](/products/land-id/)",
+        "Lists an Opportunity Zones layer[^26]",
+        "Not stated"
+       ],
+       [
+        "[Esri](/products/esri/)",
+        "Living Atlas layer with data current to December 14, 2018, checked each year. State agencies have posted 2027 layers on ArcGIS Online[^27,21]",
+        "Not in that layer"
+       ],
+       [
+        "[Cotality](/products/corelogic/)",
+        "Markets parcel-level zone analysis for the transition[^28]",
+        "Not stated"
+       ],
+       [
+        "[Plotzy](/products/Plotzy/)",
+        "Parcel search by location, lot size, zoning and owner type, with owner contacts. The pages we read do not mention Opportunity Zones[^32]",
+        "No. Use it to check zoning and owners once you know the tract"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Demographic data no longer decides eligibility, since the zones are set. It still helps with demand and rents. [PolicyMap](https://policymap.com/blog/opportunity-zones-2-0), which is not listed in this directory, had loaded the eligible tracts and said it would add the final designations.[^33]"
+    },
+    {
+     "h3": "Fund administration and investor portals"
+    },
+    {
+     "p": "[Covercy](/products/covercy/) is the only listed fund platform we found with a current page on the new rules. It describes keeping capital accounts, entry dates and holding periods in one system for ten years and delivering K-1s through the investor portal.[^29] [Agora](/products/agora-real-estate/) offers capital account tracking and K-1 distribution through fund administration partners.[^30] [Juniper Square](/products/juniper-square/) sells fund accounting and investor services with its portal.[^31]"
+    },
+    {
+     "p": "None of those pages says the product runs the 90 percent asset test, produces Form 8996, or collects the new section 6039K data such as tract, NAICS code, housing units and employee ranges. Plan to keep those in a workbook, or with an administrator or accountant who takes them on in writing. See also the [crowdfunding and investing](/guides/crowdfunding-investing.html) and [site selection](/guides/site-selection.html) guides."
+    }
+   ]
+  },
+  {
+   "h2": "A Working Checklist",
+   "blocks": [
+    {
+     "ol": [
+      "Geocode the property and write down its 2020 tract number, and its 2010 tract number if an old zone matters.",
+      "Check the number against Notice 2026-67 and note whether the ID starts with R or N.",
+      "Write down the dates of the gain, the investment and the acquisition. They decide which rules apply.",
+      "For an old-zone project that is not on the new list, get the working capital plan, the 10 percent funding and the 5 percent spending documented before December 31, 2026.",
+      "Set up the reporting file now: tract, zone ID, NAICS code, owned and leased values on each test date, units and employees.",
+      "Ask each vendor which map its layer shows, when it was updated, and whether it flags rural zones."
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "When do the new Opportunity Zones take effect?",
+   "a": "January 1, 2027. Treasury announced 6,576 designated census tracts on November 5, 2026, and they stay in effect through December 31, 2036.[^2,3]"
+  },
+  {
+   "q": "Do the old Opportunity Zones expire at the end of 2026?",
+   "a": "No. IRS Notice 2026-40 says the 2018 zones end on December 31, 2028, and Puerto Rico's on December 31, 2027. After December 31, 2026, newly acquired property in an old zone that was not redesignated generally cannot qualify, with limited exceptions.[^4]"
+  },
+  {
+   "q": "What happens to an Opportunity Fund investment I already made?",
+   "a": "The remaining deferred gain is included in income for the tax year that contains December 31, 2026, and it cannot be deferred again. You can still make the 10-year election later if you keep meeting the requirements.[^4]"
+  },
+  {
+   "q": "What is a qualified rural opportunity fund?",
+   "a": "A fund that holds at least 90 percent of its assets in property in zones made up entirely of rural area. Investments held five years get a 30 percent basis step-up on the deferred gain, compared with 10 percent in other funds. In those zones the substantial improvement test is 50 percent of basis, not 100 percent.[^1]"
+  },
+  {
+   "q": "How do I check whether an address is in a 2027 Opportunity Zone?",
+   "a": "Use the Census Bureau's geocoder to get the census tract, then look the tract up in Treasury's workbook or IRS Notice 2026-67. The CDFI Fund publishes a map but says it cannot confirm whether a specific investment is in a zone.[^13]"
+  },
+  {
+   "q": "Which software already has the 2027 Opportunity Zone tracts?",
+   "a": "As of December 1, 2026, none of the listed products whose public pages we could read states that the 2027 tracts are loaded. Regrid's zone fields are documented as the 2018 definition, but its parcels carry a 2020 census tract number that can be matched to Treasury's list.[^22]"
+  },
+  {
+   "q": "What are the penalties for not filing Opportunity Fund reports?",
+   "a": "For returns due in 2027, $510 a day up to $10,000 per return, or $51,000 for a fund with gross assets above $10,230,000. Intentional disregard costs more.[^10]"
+  }
+ ],
+ "method": "Built from primary sources in December 2026: the statute, IRS notices and revenue procedures, the proposed reporting rules, and Treasury, CDFI Fund, HUD and state agency pages. State counts are our own tally of the appendix to Notice 2026-67, checked against Treasury's totals. The 180-day example is our arithmetic. Vendor statements come from each vendor's own public pages; we did not log in to or run any product. Six state agency sites (Florida, Kansas, Washington, Missouri, Massachusetts, West Virginia) and Crexi, LoopNet, CoStar, PropertyShark, InvestNext and Dealpath blocked automated checks, so nothing is claimed about them. We found no final rules on reporting, rural funds or the transition. The IRS FAQ page still describes the old rules in places. Nothing here is tax, legal or investment advice.",
+ "sources": [
+  {
+   "title": "Public Law 119-21, section 70421 (139 Stat. 223)",
+   "url": "https://www.congress.gov/119/plaws/publ21/PLAW-119publ21.htm",
+   "detail": "Congress.gov, enacted July 4, 2025"
+  },
+  {
+   "title": "Notice 2026-67, Designated Qualified Opportunity Zones under Section 1400Z-1",
+   "url": "https://www.irs.gov/pub/irs-drop/n-26-67.pdf",
+   "detail": "IRS, November 2026"
+  },
+  {
+   "title": "Treasury, IRS Announce Opportunity Zones Designations for Over 6,500 Communities",
+   "url": "https://home.treasury.gov/news/press-releases/sb0682/",
+   "detail": "US Treasury, November 5, 2026"
+  },
+  {
+   "title": "Notice 2026-40, Transitional Guidance on Qualified Opportunity Zones",
+   "url": "https://www.irs.gov/pub/irs-drop/n-26-40.pdf",
+   "detail": "IRS, 2026-28 I.R.B. 33"
+  },
+  {
+   "title": "Rev. Proc. 2026-14, nominating tracts effective January 1, 2027",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-26-14.pdf",
+   "detail": "IRS, 2026-20 I.R.B. 910"
+  },
+  {
+   "title": "26 U.S.C. 45D, low-income community definition used by the old test",
+   "url": "https://www.law.cornell.edu/uscode/text/26/45D",
+   "detail": "Cornell LII"
+  },
+  {
+   "title": "Opportunity Zones Frequently Asked Questions",
+   "url": "https://www.irs.gov/credits-deductions/opportunity-zones-frequently-asked-questions",
+   "detail": "IRS, page last reviewed September 14, 2026"
+  },
+  {
+   "title": "Notice 2025-50, Substantial Improvement of Property in Rural Areas",
+   "url": "https://www.irs.gov/pub/irs-drop/n-25-50.pdf",
+   "detail": "IRS, September 30, 2025"
+  },
+  {
+   "title": "REG-116506-25, proposed rules on QOF information reporting and certification",
+   "url": "https://public-inspection.federalregister.gov/2026-18574.pdf",
+   "detail": "Federal Register, September 11, 2026 (91 FR 57968)"
+  },
+  {
+   "title": "Rev. Proc. 2025-32, inflation-adjusted items, section 4.59",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+   "detail": "IRS"
+  },
+  {
+   "title": "Rev. Proc. 2026-35, inflation-adjusted items for 2027",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+   "detail": "IRS, November 2026"
+  },
+  {
+   "title": "Notice 2026-55, Request for Additional Comments on Issues under Section 1400Z-2",
+   "url": "https://www.irs.gov/pub/irs-drop/n-26-55.pdf",
+   "detail": "IRS, 2026"
+  },
+  {
+   "title": "Opportunity Zones Resources",
+   "url": "https://www.cdfifund.gov/opportunity-zones",
+   "detail": "CDFI Fund, updated November 5, 2026"
+  },
+  {
+   "title": "Qualified Opportunity Zones data transparency page",
+   "url": "https://home.treasury.gov/policy-issues/tax-policy/data-transparency/qualified-opportunity-zones",
+   "detail": "US Treasury"
+  },
+  {
+   "title": "2027 QOZ designations workbook (xlsx)",
+   "url": "https://home.treasury.gov/system/files/131/OZ2-Designations-2027-Data-Transparency-10302026.xlsx",
+   "detail": "US Treasury"
+  },
+  {
+   "title": "Opportunity Zones",
+   "url": "https://www.hud.gov/opportunity-zones",
+   "detail": "HUD"
+  },
+  {
+   "title": "Announcement 2021-10, zone boundaries unaffected by the 2020 census",
+   "url": "https://www.irs.gov/pub/irs-drop/a-21-10.pdf",
+   "detail": "IRS"
+  },
+  {
+   "title": "Opportunity Zones",
+   "url": "https://gov.texas.gov/business/page/opportunity-zones",
+   "detail": "Office of the Texas Governor"
+  },
+  {
+   "title": "Opportunity Zones in California",
+   "url": "https://business.ca.gov/resources/infrastructure-development/opportunity-zones-in-california/",
+   "detail": "California GO-Biz"
+  },
+  {
+   "title": "Opportunity Zones 2.0",
+   "url": "https://edd.newmexico.gov/programs-and-services/opportunity-zones/",
+   "detail": "New Mexico Economic Development Department"
+  },
+  {
+   "title": "Ohio 2027 Qualified Opportunity Zones layer",
+   "url": "https://www.arcgis.com/home/item.html?id=96650bab12fe4db7a2e10f2b832a6305",
+   "detail": "Ohio Department of Development, November 2026"
+  },
+  {
+   "title": "Related Geographies, parcel schema reference",
+   "url": "https://support.regrid.com/docs/related-geographies",
+   "detail": "Regrid"
+  },
+  {
+   "title": "Opportunity Zone Quick List",
+   "url": "https://www.propertyradar.com/lists/opportunity-zones",
+   "detail": "PropertyRadar"
+  },
+  {
+   "title": "Off market properties, search by Opportunity Zone",
+   "url": "https://www.reonomy.com/resources/off-market-properties/",
+   "detail": "Reonomy"
+  },
+  {
+   "title": "Navigating Opportunity Zones 2.0: What Data Center Developers Need to Know",
+   "url": "https://www.landgate.com/news/navigating-opportunity-zones-2-0-what-data-center-developers-need-to-know",
+   "detail": "LandGate, June 22"
+  },
+  {
+   "title": "Parcel data and map layers",
+   "url": "https://id.land/product/parcel-data",
+   "detail": "Land id"
+  },
+  {
+   "title": "Qualified Opportunity Zones feature layer",
+   "url": "https://www.arcgis.com/home/item.html?id=c28056bb1d374d35936224b20f951b4a",
+   "detail": "Esri Living Atlas, Federal User Community"
+  },
+  {
+   "title": "From policy to progress: Maximizing opportunity zones before the 2027 transition",
+   "url": "https://www.cotality.com/resources/from-policy-to-progress",
+   "detail": "Cotality"
+  },
+  {
+   "title": "Qualified Opportunity Funds and OZ 2.0: What the 2025 Tax Law Changed",
+   "url": "https://www.covercy.com/qualified-opportunity-funds-gp-guide/",
+   "detail": "Covercy"
+  },
+  {
+   "title": "Fund administration",
+   "url": "https://agorareal.com/fund-administration/",
+   "detail": "Agora"
+  },
+  {
+   "title": "Fund administration",
+   "url": "https://www.junipersquare.com/administration/fund-administration",
+   "detail": "Juniper Square"
+  },
+  {
+   "title": "Site Selection",
+   "url": "https://www.plotzy.ai/site-selection",
+   "detail": "Plotzy"
+  },
+  {
+   "title": "Opportunity Zones 2.0 Are Coming: Here Is How PolicyMap Can Help",
+   "url": "https://policymap.com/blog/opportunity-zones-2-0",
+   "detail": "PolicyMap"
+  },
+  {
+   "title": "IRS GuideWire bulletin on Notice 2026-67",
+   "url": "https://content.govdelivery.com/accounts/USIRS/bulletins/432c030",
+   "detail": "IRS, November 13, 2026"
+  },
+  {
+   "title": "About Form 8997, Initial and Annual Statement of QOF Investments",
+   "url": "https://www.irs.gov/forms-pubs/about-form-8997",
+   "detail": "IRS"
+  }
+ ]
+}

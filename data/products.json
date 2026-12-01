@@ -7419,7 +7419,7 @@
       "Various city platforms"
     ],
     "company": {
-      "name": "OpenCounter",
+      "name": "Accela (acquired OpenCounter in 2024)",
       "founded": 2012,
       "headquarters": "San Francisco, CA",
       "employees": "20-50",
@@ -7444,7 +7444,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "opencounter.com",
@@ -12782,21 +12782,24 @@
     ],
     "pricing": {
       "model": "Subscription",
-      "starting_price": null,
+      "starting_price": "$167/user/month",
       "billing_options": [],
       "free_trial": false,
       "free_tier": false,
       "plans": [
         {
-          "name": "Standard",
-          "price": "Contact for pricing",
-          "period": "per appraiser/month",
-          "features": [
-            "Database",
-            "Report templates",
-            "Data integrations",
-            "Assignment tracking"
-          ]
+          "name": "Essentials",
+          "price": "$167/user/month",
+          "description": "Annual contract."
+        },
+        {
+          "name": "Professional",
+          "price": "$417/user/month",
+          "description": "Annual contract."
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom"
         }
       ]
     },
@@ -12856,7 +12859,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "valcre.com",
@@ -23030,14 +23033,14 @@
     ],
     "pricing": {
       "model": "Per unit/month",
-      "starting_price": null,
+      "starting_price": "Free; paid plans from $30/month for one unit",
       "billing_options": [],
-      "free_trial": false,
-      "free_tier": false,
+      "free_trial": true,
+      "free_tier": true,
       "plans": [
         {
           "name": "Basic",
-          "price": "$2/unit/month",
+          "price": "$28/month plus $2/unit",
           "period": "monthly",
           "features": [
             "Rent collection",
@@ -23048,7 +23051,7 @@
         },
         {
           "name": "Essential",
-          "price": "$20/unit/month",
+          "price": "$28/month plus $20/unit",
           "period": "monthly",
           "features": [
             "Everything in Basic",
@@ -23059,7 +23062,7 @@
         },
         {
           "name": "Complete",
-          "price": "$68/unit/month",
+          "price": "$28/month plus $58/unit",
           "period": "monthly",
           "features": [
             "Everything in Essential",
@@ -23128,7 +23131,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "hemlane.com",
@@ -32248,7 +32251,7 @@
       }
     ],
     "company": {
-      "name": "CommissionTrac",
+      "name": "Yardi (acquired CommissionTrac in 2020)",
       "founded": 2015,
       "headquarters": "Austin, TX",
       "employees": "10-20",
@@ -32272,7 +32275,7 @@
         "brokerage accounting"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "commissiontrac.com",
@@ -33042,13 +33045,19 @@
     ],
     "pricing": {
       "model": "Enterprise",
-      "starting_price": null,
+      "starting_price": "$39,782 per 12 months (AWS Marketplace listing)",
       "billing_options": [
         "Annual"
       ],
       "free_trial": false,
       "free_tier": false,
-      "plans": []
+      "plans": [
+        {
+          "name": "AWS Marketplace listing",
+          "price": "$39,782 per 12 months",
+          "description": "One production environment, up to 20 users, sold by IBM Software. Larger configurations cost more."
+        }
+      ]
     },
     "screenshots": [
       {
@@ -33115,7 +33124,7 @@
         "facility management software"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "ibm.com",
@@ -35539,7 +35548,19 @@
     "pricing": {
       "model": "Subscription",
       "free_trial": false,
-      "free_tier": false
+      "free_tier": false,
+      "starting_price": "$649/year",
+      "plans": [
+        {
+          "name": "Appraiser membership",
+          "price": "$649/year"
+        },
+        {
+          "name": "Company membership",
+          "price": "$849/year",
+          "description": "2 licenses, $49 for each extra license."
+        }
+      ]
     },
     "pros": [
       "Backed by First American, with a long history in the appraisal industry",
@@ -35568,7 +35589,7 @@
       "Residential"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-01",
     "status": "active",
     "enriched": true
   },
@@ -36392,7 +36413,25 @@
     "pricing": {
       "model": "Subscription",
       "free_trial": true,
-      "free_tier": false
+      "free_tier": false,
+      "starting_price": "$49/month",
+      "plans": [
+        {
+          "name": "Silver",
+          "price": "$49/month",
+          "description": "Per signing appraiser."
+        },
+        {
+          "name": "Gold",
+          "price": "$69/month",
+          "description": "Per signing appraiser."
+        },
+        {
+          "name": "Platinum",
+          "price": "$99/month",
+          "description": "Per signing appraiser."
+        }
+      ]
     },
     "pros": [
       "Complete report-writing toolkit: comps, images, sketching, and signatures in one suite",
@@ -36420,7 +36459,7 @@
       "Residential"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-01",
     "status": "active",
     "enriched": true
   },
@@ -39356,14 +39395,19 @@
     ],
     "pricing": {
       "model": "Subscription",
-      "starting_price": "$89/month",
+      "starting_price": "$99/month",
       "free_trial": true,
       "free_tier": false,
       "plans": [
         {
-          "name": "Single User Unlimited",
-          "price": "$89/month",
-          "description": "Unlimited use for one appraiser; Express and Pro versions offered, multi-user and annual pricing by inquiry."
+          "name": "Core",
+          "price": "$99/month",
+          "description": "Per appraiser."
+        },
+        {
+          "name": "Complete",
+          "price": "$149/month",
+          "description": "Per appraiser."
         }
       ]
     },
@@ -39393,7 +39437,7 @@
       "Residential"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-01",
     "status": "active",
     "enriched": true
   },
@@ -46331,7 +46375,20 @@
     "pricing": {
       "model": "Subscription",
       "free_trial": true,
-      "free_tier": false
+      "free_tier": false,
+      "starting_price": "$199/month (billed annually)",
+      "plans": [
+        {
+          "name": "Regional",
+          "price": "$299/month, or $199/month billed annually",
+          "description": "3 counties monthly, 5 counties on annual billing, with a monthly allowance of owner contact credits."
+        },
+        {
+          "name": "National",
+          "price": "$499/month, or $349/month billed annually",
+          "description": "Larger allowance of owner contact credits."
+        }
+      ]
     },
     "pros": [
       "Predictive seller scoring focuses outreach rather than raw data dumps",
@@ -46362,7 +46419,7 @@
       "Multifamily"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-01",
     "status": "active",
     "enriched": true
   },
@@ -53707,9 +53764,27 @@
       }
     ],
     "pricing": {
-      "model": "Quote-based",
+      "model": "Subscription",
       "free_trial": false,
-      "free_tier": false
+      "free_tier": false,
+      "starting_price": "$400/month (plus setup fee)",
+      "plans": [
+        {
+          "name": "Syndication / SPV",
+          "price": "$400/month",
+          "description": "$2,000 setup, 4 SPVs. Attorney fees extra."
+        },
+        {
+          "name": "Customizable Fund",
+          "price": "From $600/month",
+          "description": "$8,500 setup and training. Attorney fees extra."
+        },
+        {
+          "name": "Premium",
+          "price": "$700/month",
+          "description": "5 SPVs. Attorney fees extra."
+        }
+      ]
     },
     "pros": [
       "Customizable Fund structure supports multiple deals and asset classes in a single vehicle",
@@ -53730,14 +53805,14 @@
     "domain": "avestorinc.com",
     "is_verified": false,
     "is_featured": false,
-    "pricing_model": "Quote-based",
+    "pricing_model": "Subscription",
     "is_free": false,
     "property_types": [
       "Commercial",
       "Multifamily"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-01",
     "status": "active",
     "enriched": true
   },
@@ -64423,24 +64498,28 @@
       "free_tier": false,
       "plans": [
         {
-          "name": "Lite",
+          "name": "Construction Lending: Lite",
           "price": "$120 per draw",
           "description": "Document management, budget tracking, draw approval workflows."
         },
         {
-          "name": "Standard",
+          "name": "Construction Lending: Standard",
           "price": "$170 per draw",
           "description": "Adds automated rules, basic project management and an inspector portal."
         },
         {
-          "name": "Premium",
+          "name": "Construction Lending: Premium",
           "price": "$215 per draw",
           "description": "Adds advanced project management, cash flow projections, HUD forms and a borrower portal."
         },
         {
-          "name": "Homebuilder",
-          "price": "Custom",
-          "description": "Revolving facilities, priced to the portfolio."
+          "name": "Construction Lending: Homebuilder",
+          "price": "Custom"
+        },
+        {
+          "name": "Development",
+          "price": "$375, $595 or $840 per project per month",
+          "description": "For developers, billed annually, $15,000 minimum annual contract. Pre-development projects are free."
         }
       ]
     },
@@ -64471,7 +64550,7 @@
       "Multifamily"
     ],
     "review_count": 0,
-    "last_updated": "2026-10-22",
+    "last_updated": "2026-12-01",
     "status": "active",
     "enriched": true
   },

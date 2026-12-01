@@ -1,0 +1,482 @@
+{
+ "kind": "buyers",
+ "short": "Lease Accounting",
+ "category": "accounting-finance",
+ "photo": "accounting-finance",
+ "seo_title": "Best Lease Accounting Software for ASC 842, IFRS 16, GASB 87",
+ "seo_description": "Seven lease accounting tools compared on standards, lease minimums, prices, SOC 1 reports, ERP links and abstraction help, for 20 to thousands of leases.",
+ "h1": "The 7 Best Lease Accounting Software Options for ASC 842, IFRS 16 and GASB 87",
+ "published": "2026-12-01",
+ "tldr": "For a portfolio of 25 leases or fewer, start with FinQuery's Essential tier or Occupier (20-lease minimum). For dozens to hundreds of leases with a NetSuite, Oracle or SAP ledger, compare FinQuery, Occupier, Spacebase and Lease Harbor. Governments and large enterprises should look at Visual Lease (now part of CoStar) and Nakisa, which state SAP, Oracle or Workday links. IBM Maximo is worth a look only if you already run IBM. Only IBM publishes a full price. Every other vendor quotes, so ask each for a SOC 1 Type 2 report before you sign.",
+ "intro": [
+  "Lease accounting software calculates the lease liability and right-of-use asset, builds the amortization schedule, posts journal entries to your general ledger and produces the disclosure tables your auditors ask for. Most tools also track critical dates, so the same system serves finance and real estate.",
+  "This guide covers seven tools that publish enough to compare, from a 20-lease tenant to portfolios in the thousands. It states what each vendor says about standards, lease minimums, price, hosting, SOC 1 reports, ERP links and abstraction help, and where a vendor says nothing, the guide says so. The research was desk work on vendor pages and accounting sources in December 2026. Nothing was tested. If you already compared two of these, see [Visual Lease vs FinQuery](/compare/visuallease-vs-leasequery/) and [Visual Lease alternatives](/alternatives/visuallease/)."
+ ],
+ "before": [
+  {
+   "h2": "The Accounting Rules You Need to Know to Choose",
+   "blocks": [
+    {
+     "p": "You do not need the full standards to pick software. You need to know which rule applies to you, because it decides which standards the tool must support."
+    },
+    {
+     "ul": [
+      "**ASC 842 (US GAAP).** Lessees recognize a liability and a right-of-use asset for all leases, with an elective exemption for short-term leases.[^2] FASB's own review puts the effective dates at 2019 for public entities and 2022 for nonpublic entities.[^2] Private companies are now in their fifth year of reporting under it.",
+      "**IFRS 16.** It requires lessees to recognize assets and liabilities for leases longer than 12 months unless the asset is of low value, and it took effect for annual periods beginning on or after 1 January 2019.[^1] A group with US and foreign entities may need ASC 842 and IFRS 16 side by side. Ask any vendor how it handles dual reporting.",
+      "**GASB 87 (state and local governments).** GASB postponed the effective date by 18 months through Statement 95.[^7] North Carolina's state controller, for one, applied it to the fiscal year ending June 30, 2022 and required restating beginning balances for all periods presented.[^6] GASB 96 covers subscription-based IT arrangements, and several vendors below list it."
+     ]
+    },
+    {
+     "h3": "Updates That Matter to Private-Company Lessees"
+    },
+    {
+     "p": "Two FASB updates change the work for private companies. ASU 2021-09 lets lessees that are not public business entities use the risk-free discount rate by class of underlying asset, instead of for all leases or none.[^5] A company could use the risk-free rate for equipment and an incremental borrowing rate for real estate, which changes what a vendor's discount-rate module has to do."
+    },
+    {
+     "p": "ASU 2023-01 covers leases between entities under common control. A private entity may use the written terms of the arrangement to decide whether a lease exists and how to classify it, and all lessees must amortize leasehold improvements from common control leases under the amended rule.[^3] It applies to fiscal years beginning after December 15, 2023.[^4] If you lease space from an owner-affiliated entity, check that the tool lets you flag those leases and treat them differently. FASB staff also published a post-implementation review of Topic 842, which says lessee implementation costs were significantly higher than the Board expected.[^2]"
+    },
+    {
+     "note": "This guide describes what the rules say and links to sources. It is not accounting or legal advice. Confirm which standard applies, and any elections, with your auditor. The FASB and GASB sites blocked automated access, so the ASU details above come from KPMG and Grant Thornton summaries and the effective dates from FASB's own review report."
+    }
+   ]
+  },
+  {
+   "h2": "What to Look For",
+   "blocks": [
+    {
+     "ul": [
+      "**Lease minimums and your count.** Occupier states a 20-lease minimum.[^8] FinQuery's Essential product is for portfolios of 25 and under.[^15] Many tools do not state a floor. Count every lease, including equipment, vehicles and parking, before you ask for quotes.",
+      "**A SOC 1 Type 2 report.** This is the report your auditor will want on the vendor's controls over financial reporting. Nakisa, Lease Harbor, Spacebase and FinQuery state one.[^18,19,10,15] Visual Lease and Occupier do not state one on the pages checked. Request the report itself and read the date and scope, not just the badge.",
+      "**ERP links.** Named integrations are listed in the table. Ledger-agnostic journal export (a file you load yourself) is fine for 20 leases a month. It becomes a monthly chore at hundreds.",
+      "**Abstraction.** Entering lease terms is the slow, error-prone first step. Some vendors sell human abstraction, some offer AI abstraction with a review step, and some state neither.[^9,14,16]",
+      "**Price transparency.** Six of the seven tools quote on request. IBM's AWS Marketplace listing is the one full price.[^24] Ask for the price per lease at your current count and at double it."
+     ]
+    }
+   ]
+  }
+ ],
+ "table": {
+  "columns": [
+   "Tool",
+   "Standards stated",
+   "Lease minimum",
+   "Published price",
+   "Hosting",
+   "SOC 1 stated",
+   "ERP links named",
+   "Abstraction"
+  ],
+  "rows": [
+   [
+    "[FinQuery](/products/leasequery/)",
+    "ASC 842, IFRS 16, FRS 102, GASB 87 and 96, SFFAS 54",
+    "Essential for 25 or fewer",
+    "Not published; entry service $250 per lease for 0 to 25 leases",
+    "AWS",
+    "Type 2, issued bi-annually",
+    "NetSuite, Infor, Acumatica, Sage, Microsoft, SAP, QuickBooks, Workday",
+    "AI-assisted entry; paid entry service"
+   ],
+   [
+    "[Occupier](/products/occupier/)",
+    "ASC 842, IFRS 16, FRS 102, GASB 87",
+    "20 leases",
+    "Per lease and per module; no figures",
+    "Not stated",
+    "Not stated",
+    "NetSuite pre-built (Enterprise); journal export to NetSuite, SAP, Oracle",
+    "AI plus paid abstraction service"
+   ],
+   [
+    "[Spacebase](/products/spacebase/)",
+    "ASC 842, IFRS 16, GASB 87",
+    "Not stated",
+    "Quote after demo",
+    "Not stated",
+    "Type II",
+    "NetSuite, Oracle, SAP; open API",
+    "AI with page citations"
+   ],
+   [
+    "[Lease Harbor](/products/lease-harbor/)",
+    "FASB, IFRS, GASB (unspecified)",
+    "Not stated",
+    "Not published",
+    "Not stated",
+    "Type II",
+    "Oracle, SAP, Workday, NetSuite, Sage and others",
+    "Not stated"
+   ],
+   [
+    "[Visual Lease](/products/visuallease/)",
+    "ASC 842, IFRS 16, GASB 87 and 96",
+    "Not stated",
+    "Request pricing",
+    "Not stated",
+    "Not stated",
+    "Microsoft, SAP, Oracle, NetSuite, Infor, ADP",
+    "AI, with human review"
+   ],
+   [
+    "[Nakisa](/products/nakisa/)",
+    "ASC 842, IFRS 16, GASB 87",
+    "Not stated",
+    "Not published",
+    "Cloud, regional choice",
+    "Type II",
+    "SAP, Oracle, Workday",
+    "AI agent for abstraction"
+   ],
+   [
+    "[IBM TRIRIGA](/products/ibm-tririga/)",
+    "ASC 842, IFRS 16, GASB 87 and 96 (AWS listing)",
+    "Not stated",
+    "$39,782 per 12 months (1 production environment, up to 20 users)",
+    "AWS SaaS",
+    "Not stated",
+    "Not stated on pages checked",
+    "AI abstraction tool"
+   ]
+  ],
+  "note": "All entries are the vendor's own statements as of December 2026. \"Not stated\" means the pages checked do not say, not that the feature is absent."
+ },
+ "picks_h2": "The 7 Best Lease Accounting Tools, Ranked for 20 to Thousands of Leases",
+ "picks_intro": "Ranked by how much of what a controller needs the vendor puts in writing, and by fit across portfolio sizes. Each pick says who it is wrong for.",
+ "picks": [
+  {
+   "slug": "leasequery",
+   "name": "FinQuery (LeaseQuery)",
+   "best_for": "Controllers who want published scope from a single contract up to thousands of leases",
+   "paras": [
+    "FinQuery's lease accounting page lists ASC 842, IFRS 16, FRS 102, GASB 87, GASB 96 and SFFAS 54, and says the platform handles portfolios from a single contract to thousands.[^15] It names NetSuite, Infor, Acumatica, Sage, Microsoft, SAP, QuickBooks and Workday for general ledger links, and also offers ledger-agnostic journal entries.[^15]",
+    "The page says it issues SOC 1 Type 2 reports bi-annually and runs on managed AWS hosting.[^15] For small portfolios it offers LeaseQuery Essential for 25 leases and under, and a LeaseGuru product where the first two leases are free.[^15] Its lease entry service lists $250 per lease for 0 to 25 leases and gives no price for larger batches.[^16] The product is sold as LeaseQuery powered by FinQuery."
+   ],
+   "good": [
+    "States SOC 1 Type 2, AWS hosting and eight named ledger links on one page.",
+    "Has a small-portfolio tier and a free-entry product for tiny portfolios.",
+    "Lists GASB 96 and SFFAS 54, which matters to public-sector buyers."
+   ],
+   "bad": [
+    "Does not publish any subscription price, only the $250 entry fee for 0 to 25 leases.",
+    "Confirm current tier limits and terms with a rep, since the site gives few numbers.",
+    "Lease abstraction is described as AI-assisted entry, and the page names no human abstraction team."
+   ],
+   "pricing": "Quote on request. Lease Entry Services: $250 per lease for 0 to 25 leases. LeaseGuru: first two leases free."
+  },
+  {
+   "slug": "occupier",
+   "best_for": "Tenant teams with 20 or more leases that want administration, accounting and abstraction in one contract",
+   "paras": [
+    "Occupier is built for commercial tenants rather than landlords. Pricing is per lease and per module with a 20-lease minimum, and every plan includes unlimited users.[^8] Lease accounting is an add-on module covering ASC 842, IFRS 16, FRS 102 and GASB 87, with automated journal entries, amortization schedules, remeasurement detection and a journal export for NetSuite, SAP and Oracle.[^8] The pre-built NetSuite integration is listed only on the Enterprise tier.[^8]",
+    "Occupier also sells lease abstraction and lease audit services, which helps if you have a backlog of paper leases.[^8] No dollar figures appear on the pricing page."
+   ],
+   "good": [
+    "Clear 20-lease floor and per-lease pricing model, with unlimited users.",
+    "Paid abstraction and audit services next to the software.",
+    "Compare pages against Visual Lease and FinQuery show how Occupier positions itself."
+   ],
+   "bad": [
+    "No SOC 1 report is stated on the pricing or home pages checked.",
+    "The pre-built NetSuite link sits on the top tier, and it requires the lease accounting add-on.",
+    "Not a fit if you are a landlord or manage owned property only; it targets tenants."
+   ],
+   "pricing": "Quote on request. Priced per lease and per module, 20-lease minimum, unlimited users. Basic, Professional and Enterprise tiers; no figures published."
+  },
+  {
+   "slug": "spacebase",
+   "best_for": "Finance teams that want a SOC 1 Type II statement and NetSuite, Oracle or SAP syncing",
+   "paras": [
+    "Spacebase sells lease accounting and lease administration as separate modules. It says it automates ASC 842, GASB 87 and IFRS 16 compliance, supports operating, finance and short-term leases, and generates disclosures.[^10] It says it syncs with NetSuite, Oracle and SAP, exposes an open API, and holds SOC 1 Type II certification.[^10]",
+    "The AI feature abstracts leases and ties each field to the exact page of the lease, and the site offers a free lease abstract demo.[^11] The site has no pricing page (the /pricing address returns not found) and no stated lease minimum."
+   ],
+   "good": [
+    "States SOC 1 Type II and three named ERP syncs.",
+    "Citations back to the lease page make review quicker.",
+    "Accounting and administration can be bought separately."
+   ],
+   "bad": [
+    "No published price or minimum, so budget needs a demo first.",
+    "Hosting provider is not stated on the pages checked.",
+    "Performance numbers on its page (faster close, audit pass rate) are the vendor's own and are not independently shown."
+   ],
+   "pricing": "Not published. Quoted after a demo."
+  },
+  {
+   "slug": "lease-harbor",
+   "best_for": "Mixed portfolios, from a handful of leases to more than 100,000, with an unusual ERP",
+   "paras": [
+    "Lease Harbor says it supports FASB, IFRS and GASB standards, offers a SOC 1 Type II report, and has turn-key setups running in days with data conversions taking a few weeks.[^19] Its white paper lists Oracle, SAP, Costpoint, PeopleSoft, Great Plains, Workday, NetSuite, Sage, Microsoft Dynamics, JD Edwards, Lawson and MRI as systems it has integrated with.[^20] It says it supports small companies with a handful of leases up to companies with 100,000 or more.[^21]",
+    "The pages checked do not name which accounting standards by number, state a hosting provider, or describe abstraction help."
+   ],
+   "good": [
+    "Longest list of named ERP links, including older systems such as PeopleSoft and JD Edwards.",
+    "States SOC 1 Type II and a very wide size range.",
+    "Quick turn-key setup claim for simple portfolios."
+   ],
+   "bad": [
+    "Does not name ASC 842 or GASB 87 by number on the pages checked.",
+    "No published price, minimum, hosting or abstraction details.",
+    "Scale and setup claims are the vendor's own."
+   ],
+   "pricing": "Not published. The vendor says its pricing is designed to be affordable for companies of all sizes."
+  },
+  {
+   "slug": "visuallease",
+   "best_for": "Large enterprises and governments that want lease administration and accounting with a CoStar data tie-in",
+   "paras": [
+    "Visual Lease's site says CoStar Group is investing significantly in it, and the footer carries a 2026 CoStar copyright.[^12] Visual Lease's resources cover ASC 842, IFRS 16, GASB 87 and GASB 96.[^12] Its ERP integration page lists Microsoft, SAP, Oracle, NetSuite, Infor and ADP.[^13]",
+    "Its AI abstraction is described as built with an in-house team of more than 50 attorneys and abstractors, with answers linked to source text and nothing going live without human review.[^14] The pages checked state no SOC report, lease minimum or price."
+   ],
+   "good": [
+    "AI abstraction with human review and source links.",
+    "Named ERP list and long GASB experience, including GASB 96.",
+    "Backed by a large owner with real estate data."
+   ],
+   "bad": [
+    "No SOC 1 report, price or minimum stated on pages checked.",
+    "Ownership is recent (the site says it joined CoStar Group), so ask about roadmap and support continuity.",
+    "Likely more than a 20-lease portfolio needs."
+   ],
+   "pricing": "Request pricing. No figures published."
+  },
+  {
+   "slug": "nakisa",
+   "best_for": "SAP, Oracle or Workday shops that need both SOC 1 and SOC 2 Type II reports",
+   "paras": [
+    "Nakisa says its lease accounting suite supports IFRS 16, ASC 842 and local GAAP, with native bidirectional links to SAP, Oracle and Workday and REST APIs.[^17] Its security page says it undergoes annual SOC 1 Type II and SOC 2 Type II audits, hosts on enterprise cloud providers with customer region choice, and names AWS and Microsoft as partners.[^18] Its AI agent handles document abstraction of leases, amendments and invoices.[^17]",
+    "It is an enterprise product. No lease minimum or price appears on the pages checked."
+   ],
+   "good": [
+    "States both SOC 1 and SOC 2 Type II.",
+    "Native SAP, Oracle and Workday links.",
+    "Regional data hosting choice."
+   ],
+   "bad": [
+    "No published price or minimum, and the language targets large enterprises.",
+    "GASB 87 is named as a compliance page, not detailed on the product page.",
+    "A poor fit for fewer than 100 leases."
+   ],
+   "pricing": "Not published."
+  },
+  {
+   "slug": "ibm-tririga",
+   "name": "IBM TRIRIGA (Maximo Real Estate and Facilities)",
+   "best_for": "IBM customers that want lease management inside a larger workplace and facilities suite",
+   "paras": [
+    "IBM sells a lease management SaaS on AWS Marketplace with a published price: $39,782 per 12 months for one production environment and up to 20 users, with larger packages up to $68,425 and overage at $39.75 per unit.[^24] The listing says it complies with IFRS 16, ASC 842 and GASB 87 and 96, and the listing is marketing copy, not an attestation.[^24] IBM's TRIRIGA page promotes AI lease abstraction and lists a cloud deployment on AWS.[^25]",
+    "The pages checked name no ERP links and no SOC report."
+   ],
+   "good": [
+    "The only full published price in this guide.",
+    "Standards listed include GASB 96.",
+    "Fits teams already on IBM or that also need space and facilities modules."
+   ],
+   "bad": [
+    "A $39,782 entry price is high for fewer than a few hundred leases.",
+    "The listing's wording has a typo for ASC 842, which is a minor sign of marketing copy rather than documentation.",
+    "No ERP or SOC 1 details on the pages checked."
+   ],
+   "pricing": "$39,782 per 12 months for one production environment, up to 20 users (AWS Marketplace). Four packages from $39,782 to $68,425; overage $39.75 per unit."
+  }
+ ],
+ "after": [
+  {
+   "h2": "Also Worth Knowing",
+   "blocks": [
+    {
+     "p": "Three more tools in this directory cover lease accounting but state less than the seven above."
+    },
+    {
+     "ul": [
+      "**[Accruent](/products/accruent/).** Its lease accounting page lists ASC 842, IFRS 16, FRS 102, GASB 87 and 96, and mentions ERP integration without naming systems.[^22] Its security page states SOC 1 and SOC 2.[^23] No lease minimum or lease product price is shown.",
+      "**[Planon](/products/planon/).** It offers a lease accounting solution under FASB and IASB rules that can run on-premise or in Planon's cloud and exports postings to any ERP, and it integrates abstraction software rather than providing it.[^26] GASB and SOC are not mentioned on the page.",
+      "**[Tango](/products/tango/).** Tango Lease says it covers ASC 842, IFRS 16 and GASB 87 and has been independently tested.[^27] The page names no ERPs, SOC report, hosting or price."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "How to Choose",
+   "blocks": [
+    {
+     "ul": [
+      "**If you have 25 leases or fewer,** ask FinQuery about Essential and Occupier about its 20-lease minimum, and compare the total with a spreadsheet plus your auditor's time.",
+      "**If you have 25 to 500 leases on NetSuite, Oracle or SAP,** shortlist FinQuery, Occupier, Spacebase and Lease Harbor, and ask each for a SOC 1 Type 2 report and a price at your count and double it.",
+      "**If you are a state or local government,** shortlist vendors that list GASB 87 and 96 (FinQuery, Visual Lease, IBM) and ask about SBITA support.",
+      "**If you run SAP, Oracle or Workday at enterprise scale,** ask Nakisa and Visual Lease for references with the same ERP.",
+      "**If you are an IBM shop needing space and facilities too,** price the AWS Marketplace package against standalone tools.",
+      "**If you have a paper-lease backlog,** compare abstraction before software price. Occupier and FinQuery sell entry services, and others use AI with review."
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the best lease accounting software for a small company with 20 leases?",
+   "a": "Two tools state a small-portfolio fit. FinQuery's LeaseQuery Essential is for portfolios of 25 leases and under, and Occupier states a 20-lease minimum. Neither publishes a subscription price, so request quotes and compare them with the cost of a spreadsheet and audit time."
+  },
+  {
+   "q": "Which lease accounting software states a SOC 1 report?",
+   "a": "On the pages checked in December 2026, FinQuery says it issues SOC 1 Type 2 reports bi-annually, Nakisa and Lease Harbor state SOC 1 Type II, Spacebase states SOC 1 Type II certification, and Accruent states SOC 1 and SOC 2. Visual Lease and Occupier state none. Ask for the report itself."
+  },
+  {
+   "q": "Does lease accounting software connect to NetSuite, SAP and Oracle?",
+   "a": "Often. Occupier lists a pre-built NetSuite link on its Enterprise tier and journal export to NetSuite, SAP and Oracle. Spacebase names NetSuite, Oracle and SAP. Nakisa names SAP, Oracle and Workday. FinQuery names eight ledgers. Lease Harbor lists a dozen or so."
+  },
+  {
+   "q": "Does private-company lease accounting still change under ASC 842?",
+   "a": "Private companies have reported under ASC 842 since 2022. Two updates matter. ASU 2021-09 lets non-public lessees use a risk-free discount rate by asset class. ASU 2023-01 gives private entities a practical expedient for common control leases. Confirm elections with your auditor."
+  },
+  {
+   "q": "Which lease accounting tools support GASB 87 for governments?",
+   "a": "FinQuery lists GASB 87, GASB 96 and SFFAS 54. Visual Lease covers GASB 87 and 96. Occupier, Spacebase, Nakisa, Tango and Accruent list GASB 87, and IBM's AWS listing names GASB 87 and 96."
+  },
+  {
+   "q": "Is there lease accounting software with a published price?",
+   "a": "Only IBM's Maximo Lease Management Essentials, sold on AWS Marketplace at $39,782 per 12 months for one production environment and up to 20 users. FinQuery publishes a $250 per lease entry fee for 0 to 25 leases. Other vendors quote on request."
+  },
+  {
+   "q": "Can a vendor abstract my leases for me?",
+   "a": "Occupier sells lease abstraction and audit services. FinQuery sells lease entry at $250 per lease for the first 25 leases. Visual Lease, Spacebase and Nakisa describe AI abstraction with review features instead."
+  }
+ ],
+ "method": "Desk research in December 2026 from vendor sites, an AWS Marketplace listing, and accounting sources. Nothing was tested. FASB and GASB sites blocked automated access, so ASU and GASB details come from FASB's own post-implementation review report, KPMG and Grant Thornton summaries, and state and trade pages; check fasb.org and gasb.org for the text. The CoStar press release on the Visual Lease deal could not be read, so ownership rests on Visual Lease's own site. SOC 1 status is each vendor's own claim; no report was seen. Prices are shown only where the vendor or listing publishes them.",
+ "sources": [
+  {
+   "title": "IFRS 16 Leases",
+   "url": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/",
+   "detail": "IFRS Foundation standard page"
+  },
+  {
+   "title": "Post-Implementation Review: Topic 842, Leases",
+   "url": "https://storage.fasb.org/PIR%20Report_Leases.pdf",
+   "detail": "FASB staff report, PDF"
+  },
+  {
+   "title": "Defining Issues: ASU 2023-01, Leases, Common Control Arrangements",
+   "url": "https://frv.kpmg.us/kpmg-us/content/dam/kpmg/frv/pdf/2023/defining-issues-asu-leases-common-control.pdf",
+   "detail": "KPMG, March 27, 2023 (summary of the FASB update; fasb.org blocked automated access)"
+  },
+  {
+   "title": "New leasing guidance for entities under common control",
+   "url": "https://www.grantthornton.com/insights/articles/audit/2023/snapshot/april/new-leasing-guidance-for-entities-under-common-control",
+   "detail": "Grant Thornton, April 2023"
+  },
+  {
+   "title": "ASU 2021-09 amends discount rate guidance for nonpublic lessees",
+   "url": "https://grantthornton.com/insights/articles/audit/2021/snapshot/december/asu-2021-09-amends-discount-rate-guidance-for-nonpublic-lessees",
+   "detail": "Grant Thornton, December 2021"
+  },
+  {
+   "title": "GASB 87 - Leases",
+   "url": "https://www.ncosc.gov/node/5608",
+   "detail": "North Carolina Office of the State Controller"
+  },
+  {
+   "title": "GASB postpones effective dates for coronavirus",
+   "url": "https://www.journalofaccountancy.com/news/2020/may/gasb-postpones-effective-dates-coronavirus/",
+   "detail": "Journal of Accountancy, May 2020"
+  },
+  {
+   "title": "Occupier pricing",
+   "url": "https://www.occupier.com/pricing",
+   "detail": "Occupier, viewed December 2026"
+  },
+  {
+   "title": "Occupier home page",
+   "url": "https://www.occupier.com",
+   "detail": "Occupier, viewed December 2026"
+  },
+  {
+   "title": "Spacebase lease accounting",
+   "url": "https://spacebaseapp.com/products/lease-accounting/",
+   "detail": "Spacebase, viewed December 2026"
+  },
+  {
+   "title": "Spacebase home page",
+   "url": "https://spacebaseapp.com",
+   "detail": "Spacebase, viewed December 2026"
+  },
+  {
+   "title": "Visual Lease home page",
+   "url": "https://www.visuallease.com",
+   "detail": "Visual Lease, footer copyright 2026"
+  },
+  {
+   "title": "Visual Lease ERP integrations",
+   "url": "https://visuallease.com/lease-accounting-software/integrations/",
+   "detail": "Visual Lease, viewed December 2026"
+  },
+  {
+   "title": "Visual Lease AI lease abstraction",
+   "url": "https://visuallease.com/ai/",
+   "detail": "Visual Lease, viewed December 2026"
+  },
+  {
+   "title": "Lease accounting software",
+   "url": "https://finquery.com/lease-accounting-software/",
+   "detail": "FinQuery, viewed December 2026"
+  },
+  {
+   "title": "Lease Entry Services",
+   "url": "https://finquery.com/?p=67412",
+   "detail": "FinQuery, viewed December 2026"
+  },
+  {
+   "title": "Nakisa Lease Accounting Suite",
+   "url": "https://nakisa.com/products/lease-accounting-software/",
+   "detail": "Nakisa, viewed December 2026"
+  },
+  {
+   "title": "Nakisa security and trust",
+   "url": "https://nakisa.com/security-trust/",
+   "detail": "Nakisa, viewed December 2026"
+  },
+  {
+   "title": "Lease Harbor home page",
+   "url": "https://www.leaseharbor.com",
+   "detail": "Lease Harbor, viewed December 2026"
+  },
+  {
+   "title": "Lease Harbor ERP and data integrations",
+   "url": "https://www.leaseharbor.com/white-papers/were-the-leader-in-erp-and-data-integrations",
+   "detail": "Lease Harbor white paper"
+  },
+  {
+   "title": "Five things you should know about Lease Harbor",
+   "url": "https://www.leaseharbor.com/white-papers/five-things-you-should-know-about-lease-harbor",
+   "detail": "Lease Harbor white paper"
+  },
+  {
+   "title": "Accruent lease accounting software",
+   "url": "https://www.accruent.com/solutions/lease-accounting-software",
+   "detail": "Accruent, viewed December 2026"
+  },
+  {
+   "title": "Accruent security and compliance certifications",
+   "url": "https://www.accruent.com/security-compliance-certifications",
+   "detail": "Accruent, viewed December 2026"
+  },
+  {
+   "title": "IBM Maximo Application Suite Lease Management Essentials (SaaS)",
+   "url": "https://aws.amazon.com/marketplace/pp/prodview-bwawi6rjqnbiu",
+   "detail": "AWS Marketplace listing sold by IBM Software, viewed December 2026"
+  },
+  {
+   "title": "IBM TRIRIGA",
+   "url": "https://www.ibm.com/products/tririga",
+   "detail": "IBM, viewed December 2026"
+  },
+  {
+   "title": "Planon lease accounting solution",
+   "url": "https://planonsoftware.com/us/software/lease-accounting-solution/",
+   "detail": "Planon, viewed December 2026"
+  },
+  {
+   "title": "Tango Lease",
+   "url": "https://tangoanalytics.com/products/tango-lease/",
+   "detail": "Tango Analytics, viewed December 2026"
+  }
+ ]
+}

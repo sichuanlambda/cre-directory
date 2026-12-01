@@ -1,0 +1,469 @@
+{
+ "kind": "buyers",
+ "short": "Brokerage Back Office",
+ "category": "broker-tools",
+ "photo": "broker-tools",
+ "seo_title": "Commercial Brokerage Back Office Software Guide",
+ "seo_description": "Compare back office software for commercial brokerages: splits, invoicing, referral fees, 1099s and QuickBooks sync, plus which residential tools fit.",
+ "h1": "Best Back Office Software for Commercial Real Estate Brokerages",
+ "published": "2026-12-01",
+ "tldr": "For a commercial brokerage, start with Buildout if you want CRM, marketing and commissions in one system, or CRE OneSource if you want a simpler pipeline-to-payout tool. Both state invoicing and QuickBooks sync on their own pages. Dealius suits firms with 10 or more users that want commission advances. Residential tools such as TotalBrokerage, Loft47, SkySlope Books and Lone Wolf Back Office are built around closings and agent splits, and their pages do not describe commercial invoicing or lease installments. CommissionTrac and AscendixRE are worth a demo, but their sites blocked our checks.[^15,20,25,1]",
+ "intro": [
+  "Commercial back office software is built around a different workflow than residential. Yardi described its CommissionTrac product as covering deal pipelines, client invoicing and commission payouts.[^27] The software has to turn a signed deal into a voucher, an invoice, a receivable, broker payouts and a QuickBooks entry, and keep them in agreement.",
+  "This guide covers the tools that do that job, and sorts the residential back-office products by whether they can be made to fit. It also checks who owns each one, because several have changed hands. Everything below comes from vendor pages, press releases and the IRS, read in December 2026. Where a vendor site blocked automated access or does not publish a fact, the guide says so. Nothing here was tested hands on."
+ ],
+ "before": [
+  {
+   "h2": "What a Commercial Brokerage Needs From Back Office Software",
+   "blocks": [
+    {
+     "p": "Residential tools center on the closing, when the office pays agents from a disbursement authorization. Loft47 describes its flow that way, with commission deposits and payouts tied to closings.[^9] Paperless Pipeline generates a Commission Disbursement Authorization for each deal.[^13] That is a different shape from an invoice-driven commercial shop. Use this list when you demo anything."
+    },
+    {
+     "ul": [
+      "**Invoicing and receivables.** Can it produce a client invoice from deal terms, apply payments as they arrive, and show what is past due? CRE OneSource lists payments and A/R as part of its back office.[^21] Buildout turns approved vouchers into commission invoices, receivables and broker payouts on one record.[^15]",
+      "**Installments.** Lease commissions are often billed in stages. RE Deal Tracker describes setting a payment schedule once and printing an invoice for each installment.[^30] Ask every other vendor how it handles a commission that pays over time.",
+      "**Splits that match commercial deals.** Look for co-broker and outside broker shares, house splits and referral fees on the same voucher. Buildout lists broker splits, referral fees and outside broker commissions.[^15]",
+      "**Options and renewals.** A lease deal can generate a renewal years later. Buildout keeps lease expirations on the deal record so the original broker gets the reminder.[^15]",
+      "**Advances.** Dealius Capital is a separate service that advances lease commissions to commercial brokers.[^25]",
+      "**QuickBooks sync.** Check which QuickBooks edition, what syncs (invoices, receivables, payouts) and which plan includes it. TotalBrokerage lists QuickBooks Desktop and QuickBooks Online on its add-on price list.[^2]",
+      "**1099s for agents and brokers.** Ask whether the product only reports year-to-date earnings or also produces and files forms. Paperless Pipeline says it does not generate or file 1099-NEC forms.[^13] Loft47 says agents can see their own 1099 or T4A forms.[^8]"
+     ]
+    },
+    {
+     "note": "1099 rules in one line, from the IRS: Form 1099-NEC covers nonemployee compensation of $2,000 or more, which includes commissions paid to nonemployees, and is due January 31.[^32] The $2,000 threshold applies for tax years beginning after 2025. Confirm your own filing duties with your accountant."
+    }
+   ]
+  },
+  {
+   "h2": "Who Owns These Tools Now",
+   "blocks": [
+    {
+     "p": "Ownership matters because a back office system holds years of deal data and is hard to leave. Here is what the sources show."
+    },
+    {
+     "ul": [
+      "**CommissionTrac.** Yardi acquired it in late December 2020 and planned to fold it into CommercialEdge.[^27] A marketplace listing now carries it as CommercialEdge Commissions by Yardi.[^28]",
+      "**Apto and Buildout.** Buildout announced Apto as part of Buildout on January 19, 2022.[^17] Riverside, the private investor, called Buildout its portfolio company in its release.[^18]",
+      "**Lone Wolf.** Stone Point Capital funds became lead institutional investor in October 2020.[^4] Lone Wolf appointed Matt Fischer as CEO in February 2026.[^5] Its back office page describes native accounting, trust and escrow, and commission tools for brokerages.[^3]",
+      "**SkySlope.** Fidelity National Financial acquired SkySlope in October 2017. SkySlope bought Zipi, a back-office and accounting platform, in 2023 and renamed it Books in 2024.[^6]",
+      "**Constellation1.** It says it is part of Constellation Software Inc.[^11]",
+      "**TotalBrokerage.** The page footer names Brokerage Management Solutions, Inc.[^1]",
+      "**CRE OneSource.** Founder-led. Craig Coppola is listed as founder and CEO.[^22]",
+      "**Dealius.** Founded by two brothers and launched its core product in 2017.[^26]"
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Residential Back Office Tools: Do They Fit a Commercial Shop?",
+   "blocks": [
+    {
+     "p": "Short answer: be skeptical. Only one of the residential products below names commercial firms as customers. The others describe agents, transactions and closings. A residential tool can still work for a small office that sells commercial deals like residential ones, for example a single-closing sale with no installments. It will strain when you invoice clients, bill in stages or track renewals."
+    },
+    {
+     "table": {
+      "columns": [
+       "Tool",
+       "What the vendor says",
+       "Commercial fit",
+       "Published pricing"
+      ],
+      "rows": [
+       [
+        "[TotalBrokerage](/products/totalbrokerage/)",
+        "Built for residential brokerages; runs every residential deal.[^1]",
+        "Poor. States its market is residential.",
+        "Lite $50 a month for 4 seats; Standard from $150 a month; Enterprise from $1,000 a month.[^2]"
+       ],
+       [
+        "[Lone Wolf Back Office](/products/lone-wolf-back-office/)",
+        "Native accounting, trust and escrow, payroll, commission automation.[^3] Lone Wolf calls itself a leader in residential real estate software.[^4]",
+        "Unproven. The back office page does not mention commercial.",
+        "Not published."
+       ],
+       [
+        "[SkySlope Books](/products/skyslope/)",
+        "Accounting and commission disbursement, 1099 reports, QuickBooks data pipeline.[^7]",
+        "Unproven. No commercial language on the Books page.",
+        "Not published."
+       ],
+       [
+        "[Loft47](/products/loft47/)",
+        "Splits, compliance, payouts, QuickBooks Online and Xero connections.[^9]",
+        "Unproven. Built around closings.",
+        "$600 a month on the pricing card.[^8]"
+       ],
+       [
+        "[Constellation1 Commissions](/products/constellation1-commissions/)",
+        "Splits, caps, referral fees, CDAs, QuickBooks and Xero sync.[^10]",
+        "Unproven. No commercial language.",
+        "Not published."
+       ],
+       [
+        "[RealtyBackOffice](/products/realtybackoffice/)",
+        "All-in-one brokerage tool for agents and offices.[^12]",
+        "Unproven. Priced per agent; no commercial invoicing described.",
+        "$15 a month for one agent up to $450 a month for up to 150 agents.[^12]"
+       ],
+       [
+        "[Paperless Pipeline](/products/paperless-pipeline/)",
+        "Names commercial firms among its customers; CDAs, splits, caps, referral fees.[^13]",
+        "Possible for simple deals. Not an invoicing system.",
+        "From $69 a month with unlimited users.[^14]"
+       ]
+      ],
+      "note": "Fit ratings are our reading of vendor pages, not tests. Ask each vendor for a commercial lease demo with an installment commission before you trust any of them."
+     }
+    }
+   ]
+  }
+ ],
+ "table": {
+  "columns": [
+   "Tool",
+   "Best for",
+   "Owner",
+   "QuickBooks",
+   "Published pricing"
+  ],
+  "rows": [
+   [
+    "[Buildout](/products/buildout/)",
+    "One system for CRM, marketing and commissions",
+    "Buildout (Riverside portfolio company)",
+    "Sync to QuickBooks on the Core package[^16]",
+    "Not published"
+   ],
+   [
+    "[CRE OneSource](/products/cre-onesource/)",
+    "Brokers who want pipeline to payout in one tool",
+    "Founder-led",
+    "Transactions sync to QuickBooks[^20]",
+    "Not published"
+   ],
+   [
+    "[Dealius](/products/dealius/)",
+    "Firms of 10 or more users that want commission advances",
+    "Dealius",
+    "QuickBooks Online[^25]",
+    "Quote plus onboarding fee"
+   ],
+   [
+    "[Paperless Pipeline](/products/paperless-pipeline/)",
+    "Small firms with simple deals",
+    "Paperless Pipeline",
+    "Via Zapier[^13]",
+    "From $69 a month"
+   ]
+  ],
+  "note": "Ranked by fit for a commercial brokerage that invoices clients and pays brokers, using vendor pages we could read. Vendors may change plans without notice."
+ },
+ "picks_h2": "The 4 Best Back Office Tools for Commercial Brokerages",
+ "picks_intro": "Ranking reflects fit for invoice-driven commercial work, how much the vendor publishes, and how much we could confirm. We ranked only tools whose own pages we could read for the claims made. CommissionTrac and AscendixRE are covered below.",
+ "picks": [
+  {
+   "slug": "buildout",
+   "best_for": "Brokerages that want CRM, marketing and commissions on one deal record.",
+   "paras": [
+    "Buildout's transaction page describes a commission voucher that calculates each broker's split, referral fees and outside brokers at close, then becomes an invoice, a receivable and a payout, synced to accounting software such as QuickBooks.[^15] Commissions, plus payables and receivables synced to QuickBooks, appear under the Core package.[^16]",
+    "Buildout calls itself the system for first call to commission check, so you are buying a suite. If you only need a back office, you pay for pieces you may not use. It also owns the Apto CRM, acquired in January 2022 with Riverside backing.[^17][^18]"
+   ],
+   "good": [
+    "Referral fees, outside brokers and approvals named on the voucher.[^15]",
+    "Lease expirations stay on the deal for renewal reminders.[^15]",
+    "AI reads LOIs and leases to fill deal terms, per the vendor.[^15]"
+   ],
+   "bad": [
+    "Pricing is by package with no figures on the page; our directory record shows $125 per user per month, which the vendor page no longer states.[^16]",
+    "Commission tools sit in the Core package, not Essentials.[^16]",
+    "Does not say how it handles commissions that pay in installments."
+   ],
+   "pricing": "Not published. Packages are Essentials, Core and Signature; each says to request pricing.[^16]"
+  },
+  {
+   "slug": "cre-onesource",
+   "best_for": "Brokers and small commercial teams who want one tool from prospecting to payout.",
+   "paras": [
+    "CRE OneSource has three parts: prospecting, deal tracking and a back office that turns closed deals into vouchers, invoices and broker payouts, synced to QuickBooks.[^19] The back office page lists automated invoicing, QuickBooks sync of transactions, and real-time reports.[^20] The platform page adds broker tiers, payables and A/R tracking of what is invoiced, collected and outstanding.[^21]",
+    "It says it is used by brokers at 500 or more companies in 48 states.[^19] Those are vendor figures."
+   ],
+   "good": [
+    "Commercial only. The founder spent 40 years in brokerage.[^22]",
+    "Invoices, A/R and payables in the same product as the pipeline.[^21]",
+    "QuickBooks sync is stated on the product pages.[^20]"
+   ],
+   "bad": [
+    "No published price; the site routes to a demo.",
+    "Pages do not mention installments, options or 1099 handling.",
+    "Smaller vendor, founder-led; check financial stability and data export in the contract."
+   ],
+   "pricing": "Not published. Book a demo."
+  },
+  {
+   "slug": "dealius",
+   "best_for": "Firms with 10 or more users that want commission advances available.",
+   "paras": [
+    "Dealius calls itself a brokerage management platform for commercial real estate, with pipeline, commissions, cash flows, critical dates, invoice and workflow approval automation, and commission processing.[^23] It integrates with QuickBooks Online, RealNex, OfficeSpace and Outlook.[^25]",
+    "It also runs Dealius Capital, a commission advance service for commercial brokers.[^25] Pricing has two parts: a recurring license and a one-time onboarding fee, and the firm says it requires at least 10 users.[^24]"
+   ],
+   "good": [
+    "Commercial platform since 2017.[^26]",
+    "QuickBooks Online named as the accounting integration.[^25]",
+    "Commission advances available through a sister service.[^25]"
+   ],
+   "bad": [
+    "Ten-user minimum rules out small shops.[^24]",
+    "No published prices; one-time onboarding fee on top.[^24]",
+    "Only QuickBooks Online is named, not Desktop."
+   ],
+   "pricing": "Quote based. Recurring license plus one-time onboarding fee, minimum 10 users. Annual billing is two months free.[^24]"
+  },
+  {
+   "slug": "paperless-pipeline",
+   "best_for": "Small firms with simple commercial sales that want a low flat price.",
+   "paras": [
+    "Paperless Pipeline lists commercial firms among its customers. It generates a CDA for each deal, handles splits, caps, referral fees and team tiers, and reports per-agent year-to-date earnings.[^13] It is not a general ledger, and it says it does not generate or file 1099-NEC forms.[^13]",
+    "QuickBooks, Xero and NetSuite connect via Zapier, not natively.[^13]"
+   ],
+   "good": [
+    "Unlimited users on every plan, from $69 a month.[^14]",
+    "Commission module has split, cap and referral logic.[^13]",
+    "Free trial offered.[^14]"
+   ],
+   "bad": [
+    "Plans are capped by new transactions per month.[^14]",
+    "The pages we read do not describe client invoicing or installment tracking.",
+    "Does not file 1099s.[^13]"
+   ],
+   "pricing": "From $69 a month for up to 5 new transactions a month. The Commission Module adds $58 a month on the smallest plans, and more on larger ones.[^14]"
+  }
+ ],
+ "after": [
+  {
+   "h2": "Also Worth Knowing",
+   "blocks": [
+    {
+     "p": "**CommissionTrac (CommercialEdge Commissions)** was built for commercial brokerages. Yardi acquired it in December 2020 to fold into CommercialEdge,[^27] and a marketplace listing now describes CommercialEdge Commissions with vouchers, flat or tiered splits, outside agents, invoicing and an API to QuickBooks and Salesforce.[^28] We did not rank it. The CommissionTrac, Yardi and CommercialEdge sites blocked or redirected our checks, so we could not read the vendor's own pages. Ask Yardi for a demo."
+    },
+    {
+     "p": "**AscendixRE** is a commercial CRM on Salesforce. Its help center describes tracking commissions in the Enterprise plan.[^29] We did not rank it. Ascendix's product and pricing pages returned access errors, so we could not confirm invoicing, QuickBooks sync or price from the vendor."
+    },
+    {
+     "p": "**RE Deal Tracker** is listed in this directory. It describes commission splits by square foot or rent schedule, installment invoices, payouts and renewal tracking for commercial brokerages, with QuickBooks Online sync on its Office plan.[^30] Its published prices are $149 a month (Solo) and $499 a month (Office, up to 10 users), billed annually.[^31] We did not rank it because the only source for its capabilities is the vendor, and we found no independent coverage."
+    },
+    {
+     "p": "**Apto** is Buildout's CRM line. Our directory shows it as no longer sold to new brokerages, but its own site did not load, so check with Buildout."
+    }
+   ]
+  },
+  {
+   "h2": "How to Choose",
+   "blocks": [
+    {
+     "ul": [
+      "**Pick Buildout** if you also want CRM, marketing and deal tracking on one record.",
+      "**Pick CRE OneSource** if your brokers are the buyers of the software and you want a simple pipeline to payout flow.",
+      "**Pick Dealius** if you have 10 or more users and want advances for lease commissions.",
+      "**Demo CommissionTrac or AscendixRE** too if you want a stand-alone Yardi back office or already run Salesforce. We could not read their vendor pages.",
+      "**Pick Paperless Pipeline** only if deals are simple and cost matters most.",
+      "**Skip residential tools** if you invoice clients or bill commissions in stages. If you use one anyway, keep invoicing in QuickBooks and test the commission flow first."
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can a residential back office tool like TotalBrokerage run a commercial brokerage?",
+   "a": "Not well. TotalBrokerage describes itself as built for residential brokerages and says it runs every residential deal.[^1] Its model is closings and agent payouts, not client invoices or lease installments. A small office with one-time sales might manage, but commercial leases are a poor fit."
+  },
+  {
+   "q": "What back office software do commercial brokerages use?",
+   "a": "Commercial-specific options in this directory include Buildout, CRE OneSource and Dealius, plus CommissionTrac (now CommercialEdge Commissions at Yardi) and AscendixRE, which we could not verify from vendor pages. CRE OneSource and Dealius are back-office-led; Buildout adds commissions to a CRM."
+  },
+  {
+   "q": "Who owns CommissionTrac now?",
+   "a": "Yardi acquired CommissionTrac in December 2020 and planned to integrate it into CommercialEdge.[^27] A marketplace listing now sells it as CommercialEdge Commissions by Yardi.[^28]"
+  },
+  {
+   "q": "Does Lone Wolf Back Office work for commercial real estate?",
+   "a": "Its product page does not mention commercial brokerages. Lone Wolf describes itself as a leader in residential real estate software, and Stone Point Capital became its lead institutional investor in 2020.[^4] Ask for a commercial lease demo before you buy."
+  },
+  {
+   "q": "Which brokerage back office tools sync with QuickBooks?",
+   "a": "Buildout, CRE OneSource, Dealius (QuickBooks Online), Loft47, Constellation1, SkySlope Books and TotalBrokerage (as an add-on) all state some QuickBooks connection.[^15][^20][^25][^9][^10][^7][^2] Check which edition and what data syncs."
+  },
+  {
+   "q": "Do these tools file 1099s for agents?",
+   "a": "Not always. Loft47 shows agents their own 1099 or T4A forms.[^8] SkySlope Books lists 1099 reports.[^7] Paperless Pipeline says it does not generate or file 1099-NEC forms.[^13] The IRS threshold for 1099-NEC is $2,000 for tax years beginning after 2025.[^32]"
+  },
+  {
+   "q": "How much does commercial brokerage back office software cost?",
+   "a": "Most commercial tools do not publish prices. Published figures in this group: Paperless Pipeline from $69 a month, TotalBrokerage Lite at $50 a month for 4 seats, and RE Deal Tracker from $149 a month billed annually.[^14][^2][^31]"
+  }
+ ],
+ "method": "Desk research in December 2026. Picks are limited to tools whose own pages we could read. We read vendor sites, product and pricing pages, press releases, an IRS instruction page, and a marketplace listing. Prices come only from pages the vendor publishes. Ownership came from company histories and press releases. The CommissionTrac and Ascendix websites, Yardi pages, and apto.com blocked or failed automated access, so CommissionTrac facts rely on a news report and a marketplace listing, and AscendixRE claims rely on its help center. We did not test any product. RE Deal Tracker is not ranked because only the vendor describes it. Confirm all features, prices and legal duties with the vendor and your accountant.",
+ "sources": [
+  {
+   "title": "TotalBrokerage home page",
+   "url": "https://www.totalbrokerage.com",
+   "detail": "TotalBrokerage, accessed December 2026"
+  },
+  {
+   "title": "TotalBrokerage pricing",
+   "url": "https://www.totalbrokerage.com/pricing",
+   "detail": "TotalBrokerage, accessed December 2026"
+  },
+  {
+   "title": "Lone Wolf Back Office",
+   "url": "https://www.lwolf.com/operate/back-office",
+   "detail": "Lone Wolf Technologies, accessed December 2026"
+  },
+  {
+   "title": "Lone Wolf announces strategic investment from Stone Point Capital",
+   "url": "https://lwolf.com/press-releases/Lone-Wolf-announces-strategic-investment-from-Stone-Point-Capital-to-accelerate-growth",
+   "detail": "Lone Wolf Technologies press release, October 23, 2020"
+  },
+  {
+   "title": "Lone Wolf News and Press",
+   "url": "https://www.lwolf.com/news-press",
+   "detail": "Lone Wolf Technologies, accessed December 2026"
+  },
+  {
+   "title": "SkySlope company history",
+   "url": "https://skyslope.com/company/",
+   "detail": "SkySlope, accessed December 2026"
+  },
+  {
+   "title": "SkySlope Books",
+   "url": "https://skyslope.com/books",
+   "detail": "SkySlope, accessed December 2026"
+  },
+  {
+   "title": "Loft47 pricing",
+   "url": "https://loft47.com/pricing",
+   "detail": "Loft Technologies Inc., accessed December 2026"
+  },
+  {
+   "title": "Loft47 home page and FAQ",
+   "url": "https://loft47.com",
+   "detail": "Loft Technologies Inc., accessed December 2026"
+  },
+  {
+   "title": "Constellation1 Commissions",
+   "url": "https://constellation1.com/products/commissions",
+   "detail": "Constellation1, accessed December 2026"
+  },
+  {
+   "title": "About Constellation1",
+   "url": "https://constellation1.com/about-us",
+   "detail": "Constellation1, accessed December 2026"
+  },
+  {
+   "title": "RealtyBackOffice pricing",
+   "url": "https://www.realtybackoffice.com/pricing/",
+   "detail": "RealtyBackOffice, accessed December 2026"
+  },
+  {
+   "title": "Paperless Pipeline home page",
+   "url": "https://www.paperlesspipeline.com",
+   "detail": "Paperless Pipeline, accessed December 2026"
+  },
+  {
+   "title": "Paperless Pipeline pricing",
+   "url": "https://www.paperlesspipeline.com/pricing",
+   "detail": "Paperless Pipeline, accessed December 2026"
+  },
+  {
+   "title": "Buildout transaction and commission management",
+   "url": "https://www.buildout.com/platform/transaction-management",
+   "detail": "Buildout, accessed December 2026"
+  },
+  {
+   "title": "Buildout pricing and packages",
+   "url": "https://www.buildout.com/pricing",
+   "detail": "Buildout, accessed December 2026"
+  },
+  {
+   "title": "Buildout + Apto",
+   "url": "https://www.buildout.com/company-news/buildout-apto",
+   "detail": "Buildout, January 19, 2022"
+  },
+  {
+   "title": "Riverside adds latest investment to commercial real estate software platform",
+   "url": "https://riversidecompany.com/currents/riverside-adds-latest-investment-to-commercial-real-estate-software-platform",
+   "detail": "The Riverside Company, January 19, 2022"
+  },
+  {
+   "title": "CRE OneSource home page",
+   "url": "https://creonesource.com",
+   "detail": "CRE OneSource, accessed December 2026"
+  },
+  {
+   "title": "OS Back Office",
+   "url": "https://creonesource.com/os-back-office/",
+   "detail": "CRE OneSource, accessed December 2026"
+  },
+  {
+   "title": "CRE OneSource platform",
+   "url": "https://creonesource.com/platform/",
+   "detail": "CRE OneSource, accessed December 2026"
+  },
+  {
+   "title": "CRE OneSource our story",
+   "url": "https://creonesource.com/our-story/",
+   "detail": "CRE OneSource, accessed December 2026"
+  },
+  {
+   "title": "Dealius home page",
+   "url": "https://dealius.com",
+   "detail": "Dealius, accessed December 2026"
+  },
+  {
+   "title": "Dealius FAQ: pricing and billing",
+   "url": "https://dealius.com/faq/pricing-and-billing/",
+   "detail": "Dealius, accessed December 2026"
+  },
+  {
+   "title": "Dealius FAQ: features and support",
+   "url": "https://dealius.com/faq/features/",
+   "detail": "Dealius, accessed December 2026"
+  },
+  {
+   "title": "About Dealius",
+   "url": "https://dealius.com/about-us/",
+   "detail": "Dealius, accessed December 2026"
+  },
+  {
+   "title": "Yardi Acquires CommissionTrac",
+   "url": "https://www.destinationcrm.com/Articles/CRM-News/CRM-Across-the-Wire/Yardi-Acquires-CommissionTrac-144555.aspx",
+   "detail": "destinationCRM, December 31, 2020"
+  },
+  {
+   "title": "CommercialEdge Commissions by Yardi",
+   "url": "https://platform.softwareone.com/product/commercialedge-commissions/PCP-7936-0975",
+   "detail": "SoftwareOne Marketplace listing, accessed December 2026"
+  },
+  {
+   "title": "Commissions in AscendixRE",
+   "url": "https://ascendix.helpjuice.com/en_US/commissions",
+   "detail": "Ascendix Help Center, accessed December 2026"
+  },
+  {
+   "title": "RE Deal Tracker home page",
+   "url": "https://redealtracker.com",
+   "detail": "RE Deal Tracker, accessed December 2026"
+  },
+  {
+   "title": "RE Deal Tracker pricing",
+   "url": "https://redealtracker.com/pricing",
+   "detail": "RE Deal Tracker, accessed December 2026"
+  },
+  {
+   "title": "Instructions for Forms 1099-MISC and 1099-NEC",
+   "url": "https://www.irs.gov/instructions/i1099mec",
+   "detail": "Internal Revenue Service, revision 12/2026"
+  }
+ ]
+}
