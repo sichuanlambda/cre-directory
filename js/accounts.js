@@ -50,6 +50,7 @@
         const box = el('div', {});
         panel.replaceChildren(el('h2', { text: 'Your account' }), el('p', {}, 'Signed in as ', el('strong', { text: acc.email }), '. Your workspace syncs to every device you sign in on.'), box, msg,
           el('div', { class: 'tool-actions' }, el('button', { type: 'button', class: 'cta-btn cta-btn-outline cta-btn-sm', onclick: async () => { await call('POST', '/auth/sign-out', {}).catch(() => {}); acc = null; write(null); paint(); } }, 'Sign out'),
+            el('button', { type: 'button', class: 'cta-btn cta-btn-outline cta-btn-sm', onclick: async () => { const r = await call('POST', '/auth/sign-out-everywhere', {}).catch(() => ({ status: 0, d: {} })); if (r.status === 200) { acc = null; write(null); paint(); } else say(r.d.error || 'That did not work.'); } }, 'Sign out everywhere'),
             el('button', { type: 'button', class: 'cta-btn cta-btn-outline cta-btn-sm', onclick: async () => { const r = await call('GET', '/me/export'); if (r.status === 200) window.CREKit.download('cre-account.json', 'application/json', JSON.stringify(r.d, null, 2)); else say(r.d.error || 'That did not work.'); } }, 'Download my data'),
             el('button', { type: 'button', class: 'link-btn', onclick: async () => { if (!confirm('Delete your account and everything we keep in it? The copy in this browser stays.')) return; const r = await call('DELETE', '/me'); if (r.status === 200) { acc = null; write(null); paint(); } else say(r.d.error || 'That did not work.'); } }, 'Delete account')));
         call('GET', '/me').then(r => {
@@ -74,14 +75,14 @@
           ? el('div', { class: 'tool-field' }, el('label', { for: 'acc-code', text: `Code sent to ${mail}` }), el('input', { id: 'acc-code', type: 'text', inputmode: 'numeric', autocomplete: 'one-time-code', maxlength: 8, required: true }))
           : el('div', { class: 'tool-field' }, el('label', { for: 'acc-email', text: 'Email' }), el('input', { id: 'acc-email', type: 'email', autocomplete: 'email', required: true, maxlength: 200, value: mail })),
           el('button', { type: 'submit', class: 'cta-btn cta-btn-sm' }, challenge ? 'Sign in' : 'Send me a code'), challenge ? el('button', { type: 'button', class: 'link-btn', onclick: () => { challenge = null; paint(); } }, 'Use another email') : null), msg,
-        el('p', { class: 'tool-note' }, 'We never show or sell what you save. ', el('a', { href: API + '/privacy' }, 'Privacy')));
+        el('p', { class: 'tool-note' }, 'Vendors never see who saved what, and we do not sell it. ', el('a', { href: API + '/privacy' }, 'Privacy')));
     }
     // What other readers pay, for tools in use with a price entered. Share one to see the ranges.
     async function prices() {
       if (!W) return;
       const mine = Object.entries(W.get().tools).filter(([, x]) => x.status === 'using' && x.price > 0).slice(0, 12); if (!mine.length) return;
       const list = el('div', {}), money = n => '$' + Math.round(n).toLocaleString('en-US');
-      panel.append(el('h3', { text: 'What others pay' }), el('p', { class: 'tool-note', text: 'Share what you pay and see the middle of the range. A range appears once five people from different companies have shared. Your entry is never shown on its own.' }), list);
+      panel.append(el('h3', { text: 'What others pay' }), el('p', { class: 'tool-note', text: 'Share what you pay and see the middle of the range. A range appears once eight people at five or more companies have shared. Your entry is never shown on its own.' }), list);
       for (const [slug, x] of mine) {
         const out = el('span', { class: 'tool-note' }), basis = el('select', { 'aria-label': `How ${x.title} is charged` }, [['total', 'in total'], ['per_user', 'per user'], ['per_unit', 'per unit']].map(o => el('option', { value: o[0], text: o[1] })));
         const show = r => { out.textContent = r.d.n ? `${r.d.n} reports: ${money(r.d.p25)} to ${money(r.d.p75)}, middle ${money(r.d.median)} a month` : r.d.reason === 'too_few' ? 'Not enough reports yet.' : 'Share yours to see the range.'; };
