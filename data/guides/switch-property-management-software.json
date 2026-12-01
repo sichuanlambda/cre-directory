@@ -1,0 +1,493 @@
+{
+ "kind": "explainer",
+ "short": "Switching PM Software",
+ "category": "property-management",
+ "photo": "property-management",
+ "seo_title": "How to Switch Property Management Software Without Losing Data",
+ "seo_description": "A working plan to move between Yardi, AppFolio, Buildium, Rent Manager or DoorLoop: cutover timing, what migrates, trust reconciliation, week-by-week table.",
+ "h1": "How to Switch Property Management Software: Timing, Data, Trust Accounts and a 16-Week Plan",
+ "published": "2026-12-01",
+ "tldr": "Cut over at a month end, ideally January 1, after you close the old books and reconcile the trust account. Export everything from the old system before you cancel, because several vendors' public terms do not promise your data stays available afterward. Expect transaction history, documents and stored payment details to need separate handling. Run both systems in parallel for one close, reconcile deposits to the penny, and re-enroll residents in the new payment portal with warning. Keep the old system's 1099 data through filing season.",
+ "intro": [
+  "Moving property management and accounting software is mostly a bookkeeping project with an IT label. The risks that cost money are the same each time: a trust account that does not tie out on day one, security deposit balances that load wrong, 1099 totals split across two systems, and a cancellation that deletes data you needed.",
+  "This guide is a working document. Use the tables and checklists as written, or copy them into your project tracker. It draws on the public terms and onboarding pages of Buildium, AppFolio, DoorLoop, Rent Manager, TenantCloud and Yardi, and on IRS instructions for 1099 timing. Where a vendor's public pages say nothing, the guide says so and tells you to get the answer in writing. It is not legal or tax advice. Trust account and deposit rules differ by state, so confirm yours with your licensing board or counsel."
+ ],
+ "before": [
+  {
+   "h2": "When to Cut Over",
+   "blocks": [
+    {
+     "p": "Pick the cutover date first and work backward. Three dates work, and each has a trade-off."
+    },
+    {
+     "table": {
+      "columns": [
+       "Cutover date",
+       "Why choose it",
+       "What to watch"
+      ],
+      "rows": [
+       [
+        "January 1",
+        "Fresh tax year. The old system issues the prior year's 1099s and owner annual statements, and the new system starts with clean year-to-date totals.",
+        "Busiest season: year-end closes, 1099s, rent increases and renewals. Start the project by early September."
+       ],
+       [
+        "First day of a quarter",
+        "Quarterly owner distributions and lender reports have a natural line.",
+        "Owners and vendors who are paid across the split year get totals in two systems."
+       ],
+       [
+        "First day of any month",
+        "Rent posts and the bank statement closes cleanly on a month end, so the opening balances are easy to prove.",
+        "Mid-year means 1099 totals for owners and vendors live in two systems until year end."
+       ]
+      ],
+      "note": "Do not cut over mid-month. Open receivables, partial deposits and outstanding checks make opening balances hard to prove."
+     }
+    },
+    {
+     "h3": "What the IRS Says About 1099 Timing"
+    },
+    {
+     "p": "Property managers file two forms. Rent a manager pays over to an owner goes on Form 1099-MISC, not 1099-NEC, per the IRS instructions.[^1] Vendor payments for services go on 1099-NEC. Payee statements for both are due January 31, and filing with the IRS is due January 31 for 1099-NEC and February 28 on paper or March 31 electronically for 1099-MISC.[^1] When a date falls on a weekend, the due date moves to the next business day, so January 31, 2027 (a Sunday) moves to Monday, February 1.[^1]"
+    },
+    {
+     "p": "Two more points matter for a switch. For tax years beginning after 2025, the reporting threshold for rents in box 1 is $2,000, up from $600.[^1] And the e-file requirement applies once you file 10 or more information returns in total, which many managers with several owners and vendors exceed.[^1] If a vendor or owner is paid through two systems in one year, only a combined total shows whether they crossed the threshold. Plan one place that produces each payee's full-year figure."
+    }
+   ]
+  },
+  {
+   "h2": "What Moves and What Usually Does Not",
+   "blocks": [
+    {
+     "p": "Vendors describe migration in general terms. Buildium says it standardizes and loads your property, unit, lease, owner, resident and vendor data once you provide it.[^8] Rent Manager's page says consultants will advise on which information types can come across and help import it, and names no list.[^9] DoorLoop's support page says it imports your data, and its blog advises exporting records to CSV or Excel, cleaning them first, and comparing imported records with the old system before going live.[^11,10] AppFolio's switching page says its onboarding team supports you, without listing data types.[^12]"
+    },
+    {
+     "p": "Treat the next table as a starting list for your written scope of work. The first column is what vendors say they load. The second is what their public pages do not mention, so assume it does not move until a contract says it does."
+    },
+    {
+     "table": {
+      "columns": [
+       "Item",
+       "Vendor-stated or typical",
+       "Do this"
+      ],
+      "rows": [
+       [
+        "Properties, units, owners, residents, vendors",
+        "Named by Buildium as loaded data[^8]",
+        "Send clean exports and sign off on a sample of 20 records."
+       ],
+       [
+        "Active leases and rent schedules",
+        "Described generally by vendors; type list not published",
+        "Confirm start dates, rent steps, recurring charges and pet or parking fees one by one."
+       ],
+       [
+        "Open balances (receivables and payables)",
+        "Not stated in public pages checked",
+        "Load as dated opening balances at the cutover date and tie them to aged receivables."
+       ],
+       [
+        "Security deposits",
+        "Not stated in public pages checked",
+        "Reconcile per lease and in total to the bank. See below."
+       ],
+       [
+        "Full transaction history",
+        "Not stated in public pages checked",
+        "Export from the old system as reports and keep them. Do not assume history moves."
+       ],
+       [
+        "Bank reconciliations and journal entries",
+        "Not stated in public pages checked",
+        "Archive final reconciliations as PDFs per account."
+       ],
+       [
+        "Documents, leases, photos, work orders",
+        "Not stated in public pages checked",
+        "Bulk download before cancellation and name files by unit and date."
+       ],
+       [
+        "Stored card and bank details for autopay",
+        "Not stated; payments are governed by separate processor terms[^4]",
+        "Ask the payment provider in writing whether tokens move. Plan for re-enrollment."
+       ],
+       [
+        "1099 history and owner statements",
+        "Not stated in public pages checked",
+        "Run the prior-year 1099 data and year-to-date owner statements from the old system."
+       ]
+      ]
+     }
+    },
+    {
+     "note": "DoorLoop's terms add that migration is optional, may carry extra fees, and that DoorLoop does not guarantee the completeness or accuracy of migrated data, which the customer must verify.[^4] Expect the same duty to verify with any vendor, whether or not its terms say so."
+    }
+   ]
+  },
+  {
+   "h2": "What the Public Terms Say About Your Data",
+   "blocks": [
+    {
+     "p": "The clauses below decide whether you can still reach your records after you cancel. Read the contract you actually signed, since order forms and negotiated addenda can differ from public terms."
+    },
+    {
+     "table": {
+      "columns": [
+       "Vendor",
+       "What the public terms say",
+       "Section cited"
+      ],
+      "rows": [
+       [
+        "AppFolio (Property Manager Core)",
+        "After expiration or termination it may deactivate the services and, after a reasonable period, delete your account and data. If you terminate or let the term lapse, you are expected to retrieve your data first. If AppFolio terminates, it will give up to 30 days of limited access to retrieve data, provided undisputed amounts are paid.[^2] Terms auto-renew unless written notice is given 30 days before the term ends.[^2]",
+        "6.3 and 6.1"
+       ],
+       [
+        "Buildium",
+        "Not required to keep your data after the license ends and may delete it. Annual terms are paid in advance and can be cancelled without refund. The terms state no export window.[^3]",
+        "10(e) and 4(a)"
+       ],
+       [
+        "DoorLoop",
+        "On termination, no refund or credit for unused time. At its sole discretion, it may allow up to 30 days of limited access to retrieve data, except where access ended for cause. It may also retain or delete data to meet legal and processor obligations.[^4]",
+        "Effect of Subscription Termination or Access Suspension, Customer Data"
+       ],
+       [
+        "Rent Manager",
+        "The public Terms of Service apply only to text message communications, so data return terms are not published there.[^5]",
+        "Scope paragraph"
+       ],
+       [
+        "TenantCloud",
+        "The public terms (updated June 1, 2025) describe auto-renewal and turning it off in the account dashboard before the term ends. They have no export or data return clause that this review could find.[^6] TurboTenant bought TenantCloud in August 2026[^14]. Its help center says the old login is read only, and that screening reports, past applications, maintenance requests and messages did not transfer[^13].",
+        "Subscription and renewal paragraph"
+       ],
+       [
+        "Yardi",
+        "The public legal page lists privacy, service provider, sub-processor and similar notices and no customer subscription terms.[^7]",
+        "Not applicable"
+       ]
+      ],
+      "note": "Reviewed December 2026. Section numbers are given where the vendor numbers its terms; DoorLoop's headings are not numbered. RealPage, Entrata and MRI terms were not reviewed."
+     }
+    },
+    {
+     "p": "The practical result: export before you cancel, and do not rely on a vendor to keep or send data afterward. Ask each vendor, in writing, for the export formats, how long data stays available after termination, and who pays for a final export. For Yardi and Rent Manager, ask for the customer agreement before you sign, since the public pages do not show it."
+    }
+   ]
+  },
+  {
+   "h2": "Trust Account and Security Deposit Reconciliation",
+   "blocks": [
+    {
+     "p": "This is where a switch most often goes wrong. State rules on trust accounts and deposits differ, so confirm them with your licensing board. The method below works regardless of state."
+    },
+    {
+     "ol": [
+      "**Close the old books first.** Post all rent, reverse nothing after the close, and finish the last bank reconciliation for every trust and operating account.",
+      "**Prove the old system.** Tie total deposits held to the trust bank balance, per owner and in total. Fix differences before export, not after import.",
+      "**Export deposit detail.** One row per lease: tenant, amount held, date received, any interest owed, and whether held in a separate account.",
+      "**Load as opening balances.** Use the cutover date and a single clearly named entry type, so the opening position is easy to find.",
+      "**Tie the new system.** The new deposit liability by lease must equal the old, and the total must equal the bank. Get a second person to sign it.",
+      "**Reconcile owner funds.** Opening owner balances, reserves and unpaid owner draws must match the final old-system owner statements.",
+      "**Keep the evidence.** Save signed tie-out sheets and final reconciliations as PDFs with the old-system exports."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Parallel Run and Resident Communication",
+   "blocks": [
+    {
+     "p": "Run the old and new systems side by side for one full month-end close. Post the same rent, payments and bills in both, or at minimum re-create the first month's activity in the new system, and compare total receipts, payables, owner distributions and deposits. Differences you cannot explain are the point of the exercise."
+    },
+    {
+     "p": "Residents are the other half. Payment portals usually mean new logins and a new payment method. DoorLoop's terms treat payment processing and financial services as covered by separate supplemental terms, a reminder that your payments contract is not your software contract.[^4] Ask your payment provider whether stored payment details can move. Assume they cannot until told otherwise."
+    },
+    {
+     "ul": [
+      "**Notice 30 days out.** Say the date, the new portal address, what changes (login, payment methods, autopay) and what stays (rent due date, amount, payee).",
+      "**Reminders at 14 days, 7 days and 2 days.** Include the exact steps to re-enroll in autopay, and the last day the old portal accepts payments.",
+      "**A late fee grace period.** Waive late fees for the first cycle for payments that fail only because of the switch, and tell residents.",
+      "**Owners and vendors too.** Tell owners about new statement formats and distribution timing. Ask vendors for updated payment details if you pay by ACH from the new system."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Week-by-Week Plan",
+   "blocks": [
+    {
+     "p": "T is the cutover date. Move the weeks if your contract or portfolio is smaller."
+    },
+    {
+     "table": {
+      "columns": [
+       "Week",
+       "Tasks",
+       "Owner",
+       "Done when"
+      ],
+      "rows": [
+       [
+        "T-12",
+        "Pick cutover date. Read the old contract for notice, auto-renewal and data-return terms. Name a project lead and a bookkeeper.",
+        "Owner or principal",
+        "Date and notice deadline written down"
+       ],
+       [
+        "T-11",
+        "Request the new vendor's migration scope in writing: data types loaded, fees, who verifies. Ask whether payment details move.",
+        "Project lead",
+        "Signed scope of work"
+       ],
+       [
+        "T-10",
+        "Clean the old data: duplicate vendors, inactive units, leases with wrong end dates, unapplied credits.",
+        "Bookkeeper",
+        "Cleanup list closed"
+       ],
+       [
+        "T-9",
+        "Close the last open month in the old system. Reconcile all bank and trust accounts.",
+        "Bookkeeper",
+        "Reconciliations signed"
+       ],
+       [
+        "T-8",
+        "First data export and trial import. Review a sample of 20 records per type.",
+        "Project lead and vendor",
+        "Error log started"
+       ],
+       [
+        "T-7",
+        "Configure chart of accounts, owner statement formats, late fee and recurring charge rules.",
+        "Bookkeeper",
+        "Settings checklist done"
+       ],
+       [
+        "T-6",
+        "Staff training on the new system. Set up users, permissions and approval limits.",
+        "Project lead",
+        "Each user logs in and posts a test"
+       ],
+       [
+        "T-5",
+        "Second import. Compare deposits, balances and rent rolls to the old system.",
+        "Bookkeeper",
+        "Variances explained"
+       ],
+       [
+        "T-4",
+        "Resident notice goes out. Publish portal address and re-enrollment steps.",
+        "Property manager",
+        "Notice sent and posted"
+       ],
+       [
+        "T-3",
+        "Mock month-end close in the new system on test data. Configure bank feeds and payment accounts.",
+        "Bookkeeper",
+        "Close runs with no manual fixes"
+       ],
+       [
+        "T-2",
+        "Reminder notices. Freeze structural changes in the old system. Final training.",
+        "Project lead",
+        "Freeze announced"
+       ],
+       [
+        "T-1",
+        "Final close of the old system. Final export of everything, including documents and reports. Final trust reconciliation.",
+        "Bookkeeper",
+        "Tie-out sheet signed"
+       ],
+       [
+        "T",
+        "Cutover day. See checklist below.",
+        "All",
+        "Opening balances tie to the bank"
+       ],
+       [
+        "T+1",
+        "Post the first week's rent and payments in the new system. Compare to the old system if running in parallel.",
+        "Bookkeeper",
+        "Daily deposits match bank"
+       ],
+       [
+        "T+2",
+        "Respond to resident re-enrollment problems. Check failed payments and returned items.",
+        "Property manager",
+        "Failed payments resolved"
+       ],
+       [
+        "T+3",
+        "Run first owner statements in the new system. Compare to the old system.",
+        "Bookkeeper",
+        "Owner statements approved"
+       ],
+       [
+        "T+4",
+        "First full close in the new system. Reconcile all bank and trust accounts. Confirm old-system archive. Only then cancel the old subscription.",
+        "Project lead",
+        "Close signed; archive verified"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h2": "Cutover Day Checklist",
+   "blocks": [
+    {
+     "ul": [
+      "Confirm the old system is closed and no one is posting to it.",
+      "Take the final export: owners, units, leases, ledgers, deposits, open payables, reports and documents. Store a copy outside both vendors.",
+      "Load opening balances dated the cutover date, in one clearly named entry type.",
+      "Tie deposits, receivables, payables and owner balances to the signed tie-out sheet.",
+      "Confirm bank feeds and payment accounts point to the right entities.",
+      "Test one rent payment and one vendor payment in the new system.",
+      "Send the go-live message to staff, residents and owners.",
+      "Turn off auto-renewal and set a reminder for the old contract's last day, but do not cancel yet."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Mistakes That Cost Money",
+   "blocks": [
+    {
+     "ul": [
+      "**Cancelling before the first full close.** Buildium's terms say it need not retain data after the license ends, and AppFolio's say you should retrieve data before termination.[^3,2] Keep the old system through the first close and the 1099 season.",
+      "**Missing a renewal window.** AppFolio's terms auto-renew unless notice arrives 30 days before the term ends, and cancelling a Buildium annual term early earns no refund.[^2,3] DoorLoop's terms renew automatically, too.[^4] Put the deadline on the calendar at T-12.",
+      "**Paying for migration twice.** DoorLoop's onboarding and migration fees are non-refundable, and its terms say migration is optional and may cost extra.[^4] Get the scope and fee in one signed document.",
+      "**Splitting 1099 totals.** A mid-year switch leaves each payee's year in two systems. The IRS reporting thresholds apply to full-year totals, so assemble them before filing.[^1]",
+      "**Trusting history to move.** If history is not in the written scope, export reports and keep them.",
+      "**Skipping the trust tie-out.** A deposit or owner balance that is wrong on day one is much harder to fix in month three.",
+      "**Forgetting resident autopay.** Residents who miss the re-enrollment notice pay late, and the late fee dispute lands on you."
+     ]
+    }
+   ]
+  }
+ ],
+ "after": [
+  {
+   "h2": "Questions to Ask Any Vendor Before You Sign",
+   "blocks": [
+    {
+     "ul": [
+      "Which data types do you load, and what do you not load? Please list history, documents and deposits separately.",
+      "Who verifies the import, and what does a correction cost after go-live?",
+      "What export formats do I get at termination, how long does the data stay available, and is a final export free?",
+      "Can stored resident payment details move, or must residents re-enroll?",
+      "What happens at renewal, and what notice do you require?",
+      "Who produces my 1099s in the transition year?"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "When is the best time to switch property management software?",
+   "a": "A month end, and January 1 if you can manage the year-end workload. The old system then issues the prior year's 1099s and annual owner statements and the new system starts with clean year-to-date totals. Avoid mid-month, when open items make opening balances hard to prove."
+  },
+  {
+   "q": "Will my data transfer automatically to the new property management system?",
+   "a": "Not completely. Buildium says it loads property, unit, lease, owner, resident and vendor data you provide. Rent Manager and AppFolio publish no list of data types. History, documents and stored payment details are not described on the public pages checked, so assume you export and archive them yourself."
+  },
+  {
+   "q": "Can I still get my data after I cancel AppFolio, Buildium or DoorLoop?",
+   "a": "Do not count on it. AppFolio's terms expect you to retrieve data before termination, with 30 days of access only if AppFolio terminates. Buildium may delete data after the license ends. DoorLoop may allow up to 30 days, at its discretion, except where access ended for cause. Export first."
+  },
+  {
+   "q": "How do I handle 1099s if I switch software mid-year?",
+   "a": "Produce full-year totals per owner and vendor from both systems before you file. IRS instructions set a $2,000 threshold for rents for tax years beginning after 2025, and payee statements are due January 31. Rent paid over to owners goes on Form 1099-MISC, vendor services on 1099-NEC."
+  },
+  {
+   "q": "How long should I run the old and new systems in parallel?",
+   "a": "One full month-end close at minimum. Post the same activity in both, compare receipts, payables, deposits and owner distributions, and cancel the old subscription only after the new system's first reconciled close."
+  },
+  {
+   "q": "What do I tell residents when the payment portal changes?",
+   "a": "Send notice 30 days ahead with the date, new portal address and what changes, then reminders at 14, 7 and 2 days. Include autopay re-enrollment steps and consider waiving late fees for payments that fail only because of the switch."
+  }
+ ],
+ "method": "Desk research in December 2026 from vendors' public terms, onboarding pages and IRS instructions. Nothing was tested and no one at any vendor was contacted. We read the public terms of AppFolio, Buildium, DoorLoop, Rent Manager and TenantCloud, and Yardi's public legal page. The Yardi public legal page lists no customer terms, and Rent Manager's public Terms of Service cover only text messaging, so neither vendor's data return terms could be reviewed. RealPage, Entrata and MRI terms were not reviewed. Vendors' help centers hold more detailed migration articles, many behind a login; none were read. Trust account and deposit rules were not researched by state.",
+ "sources": [
+  {
+   "title": "Instructions for Forms 1099-MISC and 1099-NEC (12/2026)",
+   "url": "https://www.irs.gov/instructions/i1099mec",
+   "detail": "Internal Revenue Service"
+  },
+  {
+   "title": "AppFolio Property Manager Core Terms of Service",
+   "url": "https://www.appfolio.com/terms/core",
+   "detail": "AppFolio, last updated January 30, 2026"
+  },
+  {
+   "title": "Buildium Terms of Use",
+   "url": "https://www.buildium.com/terms-of-use/",
+   "detail": "Buildium, updated October 5, 2026"
+  },
+  {
+   "title": "DoorLoop Terms of Service",
+   "url": "https://www.doorloop.com/legal/terms",
+   "detail": "DoorLoop, viewed December 2026"
+  },
+  {
+   "title": "Rent Manager Terms of Service",
+   "url": "https://www.rentmanager.com/terms-of-service/",
+   "detail": "Rent Manager, viewed December 2026"
+  },
+  {
+   "title": "TenantCloud Terms and Conditions",
+   "url": "https://www.tenantcloud.com/terms",
+   "detail": "TenantCloud, last updated June 1, 2025"
+  },
+  {
+   "title": "Yardi Legal resources and policies",
+   "url": "https://www.yardi.com/company/legal/",
+   "detail": "Yardi, viewed December 2026"
+  },
+  {
+   "title": "Onboarding and Data Migration",
+   "url": "https://www.buildium.com/features/onboarding/",
+   "detail": "Buildium, viewed December 2026"
+  },
+  {
+   "title": "Rent Manager onboarding",
+   "url": "https://www.rentmanager.com/onboarding/",
+   "detail": "Rent Manager, viewed December 2026"
+  },
+  {
+   "title": "Switching to DoorLoop from QuickBooks",
+   "url": "https://www.doorloop.com/blog/switching-to-doorloop-from-quickbooks",
+   "detail": "DoorLoop blog"
+  },
+  {
+   "title": "DoorLoop support",
+   "url": "https://www.doorloop.com/support",
+   "detail": "DoorLoop, viewed December 2026"
+  },
+  {
+   "title": "Switch to AppFolio Property Manager",
+   "url": "https://www.appfolio.com/switch",
+   "detail": "AppFolio, viewed December 2026"
+  },
+  {
+   "title": "TenantCloud and TurboTenant transition FAQ",
+   "url": "https://support.turbotenant.com/en/articles/16101310-tenantcloud-turbotenant-transition-frequently-asked-questions",
+   "detail": "TurboTenant help center"
+  },
+  {
+   "title": "TurboTenant acquires TenantCloud",
+   "url": "https://www.financialcontent.com/article/accwirecq-2026-8-18-turbotenant-acquires-tenantcloud-expanding-its-property-management-solution",
+   "detail": "Press release, August 18, 2026"
+  }
+ ]
+}

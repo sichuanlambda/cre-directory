@@ -772,10 +772,6 @@
               {
                 "slug": "turbo-tenant",
                 "note": "the Free plan covers listings, screening and rent collection; Essentials is $299/yr at 31 to 60 units"
-              },
-              {
-                "slug": "tenantcloud",
-                "note": "Pro is $50/mo billed annually for up to 60 leases"
               }
             ],
             "cost": {
@@ -1589,10 +1585,6 @@
               {
                 "slug": "clik-ai",
                 "note": "AI underwriting and extraction, pricing on request"
-              },
-              {
-                "slug": "lobby-cre",
-                "note": "AI deal screening, pricing on request"
               }
             ],
             "cost": {

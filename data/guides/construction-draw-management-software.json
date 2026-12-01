@@ -1,0 +1,423 @@
+{
+ "kind": "buyers",
+ "short": "Construction Draws",
+ "category": "lending-debt",
+ "photo": "lending-debt",
+ "seo_title": "Best Construction Draw Management Software for Lenders",
+ "seo_description": "Compare construction draw software for lenders and developers: draw packages, inspections, lien waivers and budget changes, with ownership and pricing noted.",
+ "h1": "Best Construction Draw Management Software for Lenders and Developers",
+ "published": "2026-12-01",
+ "tldr": "Lenders running a construction book should shortlist Built Technologies and Rabbet Construction Lending; Built is larger by its own figures, and Rabbet publishes prices. Developers submitting draws on several loans should look at Built, Rabbet Development or Northspyre. Rabbet's prices are $120 to $215 per draw for lenders and $375 to $840 per project per month for developers, with a $15,000 annual minimum. Built and Northspyre publish no price. Servicers already on McCracken can look at its Buildrite module. Siteline and Projectmates help subs and owners but are not lender tools. Land Gorilla is a lender option we could verify only from app listings.",
+ "intro": [
+  "A construction draw is a request to release loan money against work in place. Every draw touches the same four things: a budget, an inspection, lien waivers and the pay applications behind them. When any one is late or does not tie to the others, the draw is returned and funding slips.",
+  "The software that handles this comes in two shapes. Lender-side tools manage the loan: approvals, inspections, budget balancing and reporting. Borrower-side tools help developers assemble a clean package and track costs before it reaches the lender. A few vendors sell both, and several have changed hands, so this guide checks what each product is today and who owns it."
+ ],
+ "before": [
+  {
+   "h2": "Lender-Side and Borrower-Side Are Different Products",
+   "blocks": [
+    {
+     "ul": [
+      "**Lender-side loan administration.** Receives draw packages, checks them against the approved budget, orders and reviews inspections, tracks lien waivers and retainage, routes approvals and reports on the portfolio. Built, Rabbet Construction Lending and McCracken's Buildrite sit here.",
+      "**Borrower-side draw preparation.** Keeps the project budget current, collects invoices and waivers, flags gaps, and builds the package the lender expects. Built, Rabbet Development and Northspyre sit here.",
+      "**Pay application billing.** Subcontractors and general contractors generate the pay apps and waivers that a draw is built from. Siteline covers the subcontractor side.",
+      "**Owner project controls.** Owner and owner's rep platforms that track cost, change orders and payments across a capital program. Projectmates is in this group. They record payments but are not built to run a lender's draw process."
+     ]
+    },
+    {
+     "p": "The two sides need to meet at a standard package. Rabbet, which sells to both, published research with developers and lenders on why draws fail. The five most common reasons it lists are missing lien waivers, dollar amounts that do not reconcile across documents, missing subcontractor backup, a cover letter signed before final amounts, and expired or missing certificates of insurance.[^5] That is vendor research, but the list matches what any loan administrator will tell you."
+    }
+   ]
+  },
+  {
+   "h2": "What to Look For",
+   "blocks": [
+    {
+     "ul": [
+      "**Lien waiver handling.** Can the system request, collect and match waivers to payees, and does it track conditional versus unconditional forms and state-specific requirements? Ask to see a waiver gap flagged before submission.",
+      "**Inspections.** Lenders need ordering, scheduling and report intake, including from third-party inspectors. Ask whether inspectors use a mobile app and whether it works offline.",
+      "**Budget changes and reallocations.** Look for line-item history, approval routing by dollar threshold and a record of who approved each change.",
+      "**Fit with your systems.** Lenders should ask about core, loan origination and reporting integrations. Developers should ask about accounting and AP connections.",
+      "**Ownership and roadmap.** Several products here have two sides, a new parent or a long-quiet website. Ask who owns the company and who supports the product.",
+      "**Pricing unit.** Per draw, per project per month, per loan or per seat produce very different bills. Get the unit in writing and ask about minimums."
+     ]
+    }
+   ]
+  }
+ ],
+ "table": {
+  "columns": [
+   "Tool",
+   "Side",
+   "Best for",
+   "Draw features named on the vendor site",
+   "Published pricing"
+  ],
+  "rows": [
+   [
+    "[Rabbet](/products/rabbet/)",
+    "Both (two products)",
+    "Lenders and developers wanting one vendor on both sides",
+    "Draw packaging, budget tracking, lien waiver and retainage management, inspector and borrower portals",
+    "Lenders $120 to $215 per draw; developers $375 to $840 per project per month"
+   ],
+   [
+    "[Built Technologies](/products/built-technologies/)",
+    "Both",
+    "Lenders and developers wanting lender, budget, waiver and payment tools on one platform",
+    "AI Draw Agent, draw inspections, borrower portal, lien waiver collection, draw packages",
+    "Not published"
+   ],
+   [
+    "[Northspyre](/products/northspyre/)",
+    "Borrower",
+    "Developers who report draws to lenders and investors",
+    "Draw request, Draw Co-Pilot, approval workflows, funding portal",
+    "Contact for Pro and Enterprise"
+   ],
+   [
+    "[McCracken Strategy](/products/mccracken-strategy/)",
+    "Lender",
+    "Servicers wanting construction budgets inside a loan servicing system",
+    "Buildrite construction budget management",
+    "Not published"
+   ],
+   [
+    "[Siteline](/products/siteline/)",
+    "Subcontractor",
+    "Subs and GCs preparing pay apps and waivers",
+    "Pay apps on GC forms, lien waivers, lien rights by state",
+    "Custom quote"
+   ],
+   [
+    "[Projectmates](/products/projectmates/)",
+    "Owner",
+    "Owners running capital programs",
+    "Cost, contract, pay app and invoice tracking",
+    "Not published; free trial offered"
+   ]
+  ],
+  "note": "Prices are those shown on each vendor's site in December 2026. Not published means the pages we could read show no price."
+ },
+ "picks_h2": "The 6 Best Construction Draw Tools by Side",
+ "picks_intro": "Ranked by fit for lenders and developers who run draws, inspections, lien waivers and budget changes. Siteline and Projectmates rank last because they help the people around the draw rather than run it.",
+ "picks": [
+  {
+   "slug": "rabbet",
+   "best_for": "Lenders and developers who want published pricing and a vendor that serves both sides",
+   "paras": [
+    "Rabbet now describes itself as one company with two separate products: Rabbet Development for owners and developers, and Rabbet Construction Lending for banks, credit unions and private lenders.[^1] That split matters, because the two have different features and different price units.",
+    "On the lender side, Rabbet says draw packages are split, classified and tied to the approved budget on arrival, approvals route by loan type, dollar threshold and participant, and every draw is reconciled to the budget before funding with over-draws flagged and interest reserves monitored.[^1] Its lender plans list lien waiver management, retainage management, subcontractor reconciliation, an inspector portal and, on Premium, a borrower portal and HUD forms.[^3]",
+    "On the developer side it says draw packages are built from live project data, with missing lien waivers, invoices and approvals flagged before the request goes out.[^1] Rabbet was founded in 2017, went through Y Combinator and is backed by QED Investors and Camber Creek, per its about page.[^4] No acquirer is named."
+   ],
+   "good": [
+    "Published prices on both sides, which almost no one else in this category does.",
+    "Lender plans name lien waiver, retainage and subcontractor reconciliation features.[^3]",
+    "Shows the same vendor on both ends of a draw, which can cut format arguments.",
+    "Pre-development projects are not charged on the developer plans.[^2]"
+   ],
+   "bad": [
+    "Two separate systems, so a lender and borrower on Rabbet are not in one shared workspace.",
+    "Developer plans carry a $15,000 minimum annual contract.[^2]",
+    "Per-draw pricing for lenders adds up on large books with frequent draws.",
+    "Homebuilder revolving facilities have no published price."
+   ],
+   "pricing": "Lenders: Lite $120, Standard $170, Premium $215 per draw, Homebuilder custom. Developers: Lite $375, Standard $595, Premium $840 per project per month billed annually, $15,000 minimum annual contract."
+  },
+  {
+   "slug": "built-technologies",
+   "best_for": "Lenders running large construction loan books, and developers who want draws, lien waivers and payments in one place",
+   "paras": [
+    "Built describes one platform for lenders, owners and developers. For lenders its Construction Loan Administration product is for construction lending teams managing draws, inspections and compliance from closing through payoff.[^23] Named lender features include an AI Draw Agent that reviews each draw against your policies and flags exceptions, draw inspection ordering and tracking, a borrower portal and risk monitoring.[^23]",
+    "For owners and developers, Built says it tracks budgets across contracts, change orders and invoices, collects lien waivers and certificates of insurance automatically and blocks payments until compliance is met, and generates lender-ready draw packages.[^24] It also says change orders are tied to budget reallocations so funding coverage is checked before approval.[^24]",
+    "Built says it has 300 or more lender clients and 14 of the top 25 U.S. lenders on the platform, and that it is based in Nashville with an office in New York.[^23][^25] Its own information page gives a founding year of 2014 and names no parent company, acquirer or investors.[^26]"
+   ],
+   "good": [
+    "Covers both sides of a draw: lender loan administration and owner-side budgets, waivers and payments.[^23][^24]",
+    "Lien waiver and compliance collection is built into the owner workflow.[^24]",
+    "Draw inspections are a named lender feature.[^23]",
+    "Scale: its own figures put it at over 300 lender clients.[^23]"
+   ],
+   "bad": [
+    "No published pricing on the pages we read.",
+    "Scale and speed figures are the vendor's own claims.",
+    "The lender and owner products are sold separately, so confirm exactly which modules a quote includes.",
+    "We could read only part of the site, so check details in a demo."
+   ],
+   "pricing": "Not published on the pages we read. Request a quote."
+  },
+  {
+   "slug": "northspyre",
+   "best_for": "Developers who report to several lenders and investors and want draws tied to budget forecasting",
+   "paras": [
+    "Northspyre is a real estate development management platform with a draw module. It says its Draw Request tool prepares audit-ready packages 75 percent faster, a Draw Co-Pilot checks draw readiness and flags issues before the package goes out, and custom approval workflows document who approved each invoice and when.[^13] A Funding Portal gives lenders and investors visibility into current and past draw packages.[^13]",
+    "The wider product covers anticipated cost reports, cash flow, vendor data and budget changes, including negotiating change orders and reallocating funds during construction.[^22] Northspyre was co-founded by William Sankey in 2017 and says it has raised $32.5 million.[^15] No acquisition is mentioned."
+   ],
+   "good": [
+    "Draw packaging sits inside cost, forecast and vendor tracking rather than apart from it.",
+    "A funding portal gives lenders a shared view.",
+    "Approval workflows leave a PDF record of who approved each invoice.",
+    "Has a complex capital management module for projects with several funding sources."
+   ],
+   "bad": [
+    "Pro and Enterprise plans show Contact Us, so there is no published price.[^14]",
+    "A developer tool. Lenders cannot use it to run their own loan file.",
+    "The speed figure of 75 percent faster is a vendor claim with no stated baseline.",
+    "The platform is broad, so a team that only needs draw packaging may pay for more than it uses."
+   ],
+   "pricing": "Not published. Pro and Enterprise show Contact Us."
+  },
+  {
+   "slug": "mccracken-strategy",
+   "best_for": "Lenders already servicing on McCracken who want construction budgets in the same system",
+   "paras": [
+    "McCracken's STRATEGY is a commercial loan servicing system, and its Buildrite module adds construction budget management with visibility of all construction loans in one place.[^10] McCracken says Buildrite lets each user save 260 hours a year of manual work, which is its own figure.[^11]",
+    "McCracken Financial Solutions is based in Billerica, Massachusetts, and says it has served commercial lenders for nearly three decades.[^12] The site does not state ownership, and the newest company news item on it is dated February 2023.[^12]"
+   ],
+   "good": [
+    "Builds construction budgets into a full servicing and accounting system.",
+    "Fits lenders who want one system for the loan from draw to payoff.",
+    "Long-running vendor for banks and quasi-government agencies."
+   ],
+   "bad": [
+    "No published price and no stated owner.",
+    "Little public detail on draws, inspections or lien waivers.",
+    "No borrower or inspector app is described on the pages we read.",
+    "A servicing-first system, so a lender with a large construction book may find it heavier than a draw-first tool."
+   ],
+   "pricing": "Not published. Contact McCracken."
+  },
+  {
+   "slug": "siteline",
+   "best_for": "Subcontractors and GCs who prepare the pay applications and waivers a draw depends on",
+   "paras": [
+    "Siteline is billing software for commercial subcontractors. It creates pay apps on the forms each general contractor requires, manages lien waivers and tracks lien rights by state.[^16] It also lists vendor management for lower-tier waivers and a general contractor use case for automating waivers and vendor compliance.[^16]",
+    "It is not a lender or developer tool, but cleaner pay apps and waivers upstream are what make a draw package reconcile. The site claims subs have billed over $14 billion through it across 250,000 projects.[^16] The pages we read do not state ownership."
+   ],
+   "good": [
+    "Covers lien waivers and state lien rights, a common source of draw returns.",
+    "Handles forms specific to each GC.",
+    "Adds a waiver collection step for lower-tier vendors."
+   ],
+   "bad": [
+    "Sold to subcontractors and GCs, not to lenders or developers.",
+    "Pricing is a custom quote after a short questionnaire.[^17]",
+    "Does not manage the loan budget or the lender's draw approval."
+   ],
+   "pricing": "Custom quote. The pricing page asks company type and whether you do commercial work."
+  },
+  {
+   "slug": "projectmates",
+   "best_for": "Owners running capital programs who need cost and pay application tracking",
+   "paras": [
+    "Projectmates is construction management software for owners. Its cost management covers budgets, bids, contracts, change orders, pay apps and invoices with linked relationships.[^18] It says it is now part of Octave, and its footer shows Octave Intelligence plc as the copyright holder.[^18]",
+    "Projectmates offers a free trial and demos, and the pages we read show no price.[^18] It does not describe lender draw packages, inspections or lien waiver collection."
+   ],
+   "good": [
+    "Tracks pay apps and invoices against budgets and contracts.",
+    "Offers a free trial to test the workflow.",
+    "Part of Octave, a larger software group."
+   ],
+   "bad": [
+    "No lender draw features described.",
+    "No published price.",
+    "Ownership changed, so confirm roadmap and support with the vendor."
+   ],
+   "pricing": "Not published. Free trial and demo available."
+  }
+ ],
+ "after": [
+  {
+   "h2": "How to Choose",
+   "blocks": [
+    {
+     "ul": [
+      "**Run a construction book as a lender.** Demo Built and Rabbet Construction Lending, and ask Land Gorilla too. Compare how each handles lien waivers, inspections and portfolio reporting.",
+      "**Submit draws on several loans as a developer.** Compare Built, Rabbet Development and Northspyre. Rabbet publishes prices; Northspyre ties draws to cost forecasting.",
+      "**Service loans on McCracken.** Ask about Buildrite, and ask what has changed since the 2023 news items.",
+      "**Bill as a subcontractor or GC.** Look at Siteline, then ask your lenders what package format they expect.",
+      "**Run a capital program as an owner.** Projectmates or Mastt will track cost and payments, but you still need a draw package process for the lender.",
+      "**Want one shared standard.** Ask your lender whether it uses a standard package; Rabbet has published a checklist for lenders and developers.[^5]"
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Also Worth Knowing",
+   "blocks": [
+    {
+     "p": "**[Land Gorilla](/products/land-gorilla/).** A cloud construction loan platform for banks, credit unions and mortgage lenders. Its App Store listing says it connects to what it calls the largest network of lenders requesting draw inspections, and its OneSite app turns an AIA G702 or G703 pay application into a draw request.[^7][^8] A separate inspector app handles orders and offline capture.[^9] LinkedIn lists it as privately held, founded in 2010 and based in San Luis Obispo.[^6] Its website blocked automated checks, so we could not read its product pages or pricing. Ask for a demo and a price."
+    },
+    {
+     "p": "**[Mastt](/products/mastt/).** Project controls software for owners, developers and owner's reps, with a free Starter plan and Professional at a $165 average per project per month.[^19][^20] We found no lender draw, lien waiver or inspection features on its pages, so it is not ranked here."
+    },
+    {
+     "p": "**Trimble Unity Construct and Kahua.** Owner-side capital program platforms. Trimble describes Unity Construct as the next evolution of its e-Builder product.[^21] Kahua's site blocked automated checks, and neither describes lender draw packages on the pages we could read."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is construction draw management software?",
+   "a": "It manages the requests a borrower makes to release construction loan funds. For lenders it tracks the budget, inspections, lien waivers and approvals for each draw. For developers it assembles the draw package and keeps the project budget current. Built, Rabbet and Northspyre are examples."
+  },
+  {
+   "q": "What is the difference between lender-side and borrower-side draw software?",
+   "a": "Lender-side tools run the loan: they receive packages, balance the budget, order inspections and route approvals. Borrower-side tools help the developer prepare the package and track costs. Built and Rabbet sell products for both sides, and Land Gorilla and McCracken's Buildrite are lender-side."
+  },
+  {
+   "q": "How much does Rabbet cost?",
+   "a": "Rabbet publishes two schedules. Lenders pay per draw: $120 on Lite, $170 on Standard and $215 on Premium, with custom Homebuilder pricing. Developers pay per project per month, billed annually: $375, $595 or $840, with a $15,000 minimum annual contract. Confirm current prices with Rabbet."
+  },
+  {
+   "q": "Which construction draw software has published pricing?",
+   "a": "Rabbet and Mastt publish prices. Mastt is a project tracking tool, not a lender draw system. Built, Northspyre, Land Gorilla, McCracken, Projectmates and Siteline do not show a price on the pages we could read."
+  },
+  {
+   "q": "Who owns Projectmates?",
+   "a": "The Projectmates site says it is now part of Octave, and its footer carries the copyright of Octave Intelligence plc."
+  },
+  {
+   "q": "Why do construction draws get returned?",
+   "a": "Rabbet's research with lenders and developers lists missing or incomplete lien waivers, dollar amounts that do not reconcile across documents, missing subcontractor backup, a cover letter signed before final amounts and expired insurance certificates as the top reasons."
+  },
+  {
+   "q": "Who owns Built Technologies?",
+   "a": "Built's own information page gives a 2014 founding year and a Nashville headquarters and names no parent company, acquirer or investors. Ask the vendor directly, since a page not mentioning an owner is not proof there is none."
+  }
+ ],
+ "method": "This is desk research done in December 2026. We read each vendor's own site, pricing pages, app store listings and about pages, and we did not test any product. Parts of Built's site could not be read, so its details are the least certain. landgorilla.com blocked automated checks, so Land Gorilla's facts come from its App Store listings and LinkedIn page and its pricing is unconfirmed. Kahua blocked automated checks and is not described. Vendor performance figures are the vendors' own claims, and Rabbet's draw package statistics are its own research. Ownership statements come from the vendors' own pages. We found no acquisition for most products, but a site not mentioning one is not proof there was none.",
+ "sources": [
+  {
+   "title": "Rabbet home page",
+   "url": "https://rabbet.com",
+   "detail": "Rabbet, accessed December 2026"
+  },
+  {
+   "title": "Rabbet pricing for developers",
+   "url": "https://rabbet.com/developers/pricing",
+   "detail": "Rabbet, accessed December 2026"
+  },
+  {
+   "title": "Rabbet pricing for lenders",
+   "url": "https://rabbet.com/lenders/pricing",
+   "detail": "Rabbet, accessed December 2026"
+  },
+  {
+   "title": "About Rabbet",
+   "url": "https://rabbet.com/about-us",
+   "detail": "Rabbet, accessed December 2026"
+  },
+  {
+   "title": "The Construction Draw Package Standard",
+   "url": "https://rabbet.com/construction-draw-package-standard",
+   "detail": "Rabbet, accessed December 2026"
+  },
+  {
+   "title": "Land Gorilla on LinkedIn",
+   "url": "https://www.linkedin.com/company/land-gorilla",
+   "detail": "LinkedIn, accessed December 2026"
+  },
+  {
+   "title": "Land Gorilla on the App Store",
+   "url": "https://apps.apple.com/us/app/land-gorilla/id1356669327",
+   "detail": "Land Gorilla, LLC, Apple App Store"
+  },
+  {
+   "title": "OneSite on the App Store",
+   "url": "https://apps.apple.com/us/app/onesite/id1485522950",
+   "detail": "Land Gorilla, LLC, Apple App Store"
+  },
+  {
+   "title": "Land Gorilla for Inspectors on the App Store",
+   "url": "https://apps.apple.com/us/app/land-gorilla-for-inspectors/id6768157971",
+   "detail": "Land Gorilla, LLC, Apple App Store"
+  },
+  {
+   "title": "McCracken STRATEGY detailed functionality",
+   "url": "https://www.mccrackenfs.com/products/strategy-loan-servicing-system/",
+   "detail": "McCracken Financial Solutions, accessed December 2026"
+  },
+  {
+   "title": "McCracken products",
+   "url": "https://www.mccrackenfs.com/products/",
+   "detail": "McCracken Financial Solutions, accessed December 2026"
+  },
+  {
+   "title": "McCracken company page",
+   "url": "https://www.mccrackenfs.com/our-firm/",
+   "detail": "McCracken Financial Solutions, accessed December 2026"
+  },
+  {
+   "title": "Northspyre construction draw management software",
+   "url": "https://www.northspyre.com/construction-draw-management-software",
+   "detail": "Northspyre, accessed December 2026"
+  },
+  {
+   "title": "Northspyre plans and pricing",
+   "url": "https://www.northspyre.com/pricing",
+   "detail": "Northspyre, accessed December 2026"
+  },
+  {
+   "title": "About Northspyre",
+   "url": "https://www.northspyre.com/about-us",
+   "detail": "Northspyre, accessed December 2026"
+  },
+  {
+   "title": "Siteline home page",
+   "url": "https://www.siteline.com",
+   "detail": "Siteline, accessed December 2026"
+  },
+  {
+   "title": "Siteline pricing",
+   "url": "https://www.siteline.com/pricing",
+   "detail": "Siteline, accessed December 2026"
+  },
+  {
+   "title": "Projectmates home page",
+   "url": "https://www.projectmates.com",
+   "detail": "Projectmates, accessed December 2026"
+  },
+  {
+   "title": "Mastt pricing",
+   "url": "https://www.mastt.com/pricing",
+   "detail": "Mastt, accessed December 2026"
+  },
+  {
+   "title": "Mastt home page",
+   "url": "https://www.mastt.com",
+   "detail": "Mastt, accessed December 2026"
+  },
+  {
+   "title": "Trimble Unity Construct",
+   "url": "https://www.trimble.com/en/products/trimble-unity-construct",
+   "detail": "Trimble, accessed December 2026"
+  },
+  {
+   "title": "Northspyre home page",
+   "url": "https://www.northspyre.com",
+   "detail": "Northspyre, accessed December 2026"
+  },
+  {
+   "title": "Built Technologies solutions for lenders",
+   "url": "https://getbuilt.com/solutions/lenders/",
+   "detail": "Built Technologies, accessed December 2026"
+  },
+  {
+   "title": "Built Technologies solutions for owners and developers",
+   "url": "https://getbuilt.com/solutions/owners/",
+   "detail": "Built Technologies, accessed December 2026"
+  },
+  {
+   "title": "About Built Technologies",
+   "url": "https://getbuilt.com/about-us/",
+   "detail": "Built Technologies, accessed December 2026"
+  },
+  {
+   "title": "Official information about Built",
+   "url": "https://getbuilt.com/official-information-about-built/",
+   "detail": "Built Technologies, accessed December 2026"
+  }
+ ]
+}

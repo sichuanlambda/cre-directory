@@ -6891,11 +6891,11 @@
       }
     ],
     "company": {
-      "name": "Matterport, Inc.",
+      "name": "Matterport (CoStar Group)",
       "founded": 2011,
       "headquarters": "Sunnyvale, CA",
       "employees": "1,000+",
-      "funding": "Public (NASDAQ: MTTR)"
+      "funding": "Acquired by CoStar Group (February 2025)"
     },
     "categories": [
       "CRM & Marketing",
@@ -6916,7 +6916,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-02-17",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": true,
     "domain": "matterport.com",
@@ -7419,7 +7419,7 @@
       "Various city platforms"
     ],
     "company": {
-      "name": "OpenCounter",
+      "name": "Accela (acquired OpenCounter in 2024)",
       "founded": 2012,
       "headquarters": "San Francisco, CA",
       "employees": "20-50",
@@ -7444,7 +7444,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "opencounter.com",
@@ -8199,6 +8199,10 @@
           {
             "name": "Saved Searches",
             "description": "Revisit saved searches at no credit cost."
+          },
+          {
+            "name": "Opportunity Zone Filter",
+            "description": "Filter parcels by Opportunity Zone and see the flag on each one. Uses the 2018 zones; the 2027 tracts are being added."
           }
         ]
       },
@@ -8215,7 +8219,11 @@
           },
           {
             "name": "Zoning AI Chat",
-            "description": "Ask zoning questions in plain language instead of reading the ordinance."
+            "description": "Ask zoning questions in plain language and get answers that cite the section and subsection of the ordinance."
+          },
+          {
+            "name": "AI Workflows",
+            "description": "Custom builds that run zoning analysis and feasibility across many parcels, with the code section cited. Scoped on a call, outside the self-serve plans."
           }
         ]
       },
@@ -12323,7 +12331,7 @@
       "Rentler"
     ],
     "company": {
-      "name": "TenantCloud",
+      "name": "TenantCloud (acquired by TurboTenant)",
       "founded": 2014,
       "headquarters": "Beverly Hills, CA",
       "employees": "50-100",
@@ -12346,7 +12354,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-10-25",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "tenantcloud.com",
@@ -12379,7 +12387,9 @@
     "enriched": true,
     "enrichedAt": "2026-02-17T22:41:18.753065Z",
     "primary_category": "property-management",
-    "logo_url_source": "https://logo.clearbit.com/tenantcloud.com"
+    "logo_url_source": "https://logo.clearbit.com/tenantcloud.com",
+    "status_note": "TurboTenant acquired TenantCloud (announced August 18, 2026). TurboTenant says accounts are moving over, the old login is read only, and screening reports, past applications, maintenance requests and messages did not transfer.",
+    "status": "acquired"
   },
   {
     "title": "The Broker List",
@@ -12782,21 +12792,24 @@
     ],
     "pricing": {
       "model": "Subscription",
-      "starting_price": null,
+      "starting_price": "$167/user/month",
       "billing_options": [],
       "free_trial": false,
       "free_tier": false,
       "plans": [
         {
-          "name": "Standard",
-          "price": "Contact for pricing",
-          "period": "per appraiser/month",
-          "features": [
-            "Database",
-            "Report templates",
-            "Data integrations",
-            "Assignment tracking"
-          ]
+          "name": "Essentials",
+          "price": "$167/user/month",
+          "description": "Annual contract."
+        },
+        {
+          "name": "Professional",
+          "price": "$417/user/month",
+          "description": "Annual contract."
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom"
         }
       ]
     },
@@ -12856,7 +12869,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "valcre.com",
@@ -18783,7 +18796,7 @@
   {
     "title": "Skyline",
     "slug": "skyline",
-    "url": "https://www.skyline.com",
+    "url": "https://www.skyline.ai",
     "logo_url": "/img/logos/skyline.png",
     "headline": "Property management software for commercial real estate.",
     "description": "Skyline AI was an AI-powered commercial real estate investment platform founded in 2017 that used machine learning models over data from more than 300 sources to analyze roughly 400,000 U.S. multifamily properties. JLL acquired Skyline AI in August 2021 and integrated its technology into JLL's platform to forecast property values and identify investment opportunities. The product is no longer available standalone.",
@@ -19019,7 +19032,7 @@
       "founded": 2004,
       "headquarters": "Seattle, WA",
       "employees": "4000+",
-      "funding": "Public company (NASDAQ: RDFN)"
+      "funding": "Acquired by Rocket Companies (July 2025)"
     },
     "categories": [
       "Listing Services"
@@ -21047,7 +21060,7 @@
       "kvCORE"
     ],
     "company": {
-      "name": "Remine (acquired by Inside Real Estate)",
+      "name": "Remine (PLACE)",
       "founded": 2015,
       "headquarters": "Austin, TX",
       "employees": "",
@@ -23030,14 +23043,14 @@
     ],
     "pricing": {
       "model": "Per unit/month",
-      "starting_price": null,
+      "starting_price": "Free; paid plans from $30/month for one unit",
       "billing_options": [],
-      "free_trial": false,
-      "free_tier": false,
+      "free_trial": true,
+      "free_tier": true,
       "plans": [
         {
           "name": "Basic",
-          "price": "$2/unit/month",
+          "price": "$28/month plus $2/unit",
           "period": "monthly",
           "features": [
             "Rent collection",
@@ -23048,7 +23061,7 @@
         },
         {
           "name": "Essential",
-          "price": "$20/unit/month",
+          "price": "$28/month plus $20/unit",
           "period": "monthly",
           "features": [
             "Everything in Basic",
@@ -23059,7 +23072,7 @@
         },
         {
           "name": "Complete",
-          "price": "$68/unit/month",
+          "price": "$28/month plus $58/unit",
           "period": "monthly",
           "features": [
             "Everything in Essential",
@@ -23128,7 +23141,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "hemlane.com",
@@ -26522,7 +26535,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "floored.com",
@@ -26535,7 +26548,9 @@
       "Retail"
     ],
     "primary_category": "crm-marketing",
-    "logo_url_source": "https://logo.clearbit.com/floored.com"
+    "logo_url_source": "https://logo.clearbit.com/floored.com",
+    "status_note": "CBRE acquired Floored in 2017. floored.com no longer resolves, so we removed the link.",
+    "status": "defunct"
   },
   {
     "title": "CRE Data Extractor",
@@ -32140,7 +32155,7 @@
         "AI real estate"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "lobbycre.ai",
@@ -32153,7 +32168,9 @@
     "enriched": true,
     "enrichedAt": "2026-02-19T09:15:00.000000+00:00",
     "primary_category": "investment-valuation",
-    "logo_url_source": "https://logo.clearbit.com/lobbycre.ai"
+    "logo_url_source": "https://logo.clearbit.com/lobbycre.ai",
+    "status_note": "As of December 1, 2026, lobbycre.ai does not resolve, so we removed the link. We found no announcement of a shutdown or acquisition.",
+    "status": "defunct"
   },
   {
     "title": "CommissionTrac",
@@ -32248,7 +32265,7 @@
       }
     ],
     "company": {
-      "name": "CommissionTrac",
+      "name": "Yardi (acquired CommissionTrac in 2020)",
       "founded": 2015,
       "headquarters": "Austin, TX",
       "employees": "10-20",
@@ -32272,7 +32289,7 @@
         "brokerage accounting"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "commissiontrac.com",
@@ -33042,13 +33059,19 @@
     ],
     "pricing": {
       "model": "Enterprise",
-      "starting_price": null,
+      "starting_price": "$39,782 per 12 months (Lease Management Essentials, AWS Marketplace)",
       "billing_options": [
         "Annual"
       ],
       "free_trial": false,
       "free_tier": false,
-      "plans": []
+      "plans": [
+        {
+          "name": "Maximo Lease Management Essentials",
+          "price": "$39,782 per 12 months",
+          "description": "AWS Marketplace listing sold by IBM Software: one production environment, up to 20 users. Larger packages cost more."
+        }
+      ]
     },
     "screenshots": [
       {
@@ -33115,7 +33138,7 @@
         "facility management software"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "ibm.com",
@@ -33129,7 +33152,8 @@
     "enriched": true,
     "enrichedAt": "2026-02-19T09:15:00.000000+00:00",
     "primary_category": "workplace-space-management",
-    "logo_url_source": "https://logo.clearbit.com/ibm.com"
+    "logo_url_source": "https://logo.clearbit.com/ibm.com",
+    "status_note": "IBM stopped taking TRIRIGA orders on January 28, 2026 and ends base support on September 30, 2027. It names IBM Maximo Real Estate and Facilities as the upgrade path."
   },
   {
     "title": "Corrigo",
@@ -35539,7 +35563,19 @@
     "pricing": {
       "model": "Subscription",
       "free_trial": false,
-      "free_tier": false
+      "free_tier": false,
+      "starting_price": "$649/year",
+      "plans": [
+        {
+          "name": "Appraiser membership",
+          "price": "$649/year"
+        },
+        {
+          "name": "Company membership",
+          "price": "$849/year",
+          "description": "2 licenses, $49 for each extra license."
+        }
+      ]
     },
     "pros": [
       "Backed by First American, with a long history in the appraisal industry",
@@ -35568,7 +35604,7 @@
       "Residential"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-01",
     "status": "active",
     "enriched": true
   },
@@ -36392,7 +36428,25 @@
     "pricing": {
       "model": "Subscription",
       "free_trial": true,
-      "free_tier": false
+      "free_tier": false,
+      "starting_price": "$49/month",
+      "plans": [
+        {
+          "name": "Silver",
+          "price": "$49/month",
+          "description": "Per signing appraiser."
+        },
+        {
+          "name": "Gold",
+          "price": "$69/month",
+          "description": "Per signing appraiser."
+        },
+        {
+          "name": "Platinum",
+          "price": "$99/month",
+          "description": "Per signing appraiser."
+        }
+      ]
     },
     "pros": [
       "Complete report-writing toolkit: comps, images, sketching, and signatures in one suite",
@@ -36420,7 +36474,7 @@
       "Residential"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-01",
     "status": "active",
     "enriched": true
   },
@@ -39356,14 +39410,19 @@
     ],
     "pricing": {
       "model": "Subscription",
-      "starting_price": "$89/month",
+      "starting_price": "$99/month",
       "free_trial": true,
       "free_tier": false,
       "plans": [
         {
-          "name": "Single User Unlimited",
-          "price": "$89/month",
-          "description": "Unlimited use for one appraiser; Express and Pro versions offered, multi-user and annual pricing by inquiry."
+          "name": "Core",
+          "price": "$99/month",
+          "description": "Per appraiser."
+        },
+        {
+          "name": "Complete",
+          "price": "$149/month",
+          "description": "Per appraiser."
         }
       ]
     },
@@ -39393,7 +39452,7 @@
       "Residential"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-01",
     "status": "active",
     "enriched": true
   },
@@ -43664,9 +43723,10 @@
       "Residential"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-01",
     "status": "active",
-    "enriched": true
+    "enriched": true,
+    "status_note": "Bilt acquired the Livly technology platform (announced September 15, 2026). Livly communities are migrating to Bilt."
   },
   {
     "title": "Lodgify",
@@ -46331,7 +46391,20 @@
     "pricing": {
       "model": "Subscription",
       "free_trial": true,
-      "free_tier": false
+      "free_tier": false,
+      "starting_price": "$199/month (billed annually)",
+      "plans": [
+        {
+          "name": "Regional",
+          "price": "$299/month, or $199/month billed annually",
+          "description": "3 counties monthly, 5 counties on annual billing, with a monthly allowance of owner contact credits."
+        },
+        {
+          "name": "National",
+          "price": "$499/month, or $349/month billed annually",
+          "description": "Larger allowance of owner contact credits."
+        }
+      ]
     },
     "pros": [
       "Predictive seller scoring focuses outreach rather than raw data dumps",
@@ -46362,7 +46435,7 @@
       "Multifamily"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-01",
     "status": "active",
     "enriched": true
   },
@@ -46678,9 +46751,10 @@
       "Commercial"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
-    "status": "active",
-    "enriched": true
+    "last_updated": "2026-12-01",
+    "status": "defunct",
+    "enriched": true,
+    "status_note": "As of December 1, 2026, quantumlisting.com did not load or redirected to an unrelated site, so we removed the link. We found no announcement and could not confirm whether the service still operates."
   },
   {
     "title": "Radix Underwriting",
@@ -53707,9 +53781,27 @@
       }
     ],
     "pricing": {
-      "model": "Quote-based",
+      "model": "Subscription",
       "free_trial": false,
-      "free_tier": false
+      "free_tier": false,
+      "starting_price": "$400/month (plus setup fee)",
+      "plans": [
+        {
+          "name": "Syndication / SPV",
+          "price": "$400/month",
+          "description": "$2,000 setup, 4 SPVs. Attorney fees extra."
+        },
+        {
+          "name": "Customizable Fund",
+          "price": "From $600/month",
+          "description": "$8,500 setup and training. Attorney fees extra."
+        },
+        {
+          "name": "Premium",
+          "price": "$700/month",
+          "description": "5 SPVs. Attorney fees extra."
+        }
+      ]
     },
     "pros": [
       "Customizable Fund structure supports multiple deals and asset classes in a single vehicle",
@@ -53730,14 +53822,14 @@
     "domain": "avestorinc.com",
     "is_verified": false,
     "is_featured": false,
-    "pricing_model": "Quote-based",
+    "pricing_model": "Subscription",
     "is_free": false,
     "property_types": [
       "Commercial",
       "Multifamily"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-01",
     "status": "active",
     "enriched": true
   },
@@ -64423,24 +64515,28 @@
       "free_tier": false,
       "plans": [
         {
-          "name": "Lite",
+          "name": "Construction Lending: Lite",
           "price": "$120 per draw",
           "description": "Document management, budget tracking, draw approval workflows."
         },
         {
-          "name": "Standard",
+          "name": "Construction Lending: Standard",
           "price": "$170 per draw",
           "description": "Adds automated rules, basic project management and an inspector portal."
         },
         {
-          "name": "Premium",
+          "name": "Construction Lending: Premium",
           "price": "$215 per draw",
           "description": "Adds advanced project management, cash flow projections, HUD forms and a borrower portal."
         },
         {
-          "name": "Homebuilder",
-          "price": "Custom",
-          "description": "Revolving facilities, priced to the portfolio."
+          "name": "Construction Lending: Homebuilder",
+          "price": "Custom"
+        },
+        {
+          "name": "Development",
+          "price": "$375, $595 or $840 per project per month",
+          "description": "For developers, billed annually, $15,000 minimum annual contract. Pre-development projects are free."
         }
       ]
     },
@@ -64471,7 +64567,7 @@
       "Multifamily"
     ],
     "review_count": 0,
-    "last_updated": "2026-10-22",
+    "last_updated": "2026-12-01",
     "status": "active",
     "enriched": true
   },
