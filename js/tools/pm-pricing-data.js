@@ -12,9 +12,6 @@
   add('stessa', 'Stessa', 'Manage', R, 'https://www.stessa.com/pricing/', (u, y) => y ? 12 : 15, { note: 'For owners, not third-party managers.' });
   add('stessa', 'Stessa', 'Pro', R, 'https://www.stessa.com/pricing/', (u, y) => y ? 28 : 35, { note: 'For owners, not third-party managers.' });
   add('rentredi', 'RentRedi', 'All features', R, 'https://rentredi.com/pricing', (u, y) => y ? 12 : 29.95, { note: 'Flat price, unlimited units.' });
-  add('tenantcloud', 'TenantCloud', 'Essentials', R, 'https://www.tenantcloud.com/pricing', u => tier(tt.ess, u) / 12, { yearlyOnly: true, note: 'Yearly price by units managed.' });
-  add('tenantcloud', 'TenantCloud', 'Pro', R, 'https://www.tenantcloud.com/pricing', u => tier(tt.pro, u) / 12, { yearlyOnly: true, note: 'Yearly price by units managed.' });
-  add('tenantcloud', 'TenantCloud', 'Business', R, 'https://www.tenantcloud.com/pricing', () => 100, { floor: true, manager: true, note: 'Starting price. Built for property managers.' });
   add('turbo-tenant', 'TurboTenant', 'Essentials', R, 'https://www.turbotenant.com/pricing/', u => tier(tt.ess, u) / 12, { yearlyOnly: true, note: 'Yearly price by units managed.' });
   add('turbo-tenant', 'TurboTenant', 'Pro', R, 'https://www.turbotenant.com/pricing/', u => tier(tt.pro, u) / 12, { yearlyOnly: true, note: 'Yearly price by units managed.' });
   add('landlord-studio', 'Landlord Studio', 'Pro', R, 'https://www.landlordstudio.com/pricing', (u, y) => (y ? 12 : 15) + Math.max(0, u - 3) * (y ? 1 : 1.2), { note: '3 units included.' });

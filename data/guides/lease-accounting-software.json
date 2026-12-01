@@ -128,7 +128,7 @@
     "AI agent for abstraction"
    ],
    [
-    "[IBM TRIRIGA](/products/ibm-tririga/)",
+    "[IBM Maximo (formerly TRIRIGA)](/products/ibm-tririga/)",
     "ASC 842, IFRS 16, GASB 87 and 96 (AWS listing)",
     "Not stated",
     "$39,782 per 12 months (1 production environment, up to 20 users)",
@@ -260,11 +260,12 @@
   },
   {
    "slug": "ibm-tririga",
-   "name": "IBM TRIRIGA (Maximo Real Estate and Facilities)",
+   "name": "IBM Maximo Real Estate and Facilities (formerly TRIRIGA)",
    "best_for": "IBM customers that want lease management inside a larger workplace and facilities suite",
    "paras": [
-    "IBM sells a lease management SaaS on AWS Marketplace with a published price: $39,782 per 12 months for one production environment and up to 20 users, with larger packages up to $68,425 and overage at $39.75 per unit.[^24] The listing says it complies with IFRS 16, ASC 842 and GASB 87 and 96, and the listing is marketing copy, not an attestation.[^24] IBM's TRIRIGA page promotes AI lease abstraction and lists a cloud deployment on AWS.[^25]",
-    "The pages checked name no ERP links and no SOC report."
+    "TRIRIGA itself is closed to new buyers: IBM stopped taking orders on January 28, 2026[^28] and ends base support on September 30, 2027[^29]. It names Maximo Real Estate and Facilities as the upgrade path[^28]. IBM sells Lease Management Essentials, part of the Maximo suite, on AWS Marketplace with a published price: $39,782 per 12 months for one production environment and up to 20 users, with larger packages up to $68,425 and overage at $39.75 per unit.[^24] The listing says it complies with IFRS 16, ASC 842 and GASB 87 and 96, and the listing is marketing copy, not an attestation.[^24]",
+    "The pages checked name no ERP links and no SOC report.",
+    "IBM's TRIRIGA page still describes AI lease abstraction and an AWS cloud deployment.[^25]"
    ],
    "good": [
     "The only full published price in this guide.",
@@ -272,6 +273,7 @@
     "Fits teams already on IBM or that also need space and facilities modules."
    ],
    "bad": [
+    "TRIRIGA customers face a move: no new orders since January 2026 and no base support after September 2027.",
     "A $39,782 entry price is high for fewer than a few hundred leases.",
     "The listing's wording has a typo for ASC 842, which is a minor sign of marketing copy rather than documentation.",
     "No ERP or SOC 1 details on the pages checked."
@@ -356,7 +358,7 @@
   {
    "title": "Defining Issues: ASU 2023-01, Leases, Common Control Arrangements",
    "url": "https://frv.kpmg.us/kpmg-us/content/dam/kpmg/frv/pdf/2023/defining-issues-asu-leases-common-control.pdf",
-   "detail": "KPMG, March 27, 2023 (summary of the FASB update; fasb.org blocked automated access)"
+   "detail": "KPMG, March 27, 2023"
   },
   {
    "title": "New leasing guidance for entities under common control",
@@ -477,6 +479,16 @@
    "title": "Tango Lease",
    "url": "https://tangoanalytics.com/products/tango-lease/",
    "detail": "Tango Analytics, viewed December 2026"
+  },
+  {
+   "title": "IBM TRIRIGA end of marketing and upgrade path",
+   "url": "https://www.ibm.com/support/pages/node/7246856",
+   "detail": "IBM Support"
+  },
+  {
+   "title": "IBM TRIRIGA end of support",
+   "url": "https://www.ibm.com/support/pages/node/7246638",
+   "detail": "IBM Support"
   }
  ]
 }

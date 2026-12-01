@@ -80,7 +80,7 @@ for (const t of JSON.parse(fs.readFileSync(path.join(ROOT, 'data/free-tools.json
   near('Propertyware minimum', C('propertyware', 'Basic')(100, true), 250); near('Propertyware above', C('propertyware', 'Basic')(400, true), 400);
   near('Yardi min', C('yardi', 'Breeze, residential')(50, true), 100); near('Yardi commercial', C('yardi', 'Breeze, commercial')(300, true), 600);
   near('DoorLoop 100', C('doorloop', 'One')(100, true), 250); near('DoorLoop 200', C('doorloop', 'One')(200, true), 400);
-  near('TenantCloud 10', C('tenantcloud', 'Essentials')(10, true) * 12, 149); near('TenantCloud 11', C('tenantcloud', 'Essentials')(11, true) * 12, 199); near('TurboTenant 61', C('turbo-tenant', 'Pro')(61, true) * 12, 999);
+  near('TurboTenant 10', C('turbo-tenant', 'Essentials')(10, true) * 12, 149); near('TurboTenant 11', C('turbo-tenant', 'Essentials')(11, true) * 12, 199); near('TurboTenant 61', C('turbo-tenant', 'Pro')(61, true) * 12, 999);
   near('Landlord Studio', C('landlord-studio', 'Pro')(10, false), 15 + 7 * 1.2); near('STRATAFOLIO', C('stratafolio', 'Essential')(5, true), 160);
   const products = new Set(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/products.json'))).map(p => p.slug)); for (const p of plans) ok(`listed ${p.slug}`, products.has(p.slug));
   const M = T('property-management-software-cost-calculator'); ok('managers do not see landlord plans', !M.price({ units: 5, type: 'residential', who: 'manager', bill: 'year' }).some(p => p.slug === 'rentredi'));

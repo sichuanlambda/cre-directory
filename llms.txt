@@ -4,7 +4,7 @@
 
 Site: https://cresoftware.tech
 Contact: hello@cresoftware.tech
-Last content update: 2026-11-29
+Last content update: 2026-12-01
 
 ## Categories
 - [Data & Analytics software](https://cresoftware.tech/categories/data-analytics/): 168 tools. Market research, benchmarking, and portfolio analytics platforms that turn raw property data into actionable insights. Track comps, forecast trends, and make smarter investment decisions.
@@ -29,25 +29,63 @@ Last content update: 2026-11-29
 - [Agent-Ready CRE Data: APIs and MCP Servers for AI Agents (2026)](https://cresoftware.tech/guides/agent-ready-cre-data.html)
 - [Best AI & Automation software for CRE](https://cresoftware.tech/guides/ai-automation.html)
 - [Best AI Lease Abstraction Software for CRE (2026)](https://cresoftware.tech/guides/ai-lease-abstraction-software.html)
+- [Best AI Leasing Assistants for Multifamily and Property Operators](https://cresoftware.tech/guides/ai-leasing-assistants.html)
+- [Best AI Software for Offering Memorandums, BOVs and Deal Decks](https://cresoftware.tech/guides/ai-offering-memorandum-software.html)
 - [Best AI Underwriting Software for CRE (2026)](https://cresoftware.tech/guides/ai-underwriting-software.html)
 - [Best Broker Tools software for CRE](https://cresoftware.tech/guides/broker-tools.html)
+- [Best Building Operations and CMMS Software for Commercial Property](https://cresoftware.tech/guides/building-operations-cmms-software.html)
 - [Best Building Performance Standards (BPS) and Emissions Compliance Software](https://cresoftware.tech/guides/building-performance-standards-software.html)
 - [Best CAM Reconciliation Software for Commercial Landlords](https://cresoftware.tech/guides/cam-reconciliation-software.html)
+- [The Best Appraisal Software for Appraisers, Firms and Lender Review Desks](https://cresoftware.tech/guides/commercial-appraisal-software.html)
 - [Best Construction & Development software for CRE](https://cresoftware.tech/guides/construction-development.html)
+- [Best Construction Draw Management Software for Lenders and Developers](https://cresoftware.tech/guides/construction-draw-management-software.html)
+- [Best Construction Permit Software for Developers, GCs and Retailers](https://cresoftware.tech/guides/construction-permit-software.html)
+- [Best Back Office Software for Commercial Real Estate Brokerages](https://cresoftware.tech/guides/cre-brokerage-back-office-software.html)
 - [Best CRE Debt Management Software for the 2027 Maturity Wall](https://cresoftware.tech/guides/cre-debt-management-software.html)
 - [Best CRE Loan Origination, Servicing and Monitoring Software for the Maturity Wall](https://cresoftware.tech/guides/cre-loan-servicing-software.html)
+- [CRE Software Contract Terms Compared: Renewal, Notice, Price and Data](https://cresoftware.tech/guides/cre-software-contract-terms.html)
+- [What Public Agencies Pay for CRE Software](https://cresoftware.tech/guides/cre-software-public-contract-prices.html)
 - [Best CRM & Marketing software for CRE](https://cresoftware.tech/guides/crm-marketing.html)
 - [Best Crowdfunding & Investing software for CRE](https://cresoftware.tech/guides/crowdfunding-investing.html)
 - [Best Data & Analytics software for CRE](https://cresoftware.tech/guides/data-analytics.html)
 - [Best Investment & Valuation software for CRE](https://cresoftware.tech/guides/investment-valuation.html)
+- [The Best Investor Portal Software for Sponsors, Syndicators and Fund Managers](https://cresoftware.tech/guides/investor-portal-software.html)
+- [The 7 Best Lease Accounting Software Options for ASC 842, IFRS 16 and GASB 87](https://cresoftware.tech/guides/lease-accounting-software.html)
 - [Best Legal & Compliance software for CRE](https://cresoftware.tech/guides/legal-compliance.html)
 - [Best Listing Services software for CRE](https://cresoftware.tech/guides/listing-services.html)
+- [Opportunity Zones 2.0 Explained: New Tracts, New Rules and the Software That Helps](https://cresoftware.tech/guides/opportunity-zones-2027-software-and-data.html)
 - [Best Property Management software for CRE](https://cresoftware.tech/guides/property-management.html)
+- [Best Property Owner Lookup Software for Brokers and Land Buyers](https://cresoftware.tech/guides/property-owner-lookup-software.html)
 - [Best Property Tax Management and Appeal Software for CRE Portfolios](https://cresoftware.tech/guides/property-tax-appeal-software.html)
 - [Best Site Selection software for CRE](https://cresoftware.tech/guides/site-selection.html)
+- [How to Switch Property Management Software: Timing, Data, Trust Accounts and a 16-Week Plan](https://cresoftware.tech/guides/switch-property-management-software.html)
 - [Best Tenant Experience software for CRE](https://cresoftware.tech/guides/tenant-experience.html)
 - [Best Workplace & Space Management software for CRE](https://cresoftware.tech/guides/workplace-space-management.html)
 - [Best Year-End Close and 1099 Software for Property Managers and Landlords](https://cresoftware.tech/guides/year-end-1099-software-property-managers.html)
+- [Best Zoning and Feasibility Software for Land Buyers and Developers](https://cresoftware.tech/guides/zoning-feasibility-software.html)
+
+## Reference data
+- [CRE software price index](https://cresoftware.tech/prices/): Every published price in the directory, and how many vendors publish one.
+- [Free CRE software](https://cresoftware.tech/free-software/): Tools with a free plan or a free trial, by category.
+- [Who owns your CRE software](https://cresoftware.tech/who-owns-cre-software/): Parent companies, acquisitions and renames, with sources.
+- [CRE software APIs and MCP servers](https://cresoftware.tech/api-directory/): Which products document an API, a data feed or an MCP server.
+- [CRE deadline calendar](https://cresoftware.tech/cre-deadlines/): Tax, energy, safety and filing dates through 2027, with a calendar file.
+- [What is new](https://cresoftware.tech/whats-new/): New listings, ownership changes and guides.
+
+## Free tools and calculators
+- [All free tools](https://cresoftware.tech/free-tools/)
+- [CRE software finder](https://cresoftware.tech/free-tools/cre-software-finder/): Filter 500+ commercial real estate software tools by job, role, company size, property type, price and integrations, with the reason each one matched.
+- [Property management software cost calculator](https://cresoftware.tech/free-tools/property-management-software-cost-calculator/): Compare published monthly prices for AppFolio, Buildium, DoorLoop, Yardi Breeze, Propertyware and others at your unit count, with minimums and setup fees.
+- [Software RFP and demo question builder](https://cresoftware.tech/free-tools/software-rfp-builder/): Build a software RFP or demo script for commercial real estate in minutes: questions on fit, price, data, security, AI and rollout, ready for Excel or email.
+- [Software vendor scorecard](https://cresoftware.tech/free-tools/vendor-scorecard/): Score software vendors against weighted criteria, see whether the result depends on your weights, and download the comparison. Free, no sign-up.
+- [CRE software stack checker](https://cresoftware.tech/free-tools/software-stack-checker/): Add the CRE software you use to see overlapping tools, listed integrations, products with the same owner and what the stack costs each year.
+- [Contract renewal and notice date calculator](https://cresoftware.tech/free-tools/contract-renewal-calculator/): Find the last day to stop an auto-renewing software contract, what missing it costs, and add review and notice dates to your calendar.
+- [Rent roll analyzer](https://cresoftware.tech/free-tools/rent-roll-analyzer/): Paste a rent roll to get occupancy, WALT, expirations by year, tenant concentration and a list of errors. Runs in your browser; nothing is uploaded.
+- [CRE loan sizing calculator](https://cresoftware.tech/free-tools/cre-loan-sizing-calculator/): Size a commercial mortgage by DSCR, loan to value and debt yield, see which test limits the loan, the refinance gap and how the rate changes it.
+- [Net effective rent calculator](https://cresoftware.tech/free-tools/net-effective-rent-calculator/): Compare two lease offers by net effective rent, with free rent, tenant improvements, commissions and present value for both landlord and tenant.
+- [CAM reconciliation calculator](https://cresoftware.tech/free-tools/cam-reconciliation-calculator/): Work out a tenant's CAM balance with pro rata share, gross-up, caps on controllable expenses, admin fee, base year or expense stop, step by step.
+- [ASC 842 lease liability calculator](https://cresoftware.tech/free-tools/lease-liability-calculator/): Calculate the lease liability, right-of-use asset and yearly schedule for a property lease under ASC 842, for operating and finance leases. Free.
+- [NYC Local Law 97 penalty calculator](https://cresoftware.tech/free-tools/ll97-penalty-calculator/): Estimate NYC Local Law 97 emissions, limits and penalties for 2024 to 2029 and 2030 to 2034 from annual energy use, with the city's own factors.
 
 ## Alternatives guides
 - [All alternatives guides](https://cresoftware.tech/alternatives/)
@@ -94,7 +132,7 @@ Last content update: 2026-11-29
 - [Best RentCast alternatives](https://cresoftware.tech/alternatives/rentcast/): RentCast is a rent estimate and property data service for US rentals.
 - [Best ResMan alternatives](https://cresoftware.tech/alternatives/resman/): ResMan is a cloud property management platform for conventional multifamily and affordable housing operators, part of Inhabit (formerly Inhabit IQ) since August 2021 and still based in Plano, Texas.
 - [Best Stessa alternatives](https://cresoftware.tech/alternatives/stessa/): Stessa is a free-to-start bookkeeping and portfolio tracking app for rental property investors, part of Roofstock, with full-service management available through Mynd.
-- [Best TenantCloud alternatives](https://cresoftware.tech/alternatives/tenantcloud/): TenantCloud is cloud property management software for landlords and small managers, with separate apps for landlords, tenants, owners and service providers.
+- [Best TenantCloud alternatives](https://cresoftware.tech/alternatives/tenantcloud/): Update, December 2026: TurboTenant acquired TenantCloud in August 2026 and is moving its accounts over, so treat TenantCloud as part of TurboTenant.
 - [Best TestFit alternatives](https://cresoftware.tech/alternatives/testfit/): TestFit, from Dallas-based TestFit, Inc., is a site feasibility platform: its generative engine lays out buildings, parking and roads on a real site in 3D, with automatic takeoffs, typologies from…
 - [Best Trepp alternatives](https://cresoftware.tech/alternatives/trepp/): Trepp provides data, analytics and technology for structured finance, commercial real estate and banking, and it is the long-standing reference source for CMBS deal and loan surveillance.
 - [Best Visual Lease alternatives](https://cresoftware.tech/alternatives/visuallease/): Visual Lease is an enterprise lease administration and lease accounting platform covering the full lease lifecycle plus ASC 842, IFRS 16 and GASB 87 compliance for both real estate and equipment…

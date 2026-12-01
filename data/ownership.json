@@ -1,0 +1,1989 @@
+{
+ "checked": "2026-12-01",
+ "owners": [
+  {
+   "owner": "CoStar Group",
+   "type": "public company",
+   "owner_note": "Nasdaq listed (CSGP). Its brand list includes CoStar, LoopNet, Apartments.com and Ten-X, and it added Zonda in August 2026.",
+   "owner_source": "https://www.nasdaq.com/press-release/costar-group-closes-deal-acquire-visual-lease-leading-lease-administration-and",
+   "products": [
+    "costar",
+    "loopnet",
+    "ten-x",
+    "cozy",
+    "visuallease",
+    "matterport",
+    "acrevalue",
+    "zonda"
+   ]
+  },
+  {
+   "owner": "RealPage",
+   "type": "private equity",
+   "owner_note": "Owned by Thoma Bravo since April 2021. Added Cherre in July 2026.",
+   "owner_source": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-realpage",
+   "products": [
+    "realpage",
+    "buildium",
+    "propertyware",
+    "knock",
+    "investor-management-services",
+    "fuel",
+    "cherre"
+   ]
+  },
+  {
+   "owner": "Yardi",
+   "type": "strategic",
+   "owner_note": "Yardi Matrix describes itself as the data division of Yardi Systems. CommissionTrac was bought by January 2021.",
+   "owner_source": "https://www.yardimatrix.com/",
+   "products": [
+    "yardi",
+    "yardi-matrix",
+    "commissiontrac"
+   ]
+  },
+  {
+   "owner": "MRI Software",
+   "type": "private equity",
+   "owner_note": "TA Associates lists MRI Software as a current portfolio company.",
+   "owner_source": "https://www.ta.com/portfolio/",
+   "products": [
+    "mri-software",
+    "mri-angus"
+   ]
+  },
+  {
+   "owner": "JLL",
+   "type": "public company",
+   "owner_note": "NYSE listed (JLL). Its technology arm bought Building Engines for about $300 million in 2021, and the Dottid site now carries a JLL copyright.",
+   "owner_source": "https://www.jll.com/en-us/newsroom/jll-closes-acquisition-of-building-engines",
+   "products": [
+    "jll",
+    "building-engines",
+    "corrigo",
+    "skyline",
+    "dottid"
+   ]
+  },
+  {
+   "owner": "Altus Group",
+   "type": "public company",
+   "owner_note": "Toronto listed (AIF). Sold its property tax business in January 2025, then agreed in 2026 to sell its Canadian appraisal and development advisory businesses to Newmark.",
+   "owner_source": "https://www.altusgroup.com/press-releases/altus-group-announces-sale-of-its-development-advisory-business-to-newmark/",
+   "products": [
+    "altus-group",
+    "argus",
+    "reonomy",
+    "forbury"
+   ]
+  },
+  {
+   "owner": "LightBox",
+   "type": "private equity",
+   "owner_note": "Formed in 2018 by Silver Lake and Battery Ventures. The company says it is backed by technology investors.",
+   "owner_source": "https://www.lightboxre.com/insight/lightbox-acquires-digital-map-products-real-capital-markets",
+   "products": [
+    "lightbox",
+    "landvision",
+    "clientlook",
+    "real-capital-markets"
+   ]
+  },
+  {
+   "owner": "Buildout",
+   "type": "private equity",
+   "owner_note": "The Riverside Company invested in Buildout in July 2020.",
+   "owner_source": "https://www.buildout.com/press/buildout-announces-acquisition-of-apto",
+   "products": [
+    "buildout",
+    "apto",
+    "rethink-crm",
+    "prospect-by-buildout"
+   ]
+  },
+  {
+   "owner": "VTS",
+   "type": "founder-led",
+   "owner_note": "Run by co-founder and CEO Nick Romito. CBRE led a $125 million round.",
+   "owner_source": "https://commercialobserver.com/2024/11/vts-cbre-property-management-technology/",
+   "products": [
+    "vts",
+    "hightower",
+    "property-capsule"
+   ]
+  },
+  {
+   "owner": "Fortive",
+   "type": "public company",
+   "owner_note": "NYSE listed (FTV). Its operating company list names Accruent, Gordian and ServiceChannel. We found no sale of the three as of December 2026.",
+   "owner_source": "https://www.fortive.com/operating-companies",
+   "products": [
+    "accruent",
+    "servicechannel",
+    "gordian"
+   ]
+  },
+  {
+   "owner": "Procore",
+   "type": "public company",
+   "owner_note": "NYSE listed (PCOR). Closed DroneDeploy in September 2026.",
+   "owner_source": "https://www.procore.com/press/procore-to-acquire-dronedeploy-creating-next-generation-platform-that-sees-understands-and-acts-on-the-jobsite",
+   "products": [
+    "procore",
+    "honest-buildings",
+    "dronedeploy"
+   ]
+  },
+  {
+   "owner": "Nemetschek Group",
+   "type": "public company",
+   "owner_note": "Listed in Germany. Thoma Bravo holds a minority stake in the Build & Construct segment that contains Bluebeam and HCSS.",
+   "owner_source": "https://www.thomabravo.com/press-releases/nemetschek-group-successfully-completes-acquisition-of-hcss",
+   "products": [
+    "bluebeam-revu",
+    "hcss"
+   ]
+  },
+  {
+   "owner": "Roper Technologies",
+   "type": "public company",
+   "owner_note": "Bought ConstructConnect in 2016; ConstructConnect then bought PlanSwift in 2018.",
+   "owner_source": "https://www.prnewswire.com/news-releases/roper-technologies-to-acquire-constructconnect-leading-provider-of-saas-solutions-for-the-commercial-construction-industry-300353849.html",
+   "products": [
+    "constructconnect",
+    "isqft",
+    "planswift"
+   ]
+  },
+  {
+   "owner": "Constellation Software",
+   "type": "public company",
+   "owner_note": "Toronto listed (CSU). Constellation1 says it is part of Constellation Software.",
+   "owner_source": "https://www.constellation1.com/about-us",
+   "products": [
+    "constellation1-commissions",
+    "top-producer",
+    "market-leader",
+    "smartzip"
+   ]
+  },
+  {
+   "owner": "Zillow Group",
+   "type": "public company",
+   "owner_note": "Buys agent software and data tools; bought Follow Up Boss in December 2023 and Virtual Staging AI in October 2024.",
+   "owner_source": "https://www.housingwire.com/articles/zillows-follow-up-boss-changing-api-call-recording-text-access/",
+   "products": [
+    "zillow",
+    "dotloop",
+    "showingtime",
+    "follow-up-boss",
+    "virtual-staging-ai"
+   ]
+  },
+  {
+   "owner": "Rocket Companies",
+   "type": "public company",
+   "owner_note": "NYSE listed (RKT). Completed Redfin in July 2025; Redfin had bought RentPath in 2021.",
+   "owner_source": "https://www.prnewswire.com/news-releases/rocket-companies-completes-acquisition-of-redfin-302495405.html",
+   "products": [
+    "redfin",
+    "rentpath"
+   ]
+  },
+  {
+   "owner": "Roofstock",
+   "type": "founder-led",
+   "owner_note": "Led by co-founder and CEO Gary Beasley. JLL took a stake in 2021.",
+   "owner_source": "https://www.jll.com/en-us/newsroom/jll-launches-commercial-partnership-and-strategic-investment-in-sfr-proptech-leader-roofstock",
+   "products": [
+    "roofstock",
+    "stessa",
+    "mynd"
+   ]
+  },
+  {
+   "owner": "Fidelity National Financial",
+   "type": "public company",
+   "owner_note": "Title insurer. Bought Commissions, Inc. (CINC) in 2016, then Real Geeks and a majority of SkySlope in 2017.",
+   "owner_source": "https://www.housingwire.com/articles/40774-fidelity-national-financial-acquires-real-geeks/",
+   "products": [
+    "cinc",
+    "real-geeks",
+    "skyslope"
+   ]
+  },
+  {
+   "owner": "First American",
+   "type": "public company",
+   "owner_note": "Title and data company. ACI says it is powered by First American Data & Analytics.",
+   "owner_source": "https://www.aciweb.com/",
+   "products": [
+    "aci",
+    "datatree"
+   ]
+  },
+  {
+   "owner": "Cotality",
+   "type": "private equity",
+   "owner_note": "Formerly CoreLogic. Bought by Stone Point Capital and Insight Partners in 2021.",
+   "owner_source": "https://www.financierworldwide.com/corelogic-to-be-acquired-by-pe-firms-for-6bn",
+   "products": [
+    "corelogic",
+    "total-by-a-la-mode"
+   ]
+  },
+  {
+   "owner": "TurboTenant",
+   "type": "private equity",
+   "owner_note": "LLR Partners lists TurboTenant as a portfolio company with an investment dated March 2024. TurboTenant then bought Azibo and TenantCloud.",
+   "owner_source": "https://llrpartners.com/company/turbotenant/",
+   "products": [
+    "turbo-tenant",
+    "azibo",
+    "tenantcloud"
+   ]
+  },
+  {
+   "owner": "PropertyTek",
+   "type": "private equity",
+   "owner_note": "Holding company of Greater Sum Ventures.",
+   "owner_source": "https://markets.financialcontent.com/dowtheoryletters/article/gnwcq-2025-12-9-propertytek-expands-multifamily-syndication-capabilities-across-showmojo-and-tenant-turner",
+   "products": [
+    "showmojo",
+    "tenant-turner"
+   ]
+  },
+  {
+   "owner": "StarRez",
+   "type": "private equity",
+   "owner_note": "Backed by Vista Equity Partners.",
+   "owner_source": "https://www.starrez.com/news/adirondack-solutions-joins-starrez-with-acquisition-by-vista",
+   "products": [
+    "starrez",
+    "adirondack-solutions"
+   ]
+  },
+  {
+   "owner": "Inside Real Estate",
+   "type": "strategic",
+   "owner_note": "Bought BoomTown in January 2023 and rebranded its kvCORE platform as BoldTrail in June 2024.",
+   "owner_source": "https://www.housingwire.com/articles/inside-real-estate-rebrands-product-portfolio-as-boldtrail/",
+   "products": [
+    "boldtrail",
+    "boomtown"
+   ]
+  },
+  {
+   "owner": "MoxiWorks",
+   "type": "private equity",
+   "owner_note": "Owned by a group that includes Vector Capital, Howard Hanna and Windermere.",
+   "owner_source": "https://prnewswire.com/news-releases/moxiworks-secures-significant-additional-capital-to-fund-transformation-centered-on-innovation-appoints-new-leadership-302354009.html",
+   "products": [
+    "moxiworks",
+    "activepipe"
+   ]
+  },
+  {
+   "owner": "PLACE",
+   "type": "founder-led",
+   "owner_note": "Real estate services firm co-founded by Ben Kinney. Bought Remine at auction in April 2025.",
+   "owner_source": "https://www.housingwire.com/articles/place-buys-remine-for-1-5-million-in-cash-at-auction/",
+   "products": [
+    "remine"
+   ]
+  },
+  {
+   "owner": "Eptura",
+   "type": "private equity",
+   "owner_note": "Formed in 2022 from Condeco and iOFFICE + SpaceIQ. Thoma Bravo announced the merger.",
+   "owner_source": "https://www.thomabravo.com/press-releases/condeco-and-ioffice-spaceiq-merge-to-create-eptura-the-leading-worktech-software-solution",
+   "products": [
+    "archibus"
+   ]
+  },
+  {
+   "owner": "Schneider Electric",
+   "type": "public company",
+   "owner_note": "Agreed in July 2024 to raise its Planon stake from 25% to a controlling 80%.",
+   "owner_source": "https://siliconcanals.com/schneider-electric-to-own-80-stake-in-planon/",
+   "products": [
+    "planon"
+   ]
+  },
+  {
+   "owner": "BlackRock",
+   "type": "public company",
+   "owner_note": "Completed the eFront purchase in May 2019.",
+   "owner_source": "https://www.efront.com/en/news-press-releases/blackrock-completes-acquisition-of-efront-industry-leading-alternatives-investment-software-provider",
+   "products": [
+    "efront"
+   ]
+  },
+  {
+   "owner": "Ryan",
+   "type": "strategic",
+   "owner_note": "Property tax firm that bought the Altus Group property tax business, itamlink included, in January 2025.",
+   "owner_source": "https://www.altusgroup.com/press-releases/altus-group-completes-sale-of-property-tax-business/",
+   "products": [
+    "itamlink"
+   ]
+  },
+  {
+   "owner": "Radix",
+   "type": "strategic",
+   "owner_note": "Bought redIQ in August 2024.",
+   "owner_source": "https://radix.com/radix-underwriting/",
+   "products": [
+    "radix",
+    "radix-underwriting"
+   ]
+  },
+  {
+   "owner": "Audiense",
+   "type": "private equity",
+   "owner_note": "Backed by PSG Equity. Buxton bought Audiense in 2025 and took its name.",
+   "owner_source": "https://www.audiense.com/resources/news/audiense-unveils-new-brand-and-website/",
+   "products": [
+    "buxton"
+   ]
+  },
+  {
+   "owner": "Bilt",
+   "type": "strategic",
+   "owner_note": "Housing payments and rewards company. Bought the Livly platform in September 2026.",
+   "owner_source": "https://newsroom.biltrewards.com/collectiveresidential-livly",
+   "products": [
+    "livly"
+   ]
+  },
+  {
+   "owner": "Hilti",
+   "type": "strategic",
+   "owner_note": "Tool maker based in Liechtenstein. Bought Fieldwire in 2021.",
+   "owner_source": "https://www.hilti.group/content/hilti/CP/XX/en/company/media-relations/hilti-stories/fieldwire_success_first_anniversary.html",
+   "products": [
+    "fieldwire"
+   ]
+  },
+  {
+   "owner": "Trimble",
+   "type": "public company",
+   "owner_note": "e-Builder is now Trimble Unity Construct.",
+   "owner_source": "https://www.trimble.com/en/blog/construction/article/what-happened-to-e-builder",
+   "products": [
+    "trimble-unity-construct"
+   ]
+  },
+  {
+   "owner": "Octave",
+   "type": "strategic",
+   "owner_note": "Software group carved out of Hexagon. The Projectmates site names Octave Intelligence plc; we could not confirm the date the separation from Hexagon finished.",
+   "owner_source": "https://www.projectmates.com/",
+   "products": [
+    "projectmates"
+   ]
+  },
+  {
+   "owner": "Jacobs",
+   "type": "public company",
+   "owner_note": "Engineering firm, NYSE listed (J).",
+   "owner_source": "https://www.jacobs.com/newsroom/press-release/jacobs-acquires-mobility-analytics-leader-streetlight-data-inc",
+   "products": [
+    "streetlight-data"
+   ]
+  },
+  {
+   "owner": "Thoma Bravo",
+   "type": "private equity",
+   "owner_note": "Took Nearmap private in December 2022.",
+   "owner_source": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-nearmap-ltd",
+   "products": [
+    "nearmap"
+   ]
+  },
+  {
+   "owner": "Global Payments",
+   "type": "public company",
+   "owner_note": "Payments company, NYSE listed (GPN).",
+   "owner_source": "https://www.gozego.com/articles/global-payments-acquires-zego/",
+   "products": [
+    "zego"
+   ]
+  },
+  {
+   "owner": "Accela",
+   "type": "strategic",
+   "owner_note": "Government software company. Bought OpenCounter from Euna Solutions in 2024.",
+   "owner_source": "https://govtech.com/biz/accela-acquires-permit-tech-company-opencounter-from-euna",
+   "products": [
+    "opencounter"
+   ]
+  },
+  {
+   "owner": "Wood Mackenzie",
+   "type": "strategic",
+   "owner_note": "Energy data firm. Bought LandGate in June 2026.",
+   "owner_source": "https://www.landgate.com/news/wood-mackenzie-acquires-landgate",
+   "products": [
+    "landgate"
+   ]
+  },
+  {
+   "owner": "The Baldwin Group",
+   "type": "public company",
+   "owner_note": "Insurance brokerage, Nasdaq listed (BWIN).",
+   "owner_source": "https://baldwin.com/news/the-baldwin-group-completes-acquisition-of-obie-a-leading-investment-property-insurance-platform/",
+   "products": [
+    "obie"
+   ]
+  },
+  {
+   "owner": "Warburg Pincus",
+   "type": "private equity",
+   "owner_note": "Majority owner of TheGuarantors since March 2026.",
+   "owner_source": "https://www.theguarantors.com/blog/company-updates/theguarantors-and-warburg-pincus-growth-investment",
+   "products": [
+    "thegaurantors"
+   ]
+  },
+  {
+   "owner": "Conservice",
+   "type": "private equity",
+   "owner_note": "Utility management company behind Conservice ESG. TPG agreed in December 2025 to take a majority stake.",
+   "owner_source": "https://pulse2.com/tpg-to-acquire-majority-stake-in-conservice/",
+   "products": [
+    "goby"
+   ]
+  },
+  {
+   "owner": "Resmed",
+   "type": "public company",
+   "owner_note": "Agreed in July 2026 to sell MatrixCare to Frazier Healthcare Partners. We could not confirm that the sale closed.",
+   "owner_source": "https://pulse2.com/frazier-healthcare-partners-acquiring-matrixcare/",
+   "products": [
+    "matrixcare"
+   ]
+  },
+  {
+   "owner": "GTCR",
+   "type": "private equity",
+   "owner_note": "Majority shareholder of Clear Capital since July 2025.",
+   "owner_source": "https://www.housingwire.com/articles/gtcr-purchases-majority-stake-in-clear-capital/",
+   "products": [
+    "clear-capital"
+   ]
+  },
+  {
+   "owner": "Sverica Capital",
+   "type": "private equity",
+   "owner_note": "Majority owner of Raken since September 2025.",
+   "owner_source": "https://pulse2.com/raken-majority-investment-secured-from-sverica-capital/",
+   "products": [
+    "raken"
+   ]
+  },
+  {
+   "owner": "Vertica Capital Partners",
+   "type": "private equity",
+   "owner_note": "Software private equity firm that bought Condo Control in February 2024.",
+   "owner_source": "https://www.jl-co.com/?p=19742",
+   "products": [
+    "condo-control"
+   ]
+  },
+  {
+   "owner": "Alpine Investors",
+   "type": "private equity",
+   "owner_note": "Owns AirDNA, and bought Homebot through its ASG software group in 2020.",
+   "owner_source": "https://alpineinvestors.com/update/airdna-acquisition-partnership/",
+   "products": [
+    "airdna",
+    "homebot"
+   ]
+  },
+  {
+   "owner": "TA Associates",
+   "type": "private equity",
+   "owner_note": "Lists Green Street as a current portfolio company. Welsh, Carson, Anderson & Stowe kept a minority position in 2022.",
+   "owner_source": "https://www.ta.com/portfolio/",
+   "products": [
+    "green-street"
+   ]
+  },
+  {
+   "owner": "Lovell Minnick Partners",
+   "type": "private equity",
+   "owner_note": "Bought ATTOM in January 2019.",
+   "owner_source": "https://www.housingwire.com/articles/47862-attom-data-solutions-acquired-by-private-equity-firm-lovell-minnick-partners/",
+   "products": [
+    "attom"
+   ]
+  },
+  {
+   "owner": "Clearlake Capital and Symphony Technology Group",
+   "type": "private equity",
+   "owner_note": "Equal partners in Dodge Construction Network since January 2022.",
+   "owner_source": "https://www.construction.com/clearlake-capital-group-to-invest-in-dodge-construction-network/",
+   "products": [
+    "dodge-construction-network"
+   ]
+  },
+  {
+   "owner": "Clearlake Capital and Vista Equity Partners",
+   "type": "private equity",
+   "owner_note": "Partners in EagleView since 2018.",
+   "owner_source": "https://www.eagleview.com/insurance/clearlake-capital-invest-eagleview-technologies/",
+   "products": [
+    "eagleview"
+   ]
+  },
+  {
+   "owner": "Clearlake Capital and Insight Partners",
+   "type": "private equity",
+   "owner_note": "Agreed to take Alteryx private in December 2023. Insight Partners has a portfolio page for Alteryx.",
+   "owner_source": "https://privateequitywire.com/news/clearlake-and-insight-agree-4-4bn-alteryx-take-private-deal",
+   "products": [
+    "alteryx"
+   ]
+  },
+  {
+   "owner": "Stone Point Capital",
+   "type": "private equity",
+   "owner_note": "Lead institutional investor in Lone Wolf since October 2020.",
+   "owner_source": "https://lwolf.com/press-releases/Lone-Wolf-announces-strategic-investment-from-Stone-Point-Capital-to-accelerate-growth",
+   "products": [
+    "lone-wolf-back-office"
+   ]
+  },
+  {
+   "owner": "Figure Technology Solutions",
+   "type": "public company",
+   "owner_note": "Lending marketplace, Nasdaq listed (FIGR).",
+   "owner_source": "https://www.kiavi.com/press/figure-completes-acquisition-of-kiavi",
+   "products": [
+    "lendinghome"
+   ]
+  },
+  {
+   "owner": "Trinity Investors",
+   "type": "strategic",
+   "owner_note": "Investment firm. The RealCrowd address now opens a Trinity page.",
+   "owner_source": "https://www.trinityinvestors.com/realcrowd",
+   "products": [
+    "realcrowd"
+   ]
+  },
+  {
+   "owner": "Imaginuity",
+   "type": "strategic",
+   "owner_note": "Dallas marketing company that bought the Adwerx platform through a subsidiary.",
+   "owner_source": "https://pulse2.com/imaginuity-subsidiary-acquires-adwerx-platform-to-expand-ad-automation-capabilities/",
+   "products": [
+    "adwerx"
+   ]
+  },
+  {
+   "owner": "Inhabit",
+   "type": "private equity",
+   "owner_note": "Shareholders include Blackstone, Greater Sum Ventures, Goldman Sachs, Insight Partners and PSG.",
+   "owner_source": "https://pulse2.com/inhabit-investment-raised-from-blackstone-and-greater-sum-ventures/",
+   "products": [
+    "resman"
+   ]
+  },
+  {
+   "owner": "Newmark",
+   "type": "public company",
+   "owner_note": "Brokerage that bought Knotel through its 2021 bankruptcy.",
+   "owner_source": "https://propmodo.com/can-newmark-right-the-ship-at-flex-space-firm-knotel/",
+   "products": [
+    "knotel"
+   ]
+  },
+  {
+   "owner": "Willow Wealth",
+   "type": "strategic",
+   "owner_note": "The new name for Yieldstreet. The Cadre entities are its subsidiaries.",
+   "owner_source": "https://www.cadre.com/",
+   "products": [
+    "cadre"
+   ]
+  },
+  {
+   "owner": "Move, Inc. (News Corp)",
+   "type": "public company",
+   "owner_note": "Operator of Realtor.com and a News Corp subsidiary.",
+   "owner_source": "https://finledger.com/articles/realtor-com-acquires-diy-landlord-platform-avail/",
+   "products": [
+    "avail"
+   ]
+  },
+  {
+   "owner": "DMGT",
+   "type": "strategic",
+   "owner_note": "Trepp still named DMGT as its owner on November 11, 2026, after the parent of DMGT agreed in April 2026 to sell Trepp to Fitch Group.",
+   "owner_source": "https://www.trepp.com/press-releases/trepp-and-cre-direct-release-q3-2026-quarterly-data-review-as-rising-yields-test-cre-credit-momentum",
+   "products": [
+    "trepp"
+   ]
+  },
+  {
+   "owner": "Intapp",
+   "type": "public company",
+   "owner_note": "Nasdaq listed (INTA). Sells DealCloud and bought TermSheet in 2025.",
+   "owner_source": "https://markets.financialcontent.com/concordmonitor/article/gnwcq-2025-4-11-intapp-announces-plan-to-acquire-termsheet",
+   "products": [
+    "dealcloud",
+    "termsheet"
+   ]
+  },
+  {
+   "owner": "Stewart Information Services",
+   "type": "public company",
+   "owner_note": "Title insurer, NYSE listed (STC).",
+   "owner_source": "https://www.propstream.com/news/propstream-announces-acquisition-of-batch-leads-and-batch-dialer-enhancing-its-ai-powered-real-estate-data-and-lead-generation-solutions",
+   "products": [
+    "propstream",
+    "batchleads"
+   ]
+  },
+  {
+   "owner": "Elm Street Technology",
+   "type": "private equity",
+   "owner_note": "Aquiline, a private investment firm, lists Elm Street Technology in its portfolio.",
+   "owner_source": "https://aquiline.com/portfolio/",
+   "products": [
+    "idx-broker",
+    "outboundengine"
+   ]
+  },
+  {
+   "owner": "MSCI",
+   "type": "public company",
+   "owner_note": "NYSE listed (MSCI). Bought Real Capital Analytics in 2021 and First Street in 2026.",
+   "owner_source": "https://www.sttinfo.fi/tiedote/69918564/msci-completes-acquisition-of-real-capital-analytics?publisherId=58763726",
+   "products": [
+    "msci-rca",
+    "first-street"
+   ]
+  },
+  {
+   "owner": "Moody's",
+   "type": "public company",
+   "owner_note": "Sells the Lending Suite for commercial real estate under its own name.",
+   "owner_source": "https://www.moodys.com/web/en/us/solutions/lending/commercial-real-estate.html",
+   "products": [
+    "moodys-lending-suite-cre"
+   ]
+  },
+  {
+   "owner": "IBM",
+   "type": "public company",
+   "owner_note": "Ended ordering for TRIRIGA on January 28, 2026 and ends base support on September 30, 2027. Maximo Real Estate and Facilities is the named replacement.",
+   "owner_source": "https://www.ibm.com/support/pages/node/7246856",
+   "products": [
+    "ibm-tririga",
+    "ibm-envizi"
+   ]
+  },
+  {
+   "owner": "Autodesk",
+   "type": "public company",
+   "owner_note": "Nasdaq listed (ADSK). Now sells Autodesk Construction Cloud under the Autodesk Forma name.",
+   "owner_source": "https://construction.autodesk.com/",
+   "products": [
+    "autodesk-construction-cloud",
+    "autodesk-forma"
+   ]
+  },
+  {
+   "owner": "nCino",
+   "type": "public company",
+   "owner_note": "Agreed to buy SimpleNexus in November 2021.",
+   "owner_source": "https://www.housingwire.com/articles/ncino-to-acquire-simplenexus-for-1-2b/",
+   "products": [
+    "ncino",
+    "simplenexus"
+   ]
+  },
+  {
+   "owner": "Dynamo Software investors",
+   "type": "private equity",
+   "owner_note": "Blackstone Growth and Francisco Partners.",
+   "owner_source": "https://www.franciscopartners.com/news/francisco-partners-portfolio-company-dynamo-software-announces-strategic-growth-investment-from-blackstone-growth",
+   "products": [
+    "dynamo-software"
+   ]
+  },
+  {
+   "owner": "AppFolio",
+   "type": "public company",
+   "owner_note": "Nasdaq listed (APPF).",
+   "owner_source": "https://www.appfolio.com/newsroom/appfolio-unveils-foliospace",
+   "products": [
+    "appfolio"
+   ]
+  }
+ ],
+ "deals": [
+  {
+   "date": "2026-09-15",
+   "slug": "livly",
+   "target": "Livly (technology platform)",
+   "acquirer": "Bilt",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Bilt bought the Livly technology platform. Bilt says current Livly-powered communities will migrate to Bilt under a transition plan meant to keep existing capabilities.",
+   "source": "https://newsroom.biltrewards.com/collectiveresidential-livly",
+   "source_title": "Bilt Partners with Collective Residential and Acquires Livly to Accelerate Its Neighborhood Hospitality Platform"
+  },
+  {
+   "date": "2026-09-09",
+   "slug": "dronedeploy",
+   "target": "DroneDeploy",
+   "acquirer": "Procore",
+   "status": "completed",
+   "price": "$845 million in cash",
+   "what_changed": "Procore completed the deal in early September 2026 and the DroneDeploy site now calls itself a Procore company. The two companies said they plan to sell each other's products to their customers.",
+   "source": "https://www.procore.com/blog/procore-acquires-dronedeploy-to-bring-visual-intelligence-to-every-jobsite",
+   "source_title": "Procore acquires DroneDeploy to bring visual intelligence to every jobsite"
+  },
+  {
+   "date": "2026-09-01",
+   "slug": "lendinghome",
+   "target": "Kiavi (formerly LendingHome)",
+   "acquirer": "Figure Technology Solutions",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Kiavi now operates as a subsidiary of Figure. Figure took the lending technology and operating platform.",
+   "source": "https://www.kiavi.com/press/figure-completes-acquisition-of-kiavi",
+   "source_title": "Figure Completes Acquisition of Kiavi"
+  },
+  {
+   "date": "2026-08-21",
+   "slug": "zonda",
+   "target": "Zonda",
+   "acquirer": "CoStar Group",
+   "status": "completed",
+   "price": "$800 million in cash",
+   "what_changed": "CoStar bought Zonda from MidOcean Partners. The Zonda site now carries a CoStar Group copyright, and the NewHomeSource and Livabl marketplaces moved with it.",
+   "source": "https://www.housingwire.com/articles/costar-zonda-acquisition-closes/",
+   "source_title": "CoStar closes $800M Zonda acquisition"
+  },
+  {
+   "date": "2026-08-18",
+   "slug": "tenantcloud",
+   "target": "TenantCloud",
+   "acquirer": "TurboTenant",
+   "status": "completed",
+   "price": null,
+   "what_changed": "TenantCloud accounts are moving to TurboTenant and the old TenantCloud login becomes read only. TurboTenant says plan and price stay the same, but screening reports, past applications, maintenance requests and messages do not transfer.",
+   "source": "https://support.turbotenant.com/en/articles/16101310-tenantcloud-turbotenant-transition-frequently-asked-questions",
+   "source_title": "TurboTenant help center: TenantCloud transition FAQ"
+  },
+  {
+   "date": "2026-07-14",
+   "slug": "cherre",
+   "target": "Cherre",
+   "acquirer": "RealPage",
+   "status": "completed",
+   "price": null,
+   "what_changed": "RealPage says Cherre will stay an open hub that connects to any property management system or data source under clear permissions.",
+   "source": "https://www.realpage.com/news/realpage-acquires-cherre/",
+   "source_title": "RealPage press release, July 14, 2026"
+  },
+  {
+   "date": "2026-07-07",
+   "slug": "matrixcare",
+   "target": "MatrixCare",
+   "acquirer": "Frazier Healthcare Partners",
+   "status": "announced",
+   "price": null,
+   "what_changed": "Resmed agreed to sell MatrixCare to the private equity firm Frazier Healthcare Partners, with closing expected in the third quarter of 2026. We could not confirm that it closed.",
+   "source": "https://pulse2.com/frazier-healthcare-partners-acquiring-matrixcare/",
+   "source_title": "Frazier Healthcare Partners Acquiring MatrixCare"
+  },
+  {
+   "date": "2026-07-01",
+   "slug": "hcss",
+   "target": "HCSS",
+   "acquirer": "Nemetschek Group",
+   "status": "completed",
+   "price": null,
+   "what_changed": "HCSS moved from Thoma Bravo into the Nemetschek Build & Construct segment, alongside Bluebeam. Thoma Bravo keeps a minority stake in that segment.",
+   "source": "https://www.thomabravo.com/press-releases/nemetschek-group-successfully-completes-acquisition-of-hcss",
+   "source_title": "Nemetschek Group Successfully Completes Acquisition of HCSS"
+  },
+  {
+   "date": "2026-06-24",
+   "slug": "landgate",
+   "target": "LandGate",
+   "acquirer": "Wood Mackenzie",
+   "status": "completed",
+   "price": null,
+   "what_changed": "LandGate now labels itself a Wood Mackenzie business. Wood Mackenzie says it is bringing LandGate land and grid data into its own platform.",
+   "source": "https://www.landgate.com/news/wood-mackenzie-acquires-landgate",
+   "source_title": "Wood Mackenzie acquires LandGate to deliver connected intelligence for the new era of US power markets"
+  },
+  {
+   "date": "2026-06",
+   "slug": "first-street",
+   "target": "First Street",
+   "acquirer": "MSCI",
+   "status": "completed",
+   "price": null,
+   "what_changed": "The First Street site now opens with an MSCI terms of use screen that visitors must accept.",
+   "source": "https://pulse2.com/why-msci-is-buying-first-street/",
+   "source_title": "Why MSCI Is Buying First Street"
+  },
+  {
+   "date": "2026-04-30",
+   "slug": "trepp",
+   "target": "Trepp",
+   "acquirer": "Fitch Group",
+   "status": "announced",
+   "price": null,
+   "what_changed": "Trepp would become a wholly owned subsidiary of Fitch Solutions. Closing was expected in the second quarter of 2026, but a Trepp release dated November 11, 2026 still said Trepp was wholly owned by DMGT.",
+   "source": "https://pulse2.com/fitch-group-to-acquire-trepp-in-structured-finance-data-deal/",
+   "source_title": "Fitch Group To Acquire Trepp In Structured Finance Data Deal"
+  },
+  {
+   "date": "2026-03-18",
+   "slug": "thegaurantors",
+   "target": "TheGuarantors",
+   "acquirer": "Warburg Pincus",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Warburg Pincus took a majority stake. The company says the existing leadership team stays in place.",
+   "source": "https://www.theguarantors.com/blog/company-updates/theguarantors-and-warburg-pincus-growth-investment",
+   "source_title": "Announcing growth equity investment from Warburg Pincus"
+  },
+  {
+   "date": "2026-01-13",
+   "slug": "obie",
+   "target": "Obie",
+   "acquirer": "The Baldwin Group",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Obie is now part of the insurance brokerage Baldwin. Its site moved from obierisk.com to obieinsurance.com.",
+   "source": "https://baldwin.com/news/the-baldwin-group-completes-acquisition-of-obie-a-leading-investment-property-insurance-platform/",
+   "source_title": "The Baldwin Group Completes Acquisition of Obie, a Leading Investment Property Insurance Platform"
+  },
+  {
+   "date": "2025-12-29",
+   "slug": "brivo",
+   "target": "Brivo",
+   "acquirer": "Eagle Eye Networks (merger)",
+   "status": "completed",
+   "price": null,
+   "what_changed": "The merged company keeps the Brivo name and combines access control and video. Dean Drako of Eagle Eye was named CEO.",
+   "source": "https://www.securityinfowatch.com/integrators/article/55340731/brivo-and-eagle-eye-networks-complete-long-anticipated-merger-creating-the-physical-security-industrys-largest-ai-native-cloud-platform",
+   "source_title": "Brivo and Eagle Eye Networks Complete Long-Anticipated Merger, Creating the Physical Security Industry’s Largest AI-Native Cloud Platform"
+  },
+  {
+   "date": "2025-12-23",
+   "slug": "goby",
+   "target": "Conservice (owner of Goby, now Conservice ESG)",
+   "acquirer": "TPG",
+   "status": "announced",
+   "price": null,
+   "what_changed": "TPG agreed to take a majority stake in Conservice, the parent of Conservice ESG. Closing was expected in the first quarter of 2026; we could not confirm the closing date.",
+   "source": "https://pulse2.com/tpg-to-acquire-majority-stake-in-conservice/",
+   "source_title": "TPG To Acquire Majority Stake In Conservice"
+  },
+  {
+   "date": "2025-11-06",
+   "slug": "adwerx",
+   "target": "Adwerx (platform)",
+   "acquirer": "Imaginuity",
+   "status": "completed",
+   "price": null,
+   "what_changed": "A subsidiary of Imaginuity bought the Adwerx ad platform. The roughly 40 person team stays and integration with Imaginuity products runs through 2026.",
+   "source": "https://pulse2.com/imaginuity-subsidiary-acquires-adwerx-platform-to-expand-ad-automation-capabilities/",
+   "source_title": "Imaginuity Subsidiary Acquires Adwerx Platform To Expand Ad Automation Capabilities"
+  },
+  {
+   "date": "2025-10-15",
+   "slug": "vantaca",
+   "target": "Vantaca",
+   "acquirer": "Cove Hill Partners (minority stake)",
+   "status": "completed",
+   "price": null,
+   "what_changed": "A minority growth investment at a $1.25 billion valuation. JMI Equity stayed as an investor.",
+   "source": "https://www.vantaca.com/blog/vantaca-secures-300m-growth-investment-to-accelerate-ai-driven-innovation",
+   "source_title": "Vantaca Secures $300M+ Growth Investment to Accelerate AI-Driven Innovation"
+  },
+  {
+   "date": "2025-09-15",
+   "slug": "raken",
+   "target": "Raken",
+   "acquirer": "Sverica Capital",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Sverica, a private equity firm, took a majority stake.",
+   "source": "https://pulse2.com/raken-majority-investment-secured-from-sverica-capital/",
+   "source_title": "Raken: Majority Investment Secured From Sverica Capital"
+  },
+  {
+   "date": "2025-07-09",
+   "slug": "clear-capital",
+   "target": "Clear Capital",
+   "acquirer": "GTCR",
+   "status": "completed",
+   "price": null,
+   "what_changed": "GTCR became majority shareholder in the first outside investment Clear Capital has taken. Founder Duane Andrews stayed as CEO.",
+   "source": "https://www.housingwire.com/articles/gtcr-purchases-majority-stake-in-clear-capital/",
+   "source_title": "GTCR announces investment in Clear Capital"
+  },
+  {
+   "date": "2025-07-07",
+   "slug": "batchleads",
+   "target": "BatchLeads and BatchDialer",
+   "acquirer": "PropStream (Stewart)",
+   "status": "completed",
+   "price": null,
+   "what_changed": "BatchLeads and PropStream now share an owner, Stewart Information Services.",
+   "source": "https://www.propstream.com/news/propstream-announces-acquisition-of-batch-leads-and-batch-dialer-enhancing-its-ai-powered-real-estate-data-and-lead-generation-solutions",
+   "source_title": "PropStream Announces Acquisition of BatchLeads and BatchDialer, Enhancing its AI-Powered Real Estate Data and Lead Generation Solutions"
+  },
+  {
+   "date": "2025-07-01",
+   "slug": "redfin",
+   "target": "Redfin",
+   "acquirer": "Rocket Companies",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Redfin now runs under the \"Redfin Powered by Rocket\" brand and no longer trades on its own.",
+   "source": "https://www.prnewswire.com/news-releases/rocket-companies-completes-acquisition-of-redfin-302495405.html",
+   "source_title": "Rocket Companies Completes Acquisition of Redfin"
+  },
+  {
+   "date": "2025-05-16",
+   "slug": "entrata",
+   "target": "Entrata",
+   "acquirer": "Blackstone (minority stake)",
+   "status": "completed",
+   "price": null,
+   "what_changed": "A minority stake, not a sale, at a $4.3 billion valuation.",
+   "source": "https://privateequitywire.com/news/blackstone-takes-minority-stake-in-entrata-at-4-3bn-valuation",
+   "source_title": "Private Equity Wire: Blackstone takes minority stake in Entrata, May 16, 2025"
+  },
+  {
+   "date": "2025-04-17",
+   "slug": "remine",
+   "target": "Remine",
+   "acquirer": "PLACE",
+   "status": "completed",
+   "price": null,
+   "what_changed": "PLACE bought the assets at auction after the MLS joint venture that owned Remine filed for bankruptcy. PLACE told customers service would continue.",
+   "source": "https://www.housingwire.com/articles/place-buys-remine-for-1-5-million-in-cash-at-auction/",
+   "source_title": "Place buys Remine for $1.5 million in cash at auction"
+  },
+  {
+   "date": "2025-04-11",
+   "slug": "termsheet",
+   "target": "TermSheet",
+   "acquirer": "Intapp",
+   "status": "completed",
+   "price": null,
+   "what_changed": "At signing, Intapp said a combined product would go to current DealCloud and TermSheet clients without another purchase.",
+   "source": "https://markets.financialcontent.com/concordmonitor/article/gnwcq-2025-4-11-intapp-announces-plan-to-acquire-termsheet",
+   "source_title": "Intapp press release, April 11, 2025 (GlobeNewswire copy)"
+  },
+  {
+   "date": "2025-02-28",
+   "slug": "matterport",
+   "target": "Matterport",
+   "acquirer": "CoStar Group",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Matterport stopped being an independent public company and is now a CoStar brand.",
+   "source": "https://matterport.com/news/costar-group-completes-acquisition-of-matterport-ushering-in-a-new-era-of-3d",
+   "source_title": "CoStar Group Completes Acquisition of Matterport, Ushering in a New Era of 3D Digital Twins and AI-Powered Real Estate Innovation"
+  },
+  {
+   "date": "2025-02-14",
+   "slug": "acrevalue",
+   "target": "Ag-Analytics (AcreValue)",
+   "acquirer": "CoStar Group",
+   "status": "completed",
+   "price": null,
+   "what_changed": "AcreValue reports and valuations were slated for use across the CoStar Land.com marketplace.",
+   "source": "https://www.nasdaq.com/press-release/costar-group-acquires-ag-analytics-augmenting-landcom-services-and-capabilities-2025",
+   "source_title": "CoStar Group press release, February 14, 2025 (via Nasdaq)"
+  },
+  {
+   "date": "2025-01-02",
+   "slug": "itamlink",
+   "target": "Altus Group property tax business (itamlink)",
+   "acquirer": "Ryan",
+   "status": "completed",
+   "price": null,
+   "what_changed": "itamlink moved from Altus Group to Ryan with the rest of the Altus property tax business.",
+   "source": "https://www.altusgroup.com/press-releases/altus-group-completes-sale-of-property-tax-business/",
+   "source_title": "Altus Group Completes The Sale Of Its Property Tax Business To Ryan, LLC"
+  },
+  {
+   "date": "2025",
+   "slug": "azibo",
+   "target": "Azibo",
+   "acquirer": "TurboTenant",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Azibo has shut down and its logins no longer work. Properties, leases, payment history and autopay moved to TurboTenant; applications, screening reports, maintenance requests, messages and documents did not.",
+   "source": "https://support.turbotenant.com/en/articles/11021358-important-information-for-azibo-landlords",
+   "source_title": "TurboTenant help center: Important Information for Azibo Landlords"
+  },
+  {
+   "date": "2024-12-02",
+   "slug": "resman",
+   "target": "Inhabit (owner of ResMan)",
+   "acquirer": "Blackstone Tactical Opportunities and Greater Sum Ventures (preferred equity)",
+   "status": "completed",
+   "price": null,
+   "what_changed": "New preferred equity for the parent company, not a sale. Goldman Sachs, Insight Partners and PSG stayed on as shareholders.",
+   "source": "https://pulse2.com/inhabit-investment-raised-from-blackstone-and-greater-sum-ventures/",
+   "source_title": "Inhabit: Investment Raised From Blackstone And Greater Sum Ventures"
+  },
+  {
+   "date": "2024-11-01",
+   "slug": "visuallease",
+   "target": "Visual Lease",
+   "acquirer": "CoStar Group",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Visual Lease became part of the CoStar Real Estate Manager line.",
+   "source": "https://www.nasdaq.com/press-release/costar-group-closes-deal-acquire-visual-lease-leading-lease-administration-and",
+   "source_title": "CoStar Group press release, November 1, 2024 (via Nasdaq)"
+  },
+  {
+   "date": "2024-10-08",
+   "slug": "virtual-staging-ai",
+   "target": "Virtual Staging AI",
+   "acquirer": "Zillow Group",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Zillow used the technology to launch Virtual Staging inside Zillow Showcase in September 2025.",
+   "source": "https://www.geekwire.com/2024/zillow-group-acquires-vsai-a-virtual-staging-tool-that-adds-furniture-to-real-estate-listings/",
+   "source_title": "Zillow Group acquires VSAI, a virtual staging tool that adds furniture to real estate listings: GeekWire"
+  },
+  {
+   "date": "2024-08-26",
+   "slug": "radix-underwriting",
+   "target": "redIQ",
+   "acquirer": "Radix",
+   "status": "completed",
+   "price": null,
+   "what_changed": "redIQ is now Radix Underwriting. Radix says dataIQ, QuickSync and valuationIQ carried over.",
+   "source": "https://www.silicon.co.uk/press-release/radix-acquires-rediq-underwriting-platform",
+   "source_title": "Radix press release, August 26, 2024 (Business Wire copy)"
+  },
+  {
+   "date": "2024-07-22",
+   "slug": "opencounter",
+   "target": "OpenCounter",
+   "acquirer": "Accela",
+   "status": "completed",
+   "price": null,
+   "what_changed": "OpenCounter moved from Euna Solutions to Accela and is now sold as part of Accela.",
+   "source": "https://prnewswire.com/news-releases/accela-acquires-opencounter-to-transform-permitting-and-licensing-experience-302203179.html",
+   "source_title": "Accela Acquires OpenCounter to Transform Permitting and Licensing Experience"
+  },
+  {
+   "date": "2024-05-17",
+   "slug": "mynd",
+   "target": "Mynd",
+   "acquirer": "Roofstock",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Mynd merged into Roofstock and kept running property management under the Mynd name.",
+   "source": "https://www.housingwire.com/articles/former-rivals-become-partners-as-mynd-merges-with-roofstock/",
+   "source_title": "Former rivals become partners as Mynd merges with Roofstock"
+  },
+  {
+   "date": "2024-02",
+   "slug": "condo-control",
+   "target": "Condo Control",
+   "acquirer": "Vertica Capital Partners",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Sold to a software private equity firm.",
+   "source": "https://www.jl-co.com/?p=19742",
+   "source_title": "JEGI LEONIS (deal adviser): Condo Control has been sold to Vertica"
+  },
+  {
+   "date": "2024",
+   "slug": "planon",
+   "target": "Planon (80% stake)",
+   "acquirer": "Schneider Electric",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Schneider Electric agreed in July 2024 to go from a 25% holder to controlling owner of Planon, and Planon later said the deal had completed.",
+   "source": "https://planonsoftware.com/us/news/schneider-electric-and-planon-pioneering-intelligent-buildings/",
+   "source_title": "Schneider Electric and Planon: pioneering a future where data becomes the fuel for intelligent buildings of the future"
+  },
+  {
+   "date": "2024",
+   "slug": "showmojo",
+   "target": "ShowMojo",
+   "acquirer": "PropertyTek (Greater Sum Ventures)",
+   "status": "completed",
+   "price": null,
+   "what_changed": "ShowMojo and Tenant Turner, now share an owner.",
+   "source": "https://peter.beehiiv.com/p/peter-lohmann-s-newsletter-issue-117",
+   "source_title": "Peter Lohmann's Newsletter, Issue 117, November 8, 2024"
+  },
+  {
+   "date": "2024",
+   "slug": "tenant-turner",
+   "target": "Tenant Turner",
+   "acquirer": "PropertyTek (Greater Sum Ventures)",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Tenant Turner and ShowMojo, now share an owner.",
+   "source": "https://peter.beehiiv.com/p/peter-lohmann-s-newsletter-issue-117",
+   "source_title": "Peter Lohmann's Newsletter, Issue 117, November 8, 2024"
+  },
+  {
+   "date": "2023-12-19",
+   "slug": "alteryx",
+   "target": "Alteryx",
+   "acquirer": "Clearlake Capital and Insight Partners",
+   "status": "completed",
+   "price": null,
+   "what_changed": "A take private deal. The buyers said Alteryx would become a privately held company.",
+   "source": "https://privateequitywire.com/news/clearlake-and-insight-agree-4-4bn-alteryx-take-private-deal",
+   "source_title": "Private Equity Wire: Clearlake and Insight agree Alteryx take private deal, December 19, 2023"
+  },
+  {
+   "date": "2023-12",
+   "slug": "follow-up-boss",
+   "target": "Follow Up Boss",
+   "acquirer": "Zillow Group",
+   "status": "completed",
+   "price": null,
+   "what_changed": "From May 7, 2025, integration partners could no longer pull call recordings or text message content through the API. A new privacy policy covering customer data shared with Zillow was set to take effect on November 15, 2025.",
+   "source": "https://www.housingwire.com/articles/zillows-follow-up-boss-changing-api-call-recording-text-access/",
+   "source_title": "Zillow's Follow Up Boss changing API call recording, text access"
+  },
+  {
+   "date": "2023-11-30",
+   "slug": "cadre",
+   "target": "Cadre",
+   "acquirer": "Yieldstreet (now Willow Wealth)",
+   "status": "completed",
+   "price": null,
+   "what_changed": "The Cadre site now sends investors to Willow Wealth, the new name for Yieldstreet, and the Cadre entities are its subsidiaries.",
+   "source": "https://fortune.com/2023/11/30/exclusive-yieldstreet-to-acquire-cadre-real-estate-tech-startup-investment-platform/",
+   "source_title": "Exclusive: Yieldstreet to acquire Cadre"
+  },
+  {
+   "date": "2023-11-08",
+   "slug": "forbury",
+   "target": "Forbury",
+   "acquirer": "Altus Group",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Forbury is now labeled an Altus Group business and is sold next to ARGUS.",
+   "source": "https://www.altusgroup.com/press-releases/altus-group-announces-signed-agreement-to-acquire-forbury/",
+   "source_title": "Altus Group To Acquire Forbury"
+  },
+  {
+   "date": "2023-01-20",
+   "slug": "boomtown",
+   "target": "BoomTown",
+   "acquirer": "Inside Real Estate",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Inside Real Estate rebranded its kvCORE platform as BoldTrail in June 2024.",
+   "source": "https://www.realtrends.com/blog/2023/01/20/inside-real-estate-acquires-fellow-proptech-firm-boomtown/",
+   "source_title": "Inside Real Estate acquires fellow proptech firm BoomTown"
+  },
+  {
+   "date": "2022-12-15",
+   "slug": "nearmap",
+   "target": "Nearmap",
+   "acquirer": "Thoma Bravo",
+   "status": "completed",
+   "price": "about AUD 1.055 billion",
+   "what_changed": "Nearmap left the Australian Securities Exchange and became a Thoma Bravo company.",
+   "source": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-nearmap-ltd",
+   "source_title": "Thoma Bravo Completes Acquisition of Nearmap Ltd"
+  },
+  {
+   "date": "2022-10-05",
+   "slug": "knock",
+   "target": "Knock CRM",
+   "acquirer": "RealPage",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Knock now belongs to RealPage.",
+   "source": "https://www.multifamilydive.com/news/realpage-acquires-knock-crm/633287/",
+   "source_title": "RealPage acquires Knock CRM"
+  },
+  {
+   "date": "2022-10-04",
+   "slug": "archibus",
+   "target": "iOFFICE + SpaceIQ (Archibus) and Condeco",
+   "acquirer": "Eptura (merger)",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Archibus became a product of the merged company, Eptura, backed by Thoma Bravo and JMI Equity.",
+   "source": "https://www.thomabravo.com/press-releases/condeco-and-ioffice-spaceiq-merge-to-create-eptura-the-leading-worktech-software-solution",
+   "source_title": "Condeco and iOffice + SpaceIQ Merge to Create Eptura, the Leading Worktech Software Solution"
+  },
+  {
+   "date": "2022-07-20",
+   "slug": "green-street",
+   "target": "Green Street",
+   "acquirer": "TA Associates",
+   "status": "completed",
+   "price": null,
+   "what_changed": "TA replaced Welsh, Carson, Anderson & Stowe as majority owner. WCAS kept a minority position.",
+   "source": "https://privateequitywire.com/news/ta-associates-acquire-green-street-welsh-carson-anderson-stowe",
+   "source_title": "Private Equity Wire: TA Associates to acquire Green Street, July 20, 2022"
+  },
+  {
+   "date": "2022-05-01",
+   "slug": "itamlink",
+   "target": "Rethink Solutions (itamlink)",
+   "acquirer": "Altus Group",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Altus bought the itamlink developer, then sold the business on to Ryan in January 2025.",
+   "source": "https://www.altusgroup.com/press-releases/altus-group-acquires-rethink-solutions/",
+   "source_title": "Altus Group Acquires Rethink Solutions"
+  },
+  {
+   "date": "2022-03-14",
+   "slug": "airdna",
+   "target": "AirDNA",
+   "acquirer": "Alpine Investors",
+   "status": "completed",
+   "price": null,
+   "what_changed": "AirDNA became an Alpine Investors portfolio company.",
+   "source": "https://alpineinvestors.com/update/airdna-acquisition-partnership/",
+   "source_title": "AirDNA Announces Acquisition Partnership with Alpine Investors"
+  },
+  {
+   "date": "2022-02-22",
+   "slug": "activepipe",
+   "target": "ActivePipe",
+   "acquirer": "MoxiWorks",
+   "status": "completed",
+   "price": null,
+   "what_changed": "The companies said ActivePipe would be built into the MoxiWorks suite.",
+   "source": "https://finledger.com/articles/moxiworks-continue-proptech-consolidations-snags-lead-nurturing-activepipe/",
+   "source_title": "MoxiWorks continue proptech consolidations, snags lead-nurturing ActivePipe"
+  },
+  {
+   "date": "2022-02-07",
+   "slug": "streetlight-data",
+   "target": "StreetLight Data",
+   "acquirer": "Jacobs",
+   "status": "completed",
+   "price": null,
+   "what_changed": "StreetLight became part of the engineering firm Jacobs.",
+   "source": "https://www.jacobs.com/newsroom/press-release/jacobs-acquires-mobility-analytics-leader-streetlight-data-inc",
+   "source_title": "Jacobs acquires mobility analytics leader StreetLight Data, Inc."
+  },
+  {
+   "date": "2022-02-02",
+   "slug": "adirondack-solutions",
+   "target": "Adirondack Solutions",
+   "acquirer": "StarRez (Vista Equity Partners)",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Adirondack joined StarRez, a Vista company.",
+   "source": "https://www.starrez.com/news/adirondack-solutions-joins-starrez-with-acquisition-by-vista",
+   "source_title": "Adirondack Solutions Joins StarRez with Acquisition by Vista"
+  },
+  {
+   "date": "2022-01-19",
+   "slug": "apto",
+   "target": "Apto",
+   "acquirer": "Buildout",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Buildout said at the time that Apto and Buildout would remain separate products and that it would not force a move between them.",
+   "source": "https://www.buildout.com/company-news/buildout-apto",
+   "source_title": "Buildout: Buildout + Apto announcement and FAQ, January 19, 2022"
+  },
+  {
+   "date": "2022-01-19",
+   "slug": "mri-angus",
+   "target": "Angus Systems",
+   "acquirer": "MRI Software",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Angus is now sold as MRI Angus.",
+   "source": "https://commercialobserver.com/2022/01/mri-software-angus-systems/",
+   "source_title": "MRI Software Acquires Toronto-Based Angus Systems: Commercial Observer"
+  },
+  {
+   "date": "2022-01-12",
+   "slug": "prospect-by-buildout",
+   "target": "ProspectNow",
+   "acquirer": "Buildout",
+   "status": "completed",
+   "price": null,
+   "what_changed": "ProspectNow is now Prospect by Buildout.",
+   "source": "https://www.buildout.com/press/buildout-announces-acquisition-of-prospectnow",
+   "source_title": "Buildout Announces Acquisition of ProspectNow"
+  },
+  {
+   "date": "2022-01-11",
+   "slug": "ibm-envizi",
+   "target": "Envizi",
+   "acquirer": "IBM",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Envizi is now sold as IBM Envizi.",
+   "source": "https://newsroom.ibm.com/2022-01-11-IBM-Acquires-Envizi-to-Help-Organizations-Accelerate-Sustainability-Initiatives-and-Achieve-Environmental-Goals",
+   "source_title": "IBM Acquires Envizi to Help Organizations Accelerate Sustainability Initiatives and Achieve Environmental Goals"
+  },
+  {
+   "date": "2022-01-05",
+   "slug": "dodge-construction-network",
+   "target": "Dodge Construction Network (stake)",
+   "acquirer": "Clearlake Capital",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Clearlake became an equal partner with existing owner Symphony Technology Group.",
+   "source": "https://www.construction.com/clearlake-capital-group-to-invest-in-dodge-construction-network/",
+   "source_title": "Clearlake Capital Group To Invest In Dodge Construction Network"
+  },
+  {
+   "date": "2022",
+   "slug": "flipperforce",
+   "target": "FlipperForce",
+   "acquirer": "Fund That Flip (now Upright)",
+   "status": "completed",
+   "price": null,
+   "what_changed": "FlipperForce was renamed Upright Tools, then came back under the FlipperForce name on February 20, 2024. The company does not state who owns it today.",
+   "source": "https://flipperforce.com/learn/faqs/what-happened-to-upright-tools-and-what-is-flipperforce",
+   "source_title": "What happened to Upright Tools? And why rebranding to FlipperForce?"
+  },
+  {
+   "date": "2021-11-30",
+   "slug": "building-engines",
+   "target": "Building Engines",
+   "acquirer": "JLL",
+   "status": "completed",
+   "price": "about $300 million",
+   "what_changed": "Building Engines kept its name inside JLL Technologies.",
+   "source": "https://www.jll.com/en-us/newsroom/jll-closes-acquisition-of-building-engines",
+   "source_title": "JLL closes acquisition of Building Engines for $300 million"
+  },
+  {
+   "date": "2021-11-16",
+   "slug": "fieldwire",
+   "target": "Fieldwire",
+   "acquirer": "Hilti",
+   "status": "completed",
+   "price": "about $300 million",
+   "what_changed": "Now sold as Fieldwire by Hilti.",
+   "source": "https://www.hilti.group/content/hilti/CP/XX/en/company/media-relations/media-releases/Hilti_Fieldwire.html",
+   "source_title": "Hilti media release, November 16, 2021"
+  },
+  {
+   "date": "2021-11-16",
+   "slug": "simplenexus",
+   "target": "SimpleNexus",
+   "acquirer": "nCino",
+   "status": "completed",
+   "price": null,
+   "what_changed": "The simplenexus.com address now opens the nCino mortgage page.",
+   "source": "https://www.housingwire.com/articles/ncino-to-acquire-simplenexus-for-1-2b/",
+   "source_title": "nCino to acquire SimpleNexus for $1.2B"
+  },
+  {
+   "date": "2021-11-11",
+   "slug": "reonomy",
+   "target": "Reonomy",
+   "acquirer": "Altus Group",
+   "status": "completed",
+   "price": "$201.5 million",
+   "what_changed": "The Reonomy site now carries the line \"An Altus Group Business\".",
+   "source": "https://www.altusgroup.com/press-releases/altus-group-acquires-reonomy/",
+   "source_title": "Altus Group Acquires Reonomy"
+  },
+  {
+   "date": "2021-10-01",
+   "slug": "showingtime",
+   "target": "ShowingTime",
+   "acquirer": "Zillow Group",
+   "status": "completed",
+   "price": null,
+   "what_changed": "ShowingTime is now part of the Zillow software line for agents and MLSs.",
+   "source": "https://www.housingwire.com/articles/zillows-purchase-of-showingtime-closes/",
+   "source_title": "Zillow's purchase of ShowingTime closes"
+  },
+  {
+   "date": "2021-09-28",
+   "slug": "outboundengine",
+   "target": "OutboundEngine",
+   "acquirer": "Elm Street Technology",
+   "status": "completed",
+   "price": null,
+   "what_changed": "OutboundEngine is now sold as part of the Elm Street suite with IDX Broker.",
+   "source": "https://aquiline.com/news/elm-street-technology-acquires-austin-based-digital-marketing-company/",
+   "source_title": "Elm Street Technology Acquires Outboundengine in Austin"
+  },
+  {
+   "date": "2021-09-13",
+   "slug": "msci-rca",
+   "target": "Real Capital Analytics",
+   "acquirer": "MSCI",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Real Capital Analytics became part of MSCI.",
+   "source": "https://www.sttinfo.fi/tiedote/69918564/msci-completes-acquisition-of-real-capital-analytics?publisherId=58763726",
+   "source_title": "MSCI press release, September 13, 2021 (Business Wire via STT)"
+  },
+  {
+   "date": "2021-09-09",
+   "slug": "dynamo-software",
+   "target": "Dynamo Software",
+   "acquirer": "Blackstone Growth",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Blackstone Growth invested and earlier owner Francisco Partners reinvested.",
+   "source": "https://www.franciscopartners.com/news/francisco-partners-portfolio-company-dynamo-software-announces-strategic-growth-investment-from-blackstone-growth",
+   "source_title": "Francisco Partners portfolio company Dynamo Software Announces Strategic Growth Investment from Blackstone Growth"
+  },
+  {
+   "date": "2021-08-30",
+   "slug": "resman",
+   "target": "ResMan",
+   "acquirer": "Inhabit",
+   "status": "completed",
+   "price": null,
+   "what_changed": "ResMan moved from Mainsail Partners to Inhabit.",
+   "source": "https://www.citybiz.co/article/131939/harris-williams-advises-resman-on-its-sale-to-inhabit-iq/",
+   "source_title": "Harris Williams release on the ResMan sale, August 30, 2021 (via citybiz)"
+  },
+  {
+   "date": "2021-08-11",
+   "slug": "skyline",
+   "target": "Skyline AI",
+   "acquirer": "JLL",
+   "status": "completed",
+   "price": null,
+   "what_changed": "The Skyline AI site is now a single page saying JLL acquired it in August 2021. The skyline.com address belongs to an unrelated trade show exhibit company.",
+   "source": "https://www.jll.com/en-us/newsroom/jll-announces-acquisition-of-proptech-company-skyline-ai",
+   "source_title": "JLL announces acquisition of proptech company Skyline AI"
+  },
+  {
+   "date": "2021-07",
+   "slug": "servicechannel",
+   "target": "ServiceChannel",
+   "acquirer": "Fortive",
+   "status": "completed",
+   "price": "about $1.2 billion",
+   "what_changed": "ServiceChannel sits with Accruent and Gordian in the Fortive portfolio.",
+   "source": "https://www.citybiz.co/article/100017/fortive-to-acquire-servicechannel-for-approximately-1-2-billion/",
+   "source_title": "Fortive press release, July 2021 (via citybiz)"
+  },
+  {
+   "date": "2021-04-22",
+   "slug": "realpage",
+   "target": "RealPage",
+   "acquirer": "Thoma Bravo",
+   "status": "completed",
+   "price": "about $10.2 billion including net debt",
+   "what_changed": "RealPage left Nasdaq and became a Thoma Bravo company.",
+   "source": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-realpage",
+   "source_title": "Thoma Bravo Completes Acquisition of RealPage"
+  },
+  {
+   "date": "2021-04-02",
+   "slug": "rentpath",
+   "target": "RentPath (Rent.)",
+   "acquirer": "Redfin",
+   "status": "completed",
+   "price": "$608 million",
+   "what_changed": "RentPath moved to Redfin, and with Redfin to Rocket Companies in July 2025.",
+   "source": "https://www.prnewswire.com/news-releases/redfin-completes-acquisition-of-rentpath-for-608-million-301261996.html",
+   "source_title": "Redfin Completes Acquisition of RentPath for $608 Million"
+  },
+  {
+   "date": "2021-03-03",
+   "slug": "stessa",
+   "target": "Stessa",
+   "acquirer": "Roofstock",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Roofstock bought Stessa from JLL, which took a stake in Roofstock in the same deal.",
+   "source": "https://www.jll.com/en-us/newsroom/jll-launches-commercial-partnership-and-strategic-investment-in-sfr-proptech-leader-roofstock",
+   "source_title": "JLL launches commercial partnership and strategic investment in Roofstock"
+  },
+  {
+   "date": "2021-02-23",
+   "slug": "rethink-crm",
+   "target": "Rethink",
+   "acquirer": "Buildout",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Rethink became part of the Buildout suite.",
+   "source": "https://www.buildout.com/press/buildout-announces-acquisition-of-rethink",
+   "source_title": "Buildout Announces Acquisition of Rethink"
+  },
+  {
+   "date": "2021-02",
+   "slug": "knotel",
+   "target": "Knotel",
+   "acquirer": "Newmark",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Newmark bought the business through its bankruptcy and kept using the Knotel name.",
+   "source": "https://propmodo.com/can-newmark-right-the-ship-at-flex-space-firm-knotel/",
+   "source_title": "Can Newmark Right the Ship at Flex Space Firm Knotel? - Propmodo"
+  },
+  {
+   "date": "2021-01",
+   "slug": "commissiontrac",
+   "target": "CommissionTrac",
+   "acquirer": "Yardi",
+   "status": "completed",
+   "price": null,
+   "what_changed": "CommissionTrac became a Yardi product for brokerages.",
+   "source": "https://www.hypepotamus.com/commissiontrac-acquisition/",
+   "source_title": "Atlanta-based Startup Acquired By Real Estate Management Giant"
+  },
+  {
+   "date": "2021",
+   "slug": "zego",
+   "target": "Zego",
+   "acquirer": "Global Payments",
+   "status": "completed",
+   "price": null,
+   "what_changed": "The deal moved Global Payments into real estate software.",
+   "source": "https://www.gozego.com/articles/global-payments-acquires-zego/",
+   "source_title": "Global Payments Inc. acquires Zego (Powered by PayLease)"
+  },
+  {
+   "date": "2021",
+   "slug": "corelogic",
+   "target": "CoreLogic (now Cotality)",
+   "acquirer": "Stone Point Capital and Insight Partners",
+   "status": "completed",
+   "price": null,
+   "what_changed": "CoreLogic left the public market and took the Cotality name in March 2025.",
+   "source": "https://www.financierworldwide.com/corelogic-to-be-acquired-by-pe-firms-for-6bn",
+   "source_title": "CoreLogic to be acquired by PE firms for $6bn: Financier Worldwide"
+  },
+  {
+   "date": "2021",
+   "slug": "top-producer",
+   "target": "Top Producer",
+   "acquirer": "Constellation Software (Perseus)",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Move, the operator of Realtor.com, sold Top Producer. Its site now carries a Constellation1 copyright.",
+   "source": "https://aventis-advisors.com/?p=10060",
+   "source_title": "Aventis Advisors: Perseus Group acquisitions (secondary source)"
+  },
+  {
+   "date": "2020-12-15",
+   "slug": "avail",
+   "target": "Avail",
+   "acquirer": "Move, Inc. (Realtor.com)",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Avail joined the operator of Realtor.com. Its current terms name Rentalutions, Inc. doing business as Avail and do not mention the parent.",
+   "source": "https://finledger.com/articles/realtor-com-acquires-diy-landlord-platform-avail/",
+   "source_title": "Realtor.com acquires DIY landlord platform Avail"
+  },
+  {
+   "date": "2020-11",
+   "slug": "autodesk-forma",
+   "target": "Spacemaker",
+   "acquirer": "Autodesk",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Spacemaker became the base of Autodesk Forma.",
+   "source": "https://pulse2.com/why-autodesk-adsk-is-buying-spacemaker-for-240-million/",
+   "source_title": "Why Autodesk (ADSK) Is Buying Spacemaker For $240 Million"
+  },
+  {
+   "date": "2020-10-23",
+   "slug": "lone-wolf-back-office",
+   "target": "Lone Wolf Technologies",
+   "acquirer": "Stone Point Capital",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Stone Point became lead institutional investor.",
+   "source": "https://lwolf.com/press-releases/Lone-Wolf-announces-strategic-investment-from-Stone-Point-Capital-to-accelerate-growth",
+   "source_title": "Lone Wolf announces strategic investment from Stone Point Capital to accelerate growth"
+  },
+  {
+   "date": "2020-06-24",
+   "slug": "idx-broker",
+   "target": "IDX Broker",
+   "acquirer": "Elm Street Technology",
+   "status": "completed",
+   "price": null,
+   "what_changed": "IDX Broker joined Elm Street Technology.",
+   "source": "https://developers.idxbroker.com/?p=2695",
+   "source_title": "IDX Broker: IDX Broker is joining Elm Street Technology"
+  },
+  {
+   "date": "2020-06",
+   "slug": "homebot",
+   "target": "Homebot",
+   "acquirer": "ASG (Alpine Investors)",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Homebot joined ASG, a software group in the Alpine Investors portfolio.",
+   "source": "https://www.housingwire.com/articles/private-equity-firm-asg-acquires-ai-powered-startup-homebot/",
+   "source_title": "Private equity firm ASG acquires AI-powered startup Homebot"
+  },
+  {
+   "date": "2019-12-20",
+   "slug": "buildium",
+   "target": "Buildium",
+   "acquirer": "RealPage",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Buildium joined RealPage, which said it would combine the two property management lines.",
+   "source": "https://www.housingwire.com/articles/realpage-buys-buildium-for-580-million/",
+   "source_title": "RealPage buys Buildium for $580 million"
+  },
+  {
+   "date": "2019-07-16",
+   "slug": "honest-buildings",
+   "target": "Honest Buildings",
+   "acquirer": "Procore",
+   "status": "completed",
+   "price": null,
+   "what_changed": "The honestbuildings.com address now opens the Procore page for owners.",
+   "source": "https://www.procore.com/press/procore-to-acquire-honest-buildings-to-enhance-project-management-for-owners",
+   "source_title": "Procore to Acquire Honest Buildings to Enhance Project Management for Owners"
+  },
+  {
+   "date": "2019-06-13",
+   "slug": "fuel",
+   "target": "Hipercept (FUEL)",
+   "acquirer": "RealPage",
+   "status": "completed",
+   "price": null,
+   "what_changed": "RealPage bought the Hipercept assets. The FUEL address now leads to RealPage Investment Management.",
+   "source": "https://pulse2.com/realpage-acquiring-hipercept-details-about-the-deal-you-should-know/",
+   "source_title": "RealPage Acquiring Hipercept: Details About The Deal You Should Know"
+  },
+  {
+   "date": "2019-05-13",
+   "slug": "real-capital-markets",
+   "target": "Real Capital Markets (RCM)",
+   "acquirer": "LightBox",
+   "status": "completed",
+   "price": null,
+   "what_changed": "RCM is now sold as part of LightBox.",
+   "source": "https://www.lightboxre.com/insight/lightbox-acquires-digital-map-products-real-capital-markets",
+   "source_title": "LightBox Acquires Digital Map Products, Real Capital Markets"
+  },
+  {
+   "date": "2019-05-13",
+   "slug": "landvision",
+   "target": "Digital Map Products (LandVision)",
+   "acquirer": "LightBox",
+   "status": "completed",
+   "price": null,
+   "what_changed": "LandVision was rebranded LightBox Vision.",
+   "source": "https://www.lightboxre.com/insight/lightbox-acquires-digital-map-products-real-capital-markets",
+   "source_title": "LightBox Acquires Digital Map Products, Real Capital Markets"
+  },
+  {
+   "date": "2019-05-10",
+   "slug": "efront",
+   "target": "eFront",
+   "acquirer": "BlackRock",
+   "status": "completed",
+   "price": null,
+   "what_changed": "eFront became part of BlackRock.",
+   "source": "https://www.efront.com/en/news-press-releases/blackrock-completes-acquisition-of-efront-industry-leading-alternatives-investment-software-provider",
+   "source_title": "BlackRock Completes Acquisition of eFront"
+  },
+  {
+   "date": "2019-01-08",
+   "slug": "attom",
+   "target": "ATTOM",
+   "acquirer": "Lovell Minnick Partners",
+   "status": "completed",
+   "price": null,
+   "what_changed": "ATTOM became a private equity portfolio company.",
+   "source": "https://www.housingwire.com/articles/47862-attom-data-solutions-acquired-by-private-equity-firm-lovell-minnick-partners/",
+   "source_title": "ATTOM Data Solutions acquired by private equity firm Lovell Minnick Partners"
+  },
+  {
+   "date": "2019",
+   "slug": "property-capsule",
+   "target": "PropertyCapsule",
+   "acquirer": "VTS",
+   "status": "completed",
+   "price": null,
+   "what_changed": "The product site still says PropertyCapsule was acquired by VTS and points buyers to VTS.",
+   "source": "https://www.propertycapsule.com/",
+   "source_title": "PropertyCapsule product site"
+  },
+  {
+   "date": "2018-11-12",
+   "slug": "cozy",
+   "target": "Cozy",
+   "acquirer": "CoStar Group (Apartments.com)",
+   "status": "completed",
+   "price": null,
+   "what_changed": "CoStar said it would fold the Cozy rental tools into Apartments.com.",
+   "source": "https://www.housingwire.com/articles/47377-costar-buying-cozy-to-turbocharge-apartmentscom/",
+   "source_title": "CoStar buying Cozy to turbocharge Apartments.com"
+  },
+  {
+   "date": "2018-07-31",
+   "slug": "accruent",
+   "target": "Accruent",
+   "acquirer": "Fortive",
+   "status": "completed",
+   "price": "$2.0 billion in cash",
+   "what_changed": "Accruent has been a Fortive company since 2018.",
+   "source": "https://www.prnewswire.com/news-releases/genstar-capital-announces-agreement-to-sell-accruent-to-fortive-corporation-for-2-0-billion-in-cash-300689169.html",
+   "source_title": "Genstar Capital Announces Agreement to Sell Accruent to Fortive Corporation for $2.0 Billion in Cash"
+  },
+  {
+   "date": "2018-06-27",
+   "slug": "eagleview",
+   "target": "EagleView (stake)",
+   "acquirer": "Clearlake Capital",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Clearlake joined Vista Equity Partners as a partner in the company.",
+   "source": "https://www.eagleview.com/insurance/clearlake-capital-invest-eagleview-technologies/",
+   "source_title": "Clearlake Capital to Invest in Eagleview Technologies"
+  },
+  {
+   "date": "2018-04-12",
+   "slug": "total-by-a-la-mode",
+   "target": "a la mode",
+   "acquirer": "CoreLogic (now Cotality)",
+   "status": "completed",
+   "price": null,
+   "what_changed": "The TOTAL site now carries a Cotality copyright.",
+   "source": "https://www.housingwire.com/articles/43089-corelogic-acquires-a-la-mode/",
+   "source_title": "CoreLogic acquires a la mode"
+  },
+  {
+   "date": "2018-04-09",
+   "slug": "planswift",
+   "target": "PlanSwift",
+   "acquirer": "ConstructConnect (Roper)",
+   "status": "completed",
+   "price": null,
+   "what_changed": "PlanSwift became a ConstructConnect product.",
+   "source": "https://www.constructconnect.com/company/press-releases/constructconnect-continues-to-expand-product-portfolio-with-acquisition-of-planswift-llc",
+   "source_title": "ConstructConnect Continues to Expand Product Portfolio with Acquisition of PlanSwift LLC"
+  },
+  {
+   "date": "2018-03-27",
+   "slug": "stessa",
+   "target": "Stessa",
+   "acquirer": "JLL Spark",
+   "status": "completed",
+   "price": null,
+   "what_changed": "JLL later sold Stessa to Roofstock in 2021.",
+   "source": "https://www.housingwire.com/articles/42844-jll-spark-acquires-real-estate-asset-management-company-stessa/",
+   "source_title": "JLL Spark acquires real estate asset management company Stessa"
+  },
+  {
+   "date": "2017-10-03",
+   "slug": "skyslope",
+   "target": "SkySlope (majority stake)",
+   "acquirer": "Fidelity National Financial",
+   "status": "completed",
+   "price": null,
+   "what_changed": "SkySlope became majority owned by the title insurer FNF.",
+   "source": "https://www.housingwire.com/articles/41479-fidelity-national-financial-acquires-majority-interest-in-skyslope/",
+   "source_title": "Fidelity National Financial acquires majority interest in SkySlope"
+  },
+  {
+   "date": "2017-07-25",
+   "slug": "real-geeks",
+   "target": "Real Geeks",
+   "acquirer": "Fidelity National Financial",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Real Geeks joined CINC under FNF.",
+   "source": "https://www.housingwire.com/articles/40774-fidelity-national-financial-acquires-real-geeks/",
+   "source_title": "Fidelity National Financial acquires Real Geeks"
+  },
+  {
+   "date": "2016-11-29",
+   "slug": "hightower",
+   "target": "Hightower",
+   "acquirer": "VTS (merger)",
+   "status": "completed",
+   "price": null,
+   "what_changed": "The merged company kept the VTS name and Hightower no longer exists as a product.",
+   "source": "https://commercialobserver.com/2018/02/vts-nick-romito-brandon-weber-one-year-later/",
+   "source_title": "How a Rivalry Between VTS’ Romito and Hightower’s Weber Turned Into a Bromance: Commercial Observer"
+  },
+  {
+   "date": "2016-10-31",
+   "slug": "constructconnect",
+   "target": "ConstructConnect",
+   "acquirer": "Roper Technologies",
+   "status": "completed",
+   "price": "$632 million",
+   "what_changed": "ConstructConnect, which developed iSqFt, became a Roper company.",
+   "source": "https://www.prnewswire.com/news-releases/roper-technologies-to-acquire-constructconnect-leading-provider-of-saas-solutions-for-the-commercial-construction-industry-300353849.html",
+   "source_title": "Roper Technologies to Acquire ConstructConnect, Leading Provider of SaaS Solutions for the Commercial Construction Industry"
+  },
+  {
+   "date": "2015-08-20",
+   "slug": "dotloop",
+   "target": "dotloop",
+   "acquirer": "Zillow Group",
+   "status": "completed",
+   "price": null,
+   "what_changed": "dotloop has been a Zillow product since 2015.",
+   "source": "https://www.housingwire.com/articles/34829-onward-and-upward-zillow-completes-dotloop-acquisition/",
+   "source_title": "Onward and upward: Zillow completes DotLoop acquisition"
+  },
+  {
+   "date": "2015",
+   "slug": "market-leader",
+   "target": "Market Leader",
+   "acquirer": "Constellation Software (Perseus)",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Zillow sold Market Leader to Constellation Software.",
+   "source": "https://aventis-advisors.com/?p=10060",
+   "source_title": "Aventis Advisors: Perseus Group acquisitions (secondary source)"
+  },
+  {
+   "date": "2009-11-10",
+   "slug": "propertyware",
+   "target": "Propertyware",
+   "acquirer": "RealPage",
+   "status": "completed",
+   "price": null,
+   "what_changed": "Propertyware has been a RealPage product since 2009.",
+   "source": "https://www.realpage.com/news/realpage-acquires-propertyware/",
+   "source_title": "RealPage Acquires Propertyware"
+  }
+ ],
+ "renames": [
+  {
+   "slug": "autodesk-construction-cloud",
+   "from": "Autodesk Construction Cloud",
+   "to": "Autodesk Forma",
+   "date": null,
+   "source": "https://construction.autodesk.com/"
+  },
+  {
+   "slug": "ibm-tririga",
+   "from": "IBM TRIRIGA",
+   "to": "IBM Maximo Real Estate and Facilities",
+   "date": null,
+   "source": "https://www.ibm.com/support/pages/node/7246856"
+  },
+  {
+   "slug": "buxton",
+   "from": "Buxton",
+   "to": "Audiense (product now Audiense In-Person)",
+   "date": "2025-07-18",
+   "source": "https://www.financialcontent.com/article/gnwcq-2025-7-18-buxton-elevar-and-audiense-unite-under-a-new-brand-audiense"
+  },
+  {
+   "slug": "trimble-unity-construct",
+   "from": "e-Builder",
+   "to": "Trimble Unity Construct",
+   "date": "2025-08",
+   "source": "https://www.trimble.com/en/blog/construction/article/what-happened-to-e-builder"
+  },
+  {
+   "slug": "corelogic",
+   "from": "CoreLogic",
+   "to": "Cotality",
+   "date": "2025-03-24",
+   "source": "https://www.housingwire.com/articles/corelogic-rebrands-to-cotality-to-reflect-its-evolution/"
+  },
+  {
+   "slug": "radix-underwriting",
+   "from": "redIQ",
+   "to": "Radix Underwriting",
+   "date": null,
+   "source": "https://radix.com/radix-underwriting/"
+  },
+  {
+   "slug": "cadre",
+   "from": "Yieldstreet (owner of Cadre)",
+   "to": "Willow Wealth",
+   "date": "2025-10",
+   "source": "https://www.crowdfundinsider.com/2026/01/256259-yieldstreet-rebrands-to-willow-wealth-looks-to-move-beyond-investor-loss-of-over-200-million/"
+  },
+  {
+   "slug": "boldtrail",
+   "from": "kvCORE",
+   "to": "BoldTrail",
+   "date": "2024-06-20",
+   "source": "https://www.housingwire.com/articles/inside-real-estate-rebrands-product-portfolio-as-boldtrail/"
+  },
+  {
+   "slug": "flipperforce",
+   "from": "Upright Tools",
+   "to": "FlipperForce",
+   "date": "2024-02-20",
+   "source": "https://flipperforce.com/learn/faqs/what-happened-to-upright-tools-and-what-is-flipperforce"
+  },
+  {
+   "slug": "landvision",
+   "from": "LandVision",
+   "to": "LightBox Vision",
+   "date": null,
+   "source": "https://www.lightboxre.com/data/lightbox-vision"
+  },
+  {
+   "slug": "syndicationpro",
+   "from": "SyndicationPro",
+   "to": "SponsorCloud",
+   "date": null,
+   "source": "https://www.sponsorcloud.io/"
+  },
+  {
+   "slug": "janover-connect",
+   "from": "Groundbreaker",
+   "to": "Janover Connect",
+   "date": null,
+   "source": "https://connect.janover.co/"
+  },
+  {
+   "slug": "projectmates",
+   "from": "Projectmates (Hexagon)",
+   "to": "Projectmates, part of Octave",
+   "date": null,
+   "source": "https://www.projectmates.com/"
+  },
+  {
+   "slug": "lendinghome",
+   "from": "LendingHome",
+   "to": "Kiavi",
+   "date": "2021-11-16",
+   "source": "https://www.kiavi.com/press/lendinghome-rebrands-as-kiavi"
+  },
+  {
+   "slug": "prospect-by-buildout",
+   "from": "ProspectNow",
+   "to": "Prospect by Buildout",
+   "date": null,
+   "source": "https://www.prospect-by-buildout.com/"
+  },
+  {
+   "slug": "fund-that-flip",
+   "from": "Fund That Flip",
+   "to": "Upright",
+   "date": null,
+   "source": "https://flipperforce.com/learn/faqs/what-happened-to-upright-tools-and-what-is-flipperforce"
+  }
+ ]
+}

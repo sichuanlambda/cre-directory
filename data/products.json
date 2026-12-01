@@ -6891,11 +6891,11 @@
       }
     ],
     "company": {
-      "name": "Matterport, Inc.",
+      "name": "Matterport (CoStar Group)",
       "founded": 2011,
       "headquarters": "Sunnyvale, CA",
       "employees": "1,000+",
-      "funding": "Public (NASDAQ: MTTR)"
+      "funding": "Acquired by CoStar Group (February 2025)"
     },
     "categories": [
       "CRM & Marketing",
@@ -6916,7 +6916,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-02-17",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": true,
     "domain": "matterport.com",
@@ -12323,7 +12323,7 @@
       "Rentler"
     ],
     "company": {
-      "name": "TenantCloud",
+      "name": "TenantCloud (acquired by TurboTenant)",
       "founded": 2014,
       "headquarters": "Beverly Hills, CA",
       "employees": "50-100",
@@ -12346,7 +12346,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-10-25",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "tenantcloud.com",
@@ -12379,7 +12379,9 @@
     "enriched": true,
     "enrichedAt": "2026-02-17T22:41:18.753065Z",
     "primary_category": "property-management",
-    "logo_url_source": "https://logo.clearbit.com/tenantcloud.com"
+    "logo_url_source": "https://logo.clearbit.com/tenantcloud.com",
+    "status_note": "TurboTenant acquired TenantCloud (announced August 18, 2026). TurboTenant says accounts are moving over, the old login is read only, and screening reports, past applications, maintenance requests and messages did not transfer.",
+    "status": "acquired"
   },
   {
     "title": "The Broker List",
@@ -18786,7 +18788,7 @@
   {
     "title": "Skyline",
     "slug": "skyline",
-    "url": "https://www.skyline.com",
+    "url": "https://www.skyline.ai",
     "logo_url": "/img/logos/skyline.png",
     "headline": "Property management software for commercial real estate.",
     "description": "Skyline AI was an AI-powered commercial real estate investment platform founded in 2017 that used machine learning models over data from more than 300 sources to analyze roughly 400,000 U.S. multifamily properties. JLL acquired Skyline AI in August 2021 and integrated its technology into JLL's platform to forecast property values and identify investment opportunities. The product is no longer available standalone.",
@@ -19022,7 +19024,7 @@
       "founded": 2004,
       "headquarters": "Seattle, WA",
       "employees": "4000+",
-      "funding": "Public company (NASDAQ: RDFN)"
+      "funding": "Acquired by Rocket Companies (July 2025)"
     },
     "categories": [
       "Listing Services"
@@ -21050,7 +21052,7 @@
       "kvCORE"
     ],
     "company": {
-      "name": "Remine (acquired by Inside Real Estate)",
+      "name": "Remine (PLACE)",
       "founded": 2015,
       "headquarters": "Austin, TX",
       "employees": "",
@@ -26525,7 +26527,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "floored.com",
@@ -26538,7 +26540,9 @@
       "Retail"
     ],
     "primary_category": "crm-marketing",
-    "logo_url_source": "https://logo.clearbit.com/floored.com"
+    "logo_url_source": "https://logo.clearbit.com/floored.com",
+    "status_note": "CBRE acquired Floored in 2017. floored.com no longer resolves, so we removed the link.",
+    "status": "defunct"
   },
   {
     "title": "CRE Data Extractor",
@@ -32143,7 +32147,7 @@
         "AI real estate"
       ]
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "lobbycre.ai",
@@ -32156,7 +32160,9 @@
     "enriched": true,
     "enrichedAt": "2026-02-19T09:15:00.000000+00:00",
     "primary_category": "investment-valuation",
-    "logo_url_source": "https://logo.clearbit.com/lobbycre.ai"
+    "logo_url_source": "https://logo.clearbit.com/lobbycre.ai",
+    "status_note": "As of December 1, 2026, lobbycre.ai does not resolve, so we removed the link. We found no announcement of a shutdown or acquisition.",
+    "status": "defunct"
   },
   {
     "title": "CommissionTrac",
@@ -33045,7 +33051,7 @@
     ],
     "pricing": {
       "model": "Enterprise",
-      "starting_price": "$39,782 per 12 months (AWS Marketplace listing)",
+      "starting_price": "$39,782 per 12 months (Lease Management Essentials, AWS Marketplace)",
       "billing_options": [
         "Annual"
       ],
@@ -33053,9 +33059,9 @@
       "free_tier": false,
       "plans": [
         {
-          "name": "AWS Marketplace listing",
+          "name": "Maximo Lease Management Essentials",
           "price": "$39,782 per 12 months",
-          "description": "One production environment, up to 20 users, sold by IBM Software. Larger configurations cost more."
+          "description": "AWS Marketplace listing sold by IBM Software: one production environment, up to 20 users. Larger packages cost more."
         }
       ]
     },
@@ -33138,7 +33144,8 @@
     "enriched": true,
     "enrichedAt": "2026-02-19T09:15:00.000000+00:00",
     "primary_category": "workplace-space-management",
-    "logo_url_source": "https://logo.clearbit.com/ibm.com"
+    "logo_url_source": "https://logo.clearbit.com/ibm.com",
+    "status_note": "IBM stopped taking TRIRIGA orders on January 28, 2026 and ends base support on September 30, 2027. It names IBM Maximo Real Estate and Facilities as the upgrade path."
   },
   {
     "title": "Corrigo",
@@ -43708,9 +43715,10 @@
       "Residential"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-01",
     "status": "active",
-    "enriched": true
+    "enriched": true,
+    "status_note": "Bilt acquired the Livly technology platform (announced September 15, 2026). Livly communities are migrating to Bilt."
   },
   {
     "title": "Lodgify",
@@ -46735,9 +46743,10 @@
       "Commercial"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
-    "status": "active",
-    "enriched": true
+    "last_updated": "2026-12-01",
+    "status": "defunct",
+    "enriched": true,
+    "status_note": "As of December 1, 2026, quantumlisting.com did not load or redirected to an unrelated site, so we removed the link. We found no announcement and could not confirm whether the service still operates."
   },
   {
     "title": "Radix Underwriting",

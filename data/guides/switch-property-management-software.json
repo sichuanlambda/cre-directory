@@ -163,7 +163,7 @@
        ],
        [
         "TenantCloud",
-        "The public terms (updated June 1, 2025) describe auto-renewal and turning it off in the account dashboard before the term ends. They have no export or data return clause that this review could find.[^6]",
+        "The public terms (updated June 1, 2025) describe auto-renewal and turning it off in the account dashboard before the term ends. They have no export or data return clause that this review could find.[^6] TurboTenant bought TenantCloud in August 2026[^14]. Its help center says the old login is read only, and that screening reports, past applications, maintenance requests and messages did not transfer[^13].",
         "Subscription and renewal paragraph"
        ],
        [
@@ -478,6 +478,16 @@
    "title": "Switch to AppFolio Property Manager",
    "url": "https://www.appfolio.com/switch",
    "detail": "AppFolio, viewed December 2026"
+  },
+  {
+   "title": "TenantCloud and TurboTenant transition FAQ",
+   "url": "https://support.turbotenant.com/en/articles/16101310-tenantcloud-turbotenant-transition-frequently-asked-questions",
+   "detail": "TurboTenant help center"
+  },
+  {
+   "title": "TurboTenant acquires TenantCloud",
+   "url": "https://www.financialcontent.com/article/accwirecq-2026-8-18-turbotenant-acquires-tenantcloud-expanding-its-property-management-solution",
+   "detail": "Press release, August 18, 2026"
   }
  ]
 }

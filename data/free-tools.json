@@ -150,7 +150,7 @@
     },
     {
      "q": "Is there free property management software?",
-     "a": "Yes for owners who manage their own rentals: Innago, Stessa, TenantCloud and TurboTenant all have a free plan. They earn from payments, screening or upgrades. They are not built for managers who need owner statements and trust accounting."
+     "a": "Yes for owners who manage their own rentals: Innago, Stessa and TurboTenant all have a free plan. TenantCloud became part of TurboTenant in August 2026. They earn from payments, screening or upgrades. They are not built for managers who need owner statements and trust accounting."
     },
     {
      "q": "Why is my quote higher than the published price?",
@@ -793,7 +793,7 @@
        "p": "Variable rent, percentage rent, purchase options, residual guarantees, modifications, impairment and foreign currency. Those, and the disclosures, are why companies with many leases buy [lease accounting software](/guides/lease-accounting-software.html). Classification and the discount rate need your accountant's judgment."
       },
       {
-       "p": "The standard is in the FASB codification, Topic 842[^1]. IFRS 16 uses a single model for lessees that is close to the finance column here[^2]."
+       "p": "The US rules are FASB Topic 842; the board's own review report describes how it works in practice[^1]. IFRS 16 uses a single model for lessees that is close to the finance column here[^2]."
       }
      ]
     }
@@ -818,8 +818,9 @@
    ],
    "sources": [
     {
-     "title": "FASB Accounting Standards Codification, Topic 842, Leases",
-     "url": "https://asc.fasb.org/842/tableOfContent"
+     "title": "Post-Implementation Review: Topic 842, Leases",
+     "url": "https://storage.fasb.org/PIR%20Report_Leases.pdf",
+     "detail": "FASB staff report, PDF"
     },
     {
      "title": "IFRS 16 Leases",

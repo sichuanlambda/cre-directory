@@ -420,7 +420,7 @@ function editorialBoxHTML(product) {
     const pos = (x.alt.picks || []).findIndex(p => p.slug === slug) + 1;
     items.push(`<li>Ranked #${pos} in <a href="${alternativesPath(x.slug)}">best ${esc(x.product.title)} alternatives</a></li>`);
   });
-  topics.forEach(g => items.push(`<li>Featured in the <a href="/guides/${g}.html">${esc(TOPIC_GUIDES[g].name)} buyer's guide</a></li>`));
+  topics.forEach(g => items.push((GUIDE_JSON.find(x => x.slug === g) || {}).kind === 'explainer' ? `<li>Covered in <a href="/guides/${g}.html">${esc(guideH1(`${g}.html`))}</a></li>` : `<li>Featured in the <a href="/guides/${g}.html">${esc(TOPIC_GUIDES[g].name)} buyer's guide</a></li>`));
   stacks.forEach(r => items.push(`<li>Part of the <a href="${stackPath(r.slug)}">starter software stack for ${esc(r.noun)}</a></li>`));
   return `<div class="editorial-links" style="margin:24px 0;padding:16px 20px;border-radius:10px;background:rgba(59,130,246,.08);border:1px solid rgba(59,130,246,.25);">
         <strong>Deciding on ${esc(product.title)}?</strong>
@@ -495,6 +495,21 @@ function alsoConsiderHTML(cat, exclude, seed) {
   const start = hashInt(seed) % pool.length;
   const picks = pool.slice(start).concat(pool.slice(0, start)).slice(0, 4);
   return `<div class="similar-section"><h2>Also consider in ${esc(cat.name)}</h2><div class="similar-grid">${picks.map(compactProductCard).join('')}</div></div>`;
+}
+
+// Owner (data/ownership.json) and prices on public contract records (data/public-contracts.json).
+const readData = f => { const p = path.join(ROOT, f); return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : null; };
+const OWNER_OF = {};
+for (const o of (readData('data/ownership.json') || { owners: [] }).owners) for (const s of o.products) OWNER_OF[s] = OWNER_OF[s] || o;
+const CONTRACTS = {};
+for (const c of readData('data/public-contracts.json') || []) if (c.slug) (CONTRACTS[c.slug] = CONTRACTS[c.slug] || []).push(c);
+function publicPricesHTML(product) {
+  const all = (CONTRACTS[product.slug] || []).slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  if (!all.length) return '';
+  const usd = n => '$' + Number(n).toLocaleString('en-US', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
+  return `<div class="pricing-section" id="sec-public-prices"><h2>What public buyers paid for ${esc(product.title)}</h2>
+      <p style="font-size:14.5px">From official contract records. Public deals differ from private ones, and many bundle modules or setup. <a href="/guides/cre-software-public-contract-prices.html">All records and how to read them</a>.</p>
+      <div class="spec-table-wrap"><table class="spec-table"><thead><tr><th scope="col">Buyer</th><th scope="col">Product</th><th scope="col">Amount</th><th scope="col">Term</th><th scope="col">Covers</th></tr></thead><tbody>${all.slice(0, 6).map(c => `<tr><th scope="row"><a href="${esc(c.url)}" rel="noopener nofollow" target="_blank">${esc(c.buyer)}</a></th><td>${esc(c.product || c.vendor)}</td><td>${usd(c.amount_usd)}</td><td>${esc(c.term_text || 'Not stated')}</td><td>${esc(c.covers || 'Not stated')}</td></tr>`).join('')}</tbody></table></div>${all.length > 6 ? `<p style="font-size:14px;margin:8px 0 0">${all.length - 6} more in the guide.</p>` : ''}</div>`;
 }
 
 function renderProductPage(product) {
@@ -619,16 +634,17 @@ function renderProductPage(product) {
   const integratedByHTML = integratedBy.length
     ? `<div class="integrations-section"><h3>Tools that integrate with ${esc(product.title)}</h3><div class="integrations-list">${integratedBy.slice(0, 24).map(p => `<a class="integration-badge" href="${productPath(p.slug)}">${esc(p.title)}</a>`).join('')}</div></div>` : '';
 
-  const companyHTML = (company.founded || company.headquarters || company.employees) ? `<div class="company-info" id="sec-company">
+  const companyHTML = (company.founded || company.headquarters || company.employees || OWNER_OF[slug]) ? `<div class="company-info" id="sec-company">
     <h2>Company Info</h2>
     <div class="company-info-grid">
       ${company.name ? `<div class="company-info-item"><div class="ci-label">Company</div><div class="ci-value">${esc(company.name)}</div></div>` : ''}
+      ${OWNER_OF[slug] ? `<div class="company-info-item"><div class="ci-label">Owner</div><div class="ci-value"><a href="/who-owns-cre-software/">${esc(OWNER_OF[slug].owner)}</a></div></div>` : ''}
       ${company.founded ? `<div class="company-info-item"><div class="ci-label">Founded</div><div class="ci-value">${esc(company.founded)}</div></div>` : ''}
       ${company.headquarters ? `<div class="company-info-item"><div class="ci-label">Headquarters</div><div class="ci-value">${esc(company.headquarters)}</div></div>` : ''}
       ${company.employees ? `<div class="company-info-item"><div class="ci-label">Employees</div><div class="ci-value">${esc(company.employees)}</div></div>` : ''}
       ${company.funding ? `<div class="company-info-item"><div class="ci-label">Funding</div><div class="ci-value">${esc(company.funding)}</div></div>` : ''}
     </div>
-    <a href="${esc(outUrl)}" target="_blank" rel="${outRel}" class="company-link">Visit ${esc(product.title)} →</a>
+    ${isDefunct ? '' : `<a href="${esc(outUrl)}" target="_blank" rel="${outRel}" class="company-link">Visit ${esc(product.title)} →</a>`}
   </div>` : '';
 
   // Related tools carousels + similar grid
@@ -771,6 +787,7 @@ function renderProductPage(product) {
       ${audienceHTML}
       ${featuresHTML}
       ${pricingHTML}
+      ${publicPricesHTML(product)}
       ${apiHTML}${integrationsHTML}${integratedByHTML}
       ${companyHTML}
       ${faqBlockHTML}
