@@ -651,7 +651,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "For land acquisition and development teams, Plotzy combines AI parcel search with zoning attributes at accessible published pricing (Scout $85, Starter $180 and Production $300 a month). It is in beta with zoning coverage in select municipalities, so verify your target markets."
+          "reason": "For land acquisition and development teams, Plotzy combines AI parcel search with zoning attributes at accessible published pricing (Scout $85, Starter $180 and Production $300 a month). It is still labeled beta, and Zoning AI covers a growing list of municipalities, so check your target markets. It has no foot traffic data."
         }
       ],
       "faq": [
@@ -1434,7 +1434,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value: search 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, owner type and sale date, with two-level zoning on every parcel, owner contact lookup and CSV export. It is month to month at $85 to $300 with a free trial and no credit card. It is not a residential wholesaling tool: owner contacts are metered (30 a month on Starter, 50 on Production), there are no skip-traced lists at scale, no dialer or direct mail, no comps or mortgage and equity data, and the product is still labeled beta."
+          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value: search 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, owner type and sale date, with two-level zoning on every parcel, owner contact lookup and CSV export. It is month to month at $85 to $300 with a free trial and no credit card. It is not a residential wholesaling tool: owner contacts are metered (15 a month on Scout, 30 on Starter, 50 on Production), there are no skip-traced lists at scale, no dialer or direct mail, no comps or mortgage and equity data, and the product is still labeled beta."
         },
         {
           "slug": "reonomy",
@@ -1485,7 +1485,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value: search 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, assessed value and owner type, see two-level zoning on every parcel, then look up owner contacts and export to CSV. It is month to month at $85 to $300 with a free trial and no credit card. It does not cover PropertyRadar's marketing side: owner contacts are metered (30 a month on Starter, 50 on Production), there are no distress signals, mortgage data, dialer, texting or mail, and it is still labeled beta."
+          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value: search 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, assessed value and owner type, see two-level zoning on every parcel, then look up owner contacts and export to CSV. It is month to month at $85 to $300 with a free trial and no credit card. It does not cover PropertyRadar's marketing side: owner contacts are metered (15 a month on Scout, 30 on Starter, 50 on Production), there are no distress signals, mortgage data, dialer, texting or mail, and it is still labeled beta."
         },
         {
           "slug": "reonomy",
@@ -1536,7 +1536,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value. It searches 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, owner type and sale date, shows two-level zoning on every parcel, and adds owner contact lookup, folders and CSV export, month to month at $85 to $300 with a free trial and no card. It does not replace BatchLeads for wholesaling: owner contacts are metered (30 a month on Starter, 50 on Production), there are no skip-traced lists at scale, no dialer, direct mail, comps or mortgage and equity data, and it is still labeled beta."
+          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value. It searches 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, owner type and sale date, shows two-level zoning on every parcel, and adds owner contact lookup, folders and CSV export, month to month at $85 to $300 with a free trial and no card. It does not replace BatchLeads for wholesaling: owner contacts are metered (15 a month on Scout, 30 on Starter, 50 on Production), there are no skip-traced lists at scale, no dialer, direct mail, comps or mortgage and equity data, and it is still labeled beta."
         },
         {
           "slug": "batchdata",
@@ -1587,7 +1587,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value. Instead of driving for distress, you search 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, owner type and sale date, see two-level zoning on every parcel, then look up owners and export to CSV, month to month at $85 to $300 with a free trial and no card. It is not a house-wholesaling tool: owner contacts are metered (30 a month on Starter, 50 on Production), there are no skip-traced lists at scale, no driving app, dialer or mail, no comps or mortgage and equity data, and it is still labeled beta."
+          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value. Instead of driving for distress, you search 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, owner type and sale date, see two-level zoning on every parcel, then look up owners and export to CSV, month to month at $85 to $300 with a free trial and no card. It is not a house-wholesaling tool: owner contacts are metered (15 a month on Scout, 30 on Starter, 50 on Production), there are no skip-traced lists at scale, no driving app, dialer or mail, no comps or mortgage and equity data, and it is still labeled beta."
         },
         {
           "slug": "casafy-ai",
