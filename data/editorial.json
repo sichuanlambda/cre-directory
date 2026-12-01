@@ -90,7 +90,7 @@
         },
         {
           "question": "Is there a cheaper alternative to Yardi for small teams?",
-          "answer": "Yes, several with transparent pricing: Buildium starts at $65/month with a free trial, DoorLoop at $2.50/unit/month ($199 minimum), and Rentec Direct from $25/month. Note that Yardi's own Breeze tier starts around $1/unit/month, so if you like Yardi but not Voyager's complexity, compare Breeze against these before leaving the ecosystem entirely."
+          "answer": "Yes, several with transparent pricing: Buildium starts at $65/month with a free trial, DoorLoop at $2.50/unit/month (plus a minimum spend it does not publish), and Rentec Direct from $25/month. Note that Yardi's own Breeze tier starts around $1/unit/month, so if you like Yardi but not Voyager's complexity, compare Breeze against these before leaving the ecosystem entirely."
         }
       ]
     },
@@ -137,7 +137,7 @@
         },
         {
           "question": "Is there a cheaper alternative to AppFolio for small teams?",
-          "answer": "AppFolio lists Core from $1.49 per unit per month, with a 50 unit minimum and a minimum spend. Several alternatives have lower entry points: Buildium starts at $65/month with a free trial, DoorLoop at $2.50/unit/month ($199 minimum), and Rentec Direct from $25/month. For very small portfolios, RentRedi's flat rate (from $12/month billed annually) covers unlimited units."
+          "answer": "AppFolio lists Core from $1.49 per unit per month, with a 50 unit minimum and a minimum spend. Several alternatives have lower entry points: Buildium starts at $65/month with a free trial, DoorLoop at $2.50/unit/month (plus a minimum spend it does not publish), and Rentec Direct from $25/month. For very small portfolios, RentRedi's flat rate (from $12/month billed annually) covers unlimited units."
         }
       ]
     },
@@ -532,7 +532,7 @@
         },
         {
           "question": "Is there a cheaper alternative to RealPage for small operators?",
-          "answer": "Yes. RealPage is explicitly not suited to small landlords or single properties, and several alternatives publish accessible pricing: Buildium from $65/month, DoorLoop from $2.50/unit/month ($199 minimum), and Yardi Breeze from about $1/unit/month. You give up RealPage's cycle-tested revenue management and market analytics, but small portfolios rarely use that horsepower enough to justify enterprise contracts."
+          "answer": "Yes. RealPage is explicitly not suited to small landlords or single properties, and several alternatives publish accessible pricing: Buildium from $65/month, DoorLoop from $2.50/unit/month (plus a minimum spend it does not publish), and Yardi Breeze from about $1/unit/month. You give up RealPage's cycle-tested revenue management and market analytics, but small portfolios rarely use that horsepower enough to justify enterprise contracts."
         }
       ]
     },
@@ -579,7 +579,7 @@
         },
         {
           "question": "Is there a cheaper alternative to MRI Software for small firms?",
-          "answer": "Yes. MRI's enterprise pricing is explicitly inaccessible to small firms, but Buildium publishes plans from $65/month for residential managers, DoorLoop starts at $2.50/unit/month ($199 minimum) covering residential and commercial, and Stratafolio offers commercial lease management on top of QuickBooks with a free trial. Each trades MRI's breadth for published pricing and implementations measured in days or weeks rather than long enterprise timelines."
+          "answer": "Yes. MRI's enterprise pricing is explicitly inaccessible to small firms, but Buildium publishes plans from $65/month for residential managers, DoorLoop starts at $2.50/unit/month (plus a minimum spend it does not publish) covering residential and commercial, and Stratafolio offers commercial lease management on top of QuickBooks with a free trial. Each trades MRI's breadth for published pricing and implementations measured in days or weeks rather than long enterprise timelines."
         }
       ]
     },
@@ -841,12 +841,12 @@
         },
         {
           "question": "Is there a cheaper alternative to Rent Manager for small landlords?",
-          "answer": "Yes. Buildium starts at $65 per month, Yardi Breeze at a $100 monthly minimum and DoorLoop at a $199 monthly minimum on yearly billing, all with published pricing and no consultation required."
+          "answer": "Yes. Buildium starts at $65 per month, Yardi Breeze at a $100 monthly minimum and DoorLoop at $2.50 per unit per month on yearly billing, plus a minimum spend it does not publish."
         }
       ]
     },
     "doorloop": {
-      "intro": "DoorLoop is cloud property management software for landlords, small managers and investors, founded in Miami in 2019. It bundles rent collection, TransUnion screening, lease e-signatures, maintenance tracking, accounting with QuickBooks sync, listing syndication and an AI assistant, and it supports residential, commercial, HOA and mobile home portfolios. Its published pricing is the main reason people compare alternatives. Starter is $69 per month on annual billing, or $99 month to month, and covers only 10 units, with additional units billed at $3 each. Pro, which unlocks QuickBooks sync, workflows and AI features, is $149 per month on annual terms. That structure is expensive for a landlord with three doors and adds up quickly past a few hundred units, and Premium carries onboarding fees. The most useful automation also sits behind the Pro plan.\n\nTo pick a replacement, decide whether you are a self-managing landlord or a professional manager. Self-managers with a handful of units are well served by free or flat-rate tools that cover screening, leases and rent collection. Managers who need trust accounting, owner statements and a professional feature set should look at established mid-market platforms with published per-unit or tiered pricing. Only mixed commercial portfolios need something heavier.",
+      "intro": "DoorLoop is cloud property management software for landlords, small managers and investors, founded in Miami in 2019. It bundles rent collection, TransUnion screening, lease e-signatures, maintenance tracking, accounting with QuickBooks sync, listing syndication and an AI assistant, and it supports residential, commercial, HOA and mobile home portfolios. Price is the main reason people compare alternatives. DoorLoop One is $2.50 per unit per month on yearly billing ($3.00 month to month), Connect is $4.00 and the invite-only Multiply is $5.00. A minimum spend and unit count apply to every plan, and the pricing page does not say how much, so a landlord with three doors cannot price it without asking. The AI agents for tenant messages, maintenance and renewals sit on Connect and Multiply.\n\nTo pick a replacement, decide whether you are a self-managing landlord or a professional manager. Self-managers with a handful of units are well served by free or flat-rate tools that cover screening, leases and rent collection. Managers who need trust accounting, owner statements and a professional feature set should look at established mid-market platforms with published per-unit or tiered pricing. Only mixed commercial portfolios need something heavier.",
       "picks": [
         {
           "slug": "buildium",
@@ -880,7 +880,7 @@
         },
         {
           "question": "How much does DoorLoop cost?",
-          "answer": "DoorLoop One is $2.50 per unit per month on yearly billing ($3.00 monthly) with a $199 monthly minimum ($239 monthly). Connect is $4.00 per unit with a $299 minimum, and the invite-only Multiply is $5.00 per unit with a $399 minimum, both on yearly billing."
+          "answer": "DoorLoop One is $2.50 per unit per month on yearly billing ($3.00 monthly), as low as $1.50 above 100 units. Connect is $4.00 per unit and the invite-only Multiply is $5.00, both on yearly billing. A minimum spend and unit count apply to every plan. Its pricing page (checked December 1, 2026) no longer states the amounts."
         },
         {
           "question": "Which DoorLoop alternative is best for professional property managers?",
@@ -888,7 +888,7 @@
         },
         {
           "question": "Is TenantCloud cheaper than DoorLoop?",
-          "answer": "Yes for small portfolios. TenantCloud has a free plan, with Essentials from $12.42 per month and Pro from $16.58, versus DoorLoop's $199 monthly minimum on yearly billing. TenantCloud's prices rise with the number of units, and its property manager tools are on Business, from $100 per month."
+          "answer": "Yes for small portfolios. TenantCloud has a free plan, with Essentials from $12.42 per month and Pro from $16.58, versus DoorLoop's $2.50 per unit per month on yearly billing with a minimum spend it does not publish. TenantCloud's prices rise with the number of units, and its property manager tools are on Business, from $100 per month."
         }
       ]
     },
@@ -1885,7 +1885,7 @@
         },
         {
           "slug": "doorloop",
-          "reason": "DoorLoop is the all-in-one option with published pricing for residential and commercial portfolios: DoorLoop One at $2.50 per unit per month billed yearly ($1.50 per unit above 100) with a $199 minimum, Connect at $4.00 with a $299 minimum, and Multiply at $5.00 with a $399 minimum, the higher tiers adding AI receptionist, maintenance and lease renewal agents. Yearly billing saves up to 25% over monthly. Its per-unit rates run above Propertyware's for larger portfolios, so price it at your unit count."
+          "reason": "DoorLoop is the all-in-one option with published pricing for residential and commercial portfolios: DoorLoop One at $2.50 per unit per month billed yearly (as low as $1.50 per unit above 100), Connect at $4.00, and Multiply at $5.00, each with a minimum spend it does not publish, the higher tiers adding AI receptionist, maintenance and lease renewal agents. Yearly billing saves up to 25% over monthly. Its per-unit rates run above Propertyware's for larger portfolios, so price it at your unit count."
         },
         {
           "slug": "yardi",
@@ -2797,12 +2797,12 @@
     {
       "a": "doorloop",
       "b": "buildium",
-      "verdict": "DoorLoop and Buildium are both cloud property management suites that bundle rent collection, tenant screening, leasing, maintenance, and accounting. The difference is focus. DoorLoop is a newer all-in-one product that pitches fast setup and broad property-type coverage, from single-family and multifamily to mixed-use commercial, HOAs, mobile home parks, and student housing. Buildium is a long-established residential platform built for professional property managers and community association managers, serving portfolios from a few doors to more than 15,000 units.\n\nDoorLoop wins on ease of adoption and mixed portfolios. DoorLoop One is listed at $2.50 per unit per month billed yearly with a $199 monthly minimum, and includes an AI Assistant. DoorLoop advertises data migration measured in days rather than months. It also supports CAM charges, which matters if you hold small commercial or mixed-use assets alongside residential. Zapier and an open API are available for connecting other tools. The caveats: the more capable AI agents sit on Connect and Multiply, the monthly minimum is steep for a small portfolio, and per-unit pricing adds up as it grows.\n\nBuildium wins on depth for residential and association management. Published pricing starts at $65 per month for Essential, with Growth at $202 and Premium at $420. The platform includes owner reporting, community association tools, Lumina AI for bill scanning and communications, and a marketplace of integrations. The trade-offs are that commercial features are thin, API access is only on Premium, and add-on fees for eSignatures, screening, and inspections vary by tier, so total cost can climb faster than the base price suggests.\n\nPick DoorLoop if you run a smaller or mixed portfolio, want CAM support, and value quick onboarding. Pick Buildium if you manage third-party residential properties or associations at scale and need mature owner accounting and reporting.",
+      "verdict": "DoorLoop and Buildium are both cloud property management suites that bundle rent collection, tenant screening, leasing, maintenance, and accounting. The difference is focus. DoorLoop is a newer all-in-one product that pitches fast setup and broad property-type coverage, from single-family and multifamily to mixed-use commercial, HOAs, mobile home parks, and student housing. Buildium is a long-established residential platform built for professional property managers and community association managers, serving portfolios from a few doors to more than 15,000 units.\n\nDoorLoop wins on ease of adoption and mixed portfolios. DoorLoop One is listed at $2.50 per unit per month billed yearly with a minimum spend it does not publish, and includes an AI Assistant. DoorLoop advertises data migration measured in days rather than months. It also supports CAM charges, which matters if you hold small commercial or mixed-use assets alongside residential. Zapier and an open API are available for connecting other tools. The caveats: the more capable AI agents sit on Connect and Multiply, the minimum spend is not published, which makes a small portfolio hard to price, and per-unit pricing adds up as it grows.\n\nBuildium wins on depth for residential and association management. Published pricing starts at $65 per month for Essential, with Growth at $202 and Premium at $420. The platform includes owner reporting, community association tools, Lumina AI for bill scanning and communications, and a marketplace of integrations. The trade-offs are that commercial features are thin, API access is only on Premium, and add-on fees for eSignatures, screening, and inspections vary by tier, so total cost can climb faster than the base price suggests.\n\nPick DoorLoop if you run a smaller or mixed portfolio, want CAM support, and value quick onboarding. Pick Buildium if you manage third-party residential properties or associations at scale and need mature owner accounting and reporting.",
       "one_liner": "DoorLoop suits smaller mixed portfolios that want simple setup and AI tooling; Buildium suits residential managers and association firms that need depth and published, predictable pricing.",
       "faq": [
         {
           "question": "Is DoorLoop cheaper than Buildium?",
-          "answer": "Buildium is cheaper at the entry level: Buildium's Essential plan starts at $65 per month, while DoorLoop One is $2.50 per unit per month billed yearly with a $199 monthly minimum. Buildium's price also scales with portfolio size, so compare quotes at your actual unit count."
+          "answer": "It depends on your unit count. Buildium's Essential plan starts at $65 per month, while DoorLoop One is $2.50 per unit per month billed yearly, plus a minimum spend DoorLoop does not publish. Buildium's price also scales with portfolio size, so compare quotes at your actual unit count."
         },
         {
           "question": "Does Buildium handle commercial properties?",
@@ -2814,7 +2814,7 @@
         },
         {
           "question": "Do DoorLoop and Buildium offer free trials?",
-          "answer": "Yes. Both DoorLoop and Buildium offer a free trial, and neither has a permanently free tier."
+          "answer": "Buildium does. DoorLoop's pricing page (checked December 1, 2026) offers a demo and mentions no free trial. Neither has a permanently free tier."
         }
       ]
     },
@@ -3046,15 +3046,15 @@
       "a": "appfolio",
       "b": "doorloop",
       "one_liner": "AppFolio suits established managers with 50+ units who want deep automation; DoorLoop suits smaller portfolios that want published pricing and a fast start.",
-      "verdict": "AppFolio and DoorLoop cover the same ground, accounting, leasing, maintenance, payments and tenant and owner portals, but they are sized for different businesses. AppFolio is a public company with a mature platform sold in three plans (Core, Plus and Max), built around its Realm-X AI and workflow engine and aimed at professional management companies. DoorLoop is a younger, Miami-based product that sells self-serve plans to landlords and small to mid-sized managers across residential, commercial, HOA, student and affordable portfolios.\n\nThe clearest difference is how you buy. DoorLoop sells three plans: One at $2.50 per unit per month billed yearly with a $199 monthly minimum, Connect at $4.00 with a $299 minimum, and the invite-only Multiply at $5.00. AppFolio now lists starting prices too, $1.49 per unit per month for Core, $3.20 for Plus and $5.00 for Max, but Core carries a 50 unit minimum plus a minimum monthly spend and you buy through a quote. If you manage 12 doors, AppFolio is not really on the table.\n\nAppFolio wins once the operation is large enough to need standardized processes. Its workflow automation, AI leasing and communication tools, investment management add-on and reporting depth are built for teams with dedicated accounting, leasing and maintenance staff. The caveats are minimum spends and a quote-based purchase, onboarding that takes real effort, and features that a small team will pay for without using.\n\nDoorLoop wins on speed and transparency. Setup is quick, an AI Assistant is included from DoorLoop One, and support is a selling point. The caveats: the more capable AI agents sit on Connect and Multiply, monthly minimums apply, and it has less depth for very large or institutional portfolios.\n\nChoose AppFolio if you run a management company with 50 or more units, expect to grow, and want automation and reporting that scale. Choose DoorLoop if you are a landlord or a smaller manager who wants to see the price up front, be live in days and keep the software simple. Managers sitting between 50 and 200 units should demo both and compare the total quoted cost against DoorLoop One or Connect.",
+      "verdict": "AppFolio and DoorLoop cover the same ground, accounting, leasing, maintenance, payments and tenant and owner portals, but they are sized for different businesses. AppFolio is a public company with a mature platform sold in three plans (Core, Plus and Max), built around its Realm-X AI and workflow engine and aimed at professional management companies. DoorLoop is a younger, Miami-based product that sells self-serve plans to landlords and small to mid-sized managers across residential, commercial, HOA, student and affordable portfolios.\n\nThe clearest difference is how you buy. DoorLoop sells three plans: One at $2.50 per unit per month billed yearly, Connect at $4.00, and the invite-only Multiply at $5.00, each with a minimum spend it does not publish. AppFolio now lists starting prices too, $1.49 per unit per month for Core, $3.20 for Plus and $5.00 for Max, but Core carries a 50 unit minimum plus a minimum monthly spend and you buy through a quote. If you manage 12 doors, AppFolio is not really on the table.\n\nAppFolio wins once the operation is large enough to need standardized processes. Its workflow automation, AI leasing and communication tools, investment management add-on and reporting depth are built for teams with dedicated accounting, leasing and maintenance staff. The caveats are minimum spends and a quote-based purchase, onboarding that takes real effort, and features that a small team will pay for without using.\n\nDoorLoop wins on speed and transparency. Setup is quick, an AI Assistant is included from DoorLoop One, and support is a selling point. The caveats: the more capable AI agents sit on Connect and Multiply, monthly minimums apply, and it has less depth for very large or institutional portfolios.\n\nChoose AppFolio if you run a management company with 50 or more units, expect to grow, and want automation and reporting that scale. Choose DoorLoop if you are a landlord or a smaller manager who wants per-unit prices up front, to be live in days and keep the software simple. Managers sitting between 50 and 200 units should demo both and compare the total quoted cost against DoorLoop One or Connect.",
       "faq": [
         {
           "question": "Is DoorLoop cheaper than AppFolio?",
-          "answer": "Not per unit. AppFolio lists Core from $1.49 per unit per month and DoorLoop One is $2.50 billed yearly with a $199 monthly minimum. But AppFolio applies its own minimum spend and a 50 unit minimum on Core, so for small portfolios DoorLoop is usually the cheaper way in."
+          "answer": "Not per unit. AppFolio lists Core from $1.49 per unit per month and DoorLoop One is $2.50 billed yearly. Both apply a minimum spend without publishing the amount, and AppFolio Core also has a 50 unit minimum, so for a small portfolio get both totals in writing."
         },
         {
           "question": "What is the minimum number of units for AppFolio?",
-          "answer": "AppFolio states that its Core plan has a 50 unit minimum and a minimum monthly spend, and that minimums also apply to Plus and Max. DoorLoop has monthly minimums too: $199 on DoorLoop One, $299 on Connect and $399 on Multiply with yearly billing."
+          "answer": "AppFolio states that its Core plan has a 50 unit minimum and a minimum monthly spend, and that minimums also apply to Plus and Max. DoorLoop says a minimum spend and unit count apply to all three plans, but its pricing page (checked December 1, 2026) does not state the amounts."
         },
         {
           "question": "Does DoorLoop handle commercial properties?",

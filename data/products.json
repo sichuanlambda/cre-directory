@@ -15826,7 +15826,7 @@
         "REST API"
       ],
       "docs_url": "https://www.zoneomics.com/pricing/api",
-      "how": "Self-serve plans from $134 a month"
+      "how": "Self-serve plans from $1,340 a year, billed annually"
     }
   },
   {
@@ -21910,7 +21910,7 @@
     "url": "https://www.doorloop.com",
     "logo_url": "/img/logos/doorloop.png",
     "headline": "Agentic property management software for residential and commercial portfolios.",
-    "description": "DoorLoop is cloud property management software for landlords, property managers and real estate investors managing residential, commercial and mixed-use portfolios. It covers online rent collection (ACH, cards and cash payments), tenant screening, leases with eSignatures, maintenance requests, owner and tenant portals, and full property accounting with live bank sync, budgeting, owner statements, CAM charges with true-ups and tenant statements, and 1099-MISC and 1099-NEC preparation (e-filed through Avalara). DoorLoop 2.0 adds AI agents: an AI Assistant on every plan, a Receptionist Agent on Connect, and Maintenance Ops and Lease Renewal agents on Multiply. Plans are priced per unit, from $2.50 per unit per month billed yearly with a $199 monthly minimum, and every plan includes unlimited users and full API access.",
+    "description": "DoorLoop is cloud property management software for landlords, property managers and real estate investors managing residential, commercial and mixed-use portfolios. It covers online rent collection (ACH, cards and cash payments), tenant screening, leases with eSignatures, maintenance requests, owner and tenant portals, and full property accounting with live bank sync, budgeting, owner statements, CAM charges with true-ups and tenant statements, and 1099-MISC and 1099-NEC preparation (e-filed through Avalara). DoorLoop 2.0 adds AI agents: an AI Assistant on every plan, a Receptionist Agent on Connect, and Maintenance Ops and Lease Renewal agents on Multiply. Plans are priced per unit, from $2.50 per unit per month billed yearly with a minimum spend it does not publish, and every plan includes unlimited users and full API access.",
     "short_description": "All-in-one property management software for residential and commercial properties.",
     "target_audience": {
       "roles": [
@@ -22028,7 +22028,7 @@
     ],
     "pricing": {
       "model": "Per unit/month",
-      "starting_price": "$2.50/unit/month (billed yearly, $199/month minimum)",
+      "starting_price": "$2.50/unit/month (billed yearly, minimum spend applies)",
       "billing_options": [
         "Monthly",
         "Annual"
@@ -22038,7 +22038,7 @@
       "plans": [
         {
           "name": "DoorLoop One",
-          "price": "$2.50/unit/month billed yearly ($3.00 monthly); $199/month minimum ($239 monthly); $1.50/unit above 100 units ($1.80 monthly)",
+          "price": "$2.50/unit/month billed yearly ($3.00 monthly); as low as $1.50/unit above 100 units ($1.80 monthly); minimum spend applies, amount not published",
           "period": "monthly",
           "features": [
             "Unlimited users",
@@ -22050,7 +22050,7 @@
         },
         {
           "name": "DoorLoop Connect",
-          "price": "$4.00/unit/month billed yearly ($4.80 monthly); $299/month minimum ($359 monthly)",
+          "price": "$4.00/unit/month billed yearly ($4.80 monthly); minimum spend applies, amount not published",
           "period": "monthly",
           "features": [
             "Everything in One",
@@ -22061,7 +22061,7 @@
         },
         {
           "name": "DoorLoop Multiply",
-          "price": "$5.00/unit/month billed yearly ($6.00 monthly); $399/month minimum ($479 monthly)",
+          "price": "$5.00/unit/month billed yearly ($6.00 monthly); minimum spend applies, amount not published",
           "period": "monthly",
           "features": [
             "Everything in Connect",
@@ -22093,7 +22093,7 @@
       "AI Assistant included; AI agents for reception, maintenance and renewals on higher plans"
     ],
     "cons": [
-      "$199 monthly minimum is high for very small landlords",
+      "A minimum spend applies and the amount is not published",
       "AI agents for maintenance and renewals require the top plan",
       "No free trial advertised on the pricing page; sales starts with a demo",
       "1099 e-filing runs through a CSV hand-off to Avalara rather than inside DoorLoop"
@@ -22134,7 +22134,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-11-02",
+    "last_updated": "2026-12-01",
     "is_verified": false,
     "is_featured": false,
     "domain": "doorloop.com",
@@ -22166,7 +22166,7 @@
       "Open API for custom integrations",
       "Mobile access and on-site functionality"
     ],
-    "pricing_info": "Per-unit plans: One from $2.50/unit/month ($199 minimum), Connect from $4.00/unit/month ($299 minimum) and Multiply from $5.00/unit/month ($399 minimum), billed yearly; monthly billing costs more. Tenant screening is $35.",
+    "pricing_info": "Per-unit plans: One from $2.50/unit/month, Connect from $4.00/unit/month and Multiply (invite only) from $5.00/unit/month, billed yearly; monthly billing costs more. A minimum spend and unit count apply, and the amounts are not published. Tenant screening is $35.",
     "enriched": true,
     "enrichedAt": "2026-02-17T23:29:10.695824Z",
     "primary_category": "property-management",

@@ -833,7 +833,7 @@
               },
               {
                 "slug": "doorloop",
-                "note": "$2.50 per unit per month on yearly billing, $199/mo minimum"
+                "note": "$2.50 per unit per month on yearly billing, plus a minimum spend it does not publish"
               }
             ],
             "cost": {
@@ -1409,7 +1409,7 @@
             "alternatives": [
               {
                 "slug": "doorloop",
-                "note": "handles CAM charges; $199/mo minimum on yearly billing"
+                "note": "handles CAM charges; $2.50 per unit per month on yearly billing, plus a minimum spend it does not publish"
               },
               {
                 "slug": "yardi",
@@ -1496,7 +1496,7 @@
       "faq": [
         {
           "question": "What software does a small commercial landlord need?",
-          "answer": "A system built for commercial leases, escalations and CAM recoveries. StrataFolio Essential is $210 a month billed annually at 30 suites, which is the whole lean stack at {{lean}}. DoorLoop and Yardi Breeze commercial are published alternatives with $199 and $200 monthly minimums."
+          "answer": "A system built for commercial leases, escalations and CAM recoveries. StrataFolio Essential is $210 a month billed annually at 30 suites, which is the whole lean stack at {{lean}}. Yardi Breeze commercial is $2 a unit with a $200 monthly minimum, and DoorLoop is $2.50 a unit with a minimum it does not publish."
         },
         {
           "question": "Can residential landlord software handle commercial leases?",
