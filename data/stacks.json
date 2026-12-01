@@ -112,7 +112,7 @@
             "alternatives": [
               {
                 "slug": "buildout",
-                "note": "the common choice at larger shops, from $125 per user per month"
+                "note": "the common choice at larger shops, priced by quote"
               },
               {
                 "slug": "sharplaunch",
@@ -201,7 +201,7 @@
             "alternatives": [
               {
                 "slug": "buildout",
-                "note": "from $125 per user per month"
+                "note": "priced by quote"
               }
             ],
             "cost": {
@@ -216,7 +216,7 @@
             "job": "Land and development prospecting",
             "plan": "Starter",
             "trigger": "you take land, development or redevelopment assignments and need parcels that match a buyer's zoning, size and use requirements",
-            "why": "Search parcels nationwide by zoning, lot size and use, see the recorded owner, look up owner contacts, and save sites to folders with notes and CSV export, so a buyer's criteria become a call list in an afternoon. Caveats: it is in beta at pre-launch pricing, owner contacts are metered (25 a month on Starter, 100 on Production at $300/mo), and it has no comps or debt data.",
+            "why": "Search parcels nationwide by zoning, lot size and use, see the recorded owner, look up owner contacts, and save sites to folders with notes and CSV export, so a buyer's criteria become a call list in an afternoon. Caveats: it is in beta at pre-launch pricing, owner contacts are metered (30 a month on Starter, 50 on Production at $300/mo), and it has no comps or debt data.",
             "alternatives": [
               {
                 "slug": "regrid",
@@ -229,9 +229,9 @@
             ],
             "cost": {
               "monthly_usd": 180,
-              "basis": "Starter $180/mo billed monthly, about 1,000 parcel lookups and 25 owner contact lookups a month; 7-day free trial, no card",
-              "checked": "2026-10-25",
-              "source": "https://plotzy.ai/"
+              "basis": "Starter $180/mo billed monthly, 750 parcel lookups and 30 owner contact lookups a month; free trial, no card",
+              "checked": "2026-11-30",
+              "source": "https://plotzy.ai/pricing"
             }
           }
         ],
@@ -379,7 +379,7 @@
             "alternatives": [
               {
                 "slug": "buildout",
-                "note": "the standard at many CRE brokerages, from $125 per user per month"
+                "note": "the standard at many CRE brokerages, priced by quote"
               },
               {
                 "slug": "sharplaunch",
@@ -456,7 +456,7 @@
             "job": "Land and development prospecting",
             "plan": "Starter, 1 seat for the land or development lead",
             "trigger": "the team builds a land, industrial outdoor storage or development practice and needs a repeatable way to source sites for buyers",
-            "why": "One seat for whoever runs land and development deals: zoning-aware parcel search across 3,200+ counties, owner contacts, folders and CSV export into the team CRM. Caveats: it is in beta at pre-launch pricing, owner contacts are metered (25 a month on Starter, 100 on Production at $300/mo), and it has no comps or debt data.",
+            "why": "One seat for whoever runs land and development deals: zoning-aware parcel search across 3,200+ counties, owner contacts, folders and CSV export into the team CRM. Caveats: it is in beta at pre-launch pricing, owner contacts are metered (30 a month on Starter, 50 on Production at $300/mo), and it has no comps or debt data.",
             "alternatives": [
               {
                 "slug": "regrid",
@@ -469,9 +469,9 @@
             ],
             "cost": {
               "monthly_usd": 180,
-              "basis": "Starter $180/mo billed monthly, about 1,000 parcel lookups and 25 owner contact lookups a month; 7-day free trial, no card",
-              "checked": "2026-10-25",
-              "source": "https://plotzy.ai/"
+              "basis": "Starter $180/mo billed monthly, 750 parcel lookups and 30 owner contact lookups a month; free trial, no card",
+              "checked": "2026-11-30",
+              "source": "https://plotzy.ai/pricing"
             }
           }
         ],
@@ -513,7 +513,7 @@
         },
         {
           "question": "Is Buildout worth it for a team?",
-          "answer": "It is the common choice for CRE marketing at larger shops and publishes a starting rate of $125 per user per month. For a team where one coordinator produces most materials, a tool that charges only publishing seats can cost less; compare both on your real seat count."
+          "answer": "It is the common choice for CRE marketing at larger shops and prices its packages per user by quote. For a team where one coordinator produces most materials, a tool that charges only publishing seats can cost less; compare both on your real seat count."
         }
       ],
       "guides": [
@@ -630,9 +630,9 @@
           {
             "slug": "covercy",
             "job": "Investor raise and portal",
-            "plan": "Fundraising Starter, 2 entities",
+            "plan": "Raise, 2 entities",
             "trigger": "you raise from more than about 10 investors, or start a second deal",
-            "why": "Investor CRM and fundraising for 5 team members, with clear per-entity pricing ($249 per entity per month). That pricing adds up with every SPV. Standard ($566/mo for 2 entities) adds distributions and reporting for capital already raised.",
+            "why": "Investor CRM and fundraising for 5 team members, with clear per-entity pricing ($249 per entity per month). That pricing adds up with every SPV. Manage ($566/mo for 2 entities) adds distributions and reporting for capital already raised.",
             "alternatives": [
               {
                 "slug": "cash-flow-portal",
@@ -646,7 +646,7 @@
             "cost": {
               "monthly_usd": 498,
               "basis": "$249 per entity per month x 2 entities = $498/mo, billed monthly, 5 team members",
-              "checked": "2026-10-25",
+              "checked": "2026-11-30",
               "source": "https://www.covercy.com/pricing"
             }
           },
@@ -713,7 +713,7 @@
         },
         {
           "question": "When does an investor portal pay for itself?",
-          "answer": "Usually once you pass about 10 investors or start a second deal, when subscriptions, accreditation checks, distributions and quarterly reports start to repeat. Covercy's Fundraising Starter is $498/mo for 2 entities at published prices; Cash Flow Portal starts at $699/mo and Agora at $749/mo."
+          "answer": "Usually once you pass about 10 investors or start a second deal, when subscriptions, accreditation checks, distributions and quarterly reports start to repeat. Covercy's Raise plan is $498/mo for 2 entities at published prices; Cash Flow Portal starts at $699/mo and Agora at $749/mo."
         },
         {
           "question": "Why is Juniper Square on the skip list?",
@@ -833,7 +833,7 @@
               },
               {
                 "slug": "doorloop",
-                "note": "$2.50 per unit per month on yearly billing, $199/mo minimum"
+                "note": "$2.50 per unit per month on yearly billing, plus a minimum spend it does not publish"
               }
             ],
             "cost": {
@@ -1177,7 +1177,7 @@
             "slug": "Plotzy",
             "job": "Site sourcing",
             "plan": "Starter",
-            "why": "Nationwide parcel search with zoning filters, owner contact lookup, folders, notes and CSV export, so you can sweep a county for sites that fit before you drive it. Caveats: it is in beta at pre-launch pricing, owner contacts are metered (25 a month on Starter), and it has no comps or debt data. Production ($300/mo) raises owner contacts to 100 a month and adds Zoning AI chat.",
+            "why": "Nationwide parcel search with zoning filters, owner contact lookup, folders, notes and CSV export, so you can sweep a county for sites that fit before you drive it. Caveats: it is in beta at pre-launch pricing, owner contacts are metered (30 a month on Starter), and it has no comps or debt data. Production ($300/mo) raises owner contacts to 50 a month and adds Zoning AI chat.",
             "alternatives": [
               {
                 "slug": "regrid",
@@ -1190,9 +1190,9 @@
             ],
             "cost": {
               "monthly_usd": 180,
-              "basis": "Starter $180/mo billed monthly, about 1,000 parcel lookups and 25 owner contact lookups a month; 7-day free trial, no card",
-              "checked": "2026-10-25",
-              "source": "https://plotzy.ai/"
+              "basis": "Starter $180/mo billed monthly, 750 parcel lookups and 30 owner contact lookups a month; free trial, no card",
+              "checked": "2026-11-30",
+              "source": "https://plotzy.ai/pricing"
             }
           },
           {
@@ -1264,7 +1264,7 @@
             "job": "Zoning verification",
             "plan": "Essentials",
             "trigger": "you need code-level zoning answers before an LOI more often than you can call the planning desk",
-            "why": "25 zoning searches a month and one analyst-verified zoning report. Advanced ($279/mo) gives 150 searches. Annual billing is advertised at 20% off, but the annual price is not shown.",
+            "why": "25 zoning searches a month and one analyst-verified zoning report. Advanced ($223/mo billed annually) gives 150 searches. The pricing page lists annual prices only.",
             "alternatives": [
               {
                 "slug": "gridics",
@@ -1272,10 +1272,10 @@
               }
             ],
             "cost": {
-              "monthly_usd": 92,
-              "basis": "Essentials $92/mo billed monthly, 1 user, 25 searches",
-              "checked": "2026-10-25",
-              "source": "https://www.zoneomics.com/pricing"
+              "monthly_usd": 74,
+              "basis": "$888 per year billed annually = $74.00/mo, 1 user, 25 searches",
+              "checked": "2026-11-30",
+              "source": "https://www.zoneomics.com/pricing/zoning-search"
             }
           },
           {
@@ -1283,7 +1283,7 @@
             "job": "Feasibility and massing",
             "plan": "Parking Solver",
             "trigger": "you test more than a couple of sites a month and need unit counts and parking yields fast",
-            "why": "Unlimited users at a monthly price. Site Intelligence (+$150/mo) and Pro Forma (+$170/mo) are add-ons; Site Solver, the full building configurator, starts at $15,000 a year.",
+            "why": "Monthly billing per user, with no annual contract. Site Intelligence (+$150/mo) and Pro Forma (+$170/mo) are add-ons; Site Solver, the full building configurator, starts at $15,000 a year.",
             "alternatives": [
               {
                 "slug": "autodesk-forma",
@@ -1291,13 +1291,13 @@
               },
               {
                 "slug": "giraffe",
-                "note": "feasibility and site analysis, self-serve price not published"
+                "note": "feasibility and site analysis, from US$45/month"
               }
             ],
             "cost": {
               "monthly_usd": 195,
-              "basis": "Parking Solver $195/mo billed monthly, unlimited users, no add-ons",
-              "checked": "2026-10-25",
+              "basis": "Parking Solver $195 per user per month billed monthly, 1 user, no add-ons",
+              "checked": "2026-11-30",
               "source": "https://www.testfit.io/pricing"
             }
           },
@@ -1354,7 +1354,7 @@
         },
         {
           "question": "Is TestFit worth it for a small developer?",
-          "answer": "Once you test more than a couple of sites a month. Parking Solver is $195/mo with unlimited users; before that, a civil engineer's test fit on your best site may be the better spend. With TestFit, verified zoning searches and project controls, the fuller stack is {{full}} a month."
+          "answer": "Once you test more than a couple of sites a month. Parking Solver is $195 per user per month; before that, a civil engineer's test fit on your best site may be the better spend. With TestFit, verified zoning searches and project controls, the fuller stack is {{full}} a month."
         },
         {
           "question": "Do I need Procore as a developer?",
@@ -1409,7 +1409,7 @@
             "alternatives": [
               {
                 "slug": "doorloop",
-                "note": "handles CAM charges; $199/mo minimum on yearly billing"
+                "note": "handles CAM charges; $2.50 per unit per month on yearly billing, plus a minimum spend it does not publish"
               },
               {
                 "slug": "yardi",
@@ -1496,7 +1496,7 @@
       "faq": [
         {
           "question": "What software does a small commercial landlord need?",
-          "answer": "A system built for commercial leases, escalations and CAM recoveries. StrataFolio Essential is $210 a month billed annually at 30 suites, which is the whole lean stack at {{lean}}. DoorLoop and Yardi Breeze commercial are published alternatives with $199 and $200 monthly minimums."
+          "answer": "A system built for commercial leases, escalations and CAM recoveries. StrataFolio Essential is $210 a month billed annually at 30 suites, which is the whole lean stack at {{lean}}. Yardi Breeze commercial is $2 a unit with a $200 monthly minimum, and DoorLoop is $2.50 a unit with a minimum it does not publish."
         },
         {
           "question": "Can residential landlord software handle commercial leases?",
@@ -1676,11 +1676,11 @@
             "job": "Site and zoning screening",
             "plan": "Starter",
             "trigger": "your firm buys land, ground-up or value-add sites where zoning decides whether the deal works",
-            "why": "Screen sites by zoning designation, lot size and use before you build a model, and pull owner contacts for off-market outreach. Two-level zoning on every parcel answers the first question an investment committee asks about a development site. Caveats: it is in beta at pre-launch pricing, owner contacts are metered (25 a month on Starter, 100 on Production at $300/mo), and it has no comps or debt data.",
+            "why": "Screen sites by zoning designation, lot size and use before you build a model, and pull owner contacts for off-market outreach. Two-level zoning on every parcel answers the first question an investment committee asks about a development site. Caveats: it is in beta at pre-launch pricing, owner contacts are metered (30 a month on Starter, 50 on Production at $300/mo), and it has no comps or debt data.",
             "alternatives": [
               {
                 "slug": "zoneomics",
-                "note": "code-level zoning answers and reports, web plans from $92/mo"
+                "note": "code-level zoning answers and reports, web plans from $74/mo billed annually"
               },
               {
                 "slug": "regrid",
@@ -1689,9 +1689,9 @@
             ],
             "cost": {
               "monthly_usd": 180,
-              "basis": "Starter $180/mo billed monthly, about 1,000 parcel lookups and 25 owner contact lookups a month; 7-day free trial, no card",
-              "checked": "2026-10-25",
-              "source": "https://plotzy.ai/"
+              "basis": "Starter $180/mo billed monthly, 750 parcel lookups and 30 owner contact lookups a month; free trial, no card",
+              "checked": "2026-11-30",
+              "source": "https://plotzy.ai/pricing"
             }
           }
         ],

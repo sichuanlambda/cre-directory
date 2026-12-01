@@ -26,12 +26,12 @@ Last content update: 2026-12-01
 
 ## Buyer's guides
 - [Best Accounting & Finance software for CRE](https://cresoftware.tech/guides/accounting-finance.html)
-- [Agent-Ready CRE Data: APIs and MCP Servers for AI Agents (2026)](https://cresoftware.tech/guides/agent-ready-cre-data.html)
+- [Agent-Ready CRE Data: APIs and MCP Servers for AI Agents (2027)](https://cresoftware.tech/guides/agent-ready-cre-data.html)
 - [Best AI & Automation software for CRE](https://cresoftware.tech/guides/ai-automation.html)
-- [Best AI Lease Abstraction Software for CRE (2026)](https://cresoftware.tech/guides/ai-lease-abstraction-software.html)
+- [Best AI Lease Abstraction Software for CRE (2027)](https://cresoftware.tech/guides/ai-lease-abstraction-software.html)
 - [Best AI Leasing Assistants for Multifamily and Property Operators](https://cresoftware.tech/guides/ai-leasing-assistants.html)
 - [Best AI Software for Offering Memorandums, BOVs and Deal Decks](https://cresoftware.tech/guides/ai-offering-memorandum-software.html)
-- [Best AI Underwriting Software for CRE (2026)](https://cresoftware.tech/guides/ai-underwriting-software.html)
+- [Best AI Underwriting Software for CRE (2027)](https://cresoftware.tech/guides/ai-underwriting-software.html)
 - [Best Broker Tools software for CRE](https://cresoftware.tech/guides/broker-tools.html)
 - [Best Building Operations and CMMS Software for Commercial Property](https://cresoftware.tech/guides/building-operations-cmms-software.html)
 - [Best Building Performance Standards (BPS) and Emissions Compliance Software](https://cresoftware.tech/guides/building-performance-standards-software.html)
@@ -145,7 +145,7 @@ Last content update: 2026-12-01
 - [Starter software stack: Emerging sponsor or syndicator](https://cresoftware.tech/starter-stacks/emerging-sponsor-syndicator/): lean $12/mo, fuller $810/mo. A sponsor, or two partners, raising a first fund or the first one or two syndications for multifamily or small commercial assets, with one or two legal entities and no investor relations staff yet.
 - [Starter software stack: Small residential landlord (10 to 100 units)](https://cresoftware.tech/starter-stacks/small-residential-landlord/): lean $12/mo, fuller from $117/mo. An owner who self-manages single-family homes and small multifamily buildings, roughly 10 to 100 units, with little or no staff.
 - [Starter software stack: Growing property manager (500 to 2,000 units)](https://cresoftware.tech/starter-stacks/growing-property-manager/): lean from $1,490/mo, fuller from $4,174.50/mo. A third-party residential manager with roughly 500 to 2,000 doors across single-family and small multifamily, a team of about 8 to 15, and plans to keep adding owners.
-- [Starter software stack: Small developer or land acquisition team](https://cresoftware.tech/starter-stacks/small-developer-land-team/): lean $196.67/mo, fuller $648.67/mo. A developer or acquisitions team of one to three people sourcing infill or land sites in a handful of counties, with one project in design or construction at a time.
+- [Starter software stack: Small developer or land acquisition team](https://cresoftware.tech/starter-stacks/small-developer-land-team/): lean $196.67/mo, fuller $630.67/mo. A developer or acquisitions team of one to three people sourcing infill or land sites in a handful of counties, with one project in design or construction at a time.
 - [Starter software stack: Small commercial landlord](https://cresoftware.tech/starter-stacks/small-commercial-landlord/): lean $210/mo, fuller $357/mo. An owner-operator of a few office, retail or light industrial buildings, roughly 20 to 50 tenant suites, keeping books in QuickBooks or similar, with a part-time building engineer.
 - [Starter software stack: Acquisitions and investment analyst](https://cresoftware.tech/starter-stacks/acquisitions-analyst/): lean $82/mo, fuller $550/mo. The one analyst, or the principal doing the analysis, at a small investment firm buying multifamily and small commercial assets, screening a few deals a week.
 
@@ -155,7 +155,7 @@ Last content update: 2026-12-01
 - [Yardi vs MRI Software](https://cresoftware.tech/compare/yardi-vs-mri-software/): Yardi is the all-in-one closed ecosystem; MRI is the open platform with 200+ integrations. Pick by philosophy, not feature lists.
 - [Yardi vs Realpage](https://cresoftware.tech/compare/yardi-vs-realpage/): RealPage is the multifamily revenue-optimization specialist; Yardi is the broader platform for every property type and size.
 - [Yardi vs Buildium](https://cresoftware.tech/compare/yardi-vs-buildium/): Buildium for straightforward residential management with transparent pricing; Yardi when you need commercial, investment, or enterprise scale.
-- [AppFolio vs Buildium](https://cresoftware.tech/compare/appfolio-vs-buildium/): Buildium wins for small landlords with transparent $62+/month pricing; AppFolio suits growth-minded firms wanting deeper AI automation.
+- [AppFolio vs Buildium](https://cresoftware.tech/compare/appfolio-vs-buildium/): Buildium wins for small landlords with transparent $65+/month pricing; AppFolio suits growth-minded firms wanting deeper AI automation.
 - [AppFolio vs MRI Software](https://cresoftware.tech/compare/appfolio-vs-mri-software/): AppFolio for AI-driven residential management; MRI for commercial, mixed-use, and institutional portfolios needing enterprise depth.
 - [AppFolio vs Realpage](https://cresoftware.tech/compare/appfolio-vs-realpage/): AppFolio for unified AI-native management at mid-scale; RealPage for enterprise multifamily revenue optimization and analytics.
 - [Buildium vs Realpage](https://cresoftware.tech/compare/buildium-vs-realpage/): Buildium serves landlords and SMB managers with transparent pricing; RealPage serves institutional multifamily. Almost no overlap.
@@ -166,7 +166,7 @@ Last content update: 2026-12-01
 - [Argus by Altus Group vs Juniper Square](https://cresoftware.tech/compare/argus-vs-juniper-square/): Argus values the assets; Juniper Square manages the fund and its investors. GPs running institutional capital typically need both layers.
 - [Dealpath vs Juniper Square](https://cresoftware.tech/compare/dealpath-vs-juniper-square/): Dealpath runs the acquisitions pipeline; Juniper Square runs fundraising and fund administration. They cover opposite sides of a GP's business.
 - [CoStar vs Compstak](https://cresoftware.tech/compare/costar-vs-compstak/): CoStar is the comprehensive researched database; CompStak trades crowdsourced comps for unmatched effective-rent detail. Often free for contributors.
-- [CoStar vs Placer.ai](https://cresoftware.tech/compare/costar-vs-placer/): CoStar covers property data and comps; Placer.ai measures real-world foot traffic. Retail buyers often want both, and Placer has a free tier.
+- [CoStar vs Placer.ai](https://cresoftware.tech/compare/costar-vs-placer/): CoStar covers property data and comps; Placer.ai measures real-world foot traffic. Retail buyers often want both.
 - [Compstak vs Placer.ai](https://cresoftware.tech/compare/compstak-vs-placer/): CompStak delivers granular lease and sales comps; Placer.ai delivers foot traffic and trade areas. Different data for different questions.
 - [HqO vs SmartRent](https://cresoftware.tech/compare/hqo-vs-smartrent/): HqO is tenant experience for office portfolios; SmartRent is smart-home hardware and software for multifamily. Pick by asset class.
 - [CoStar vs Crexi](https://cresoftware.tech/compare/costar-vs-crexi/): CoStar/LoopNet is the data-rich institutional standard; Crexi is the free-to-start, modern challenger. Many brokers simply use both.
@@ -178,7 +178,7 @@ Last content update: 2026-12-01
 - [Entrata vs Yardi](https://cresoftware.tech/compare/entrata-vs-yardi/): Yardi wins on property-type breadth, deployment options, and an affordable entry tier; Entrata wins for multifamily operators who want one modern, unified platform.
 - [Rent Manager vs AppFolio](https://cresoftware.tech/compare/rent-manager-vs-appfolio/): Rent Manager wins on accounting depth and mixed-portfolio flexibility; AppFolio wins on modern user experience and AI automation for residential managers.
 - [DoorLoop vs Buildium](https://cresoftware.tech/compare/doorloop-vs-buildium/): DoorLoop suits smaller mixed portfolios that want simple setup and AI tooling; Buildium suits residential managers and association firms that need depth and published, predictable pricing.
-- [TenantCloud vs TurboTenant](https://cresoftware.tech/compare/tenantcloud-vs-turbo-tenant/): TurboTenant is the better free starting point for self-managing landlords; TenantCloud suits landlords and small managers who want accounting, owner portals, and QuickBooks sync.
+- [TenantCloud vs TurboTenant](https://cresoftware.tech/compare/tenantcloud-vs-turbo-tenant/): TurboTenant is the better free starting point for self-managing landlords; TenantCloud also has a free plan now and suits landlords and small managers who want accounting, owner portals, and QuickBooks sync.
 - [Archibus vs Planon](https://cresoftware.tech/compare/archibus-vs-planon/): Archibus, now under Eptura, fits US enterprises and government with deep CAD-linked space management; Planon fits global occupiers wanting a configurable IWMS with lease accounting and sustainability.
 - [Matterport vs iGUIDE](https://cresoftware.tech/compare/matterport-vs-iguide/): Matterport is the default for immersive 3D marketing tours across any camera; iGUIDE is the better choice when accurate, exportable floor plans and pay-per-project pricing matter more.
 - [AirDNA vs Mashvisor](https://cresoftware.tech/compare/airdna-vs-mashvisor/): AirDNA is the deeper short-term rental dataset for hosts and STR investors; Mashvisor is the broader tool for comparing STR and long-term returns before buying.
@@ -209,7 +209,7 @@ Last content update: 2026-12-01
 - [Prophia vs Abstria](https://cresoftware.tech/compare/prophia-vs-abstria/): Prophia is an established lease abstraction and management platform for owners with expert-reviewed abstracts and stacking plans; Abstria is a new self-serve abstraction tool that links 200+ fields to their source clauses.
 - [EliseAI vs Funnel Leasing](https://cresoftware.tech/compare/eliseai-vs-funnel-leasing/): EliseAI is an AI-first leasing and resident operations agent that plugs into many systems, including Funnel; Funnel is a multifamily front-office CRM with its own AI, Fenix, built in.
 - [EliseAI vs Respage](https://cresoftware.tech/compare/eliseai-vs-respage/): EliseAI is a pure AI operations agent for leasing and resident work; Respage pairs its ResMate AI leasing assistant with apartment marketing services and a CRM, and describes a per-unit pricing structure.
-- [TestFit vs Deepblocks](https://cresoftware.tech/compare/testfit-vs-deepblocks/): TestFit generates editable site plans and massing across many building types, with published plans from $195 a month to $15,000+ a year; Deepblocks pairs 3D massing with a live pro forma for US cities from $99.99 a month.
+- [TestFit vs Deepblocks](https://cresoftware.tech/compare/testfit-vs-deepblocks/): TestFit generates editable site plans and massing across many building types, with published plans from $75 per user per month to $15,000+ a year; Deepblocks pairs 3D massing with a live pro forma for US cities from $99.99 a month.
 - [Togal.AI vs STACK](https://cresoftware.tech/compare/togal-ai-vs-stack/): Togal.AI is a cloud takeoff tool built around AI detection, plan comparison and chat over drawings; STACK combines AI-assisted takeoff with estimating and field tools, and offers a free version.
 - [Togal.AI vs PlanSwift](https://cresoftware.tech/compare/togal-ai-vs-planswift/): Togal.AI is a cloud, AI-first takeoff tool at $299 per user per month; PlanSwift is long-established Windows desktop takeoff and estimating from $2,000 a year, with AI Auto Takeoff in its Core plan.
 
