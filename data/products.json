@@ -8164,7 +8164,7 @@
     "url": "https://www.plotzy.ai",
     "logo_url": "/img/logos/Plotzy.png",
     "headline": "Find & Research Parcels with AI",
-    "description": "Plotzy is an AI-powered parcel and zoning research platform for commercial real estate brokers, land acquisition teams, developers and investors. It covers 150M+ parcels across 3,200+ US counties, updated bi-weekly, and attaches a two-level zoning designation to every parcel so you can search by zoning, lot size, land use and assessed value instead of decoding municipal code parcel by parcel. Owner contact lookup, folders, deal notes and CSV export turn a search into a prospect list on every plan. Production adds sub-level zoning filters (R-1, C-2, PD), owner type and sale date filters, zoning and FEMA flood map layers, and a Zoning AI chat that answers code questions with citations. Pricing is published and month to month: Scout at $85/month ($935 a year), Starter at $180/month, Production at $300/month, and a custom Scale plan with API access, custom data layers and team seats. A one-time free trial (50 parcel lookups and 5 owner contact lookups) needs no credit card. The product is still labeled beta, and Zoning AI covers a growing list of municipalities rather than all of them.",
+    "description": "Plotzy is an AI-powered parcel and zoning research platform for commercial real estate brokers, land acquisition teams, developers and investors. It covers 150M+ parcels across 3,200+ US counties, updated bi-weekly, and attaches a two-level zoning designation to every parcel so you can search by zoning, lot size, land use, assessed value, owner type and sale date instead of decoding municipal code parcel by parcel. Owner contact lookup, folders, deal notes and CSV export turn a search into a prospect list on every plan. Production adds detailed zoning filters (permitted uses and designations such as R-1, C-2 or PD), zoning and FEMA flood map layers, and a Zoning AI chat that answers code questions with citations. Pricing is published and month to month: Scout at $85/month ($935 a year), Starter at $180/month, Production at $300/month, and a custom Scale plan with API access, custom data layers and team seats. A one-time free trial (50 parcel lookups and 5 owner contact lookups) needs no credit card. The product is still labeled beta, and Zoning AI covers a growing list of municipalities rather than all of them.",
     "short_description": "AI parcel search with two-level zoning, owner contacts and exports across 150M+ US parcels.",
     "target_audience": {
       "roles": [
@@ -8196,7 +8196,7 @@
           },
           {
             "name": "Filters",
-            "description": "Filter by lot size, land use, zoning category and assessed value on every plan; owner type and sale date from Production."
+            "description": "Filter by lot size, land use, zoning category, assessed value, owner type and sale date on every plan."
           },
           {
             "name": "Saved Searches",
@@ -8217,7 +8217,7 @@
           },
           {
             "name": "Sub-Level Zoning Filters",
-            "description": "Filter by designation such as R-1, C-2 or PD on Production and Scale plans."
+            "description": "Filter by permitted use, or by designation such as R-1, C-2 or PD, on Production and Scale plans."
           },
           {
             "name": "Zoning AI Chat",
@@ -8273,7 +8273,7 @@
           "price": "$180",
           "period": "monthly",
           "features": [
-            "Nationwide parcel search and filters",
+            "Nationwide parcel search with owner type and sale date filters",
             "Two-level zoning on every parcel",
             "750 parcel lookups a month",
             "30 owner contact lookups a month",
@@ -8287,8 +8287,7 @@
           "period": "monthly",
           "features": [
             "Everything in Starter",
-            "Sub-level zoning filters",
-            "Owner type and sale date filters",
+            "Permitted-use and sub-level zoning filters",
             "1,250 parcel lookups a month",
             "50 owner contact lookups a month",
             "Zoning AI chat (included in beta)",
@@ -8343,7 +8342,7 @@
     "cons": [
       "Still labeled beta; Zoning AI covers a growing list of municipalities, not all of them",
       "Owner contacts are metered (15 a month on Scout, 30 on Starter, 50 on Production)",
-      "Sub-level zoning, owner type and sale date filters start at Production ($300/month)",
+      "Permitted-use and sub-level zoning filters start at Production ($300/month)",
       "No debt, mortgage, lease or sales comp data",
       "API access, custom data layers and team seats only on the Scale plan",
       "Scout, Starter and Production are marked pre-launch pricing"
@@ -8351,7 +8350,7 @@
     "integrations": [],
     "company": {
       "name": "Plotzy",
-      "founded": 2022,
+      "founded": 2023,
       "headquarters": "",
       "employees": "5-15",
       "funding": ""
@@ -8391,13 +8390,13 @@
     "features": [
       "AI-powered parcel search across 150M+ parcels",
       "Two-level zoning on every parcel",
-      "Sub-level zoning filters (Production and above)",
+      "Permitted-use and sub-level zoning filters (Production and above)",
       "Zoning AI chat with cited answers (Production and above)",
       "Owner contact lookup",
       "Zoning and FEMA flood map layers (Production and above)",
       "Folders, deal notes and saved searches",
       "CSV export of parcels, folders or full results",
-      "Filters: lot size, land use, zoning and assessed value (owner type and sale date from Production)",
+      "Filters: lot size, land use, zoning, assessed value, owner type and sale date",
       "Search by city, county, ZIP, address, polygon or radius",
       "API access and custom integrations (Scale plan)",
       "Custom data layer uploads and team seats (Scale plan)"

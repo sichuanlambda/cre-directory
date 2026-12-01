@@ -412,7 +412,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Choose Plotzy if your prospecting is land and development parcels rather than existing buildings: nationwide parcel search with two-level zoning filters, owner contact lookup, folders and CSV export for $85 to $300 a month, month to month, with a free trial and no card. It lacks Reonomy's debt and mortgage data and is still labeled beta, so building-level investment sales teams should stay with Reonomy."
+          "reason": "Choose Plotzy if your prospecting is land and development parcels rather than existing buildings: nationwide parcel search with zoning filters, owner contact lookup, folders and CSV export for $85 to $300 a month, month to month, with a free trial and no card. It lacks Reonomy's debt and mortgage data and is still labeled beta, so building-level investment sales teams should stay with Reonomy."
         },
         {
           "slug": "compstak",
@@ -952,7 +952,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Plotzy covers 150M+ parcels across 3,200+ counties, which fills PropertyShark's gaps outside New York and the major metros, and adds two-level zoning filters plus owner contact lookup for outreach. It costs more, from $85 a month, and is still labeled beta, so a single-market user who only needs occasional owner lookups will find PropertyShark cheaper."
+          "reason": "Plotzy covers 150M+ parcels across 3,200+ counties, which fills PropertyShark's gaps outside New York and the major metros, and adds zoning filters plus owner contact lookup for outreach. It costs more, from $85 a month, and is still labeled beta, so a single-market user who only needs occasional owner lookups will find PropertyShark cheaper."
         },
         {
           "slug": "land-id",
@@ -1226,7 +1226,7 @@
       "picks": [
         {
           "slug": "Plotzy",
-          "reason": "The most direct replacement for daily zoning research: every one of Plotzy's 150M+ parcels carries a two-level zoning designation, so you filter a corridor, county or polygon by permitted use, lot size and owner type in one pass, then pull owner contacts and export the list. A Zoning AI chat covers the code questions Zoneomics reports answer. Flat pricing from $85 a month replaces per-report spend, with a free trial and no card. It does not issue certified zoning letters, it is still labeled beta, and sub-level zoning depth varies by municipality."
+          "reason": "The most direct replacement for daily zoning research: every one of Plotzy's 150M+ parcels carries a two-level zoning designation, so you filter a corridor, county or polygon by zoning, lot size and owner type in one pass, then pull owner contacts and export the list. Filters for permitted use and exact zoning designation start at the $300 Production plan, which also includes a Zoning AI chat for the code questions Zoneomics reports answer. Flat pricing from $85 a month replaces per-report spend, with a free trial and no card. It does not issue certified zoning letters, it is still labeled beta, and sub-level zoning depth varies by municipality."
         },
         {
           "slug": "gridics",
@@ -1307,7 +1307,7 @@
         },
         {
           "question": "Which alternative is best for land and development sites?",
-          "answer": "Plotzy is built for land acquisition teams and developers, with two-level zoning on every parcel and sub-level zoning filters. TestFit is stronger once you need buildable-unit or feasibility math on a shortlisted site."
+          "answer": "Plotzy is built for land acquisition teams and developers, with two-level zoning on every parcel and permitted-use and sub-level zoning filters on its $300 Production plan. TestFit is stronger once you need buildable-unit or feasibility math on a shortlisted site."
         },
         {
           "question": "Do these alternatives require an annual contract?",
@@ -1324,7 +1324,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Plotzy is the app-first answer for brokers, land acquisition teams and developers who use parcel data to find sites rather than to feed a GIS. It searches 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, assessed value, owner type and sale date, with two-level zoning on every parcel, owner contact lookup, folders and CSV export, at $85 to $300 a month with a free trial and no credit card. It is still labeled beta, sub-level zoning depth varies by municipality, owner contacts are metered and API access sits on the custom Scale plan, so it does not replace Regrid as a bulk data source."
+          "reason": "Plotzy is the app-first answer for brokers, land acquisition teams and developers who use parcel data to find sites rather than to feed a GIS. It searches 150M+ parcels across 3,200+ counties by zoning, lot size, land use, assessed value, owner type and sale date, with two-level zoning on every parcel, owner contact lookup, folders and CSV export, at $85 to $300 a month with a free trial and no credit card. Filters for permitted use and exact zoning designation start at the $300 Production plan. It is still labeled beta, sub-level zoning depth varies by municipality, owner contacts are metered and API access sits on the custom Scale plan, so it does not replace Regrid as a bulk data source."
         },
         {
           "slug": "attom",
@@ -1358,7 +1358,7 @@
         },
         {
           "question": "Which Regrid alternative is best for finding development sites by zoning?",
-          "answer": "Plotzy is built for that job: search by permitted use and lot size with two-level zoning on every parcel, then look up owners and export the shortlist. It starts at $85 a month with a free trial and no credit card, and it is still labeled beta."
+          "answer": "Plotzy is built for that job: search by zoning and lot size with two-level zoning on every parcel (permitted-use filters are on the $300 Production plan), then look up owners and export the shortlist. It starts at $85 a month with a free trial and no credit card, and it is still labeled beta."
         },
         {
           "question": "Which alternative replaces Regrid's API or bulk parcel files?",
@@ -1391,7 +1391,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Plotzy fits ATTOM buyers whose real need is finding parcels and owners rather than licensing a feed. It searches 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, assessed value, owner type and sale date, with two-level zoning on every parcel, owner contact lookup and CSV export, at $85 to $300 a month with a free trial and no credit card. It has no deeds, mortgage, comps or AVM data, owner contacts are metered, it is still labeled beta, and API access is only on the custom Scale plan, so it is not a bulk data replacement."
+          "reason": "Plotzy fits ATTOM buyers whose real need is finding parcels and owners rather than licensing a feed. It searches 150M+ parcels across 3,200+ counties by zoning, lot size, land use, assessed value, owner type and sale date, with two-level zoning on every parcel, owner contact lookup and CSV export, at $85 to $300 a month with a free trial and no credit card. Filters for permitted use and exact zoning designation start at the $300 Production plan. It has no deeds, mortgage, comps or AVM data, owner contacts are metered, it is still labeled beta, and API access is only on the custom Scale plan, so it is not a bulk data replacement."
         },
         {
           "slug": "rentcast",
@@ -1434,7 +1434,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value: search 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, owner type and sale date, with two-level zoning on every parcel, owner contact lookup and CSV export. It is month to month at $85 to $300 with a free trial and no credit card. It is not a residential wholesaling tool: owner contacts are metered (15 a month on Scout, 30 on Starter, 50 on Production), there are no skip-traced lists at scale, no dialer or direct mail, no comps or mortgage and equity data, and the product is still labeled beta."
+          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value: search 150M+ parcels across 3,200+ counties by zoning, lot size, land use, owner type and sale date, with two-level zoning on every parcel, owner contact lookup and CSV export. It is month to month at $85 to $300 with a free trial and no credit card. It is not a residential wholesaling tool: owner contacts are metered (15 a month on Scout, 30 on Starter, 50 on Production), there are no skip-traced lists at scale, no dialer or direct mail, no comps or mortgage and equity data, and the product is still labeled beta."
         },
         {
           "slug": "reonomy",
@@ -1464,7 +1464,7 @@
         },
         {
           "question": "Which alternative is better for commercial or land deals?",
-          "answer": "Reonomy is built for commercial buildings, with ownership behind LLCs and debt history. For land and development sites where zoning drives value, Plotzy searches parcels by permitted use and lot size with owner contact lookup, though its contacts are metered and it has no comps or mortgage data."
+          "answer": "Reonomy is built for commercial buildings, with ownership behind LLCs and debt history. For land and development sites where zoning drives value, Plotzy searches parcels by zoning and lot size with owner contact lookup, though its contacts are metered and it has no comps or mortgage data."
         }
       ]
     },
@@ -1485,7 +1485,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value: search 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, assessed value and owner type, see two-level zoning on every parcel, then look up owner contacts and export to CSV. It is month to month at $85 to $300 with a free trial and no credit card. It does not cover PropertyRadar's marketing side: owner contacts are metered (15 a month on Scout, 30 on Starter, 50 on Production), there are no distress signals, mortgage data, dialer, texting or mail, and it is still labeled beta."
+          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value: search 150M+ parcels across 3,200+ counties by zoning, lot size, land use, assessed value and owner type, see two-level zoning on every parcel, then look up owner contacts and export to CSV. It is month to month at $85 to $300 with a free trial and no credit card. It does not cover PropertyRadar's marketing side: owner contacts are metered (15 a month on Scout, 30 on Starter, 50 on Production), there are no distress signals, mortgage data, dialer, texting or mail, and it is still labeled beta."
         },
         {
           "slug": "reonomy",
@@ -1515,7 +1515,7 @@
         },
         {
           "question": "What is the best PropertyRadar alternative for commercial prospecting?",
-          "answer": "Reonomy is built for commercial buildings, with owners behind LLCs, contacts and debt history. For land and development sites chosen by zoning, Plotzy searches parcels by permitted use and lot size with owner contact lookup, though its contacts are metered."
+          "answer": "Reonomy is built for commercial buildings, with owners behind LLCs, contacts and debt history. For land and development sites chosen by zoning, Plotzy searches parcels by zoning and lot size with owner contact lookup, though its contacts are metered."
         }
       ]
     },
@@ -1536,7 +1536,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value. It searches 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, owner type and sale date, shows two-level zoning on every parcel, and adds owner contact lookup, folders and CSV export, month to month at $85 to $300 with a free trial and no card. It does not replace BatchLeads for wholesaling: owner contacts are metered (15 a month on Scout, 30 on Starter, 50 on Production), there are no skip-traced lists at scale, no dialer, direct mail, comps or mortgage and equity data, and it is still labeled beta."
+          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value. It searches 150M+ parcels across 3,200+ counties by zoning, lot size, land use, owner type and sale date, shows two-level zoning on every parcel, and adds owner contact lookup, folders and CSV export, month to month at $85 to $300 with a free trial and no card. Filters for permitted use and exact zoning designation start at the $300 Production plan. It does not replace BatchLeads for wholesaling: owner contacts are metered (15 a month on Scout, 30 on Starter, 50 on Production), there are no skip-traced lists at scale, no dialer, direct mail, comps or mortgage and equity data, and it is still labeled beta."
         },
         {
           "slug": "batchdata",
@@ -1587,7 +1587,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value. Instead of driving for distress, you search 150M+ parcels across 3,200+ counties by permitted use, lot size, land use, owner type and sale date, see two-level zoning on every parcel, then look up owners and export to CSV, month to month at $85 to $300 with a free trial and no card. It is not a house-wholesaling tool: owner contacts are metered (15 a month on Scout, 30 on Starter, 50 on Production), there are no skip-traced lists at scale, no driving app, dialer or mail, no comps or mortgage and equity data, and it is still labeled beta."
+          "reason": "Plotzy is the pick if your deals are land or commercial sites where zoning decides value. Instead of driving for distress, you search 150M+ parcels across 3,200+ counties by zoning, lot size, land use, owner type and sale date, see two-level zoning on every parcel, then look up owners and export to CSV, month to month at $85 to $300 with a free trial and no card. Filters for permitted use and exact zoning designation start at the $300 Production plan. It is not a house-wholesaling tool: owner contacts are metered (15 a month on Scout, 30 on Starter, 50 on Production), there are no skip-traced lists at scale, no driving app, dialer or mail, no comps or mortgage and equity data, and it is still labeled beta."
         },
         {
           "slug": "casafy-ai",
@@ -1693,7 +1693,7 @@
         },
         {
           "slug": "Plotzy",
-          "reason": "Plotzy sits upstream of a test fit: it finds the parcels worth testing. Search 150M+ parcels across 3,200+ counties by permitted use, lot size and land use with two-level zoning on every parcel, check FEMA flood layers and look up owners, then take the shortlist into a massing tool. It does not generate site plans, massing, unit counts or yield studies, it is still labeled beta, and at $85 to $300 a month it is an addition to a feasibility tool rather than a replacement for one."
+          "reason": "Plotzy sits upstream of a test fit: it finds the parcels worth testing. Search 150M+ parcels across 3,200+ counties by zoning, lot size and land use with two-level zoning on every parcel, check FEMA flood layers and look up owners, then take the shortlist into a massing tool. It does not generate site plans, massing, unit counts or yield studies, it is still labeled beta, and at $85 to $300 a month it is an addition to a feasibility tool rather than a replacement for one."
         }
       ],
       "faq": [
@@ -1711,7 +1711,7 @@
         },
         {
           "question": "Can any of these tools find sites as well as test them?",
-          "answer": "Giraffe includes AI that finds parcels matching your criteria, and Deepblocks lists a site selection product as coming soon. For nationwide site sourcing by zoning and permitted use with owner lookup, teams pair a parcel search tool such as Plotzy with their feasibility software."
+          "answer": "Giraffe includes AI that finds parcels matching your criteria, and Deepblocks lists a site selection product as coming soon. For nationwide site sourcing by zoning and land use with owner lookup, teams pair a parcel search tool such as Plotzy with their feasibility software."
         }
       ]
     },
@@ -2942,7 +2942,7 @@
       "a": "Plotzy",
       "b": "zoneomics",
       "one_liner": "Zoneomics is the deeper zoning reference with certified letters and the widest code coverage; Plotzy turns zoning into a parcel search with owner contacts, so it wins for sourcing sites rather than confirming one.",
-      "verdict": "Plotzy and Zoneomics both digitize zoning, but they sell different jobs. Zoneomics is a zoning data company: it aggregates codes from thousands of cities into the largest nationwide zoning dataset, sells web plans from $74 a month billed annually, zoning reports and certified zoning letters, and exposes the data through an API. Plotzy is a parcel research platform: 150M+ parcels across 3,200+ counties, each carrying a two-level zoning designation, with filters for permitted use, lot size, owner type and sale date, plus owner contact lookup, folders and CSV export. Plotzy publishes flat monthly pricing of $85, $180 or $300 with a free trial.\n\nZoneomics wins when the question is what exactly this code allows at this address. Its city-level depth, report format and certified letters are what lenders, attorneys and closing checklists expect, and the API suits teams that want zoning inside their own systems. Coverage is the caveat on both sides, and Zoneomics remains the reference point that any parcel platform's sub-level zoning is measured against.\n\nPlotzy wins when zoning is a filter, not the deliverable. Find every parcel zoned for a use inside a corridor or county, screen by lot size and owner type, then pull contacts and export the list; Zoneomics does none of the list building or outreach. For a team running searches daily, a flat subscription is cheaper than per-search overage and per-report spend. Plotzy is still labeled beta and its sub-level zoning depth varies by municipality.\n\nThe rule: source with Plotzy, confirm with Zoneomics. Many land teams keep both, using Plotzy to build the list and a Zoneomics report or letter on the one parcel that goes to contract.",
+      "verdict": "Plotzy and Zoneomics both digitize zoning, but they sell different jobs. Zoneomics is a zoning data company: it aggregates codes from thousands of cities into the largest nationwide zoning dataset, sells web plans from $74 a month billed annually, zoning reports and certified zoning letters, and exposes the data through an API. Plotzy is a parcel research platform: 150M+ parcels across 3,200+ counties, each carrying a two-level zoning designation, with filters for zoning, lot size, owner type and sale date (permitted use and exact designation from the $300 Production plan), plus owner contact lookup, folders and CSV export. Plotzy publishes flat monthly pricing of $85, $180 or $300 with a free trial.\n\nZoneomics wins when the question is what exactly this code allows at this address. Its city-level depth, report format and certified letters are what lenders, attorneys and closing checklists expect, and the API suits teams that want zoning inside their own systems. Coverage is the caveat on both sides, and Zoneomics remains the reference point that any parcel platform's sub-level zoning is measured against.\n\nPlotzy wins when zoning is a filter, not the deliverable. Find every parcel in a zoning category inside a corridor or county, screen by lot size and owner type, then pull contacts and export the list; Zoneomics does none of the list building or outreach. For a team running searches daily, a flat subscription is cheaper than per-search overage and per-report spend. Plotzy is still labeled beta and its sub-level zoning depth varies by municipality.\n\nThe rule: source with Plotzy, confirm with Zoneomics. Many land teams keep both, using Plotzy to build the list and a Zoneomics report or letter on the one parcel that goes to contract.",
       "faq": [
         {
           "question": "Does Plotzy provide certified zoning letters?",
@@ -2954,7 +2954,7 @@
         },
         {
           "question": "Can Plotzy replace Zoneomics for site selection?",
-          "answer": "For finding and screening parcels by zoning, yes; Plotzy filters 150M+ parcels by permitted use and adds owner contacts and exports. For formal zoning confirmation on a parcel under contract, most teams still order a Zoneomics report or letter."
+          "answer": "For finding and screening parcels by zoning, yes; Plotzy filters 150M+ parcels by zoning, with permitted-use filters on its $300 Production plan, and adds owner contacts and exports. For formal zoning confirmation on a parcel under contract, most teams still order a Zoneomics report or letter."
         }
       ]
     },
@@ -2962,7 +2962,7 @@
       "a": "Plotzy",
       "b": "landvision",
       "one_liner": "LightBox Vision is the enterprise mapping platform with the deeper data ecosystem; Plotzy does the same core job of finding parcels and owners with zoning filters, published pricing and a trial you can start today.",
-      "verdict": "Plotzy and LightBox Vision, the platform formerly sold as LandVision, both put nationwide parcels, ownership and zoning on a map so you can find sites and the people who own them. LightBox Vision comes from LightBox, a large CRE data company, and ties parcels to its wider datasets through the LightBox ID, with report ordering inside the platform and annual contracts priced on quote. Plotzy is a younger, AI-first platform covering 150M+ parcels across 3,200+ counties with two-level zoning on every record, owner contact lookup, folders and CSV export, priced month to month at $85, $180 or $300 with a free trial and no credit card.\n\nLightBox Vision wins for enterprise teams. If you already buy environmental, valuation or other LightBox products, want multi-seat administration, or need authoritative datasets and in-platform report ordering for due diligence, its breadth and ecosystem are the reason to accept the price and the procurement cycle. Its feature set is deep, and that depth is what large brokerages and lenders pay for.\n\nPlotzy wins on speed and clarity. Pricing is published, there is no annual contract, and a broker or land team can be searching within minutes of starting the trial. Zoning is a first-class filter rather than a layer, so finding parcels by permitted use is a single query, and owner contacts and exports live in the same workflow. The trade-offs are honest: Plotzy is still labeled beta, sub-level zoning depth varies by municipality, and API access and custom integrations sit on the custom Scale plan.\n\nPick LightBox Vision if you are an enterprise buyer who values the ecosystem more than the price. Pick Plotzy if you are a broker, developer or land team that wants to find parcels and owners this week at a cost you can see.",
+      "verdict": "Plotzy and LightBox Vision, the platform formerly sold as LandVision, both put nationwide parcels, ownership and zoning on a map so you can find sites and the people who own them. LightBox Vision comes from LightBox, a large CRE data company, and ties parcels to its wider datasets through the LightBox ID, with report ordering inside the platform and annual contracts priced on quote. Plotzy is a younger, AI-first platform covering 150M+ parcels across 3,200+ counties with two-level zoning on every record, owner contact lookup, folders and CSV export, priced month to month at $85, $180 or $300 with a free trial and no credit card.\n\nLightBox Vision wins for enterprise teams. If you already buy environmental, valuation or other LightBox products, want multi-seat administration, or need authoritative datasets and in-platform report ordering for due diligence, its breadth and ecosystem are the reason to accept the price and the procurement cycle. Its feature set is deep, and that depth is what large brokerages and lenders pay for.\n\nPlotzy wins on speed and clarity. Pricing is published, there is no annual contract, and a broker or land team can be searching within minutes of starting the trial. Zoning is a first-class filter rather than a layer, so finding parcels by zoning is a single query (permitted-use filters come with the $300 Production plan), and owner contacts and exports live in the same workflow. The trade-offs are honest: Plotzy is still labeled beta, sub-level zoning depth varies by municipality, and API access and custom integrations sit on the custom Scale plan.\n\nPick LightBox Vision if you are an enterprise buyer who values the ecosystem more than the price. Pick Plotzy if you are a broker, developer or land team that wants to find parcels and owners this week at a cost you can see.",
       "faq": [
         {
           "question": "Is LandVision still available?",
@@ -2974,7 +2974,7 @@
         },
         {
           "question": "Which has better zoning data?",
-          "answer": "Both include zoning. Plotzy attaches a two-level designation to every parcel and adds sub-level zoning filters and a Zoning AI chat; LightBox Vision offers zoning layers and report ordering backed by LightBox datasets. Coverage depth varies by municipality on both."
+          "answer": "Both include zoning. Plotzy attaches a two-level designation to every parcel and adds permitted-use and sub-level zoning filters and a Zoning AI chat on the $300 Production plan; LightBox Vision offers zoning layers and report ordering backed by LightBox datasets. Coverage depth varies by municipality on both."
         }
       ]
     },
@@ -2982,7 +2982,7 @@
       "a": "Plotzy",
       "b": "reonomy",
       "one_liner": "Reonomy is the property intelligence choice for existing commercial buildings, with ownership unmasking and debt data; Plotzy is the parcel and zoning choice for land and development sourcing at a lower, published price.",
-      "verdict": "Plotzy and Reonomy both help CRE professionals find properties and reach owners, but they start from different objects. Reonomy, an Altus Group business, builds connected records for commercial buildings: ownership unmasked through LLCs and trusts, debt and mortgage maturity, transaction history, 200+ search filters and predictive signals for likely sellers, with API and bulk feeds for enterprise. Plotzy starts from the parcel: 150M+ parcels across 3,200+ counties with a two-level zoning designation on each, filters for permitted use, lot size, owner type and sale date, owner contact lookup, folders and CSV export.\n\nReonomy wins for investment sales and lending work on standing assets. If the play is finding the owner of a specific office or industrial building, spotting loans coming due, or working a market of existing properties with debt signals, its data depth is the product, and the free trial lets you test it on your market. Plans start at $400 a month on an annual subscription.\n\nPlotzy wins for land, development sites and zoning-driven search. Reonomy has little to say about what a parcel is zoned for; Plotzy makes that the first filter and follows it with owner contacts and exports for outreach. It is priced month to month at $85, $180 or $300, offers a free trial with no card, and suits solo brokers and small land teams that would not clear Reonomy's price. It has no debt or mortgage data, is thinner on building-level attributes, and is still labeled beta.\n\nDecision rule: buildings and debt, Reonomy; parcels and zoning, Plotzy. Brokerages that do both often run each for its half.",
+      "verdict": "Plotzy and Reonomy both help CRE professionals find properties and reach owners, but they start from different objects. Reonomy, an Altus Group business, builds connected records for commercial buildings: ownership unmasked through LLCs and trusts, debt and mortgage maturity, transaction history, 200+ search filters and predictive signals for likely sellers, with API and bulk feeds for enterprise. Plotzy starts from the parcel: 150M+ parcels across 3,200+ counties with a two-level zoning designation on each, filters for zoning, lot size, owner type and sale date (permitted use from the $300 Production plan), owner contact lookup, folders and CSV export.\n\nReonomy wins for investment sales and lending work on standing assets. If the play is finding the owner of a specific office or industrial building, spotting loans coming due, or working a market of existing properties with debt signals, its data depth is the product, and the free trial lets you test it on your market. Plans start at $400 a month on an annual subscription.\n\nPlotzy wins for land, development sites and zoning-driven search. Reonomy has little to say about what a parcel is zoned for; Plotzy makes that the first filter and follows it with owner contacts and exports for outreach. It is priced month to month at $85, $180 or $300, offers a free trial with no card, and suits solo brokers and small land teams that would not clear Reonomy's price. It has no debt or mortgage data, is thinner on building-level attributes, and is still labeled beta.\n\nDecision rule: buildings and debt, Reonomy; parcels and zoning, Plotzy. Brokerages that do both often run each for its half.",
       "faq": [
         {
           "question": "Does Plotzy have debt and mortgage data like Reonomy?",
@@ -3002,7 +3002,7 @@
       "a": "Plotzy",
       "b": "regrid",
       "one_liner": "Regrid is the parcel dataset you pipe into your own GIS and applications; Plotzy is the finished research application on top of nationwide parcels, with zoning filters and owner contacts, for teams without a data engineer.",
-      "verdict": "Plotzy and Regrid both rest on nationwide parcel data, and that is where the similarity ends. Regrid sells standardized parcel data covering 100% of US parcels, with optional building footprints, standardized zoning and daily ownership updates, delivered by API, tiles, feature services or bulk files on quote-based pricing. It is a data product; the value shows up when it lands inside your own tools. Plotzy is an application: 150M+ parcels across 3,200+ counties, updated bi-weekly, with a two-level zoning designation on every parcel, filters for permitted use, lot size, owner type and sale date, a Zoning AI chat, owner contact lookup, folders and CSV export, at $85, $180 or $300 a month.\n\nRegrid wins when you have GIS analysts or engineers and a stack to feed. A proptech product, a lender's underwriting system or a national retailer's internal site-selection model wants complete, standardized parcels with daily ownership refresh, and Regrid's delivery options fit that. It is the wrong purchase for a broker who wants answers on a screen.\n\nPlotzy wins for everyone who needs research, not raw data. There is nothing to integrate, zoning is already attached and searchable, owner contact lookup turns parcels into prospects, and the free trial with no card means a solo broker or land team is productive the same day. Plotzy is not a data feed; API access sits on the custom Scale plan, the product is still labeled beta, and sub-level zoning depth varies by municipality.\n\nDecision rule: if the buyer is a data team, Regrid. If the buyer is a person who needs to find parcels and call owners this week, Plotzy.",
+      "verdict": "Plotzy and Regrid both rest on nationwide parcel data, and that is where the similarity ends. Regrid sells standardized parcel data covering 100% of US parcels, with optional building footprints, standardized zoning and daily ownership updates, delivered by API, tiles, feature services or bulk files on quote-based pricing. It is a data product; the value shows up when it lands inside your own tools. Plotzy is an application: 150M+ parcels across 3,200+ counties, updated bi-weekly, with a two-level zoning designation on every parcel, filters for zoning, lot size, owner type and sale date, owner contact lookup, folders and CSV export, at $85, $180 or $300 a month. Permitted-use filters and a Zoning AI chat come with the $300 plan.\n\nRegrid wins when you have GIS analysts or engineers and a stack to feed. A proptech product, a lender's underwriting system or a national retailer's internal site-selection model wants complete, standardized parcels with daily ownership refresh, and Regrid's delivery options fit that. It is the wrong purchase for a broker who wants answers on a screen.\n\nPlotzy wins for everyone who needs research, not raw data. There is nothing to integrate, zoning is already attached and searchable, owner contact lookup turns parcels into prospects, and the free trial with no card means a solo broker or land team is productive the same day. Plotzy is not a data feed; API access sits on the custom Scale plan, the product is still labeled beta, and sub-level zoning depth varies by municipality.\n\nDecision rule: if the buyer is a data team, Regrid. If the buyer is a person who needs to find parcels and call owners this week, Plotzy.",
       "faq": [
         {
           "question": "Can I get Plotzy data through an API?",

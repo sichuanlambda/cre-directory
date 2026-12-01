@@ -215,8 +215,8 @@
             "slug": "Plotzy",
             "job": "Land and development prospecting",
             "plan": "Scout",
-            "trigger": "you take land, development or redevelopment assignments and need parcels that match a buyer's zoning, size and use requirements",
-            "why": "Search parcels nationwide by zoning, lot size and use, see the recorded owner, look up owner contacts, and save sites to folders with notes and CSV export, so a buyer's criteria become a call list in an afternoon. Caveats: it is in beta at pre-launch pricing, owner contacts are metered (15 a month on Scout, 30 on Starter at $180/mo, 50 on Production at $300/mo), and it has no comps or debt data.",
+            "trigger": "you take land, development or redevelopment assignments and need parcels that match a buyer's zoning and size requirements",
+            "why": "Search parcels nationwide by zoning, lot size and land use, see the recorded owner, look up owner contacts, and save sites to folders with notes and CSV export, so a buyer's criteria become a call list in an afternoon. Caveats: it is in beta at pre-launch pricing, owner contacts are metered (15 a month on Scout, 30 on Starter at $180/mo, 50 on Production at $300/mo), and it has no comps or debt data.",
             "alternatives": [
               {
                 "slug": "regrid",
