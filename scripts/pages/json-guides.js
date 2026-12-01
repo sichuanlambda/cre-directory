@@ -119,9 +119,9 @@ function renderGuide(g, ctx) {
   <link rel="stylesheet" href="../css/style.css">
 ${ld.map(o => `  <script type="application/ld+json">${o['@type'] === 'Article' ? '\n' : ''}${json(o)}${o['@type'] === 'Article' ? '\n  ' : ''}</script>`).join('\n')}
   ${ANALYTICS}
-  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="/img/favicon-32.png" type="image/png" sizes="32x32">
-  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="icon" href="/img/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="/img/favicon-32.png?v=2" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png?v=2">
   <!-- HEAD-IMAGE:START --><!-- HEAD-IMAGE:END -->
 </head>
 <body class="guide">

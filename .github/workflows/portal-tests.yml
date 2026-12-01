@@ -1,0 +1,17 @@
+name: Portal tests
+on:
+  pull_request:
+    paths: ['workers/portal/**', 'scripts/portal-apply.mjs', 'scripts/build.js', 'js/app.js', '.github/workflows/portal-tests.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --global wrangler@4
+      - run: node workers/portal/test/e2e.mjs

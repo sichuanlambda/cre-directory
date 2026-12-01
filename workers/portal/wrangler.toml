@@ -1,0 +1,26 @@
+name = "cre-portal"
+main = "src/index.js"
+compatibility_date = "2026-10-01"
+workers_dev = true
+preview_urls = false
+
+[assets]
+directory = "./public"
+
+[vars]
+SITE = "https://cresoftware.tech"
+DATA_BASE = "https://raw.githubusercontent.com/sichuanlambda/cre-directory/main/data/portal"
+REPO = "sichuanlambda/cre-directory"
+BRANCH = "main"
+
+[triggers]
+crons = ["*/10 * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cre-submissions"
+database_id = "e693afd3-0416-4a10-8ae4-eebb44779e29"
+migrations_dir = "migrations"
+
+# Secrets (never in this file, the repo is public). See README.md:
+#   AUTH_SECRET, ADMIN_EMAILS, GITHUB_TOKEN, RESEND_API_KEY, MAIL_FROM
