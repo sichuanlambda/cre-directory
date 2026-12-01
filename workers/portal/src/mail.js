@@ -14,9 +14,9 @@ export async function send(env, local, to, subject, body) {
   });
   if (!r.ok) { console.log('mail failed', r.status); throw new HttpError(502, 'We could not send the email. Please try again.'); }
 }
-// Notices never block the action they report on.
+// Notices never block the action they report on. The answer says whether it went out.
 export async function notify(env, local, to, subject, body) {
-  try { await send(env, local, to, subject, body); } catch (e) { console.log('notice not sent:', e.message); }
+  try { await send(env, local, to, subject, body); return true; } catch (e) { console.log('notice not sent:', e.message); return false; }
 }
 // Reviewers choose an email each time, one a day, or none. Anyone who has never signed in gets each one.
 export async function notifyReviewers(env, local, subject, body) {

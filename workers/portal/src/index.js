@@ -1,20 +1,16 @@
 // CRE Software Directory vendor portal: sign in, claim or submit a listing, propose changes.
 // Nothing a vendor does here reaches the site until someone in ADMIN_EMAILS approves it.
-import { HttpError, json, isLocal } from './util.js';
+// /r is for readers of the directory: a saved workspace, reminders and price reports. It shares nothing
+// with /api but the emailed code and the users table.
+import { HttpError, json, isLocal, readJson as body, failure } from './util.js';
 import * as auth from './auth.js';
 import * as vendor from './vendor.js';
 import * as admin from './admin.js';
+import * as readers from './readers.js';
+import * as jobs from './reader-jobs.js';
 import { shell, privacy } from './pages.js';
 import { collect } from './stats.js';
 import { FIELDS, IMAGE_LIMITS } from '../shared/listing.mjs';
-
-async function body(request) {
-  if (!/^application\/json\b/.test(request.headers.get('Content-Type') || '')) throw new HttpError(415, 'Send JSON.');
-  const t = await request.text();
-  if (t.length > 120000) throw new HttpError(413, 'That is too large.');
-  try { const v = JSON.parse(t || '{}'); if (v && typeof v === 'object' && !Array.isArray(v)) return v; } catch { /* below */ }
-  throw new HttpError(400, 'Send JSON.');
-}
 
 async function api(request, env, url) {
   const m = request.method, p = url.pathname.slice(4), seg = p.split('/').filter(Boolean);
@@ -82,17 +78,21 @@ export default {
     const url = new URL(request.url);
     try {
       if (url.pathname.startsWith('/api/')) return await api(request, env, url);
+      if (url.pathname === '/r/unsubscribe') return await readers.unsubscribe(env, request, url, pageHeaders(env));
+      if (url.pathname.startsWith('/r/')) return await readers.handle(request, env, url);
       if (url.pathname === '/dev/outbox' && isLocal(env, request)) return json((await env.DB.prepare('SELECT * FROM dev_outbox ORDER BY id DESC LIMIT 40').all()).results);
+      // Runs the daily reader emails as if it were another time, for the tests. Local only, like the outbox.
+      if (url.pathname === '/dev/readers' && request.method === 'POST' && isLocal(env, request)) return json(await jobs.run(env, true, new Date(url.searchParams.get('at')), Number(url.searchParams.get('cap')) || undefined));
       if (url.pathname === '/t') return request.method === 'POST' ? await collect(env, request) : new Response(null, { status: 405 });
       if (url.pathname === '/healthz') return new Response('ok', { headers: { 'Cache-Control': 'no-store' } });
       if (request.method === 'GET' && (url.pathname === '/' || url.pathname === '/admin')) return new Response(shell(url.pathname === '/admin' ? 'admin' : 'portal', env), { headers: pageHeaders(env) });
       if (request.method === 'GET' && url.pathname === '/privacy') return new Response(privacy(env), { headers: pageHeaders(env) });
       return new Response('Not found', { status: 404 });
-    } catch (e) {
-      if (e instanceof HttpError) return json({ error: e.message, ...e.extra }, e.status);
-      console.log('error', url.pathname, e && e.stack);
-      return json({ error: 'Something went wrong on our side. Please try again.' }, 500);
-    }
+    } catch (e) { return failure(e, url.pathname); }
   },
-  async scheduled(event, env) { await vendor.syncPublished(env, false); await admin.daily(env, new Date(event.scheduledTime)); },
+  // Reader emails go out even when the vendor work before them fails, and the failure is still reported.
+  async scheduled(event, env) {
+    const at = new Date(event.scheduledTime);
+    try { await vendor.syncPublished(env, false); await admin.daily(env, at); } finally { await jobs.run(env, false, at); }
+  },
 };

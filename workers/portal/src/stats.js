@@ -37,10 +37,12 @@ export async function forListing(env, slug, days) {
   const n = [7, 30, 90].includes(days) ? days : 30, from = today(now() - (2 * n - 1) * DAY);
   const { results } = await env.DB.prepare('SELECT day, views, clicks, badge FROM stats_daily WHERE slug = ? AND day >= ? ORDER BY day').bind(slug, from).all();
   const start = await env.DB.prepare('SELECT MIN(day) AS d FROM stats_daily').first();
+  // How many readers keep this tool in their workspace. Hidden below five, so it never points at a person.
+  const kept = (await env.DB.prepare('SELECT COUNT(DISTINCT user_id) AS n FROM reader_tools WHERE slug = ?').bind(slug).first()).n;
   const by = Object.fromEntries(results.map(r => [r.day, r])), list = [], sum = a => a.reduce((t, r) => ({ views: t.views + r.views, clicks: t.clicks + r.clicks, badge: t.badge + r.badge }), { views: 0, clicks: 0, badge: 0 });
   for (let i = 2 * n - 1; i >= 0; i--) { const d = today(now() - i * DAY); list.push(by[d] || { day: d, views: 0, clicks: 0, badge: 0 }); }
   const cur = list.slice(n), prev = list.slice(0, n);
-  return { days: cur, total: sum(cur), previous: start?.d && start.d <= prev[0].day ? sum(prev) : null, since: start?.d || null };
+  return { days: cur, total: sum(cur), previous: start?.d && start.d <= prev[0].day ? sum(prev) : null, since: start?.d || null, saves: kept >= 5 ? kept : null };
 }
 
 // Looks for our badge or a link to the listing on the vendor's own homepage. The address comes from our
