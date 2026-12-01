@@ -1,0 +1,4 @@
+/assets/*
+  X-Content-Type-Options: nosniff
+  Cache-Control: public, max-age=300
+  Cross-Origin-Resource-Policy: same-origin

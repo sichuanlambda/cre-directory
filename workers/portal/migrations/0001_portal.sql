@@ -1,0 +1,48 @@
+-- Vendor portal tables. They live beside the existing "submissions" table in cre-submissions.
+CREATE TABLE users (
+  id TEXT PRIMARY KEY, email TEXT NOT NULL UNIQUE, name TEXT NOT NULL DEFAULT '',
+  status TEXT NOT NULL DEFAULT 'active', created_at INTEGER NOT NULL, last_login_at INTEGER
+);
+-- One-time sign-in codes. Only a keyed hash of the code is stored.
+CREATE TABLE login_challenges (
+  id TEXT PRIMARY KEY, email TEXT NOT NULL, code_hash TEXT NOT NULL, attempts INTEGER NOT NULL DEFAULT 0,
+  created_at INTEGER NOT NULL, expires_at INTEGER NOT NULL, used_at INTEGER
+);
+CREATE TABLE sessions (
+  token_hash TEXT PRIMARY KEY, user_id TEXT NOT NULL, created_at INTEGER NOT NULL, expires_at INTEGER NOT NULL
+);
+CREATE INDEX sessions_user ON sessions (user_id);
+-- Who may propose edits to which listing. Edits still need approval.
+CREATE TABLE listing_access (
+  id TEXT PRIMARY KEY, user_id TEXT NOT NULL, slug TEXT NOT NULL, status TEXT NOT NULL,
+  method TEXT NOT NULL, note TEXT NOT NULL DEFAULT '', created_at INTEGER NOT NULL,
+  decided_at INTEGER, decided_by TEXT, UNIQUE (user_id, slug)
+);
+-- status: draft, submitted, changes_requested, approving, approved, published, failed, rejected
+CREATE TABLE change_requests (
+  id TEXT PRIMARY KEY, user_id TEXT, kind TEXT NOT NULL, slug TEXT, status TEXT NOT NULL DEFAULT 'draft',
+  version INTEGER NOT NULL DEFAULT 1, base TEXT, data TEXT NOT NULL, vendor_note TEXT NOT NULL DEFAULT '',
+  reviewer_note TEXT NOT NULL DEFAULT '', review TEXT, publish_id TEXT, commit_sha TEXT,
+  created_at INTEGER NOT NULL, updated_at INTEGER NOT NULL, submitted_at INTEGER, decided_at INTEGER, decided_by TEXT
+);
+CREATE INDEX change_requests_user ON change_requests (user_id, updated_at);
+CREATE INDEX change_requests_queue ON change_requests (status, submitted_at);
+-- A person can have one open proposal per listing.
+CREATE UNIQUE INDEX one_open_edit ON change_requests (user_id, slug)
+  WHERE kind = 'edit' AND status IN ('draft', 'submitted', 'changes_requested', 'approving');
+CREATE TABLE uploads (
+  id TEXT PRIMARY KEY, request_id TEXT NOT NULL, user_id TEXT NOT NULL, kind TEXT NOT NULL,
+  ext TEXT NOT NULL, bytes BLOB NOT NULL, caption TEXT NOT NULL DEFAULT '', created_at INTEGER NOT NULL
+);
+CREATE INDEX uploads_request ON uploads (request_id);
+CREATE TABLE audit_log (
+  id INTEGER PRIMARY KEY AUTOINCREMENT, at INTEGER NOT NULL, actor TEXT NOT NULL, action TEXT NOT NULL,
+  target TEXT NOT NULL, detail TEXT NOT NULL DEFAULT ''
+);
+CREATE TABLE rate_limits (
+  key TEXT PRIMARY KEY, window_start INTEGER NOT NULL, count INTEGER NOT NULL
+);
+-- Local development only: the worker writes here instead of sending mail, and only on localhost.
+CREATE TABLE dev_outbox (
+  id INTEGER PRIMARY KEY AUTOINCREMENT, at INTEGER NOT NULL, recipient TEXT NOT NULL, subject TEXT NOT NULL, body TEXT NOT NULL
+);
