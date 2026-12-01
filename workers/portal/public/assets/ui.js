@@ -31,12 +31,13 @@ export function act(btn, fn) {
 }
 export const button = (label, cls, fn) => { const b = h('button', { type: 'button', class: 'btn ' + cls }, label); b.addEventListener('click', act(b, fn)); return b; };
 export const when = t => (t ? new Date(t).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : '');
-export const STATUS = { draft: ['Draft', ''], submitted: ['In review', 'info'], approving: ['In review', 'info'], changes_requested: ['Needs a change', 'warn'], approved: ['Approved, going live', 'ok'], published: ['Live', 'ok'], failed: ['Approved, being fixed', 'warn'], rejected: ['Not accepted', 'bad'], pending: ['Waiting for us', 'warn'], denied: ['Not confirmed', 'bad'], processed: ['Listed', 'ok'], invited: ['Invited', ''], open: ['With our editors', 'info'], done: ['Done', 'ok'], declined: ['Not changed', 'warn'], blocked: ['Blocked', 'bad'], active: ['Active', 'ok'] };
+export const STATUS = { draft: ['Not sent yet', ''], submitted: ['In review', 'info'], approving: ['In review', 'info'], changes_requested: ['Needs a change', 'warn'], approved: ['Approved, going live', 'ok'], published: ['Live', 'ok'], failed: ['Approved, being fixed', 'warn'], rejected: ['Not accepted', 'bad'], pending: ['Waiting for us', 'warn'], denied: ['Not confirmed', 'bad'], processed: ['Listed', 'ok'], invited: ['Invited', ''], open: ['With our editors', 'info'], done: ['Done', 'ok'], declined: ['Not changed', 'warn'], blocked: ['Blocked', 'bad'], active: ['Active', 'ok'] };
 export const chip = s => h('span', { class: 'chip ' + (STATUS[s]?.[1] || '') }, STATUS[s]?.[0] || s);
 
 export const toast = t => { const e = h('div', { class: 'toast', role: 'status' }, t); document.body.append(e); setTimeout(() => e.remove(), 3200); };
 export const ago = t => { if (!t) return ''; const d = Math.floor((Date.now() - t) / 864e5); return d < 1 ? 'today' : d === 1 ? 'yesterday' : d < 30 ? `${d} days ago` : when(t); };
 export const logoOf = (src, title) => (src ? h('img', { class: 'logo', src: src.startsWith('/') ? SITE + src : src, alt: '' }) : h('span', { class: 'logo none', 'aria-hidden': 'true' }, (title || '?')[0].toUpperCase()));
+export const fold = (title, ...k) => h('details', { class: 'card fold' }, h('summary', {}, title), k);
 export const meter = c => (c ? h('div', {}, h('span', { class: 'small muted' }, `${c.score}% filled in`), h('progress', { max: 100, value: c.score, 'aria-label': `${c.score}% filled in` })) : null);
 
 export function signInCard(onDone, admin) {
@@ -64,11 +65,27 @@ export function signInCard(onDone, admin) {
 export function navFor(user, links, current) {
   $nav.replaceChildren(...links.map(([label, href, n]) => h('a', { href, 'aria-current': current === label ? 'page' : null }, label, n ? h('span', { class: 'n' }, n) : null)), h('button', { type: 'button', title: user.email, onclick: async () => { await api('POST', '/auth/sign-out', {}); location.assign('/'); } }, 'Sign out'));
 }
-export function thread(list, me, send) {
+export function thread(list, me, send, title = 'Messages', hint = '') {
   const box = h('div', { class: 'msgs' }), t = h('textarea', { rows: 3, maxLength: 2000, 'aria-label': 'Message' });
-  const draw = l => box.replaceChildren(...(l.length ? l.map(m => h('div', { class: 'msg' + (m.author === me ? ' mine' : '') }, h('small', {}, `${m.author === me ? 'You' : m.author === 'reviewer' ? 'CRE Software Directory' : m.email || 'Vendor'}, ${when(m.at)}`), m.body)) : [h('p', { class: 'muted small' }, 'No messages yet.')]));
+  const draw = l => box.replaceChildren(...l.map(m => h('div', { class: 'msg' + (m.author === me ? ' mine' : '') }, h('small', {}, `${m.author === me ? 'You' : m.author === 'reviewer' ? 'Our reviewers' : m.email || 'Vendor'}, ${when(m.at)}`), m.body)));
   draw(list);
-  return h('div', { class: 'card' }, h('h3', {}, 'Messages'), box, t, h('div', { class: 'acts gap' }, button('Send message', 'sm', async () => { draw(await send(t.value)); t.value = ''; toast('Sent'); })));
+  return h('details', { class: 'card fold', open: list.length > 0 }, h('summary', {}, title, list.length ? h('span', { class: 'chip info' }, list.length) : null), hint && h('p', { class: 'hint' }, hint), box, t, h('div', { class: 'acts gap' }, button('Send', 'sm', async () => { draw(await send(t.value)); t.value = ''; toast('Sent'); })));
+}
+const svg = (t, a = {}, ...k) => { const e = document.createElementNS('http://www.w3.org/2000/svg', t); for (const [n, v] of Object.entries(a)) e.setAttribute(n, v); e.append(...k); return e; };
+// One measure, one chart. Hover, touch or arrow keys read a day; the table below has every value.
+export function bars(days, key, label) {
+  const W = 720, H = 190, L = 34, B = 24, T = 10, max = Math.max(...days.map(d => d[key])), step = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000].find(x => x * 4 >= max) || Math.ceil(max / 4), top = Math.max(step * Math.ceil(max / step), step * (max ? 1 : 4)), n = days.length, bw = (W - L) / n, y = v => T + (H - B - T) * (1 - v / top);
+  const fmt = d => new Date(d + 'T00:00:00Z').toLocaleDateString(undefined, { day: 'numeric', month: 'short', timeZone: 'UTC' });
+  const root = svg('svg', { viewBox: `0 0 ${W} ${H}`, class: 'chart', role: 'img', tabindex: '0', 'aria-label': `${label} per day, ${fmt(days[0].day)} to ${fmt(days.at(-1).day)}. Total ${days.reduce((t, d) => t + d[key], 0)}. Use arrow keys to read each day.` });
+  for (let v = 0; v <= top; v += step) { root.append(svg('line', { x1: L, x2: W, y1: y(v), y2: y(v), class: v ? 'grid' : 'base' }), svg('text', { x: L - 8, y: y(v) + 4, 'text-anchor': 'end' }, String(v))); }
+  const w = Math.max(2, Math.min(24, bw - 2)), marks = days.map((d, i) => { const x = L + i * bw + (bw - w) / 2, yy = y(d[key]), hh = H - B - yy, r = Math.min(4, w / 2, hh); const m = svg('path', { class: 'bar1', d: hh > 0 ? `M${x} ${H - B}V${yy + r}Q${x} ${yy} ${x + r} ${yy}H${x + w - r}Q${x + w} ${yy} ${x + w} ${yy + r}V${H - B}Z` : '' }); root.append(m); return m; });
+  [0, Math.floor((n - 1) / 2), n - 1].forEach((i, k) => root.append(svg('text', { x: k === 0 ? L : k === 2 ? W : L + i * bw + bw / 2, y: H - 6, 'text-anchor': ['start', 'middle', 'end'][k] }, fmt(days[i].day))));
+  const tip = h('div', { class: 'tip', hidden: true }), box = h('div', { class: 'plot' }, root, tip); let at = -1;
+  const show1 = i => { marks[at]?.classList.remove('on'); at = i; if (i < 0) { tip.hidden = true; return; } marks[i].classList.add('on'); tip.hidden = false; tip.replaceChildren(h('b', {}, days[i][key]), ` ${label.toLowerCase()}, ${fmt(days[i].day)}`); const r = root.getBoundingClientRect(), x = ((L + i * bw + bw / 2) / W) * r.width; tip.style.left = Math.min(Math.max(x, 70), r.width - 70) + 'px'; };
+  const pos = e => { const r = root.getBoundingClientRect(), x = ((e.clientX - r.left) / r.width) * W; show1(x < L ? -1 : Math.min(n - 1, Math.floor((x - L) / bw))); };
+  root.addEventListener('pointermove', pos); root.addEventListener('pointerdown', pos); root.addEventListener('pointerleave', () => show1(-1)); root.addEventListener('blur', () => show1(-1));
+  root.addEventListener('keydown', e => { const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (d) { e.preventDefault(); show1(Math.min(n - 1, Math.max(0, at < 0 ? n - 1 : at + d))); } });
+  return box;
 }
 
 /* ---- listing form, shared by the vendor editor and the review page ---- */

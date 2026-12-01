@@ -1,6 +1,7 @@
 import { HttpError, json, now, id, DAY, limit, audit, isLocal, isEmail } from './util.js';
 import { notify, notifyReviewers } from './mail.js';
 import * as data from './data.js';
+import * as stats from './stats.js';
 import { FIELD_KEYS, IMAGE_LIMITS, FIELDS, checkListing, completeness, diff, emailProvesDomain, hostOf, sniffImage, project, validSlug } from '../shared/listing.mjs';
 
 const EDITABLE = ['draft', 'changes_requested'];
@@ -32,7 +33,7 @@ export async function me(env, request, user) {
   await syncPublished(env, isLocal(env, request)).catch(e => console.log('sync', e.message));
   const [access, requests, idx] = await Promise.all([
     env.DB.prepare('SELECT id, slug, status, method, created_at FROM listing_access WHERE user_id = ? ORDER BY created_at').bind(user.id).all(),
-    env.DB.prepare('SELECT id, kind, slug, status, version, data, reviewer_note, updated_at, submitted_at FROM change_requests WHERE user_id = ? ORDER BY updated_at DESC LIMIT 60').bind(user.id).all(),
+    env.DB.prepare('SELECT id, kind, slug, status, version, data, reviewer_note, updated_at, submitted_at, work IS NOT NULL AS editing FROM change_requests WHERE user_id = ? ORDER BY updated_at DESC LIMIT 60').bind(user.id).all(),
     data.index(env),
   ]);
   const earlier = await env.DB.prepare('SELECT id, tool_name, website, status, product_slug, submitted_at FROM submissions WHERE lower(email) = ? ORDER BY submitted_at DESC LIMIT 20').bind(user.email).all()
@@ -106,6 +107,12 @@ export async function createRequest(env, user, body) {
     if (open) return json({ id: open.id });
     const live = JSON.stringify((await data.listing(env, body.slug)).data);
     await env.DB.prepare("INSERT INTO change_requests (id, user_id, kind, slug, base, data, created_at, updated_at) VALUES (?,?,'edit',?,?,?,?,?)").bind(rid, user.id, body.slug, live, live, t, t).run();
+  } else if (body.kind === 'new' && body.copy) {
+    // Try again after a decline, starting from what they sent.
+    const old = await own(env, user, body.copy);
+    if (old.kind !== 'new' || old.status !== 'rejected') throw new HttpError(400, 'Only a declined submission can be started again.');
+    await env.DB.prepare("INSERT INTO change_requests (id, user_id, kind, data, vendor_note, created_at, updated_at) VALUES (?,?,'new',?,?,?,?)").bind(rid, user.id, old.data, old.vendor_note, t, t).run();
+    await env.DB.prepare('UPDATE uploads SET request_id = ? WHERE request_id = ?').bind(rid, old.id).run();
   } else if (body.kind === 'new') {
     const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM change_requests WHERE user_id = ? AND kind = 'new' AND status IN ('draft','submitted','changes_requested')").bind(user.id).first();
     if (n.n >= 5) throw new HttpError(429, 'You have 5 open submissions. Finish or delete one first.');
@@ -133,21 +140,25 @@ async function own(env, user, rid) {
   if (!r) throw new HttpError(404, 'Not found.');
   return r;
 }
-export const uploadsFor = async (env, rid) => (await env.DB.prepare('SELECT id, kind, ext, caption FROM uploads WHERE request_id = ? ORDER BY created_at').bind(rid).all()).results;
+// 'sent' is what reviewers see; 'mine' is the vendor's latest. They differ only while in review.
+export const uploadsFor = async (env, rid, which = 'sent') => (await env.DB.prepare(`SELECT id, kind, ext, caption FROM uploads WHERE request_id = ? AND ${which === 'sent' ? 'staged = 0' : 'removed = 0'} ORDER BY created_at`).bind(rid).all()).results;
 const thread = async (env, rid) => (await env.DB.prepare('SELECT author, body, at FROM messages WHERE request_id = ? ORDER BY at').bind(rid).all()).results;
 // Vendor-safe history: what happened and when, never who or why on our side.
-const history = async (env, rid) => (await env.DB.prepare("SELECT action, at FROM audit_log WHERE target = ? AND action IN ('submit','withdraw','changes_requested','rejected','approve','published') ORDER BY at").bind(rid).all()).results;
+const history = async (env, rid) => (await env.DB.prepare("SELECT action, at FROM audit_log WHERE target = ? AND action IN ('submit','update','withdraw','changes_requested','rejected','approve','published') ORDER BY at").bind(rid).all()).results;
 async function liveFor(env, slug) { const l = slug ? await data.listing(env, slug).catch(() => null) : null; return l && { logo: l.logo, screenshots: l.screenshots || [], pros: l.pros || [], cons: l.cons || [], updated: l.updated }; }
 const grade = (d, uploads, live) => completeness(d, { logo: live?.logo || uploads.some(u => u.kind === 'logo'), screenshots: uploads.filter(u => u.kind === 'screenshot').length || live?.screenshots?.length });
-const view = async (env, r, uploads, live) => ({
-  live, complete: grade(JSON.parse(r.data), uploads, live), messages: await thread(env, r.id), history: await history(env, r.id), submitted_at: r.submitted_at,
-  id: r.id, kind: r.kind, slug: r.slug, status: r.status, version: r.version, base: r.base && JSON.parse(r.base), data: JSON.parse(r.data), vendor_note: r.vendor_note,
-  reviewer_note: ['changes_requested', 'rejected'].includes(r.status) ? r.reviewer_note : '', declined: r.status === 'published' ? (JSON.parse(r.review || '{}').declined || []) : [], uploads,
-});
-export async function getRequest(env, user, rid) {
-  const r = await own(env, user, rid);
-  return json(await view(env, r, await uploadsFor(env, r.id), await liveFor(env, r.slug)));
-}
+const unsentFields = r => { const w = r.work && JSON.parse(r.work); return w ? diff(JSON.parse(r.data), w.data) : []; };
+const view = async (env, r) => {
+  const [uploads, sent, live] = [await uploadsFor(env, r.id, 'mine'), await uploadsFor(env, r.id), await liveFor(env, r.slug)], w = r.work ? JSON.parse(r.work) : null, d = w ? w.data : JSON.parse(r.data);
+  const images = JSON.stringify(uploads.map(u => u.id)) !== JSON.stringify(sent.map(u => u.id));
+  return {
+    id: r.id, kind: r.kind, slug: r.slug, status: r.status, version: r.version, wv: r.work_version, base: r.base && JSON.parse(r.base), data: d, sent: r.status === 'submitted' ? JSON.parse(r.data) : null,
+    unsent: r.status === 'submitted' && (unsentFields(r).length > 0 || images || (!!w && w.vendor_note !== r.vendor_note)), vendor_note: w ? w.vendor_note : r.vendor_note, uploads, live, complete: grade(d, uploads, live),
+    messages: await thread(env, r.id), history: await history(env, r.id), submitted_at: r.submitted_at, updated_at: r.updated_at,
+    reviewer_note: ['changes_requested', 'rejected'].includes(r.status) ? r.reviewer_note : '', declined: r.status === 'published' ? (JSON.parse(r.review || '{}').declined || []) : [],
+  };
+};
+export async function getRequest(env, user, rid) { return json(await view(env, await own(env, user, rid))); }
 export async function postMessage(env, request, user, rid, body) {
   await limit(env, `msg:${user.id}`, 30, DAY);
   const r = await own(env, user, rid), text = note(body.body, 2000);
@@ -159,9 +170,10 @@ export async function postMessage(env, request, user, rid, body) {
 }
 
 const clean = input => Object.fromEntries(FIELD_KEYS.map(k => [k, input && Object.hasOwn(input, k) ? input[k] : undefined]));
+const stale = () => new HttpError(409, 'This was changed in another tab, or we have just reviewed it. Reload to see the latest.');
 export async function saveRequest(env, user, rid, body) {
   const r = await own(env, user, rid);
-  if (!EDITABLE.includes(r.status)) throw new HttpError(409, 'This is with our reviewers. Withdraw it to make changes.');
+  if (![...EDITABLE, 'submitted'].includes(r.status)) throw new HttpError(409, 'We have already decided on this one.', { status: r.status });
   const base = r.base && JSON.parse(r.base), input = clean(body.data);
   const keys = base ? FIELD_KEYS.filter(k => JSON.stringify(input[k]) !== JSON.stringify(base[k])) : FIELD_KEYS;
   const c = checkListing(input, keys, base);
@@ -171,18 +183,28 @@ export async function saveRequest(env, user, rid, body) {
   // Drafts may be incomplete, but markup is never stored.
   const unsafe = Object.values(c.errors).flat().find(e => /cannot contain|do not accept|start with https/.test(e));
   if (unsafe) throw new HttpError(400, unsafe, { errors: c.errors });
-  const u = await env.DB.prepare(`UPDATE change_requests SET data = ?, vendor_note = ?, version = version + 1, updated_at = ? WHERE id = ? AND version = ? AND status IN ('draft','changes_requested') RETURNING version`)
-    .bind(s, note(body.vendor_note, 2000), now(), r.id, Number(body.version)).first();
-  if (!u) throw new HttpError(409, 'This was changed in another tab. Reload to see the latest.');
-  return json({ version: u.version, errors: c.errors, changed: base ? diff(base, next) : null, complete: grade(next, await uploadsFor(env, r.id), await liveFor(env, r.slug)) });
+  const words = note(body.vendor_note, 2000);
+  // In review, edits go to a working copy. The version reviewers are looking at does not move.
+  const u = r.status === 'submitted'
+    ? await env.DB.prepare("UPDATE change_requests SET work = ?, work_version = work_version + 1, updated_at = ? WHERE id = ? AND version = ? AND work_version = ? AND status = 'submitted' RETURNING *").bind(JSON.stringify({ data: next, vendor_note: words }), now(), r.id, Number(body.version), Number(body.wv)).first()
+    : await env.DB.prepare("UPDATE change_requests SET data = ?, vendor_note = ?, version = version + 1, updated_at = ? WHERE id = ? AND version = ? AND status IN ('draft','changes_requested') RETURNING *").bind(s, words, now(), r.id, Number(body.version)).first();
+  if (!u) throw stale();
+  const v = await view(env, u);
+  return json({ version: u.version, wv: u.work_version, unsent: v.unsent, errors: c.errors, changed: base ? diff(base, next) : null, complete: v.complete });
 }
+// Makes staged image changes the real ones.
+const settleImages = (env, rid) => [env.DB.prepare('DELETE FROM uploads WHERE request_id = ? AND removed = 1').bind(rid), env.DB.prepare('UPDATE uploads SET staged = 0 WHERE request_id = ?').bind(rid)];
+export const adoptWork = (env, rid) => settleImages(env, rid);
 
 export async function submitRequest(env, request, user, rid, body) {
-  await limit(env, `submit:${user.id}`, 20, DAY);
-  const r = await own(env, user, rid);
-  if (!EDITABLE.includes(r.status)) throw new HttpError(409, 'This has already been submitted.');
+  await limit(env, `submit:${user.id}`, 40, DAY);
+  const r = await own(env, user, rid), again = r.status === 'submitted';
+  if (!EDITABLE.includes(r.status) && !again) throw new HttpError(409, 'We have already decided on this one.');
   if (body.attest !== true) throw new HttpError(400, 'Confirm that you are authorised to submit this.');
-  let base = r.base && JSON.parse(r.base), next = JSON.parse(r.data), keys = FIELD_KEYS;
+  const w = again && r.work ? JSON.parse(r.work) : null;
+  if (again && !(await view(env, r)).unsent) throw new HttpError(400, 'There is nothing new to send.');
+  let base = r.base && JSON.parse(r.base), next = w ? w.data : JSON.parse(r.data), keys = FIELD_KEYS;
+  const words = w ? w.vendor_note : r.vendor_note, mine = await uploadsFor(env, r.id, 'mine');
   if (r.kind === 'edit') {
     if (!await hasAccess(env, user, r.slug)) throw new HttpError(403, 'You no longer have access to this listing.');
     // Carry the person's own changes onto the listing as it is now.
@@ -190,23 +212,36 @@ export async function submitRequest(env, request, user, rid, body) {
     base = (await data.listing(env, r.slug, true)).data;
     next = { ...base, ...pick(next, keys) };
     keys = diff(base, next);
-    if (!keys.length && !(await uploadsFor(env, r.id)).length) throw new HttpError(400, 'Nothing has changed yet.');
+    if (!keys.length && !mine.length) throw new HttpError(400, 'Nothing has changed yet.');
   }
   const c = checkListing(next, keys, base);
   if (!c.ok) throw new HttpError(400, 'Some fields need fixing before you can submit.', { errors: c.errors });
-  const u = await env.DB.prepare(`UPDATE change_requests SET status = 'submitted', base = ?, data = ?, version = version + 1, submitted_at = ?, updated_at = ? WHERE id = ? AND version = ? AND status IN ('draft','changes_requested') RETURNING version`)
-    .bind(base && JSON.stringify(base), JSON.stringify({ ...next, ...c.value }), now(), now(), r.id, Number(body.version)).first();
-  if (!u) throw new HttpError(409, 'This was changed in another tab. Reload to see the latest.');
-  await audit(env, user.id, 'submit', r.id);
-  await notifyReviewers(env, isLocal(env, request), `To review: ${next.title} (${r.kind === 'new' ? 'new listing' : 'edit'})`, `${user.email} submitted ${r.kind === 'new' ? 'a new listing' : 'changes'} for ${next.title}.\n\n${new URL(request.url).origin}/admin#${r.id}`);
-  return json({ ok: true, version: u.version });
+  // An update keeps its place in the queue.
+  const u = await env.DB.prepare(`UPDATE change_requests SET status = 'submitted', base = ?, data = ?, vendor_note = ?, work = NULL, work_version = work_version + 1, version = version + 1, submitted_at = CASE WHEN status = 'submitted' THEN submitted_at ELSE ? END, updated_at = ? WHERE id = ? AND version = ? AND work_version = ? AND status = ? RETURNING *`)
+    .bind(base && JSON.stringify(base), JSON.stringify({ ...next, ...c.value }), words, now(), now(), r.id, Number(body.version), Number(body.wv ?? r.work_version), r.status).first();
+  if (!u) throw stale();
+  await env.DB.batch(settleImages(env, r.id));
+  await audit(env, user.id, again ? 'update' : 'submit', r.id);
+  const local = isLocal(env, request), origin = new URL(request.url).origin;
+  await notifyReviewers(env, local, `${again ? 'Updated while in review' : 'To review'}: ${next.title} (${r.kind === 'new' ? 'new listing' : 'edit'})`, `${user.email} ${again ? 'sent further changes to' : `submitted ${r.kind === 'new' ? 'a new listing' : 'changes'} for`} ${next.title}.\n\n${origin}/admin#${r.id}`);
+  if (!again) await notify(env, local, user.email, `We have your ${r.kind === 'new' ? 'listing' : 'changes'}: ${next.title}`, `Hi,\n\n${r.kind === 'new' ? `Thanks for submitting ${next.title}. We are reviewing it and will email you when there is a decision.` : `Your changes to ${next.title} are in review. The live listing stays as it is until we approve them.`}\n\nYou can keep editing in the meantime and send us updates: ${origin}\n\nCRE Software Directory`);
+  return json(await view(env, u));
+}
+export async function discard(env, user, rid, body) {
+  const r = await own(env, user, rid);
+  const u = await env.DB.prepare("UPDATE change_requests SET work = NULL, work_version = work_version + 1, updated_at = ? WHERE id = ? AND version = ? AND work_version = ? AND status = 'submitted' RETURNING *").bind(now(), r.id, Number(body.version), Number(body.wv)).first();
+  if (!u) throw stale();
+  await env.DB.batch([env.DB.prepare('DELETE FROM uploads WHERE request_id = ? AND staged = 1').bind(r.id), env.DB.prepare('UPDATE uploads SET removed = 0 WHERE request_id = ?').bind(r.id)]);
+  return json(await view(env, u));
 }
 export async function withdraw(env, user, rid, body) {
-  const r = await own(env, user, rid);
-  const u = await env.DB.prepare("UPDATE change_requests SET status = 'draft', version = version + 1, updated_at = ? WHERE id = ? AND version = ? AND status = 'submitted' RETURNING version").bind(now(), r.id, Number(body.version)).first();
+  const r = await own(env, user, rid), w = r.work && JSON.parse(r.work);
+  const u = await env.DB.prepare("UPDATE change_requests SET status = 'draft', data = ?, vendor_note = ?, work = NULL, work_version = work_version + 1, version = version + 1, updated_at = ? WHERE id = ? AND version = ? AND work_version = ? AND status = 'submitted' RETURNING *")
+    .bind(w ? JSON.stringify(w.data) : r.data, w ? w.vendor_note : r.vendor_note, now(), r.id, Number(body.version), Number(body.wv ?? r.work_version)).first();
   if (!u) throw new HttpError(409, 'This can no longer be withdrawn.');
+  await env.DB.batch(settleImages(env, r.id));
   await audit(env, user.id, 'withdraw', r.id);
-  return json({ ok: true, version: u.version });
+  return json({ ok: true, version: u.version, wv: u.work_version });
 }
 export async function removeRequest(env, user, rid) {
   const r = await own(env, user, rid);
@@ -216,36 +251,61 @@ export async function removeRequest(env, user, rid) {
   return json({ ok: true });
 }
 
+// Images follow the same rule: in review they are staged until the vendor sends an update.
+async function bump(env, r, url) {
+  const v = Number(url.searchParams.get('version')), wv = Number(url.searchParams.get('wv'));
+  const u = r.status === 'submitted'
+    ? await env.DB.prepare("UPDATE change_requests SET work_version = work_version + 1, updated_at = ? WHERE id = ? AND version = ? AND work_version = ? AND status = 'submitted' RETURNING *").bind(now(), r.id, v, wv).first()
+    : await env.DB.prepare("UPDATE change_requests SET version = version + 1, updated_at = ? WHERE id = ? AND version = ? AND status IN ('draft','changes_requested') RETURNING *").bind(now(), r.id, v).first();
+  if (!u) throw stale();
+  return u;
+}
 export async function upload(env, request, user, rid, url) {
-  await limit(env, `upload:${user.id}`, 40, DAY);
-  const r = await own(env, user, rid);
-  if (!EDITABLE.includes(r.status)) throw new HttpError(409, 'This is with our reviewers. Withdraw it to make changes.');
+  await limit(env, `upload:${user.id}`, 60, DAY);
+  const r = await own(env, user, rid), review = r.status === 'submitted';
+  if (!EDITABLE.includes(r.status) && !review) throw new HttpError(409, 'We have already decided on this one.');
   const kind = url.searchParams.get('kind');
   if (!['logo', 'screenshot'].includes(kind)) throw new HttpError(400, 'Unknown image type.');
-  const max = IMAGE_LIMITS[kind];
-  if (Number(request.headers.get('Content-Length') || 0) > max) throw new HttpError(413, `Images must be under ${Math.round(max / 1024)} KB.`);
+  const max = IMAGE_LIMITS[kind], big = () => new HttpError(413, `Images must be under ${Math.round(max / 1024)} KB.`);
+  if (Number(request.headers.get('Content-Length') || 0) > max) throw big();
   const bytes = new Uint8Array(await request.arrayBuffer());
-  if (bytes.length > max) throw new HttpError(413, `Images must be under ${Math.round(max / 1024)} KB.`);
+  if (bytes.length > max) throw big();
   const ext = sniffImage(bytes);
   if (!ext) throw new HttpError(415, 'Use a PNG, JPEG or WebP image.');
   const caption = kind === 'screenshot' ? note(url.searchParams.get('caption'), 120) : '';
   if (/[<>`"]/.test(caption)) throw new HttpError(400, 'Captions cannot contain < > ` or quotes.');
-  // Claim the version first, so a submit in another tab cannot race past an image change.
-  const u = await env.DB.prepare("UPDATE change_requests SET version = version + 1, updated_at = ? WHERE id = ? AND version = ? AND status IN ('draft','changes_requested') RETURNING version").bind(now(), r.id, Number(url.searchParams.get('version'))).first();
-  if (!u) throw new HttpError(409, 'This was changed in another tab. Reload to see the latest.');
-  const have = await uploadsFor(env, r.id), uid = id();
-  if (kind === 'logo') await env.DB.prepare("DELETE FROM uploads WHERE request_id = ? AND kind = 'logo'").bind(r.id).run();
-  else if (have.filter(x => x.kind === 'screenshot').length >= IMAGE_LIMITS.screenshots) throw new HttpError(400, `You can add up to ${IMAGE_LIMITS.screenshots} screenshots.`, { version: u.version });
-  await env.DB.prepare('INSERT INTO uploads (id, request_id, user_id, kind, ext, bytes, caption, created_at) VALUES (?,?,?,?,?,?,?,?)').bind(uid, r.id, user.id, kind, ext, bytes, caption, now()).run();
-  return json({ id: uid, version: u.version, uploads: await uploadsFor(env, r.id) });
+  if (kind === 'screenshot' && (await uploadsFor(env, r.id, 'mine')).filter(x => x.kind === 'screenshot').length >= IMAGE_LIMITS.screenshots) throw new HttpError(400, `You can add up to ${IMAGE_LIMITS.screenshots} screenshots.`);
+  // Claim the version first, so a send or a decision cannot race past an image change.
+  const u = await bump(env, r, url), uid = id(), st = [];
+  if (kind === 'logo') st.push(env.DB.prepare("DELETE FROM uploads WHERE request_id = ? AND kind = 'logo' AND staged = ?").bind(r.id, review ? 1 : 0), env.DB.prepare("UPDATE uploads SET removed = 1 WHERE request_id = ? AND kind = 'logo'").bind(r.id));
+  st.push(env.DB.prepare('INSERT INTO uploads (id, request_id, user_id, kind, ext, bytes, caption, created_at, staged) VALUES (?,?,?,?,?,?,?,?,?)').bind(uid, r.id, user.id, kind, ext, bytes, caption, now(), review ? 1 : 0));
+  await env.DB.batch(st);
+  const v = await view(env, u);
+  return json({ id: uid, version: u.version, wv: u.work_version, unsent: v.unsent, uploads: v.uploads, complete: v.complete });
 }
 export async function removeUpload(env, user, uid, url) {
-  const x = await env.DB.prepare('SELECT request_id FROM uploads WHERE id = ? AND user_id = ?').bind(String(uid), user.id).first();
+  const x = await env.DB.prepare('SELECT * FROM uploads WHERE id = ? AND user_id = ?').bind(String(uid), user.id).first();
   if (!x) throw new HttpError(404, 'Not found.');
-  const u = await env.DB.prepare("UPDATE change_requests SET version = version + 1, updated_at = ? WHERE id = ? AND version = ? AND status IN ('draft','changes_requested') RETURNING version").bind(now(), x.request_id, Number(url.searchParams.get('version'))).first();
-  if (!u) throw new HttpError(409, 'This was changed in another tab, or is with our reviewers.');
-  await env.DB.prepare('DELETE FROM uploads WHERE id = ?').bind(String(uid)).run();
-  return json({ version: u.version, uploads: await uploadsFor(env, x.request_id) });
+  const r = await own(env, user, x.request_id);
+  if (!EDITABLE.includes(r.status) && r.status !== 'submitted') throw new HttpError(409, 'We have already decided on this one.');
+  const u = await bump(env, r, url);
+  await (r.status === 'submitted' && !x.staged ? env.DB.prepare('UPDATE uploads SET removed = 1 WHERE id = ?') : env.DB.prepare('DELETE FROM uploads WHERE id = ?')).bind(x.id).run();
+  const v = await view(env, u);
+  return json({ version: u.version, wv: u.work_version, unsent: v.unsent, uploads: v.uploads, complete: v.complete });
+}
+// After a decision, anything the vendor had not sent yet becomes a fresh draft, so nothing they wrote is lost.
+export async function carryOver(env, r, work, published, slug) {
+  const { results: staged } = await env.DB.prepare('SELECT id FROM uploads WHERE request_id = ? AND staged = 1').bind(r.id).all();
+  const keys = work ? diff(r.data, work.data) : [];
+  if (!r.user_id || (!keys.length && !staged.length)) { await env.DB.prepare('UPDATE uploads SET removed = 0 WHERE request_id = ?').bind(r.id).run(); return null; }
+  if (await env.DB.prepare("SELECT 1 FROM change_requests WHERE user_id = ? AND slug = ? AND kind = 'edit' AND status IN ('draft','submitted','changes_requested')").bind(r.user_id, slug).first()) return null;
+  const rid = id(), t = now();
+  await env.DB.batch([
+    env.DB.prepare("INSERT INTO change_requests (id, user_id, kind, slug, base, data, vendor_note, created_at, updated_at) VALUES (?,?,'edit',?,?,?,?,?,?)").bind(rid, r.user_id, slug, JSON.stringify(published), JSON.stringify({ ...published, ...pick(work ? work.data : {}, keys) }), work?.vendor_note || '', t, t),
+    env.DB.prepare('UPDATE uploads SET request_id = ?, staged = 0, removed = 0 WHERE request_id = ? AND staged = 1').bind(rid, r.id),
+    env.DB.prepare('UPDATE uploads SET removed = 0 WHERE request_id = ?').bind(r.id),
+  ]);
+  return rid;
 }
 export async function showUpload(env, user, uid) {
   const x = await env.DB.prepare('SELECT user_id, ext, bytes FROM uploads WHERE id = ?').bind(String(uid)).first();
@@ -260,13 +320,16 @@ async function needAccess(env, user, slug) {
 export async function listingPage(env, user, slug) {
   await needAccess(env, user, slug);
   const l = await data.listing(env, slug);
-  const [team, invited, asks, reqs] = await Promise.all([
+  const [team, invited, asks, reqs, check, badges, numbers] = await Promise.all([
     env.DB.prepare("SELECT u.email, u.name, u.role, a.created_at FROM listing_access a JOIN users u ON u.id = a.user_id WHERE a.slug = ? AND a.status = 'approved' ORDER BY a.created_at").bind(slug).all(),
     env.DB.prepare('SELECT email, created_at FROM invites WHERE slug = ? AND invited_by = ?').bind(slug, user.email).all(),
     env.DB.prepare('SELECT id, topic, body, status, reply, created_at FROM editorial_requests WHERE slug = ? AND user_id = ? ORDER BY created_at DESC').bind(slug, user.id).all(),
     env.DB.prepare("SELECT id, status, updated_at FROM change_requests WHERE slug = ? AND user_id = ? ORDER BY updated_at DESC LIMIT 20").bind(slug, user.id).all(),
+    env.DB.prepare('SELECT found, page, checked_at FROM badge_checks WHERE slug = ?').bind(slug).first(),
+    stats.badges(env, slug, l.data.title),
+    stats.forListing(env, slug, 30),
   ]);
-  return json({ slug, title: l.data.title, data: l.data, logo: l.logo, screenshots: l.screenshots || [], pros: l.pros || [], cons: l.cons || [], updated: l.updated, complete: completeness(l.data, { logo: l.logo, screenshots: l.screenshots?.length }), team: team.results, invited: invited.results, asks: asks.results, requests: reqs.results });
+  return json({ slug, title: l.data.title, data: l.data, logo: l.logo, screenshots: l.screenshots || [], pros: l.pros || [], cons: l.cons || [], updated: l.updated, complete: completeness(l.data, { logo: l.logo, screenshots: l.screenshots?.length }), team: team.results, invited: invited.results, asks: asks.results, requests: reqs.results, badge: { check, list: badges }, stats: numbers });
 }
 export async function invite(env, request, user, slug, body) {
   await needAccess(env, user, slug);
@@ -310,4 +373,12 @@ export async function exportMe(env, user) {
     messages: await all('SELECT m.request_id, m.author, m.body, m.at FROM messages m JOIN change_requests r ON r.id = m.request_id WHERE r.user_id = ?'), requests: await all('SELECT slug, topic, body, status, reply, created_at FROM editorial_requests WHERE user_id = ?'),
   };
   return new Response(JSON.stringify(out, null, 2), { headers: { 'Content-Type': 'application/json', 'Content-Disposition': 'attachment; filename="cre-software-account.json"', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } });
+}
+export async function listingStats(env, user, slug, url) {
+  await needAccess(env, user, slug);
+  return json(await stats.forListing(env, slug, Number(url.searchParams.get('days'))));
+}
+export async function badgeCheck(env, request, user, slug) {
+  await needAccess(env, user, slug);
+  return stats.checkBadge(env, request, user, slug);
 }

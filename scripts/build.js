@@ -775,7 +775,8 @@ function renderProductPage(product) {
   </div>
   ${footerHTML()}
   <script src="/js/app.js"></script>
-  <script>initNav();initBackToTop();initNavSearch();</script>
+  <script>initNav();initBackToTop();initNavSearch();</script>${PORTAL && !isDefunct && !isEcosystem ? `
+  <script defer src="/js/listing-stats.js" data-to="${PORTAL}/t" data-slug="${slug}" data-hosts="${[...new Set([siteUrl, outUrl].filter(Boolean).map(u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } }).filter(Boolean))].join(',')}"></script>` : ''}
 </body>
 </html>`;
 }

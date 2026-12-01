@@ -22,7 +22,9 @@ CREATE TABLE listing_access (
 -- status: draft, submitted, changes_requested, approving, approved, published, failed, rejected
 CREATE TABLE change_requests (
   id TEXT PRIMARY KEY, user_id TEXT, kind TEXT NOT NULL, slug TEXT, status TEXT NOT NULL DEFAULT 'draft',
-  version INTEGER NOT NULL DEFAULT 1, base TEXT, data TEXT NOT NULL, vendor_note TEXT NOT NULL DEFAULT '',
+  version INTEGER NOT NULL DEFAULT 1, base TEXT, data TEXT NOT NULL,
+  -- Edits made while a submission is in review. Reviewers never see these until the vendor sends them.
+  work TEXT, work_version INTEGER NOT NULL DEFAULT 0, vendor_note TEXT NOT NULL DEFAULT '',
   reviewer_note TEXT NOT NULL DEFAULT '', internal_note TEXT NOT NULL DEFAULT '', source_submission TEXT, review TEXT, publish_id TEXT, commit_sha TEXT,
   created_at INTEGER NOT NULL, updated_at INTEGER NOT NULL, submitted_at INTEGER, decided_at INTEGER, decided_by TEXT
 );
@@ -30,10 +32,12 @@ CREATE INDEX change_requests_user ON change_requests (user_id, updated_at);
 CREATE INDEX change_requests_queue ON change_requests (status, submitted_at);
 -- A person can have one open proposal per listing.
 CREATE UNIQUE INDEX one_open_edit ON change_requests (user_id, slug)
-  WHERE kind = 'edit' AND status IN ('draft', 'submitted', 'changes_requested', 'approving');
+  WHERE kind = 'edit' AND status IN ('draft', 'submitted', 'changes_requested');
 CREATE TABLE uploads (
   id TEXT PRIMARY KEY, request_id TEXT NOT NULL, user_id TEXT NOT NULL, kind TEXT NOT NULL,
-  ext TEXT NOT NULL, bytes BLOB NOT NULL, caption TEXT NOT NULL DEFAULT '', created_at INTEGER NOT NULL
+  ext TEXT NOT NULL, bytes BLOB NOT NULL, caption TEXT NOT NULL DEFAULT '', created_at INTEGER NOT NULL,
+  -- staged: added after sending. removed: taken out after sending. Both wait for the next send.
+  staged INTEGER NOT NULL DEFAULT 0, removed INTEGER NOT NULL DEFAULT 0
 );
 CREATE INDEX uploads_request ON uploads (request_id);
 -- Conversation between a vendor and our reviewers about one submission.
@@ -50,6 +54,14 @@ CREATE INDEX editorial_open ON editorial_requests (status, created_at);
 CREATE TABLE invites (
   id TEXT PRIMARY KEY, email TEXT NOT NULL, slug TEXT NOT NULL, invited_by TEXT NOT NULL, created_at INTEGER NOT NULL, UNIQUE (email, slug)
 );
+-- Daily totals per listing. No visitor is stored: stats_seen holds a daily scrambled key for two days so
+-- the same person is counted once a day.
+CREATE TABLE stats_daily (
+  slug TEXT NOT NULL, day TEXT NOT NULL, views INTEGER NOT NULL DEFAULT 0, clicks INTEGER NOT NULL DEFAULT 0,
+  badge INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (slug, day)
+);
+CREATE TABLE stats_seen (key TEXT PRIMARY KEY, at INTEGER NOT NULL);
+CREATE TABLE badge_checks (slug TEXT PRIMARY KEY, found INTEGER NOT NULL, page TEXT NOT NULL DEFAULT '', checked_at INTEGER NOT NULL);
 CREATE TABLE audit_log (
   id INTEGER PRIMARY KEY AUTOINCREMENT, at INTEGER NOT NULL, actor TEXT NOT NULL, action TEXT NOT NULL,
   target TEXT NOT NULL, detail TEXT NOT NULL DEFAULT ''

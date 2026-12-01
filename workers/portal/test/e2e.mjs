@@ -75,12 +75,12 @@ try {
     is(await O.call('GET', '/uploads/' + uid), 404); is(await O.call('DELETE', `/uploads/${uid}?version=${ver}`), 404);
   });
   const before = rec('spacebase');
-  await test('submit: needs the confirmation and a current version, then locks', async () => {
+  await test('submit: needs the confirmation and a current version; nothing changes before approval', async () => {
     let d = await draft(V, rid);
     let r = await V.call('PUT', '/requests/' + rid, { version: d.version, data: { ...d.data, tagline: 'Lease accounting and administration for finance teams.', starting_price: '' , founded: 2016 }, vendor_note: 'See our about page' }); is(r, 200); ver = r.d.version;
     is(await V.call('PUT', '/requests/' + rid, { version: ver - 1, data: d.data }), 409); is(await V.call('POST', `/requests/${rid}/submit`, { version: ver }), 400);
     r = await V.call('POST', `/requests/${rid}/submit`, { version: ver, attest: true }); is(r, 200); ver = r.d.version;
-    is(await V.call('PUT', '/requests/' + rid, { version: ver, data: d.data }), 409); is(await V.call('POST', `/requests/${rid}/uploads?kind=logo&version=${ver}`, null, { raw: PNG }), 409); is(await V.call('DELETE', '/requests/' + rid), 409);
+    is(await V.call('DELETE', '/requests/' + rid), 409); assert.ok((await outbox()).some(m => m.recipient === 'ann@spacebaseapp.com' && /We have your changes/.test(m.subject) && /stays as it is until we approve/.test(m.body)));
     assert.ok((await outbox()).some(m => m.recipient === 'admin@cresoftware.test' && /To review: Spacebase/.test(m.subject)));
     assert.deepEqual(rec('spacebase'), before, 'nothing changes before approval');
   });
@@ -223,18 +223,66 @@ try {
   });
   await test('review emails: once a day or off is respected; sign out everywhere works', async () => {
     is(await A.call('PATCH', '/me', { name: 'Rev', role: 'Editor', notify: 'off' }), 200); const n = (await outbox()).filter(m => /^Access request/.test(m.subject)).length; const X = new Client(t.base); await X.signIn('q@quiet.test'); is(await X.call('POST', '/claims', { slug: 'spacebase', note: 'I run marketing there' }), 200); assert.equal((await outbox()).filter(m => /^Access request/.test(m.subject)).length, n);
-    is(await X.call('PATCH', '/me', { notify: 'daily' }), 200); assert.equal((await X.call('GET', '/me')).d.user.notify, 'each'); const Y = new Client(t.base); await Y.signIn('q@quiet.test'); is(await X.call('POST', '/auth/sign-out-everywhere', {}), 200); is(await Y.call('GET', '/me'), 401);
+    is(await X.call('PATCH', '/me', { notify: 'daily' }), 200); assert.equal((await X.call('GET', '/me')).d.user.notify, 'each'); const Y = new Client(t.base); await Y.signIn('q@quiet.test'); is(await X.call('POST', '/auth/sign-out-everywhere', {}), 200); is(await Y.call('GET', '/me'), 401); is(await A.call('PATCH', '/me', { name: 'Rev', role: 'Editor', notify: 'each' }), 200);
   });
   await test('duplicate check, privacy page and health check', async () => {
     const X = new Client(t.base); await X.signIn('d@dup.test'); assert.equal((await X.call('GET', '/duplicates?url=' + encodeURIComponent('https://www.spacebaseapp.com/x'))).d[0].slug, 'spacebase'); assert.deepEqual((await X.call('GET', '/duplicates?url=&title=')).d, []);
     const p = await fetch(t.base + '/privacy'); assert.equal(p.status, 200); assert.match(p.headers.get('content-security-policy'), /default-src 'none'/); assert.equal(await (await fetch(t.base + '/healthz')).text(), 'ok');
   });
   await test('site: off means no portal links; on adds them; badges never break; browser data is made safe', () => {
-    const page = f => fs.readFileSync(path.join(t.site, f), 'utf8'); t.build(); for (const f of ['products/spacebase/index.html', 'submit.html', 'badges/index.html']) assert.ok(!/vendors\.example\.test|Vendor sign-in/.test(page(f)), f);
+    const page = f => fs.readFileSync(path.join(t.site, f), 'utf8'); t.build(); for (const f of ['products/spacebase/index.html', 'submit.html', 'badges/index.html']) assert.ok(!/vendors\.example\.test|Vendor sign-in|listing-stats/.test(page(f)), f);
     fs.writeFileSync(path.join(t.site, 'data/site.json'), '{"portal_url":"https://vendors.example.test/"}'); const iss = path.join(t.site, 'data/badges-issued.json'); fs.writeFileSync(iss, JSON.stringify([...JSON.parse(fs.readFileSync(iss, 'utf8')), 'spacebase'])); t.build();
-    assert.ok(page('products/spacebase/index.html').includes('https://vendors.example.test/?claim=spacebase') && !page('products/spacebase/index.html').includes('Submit a correction or claim')); assert.match(page('submit.html'), /Sign in to the vendor portal/); assert.match(page('about.html'), /Vendor sign-in/);
+    assert.ok(page('products/spacebase/index.html').includes('https://vendors.example.test/?claim=spacebase') && !page('products/spacebase/index.html').includes('Submit a correction or claim')); assert.match(page('submit.html'), /Sign in to the vendor portal/); assert.match(page('products/tactic/index.html'), /listing-stats\.js" data-to="https:\/\/vendors\.example\.test\/t" data-slug="tactic" data-hosts="gettactic\.com"/); assert.match(page('about.html'), /Vendor sign-in/);
     assert.equal(page('badges/spacebase-top.svg'), page('badges/spacebase.svg')); assert.ok(page('badges/procore-top.svg') !== page('badges/procore.svg'));
     const safeData = new Function(/function safeData[\s\S]*?\n}\n/.exec(page('js/app.js'))[0] + 'return safeData;')(); const x = safeData({ title: '"><script>', url: 'javascript:alert(1)', a: [{ src: 'data:text/html,1' }], logo_url: '//evil.test/x.png', ok_url: 'https://a.test', n: 3 }); assert.deepEqual(x, { title: '&quot;&gt;&lt;script&gt;', url: '', a: [{ src: '' }], logo_url: '', ok_url: 'https://a.test', n: 3 });
+  });
+  await test('editing during review: reviewers see only what was sent; updates replace it and keep the place in the queue', async () => {
+    const E = new Client(t.base); await E.signIn('edit@gettactic.com'); await E.call('POST', '/claims', { slug: 'tactic' }); const id = (await E.call('POST', '/requests', { kind: 'edit', slug: 'tactic' })).d.id; let d = await draft(E, id);
+    let s = await E.call('PUT', '/requests/' + id, { version: d.version, wv: d.wv, data: { ...d.data, tagline: 'Desk and room booking for hybrid offices, version one.' } }); s = await E.call('POST', `/requests/${id}/submit`, { version: s.d.version, wv: s.d.wv, attest: true }); is(s, 200); const at = s.d.submitted_at;
+    const seen = (await A.call('GET', '/admin/requests/' + id)).d; is(await E.call('POST', `/requests/${id}/submit`, { version: s.d.version, wv: s.d.wv, attest: true }), 400);
+    is(await E.call('PUT', '/requests/' + id, { version: s.d.version, wv: s.d.wv, data: { ...s.d.data, tagline: '<b>x</b> not allowed here' } }), 400);
+    let w = await E.call('PUT', '/requests/' + id, { version: s.d.version, wv: s.d.wv, data: { ...s.d.data, tagline: 'Desk and room booking for hybrid offices, version two.' } }); is(w, 200); assert.equal(w.d.unsent, true); assert.equal(w.d.version, s.d.version);
+    is(await E.call('PUT', '/requests/' + id, { version: s.d.version, wv: s.d.wv, data: s.d.data }), 409);
+    let u = await E.call('POST', `/requests/${id}/uploads?kind=screenshot&version=${w.d.version}&wv=${w.d.wv}&caption=Floor%20plan`, null, { raw: PNG }); is(u, 200); assert.equal(u.d.uploads.length, 1);
+    let now = (await A.call('GET', '/admin/requests/' + id)).d; assert.equal(now.version, seen.version); assert.match(now.data.tagline, /version one/); assert.equal(now.uploads.length, 0); assert.equal(now.editing, true); assert.ok(!JSON.stringify(now).includes('version two'));
+    u = await E.call('POST', `/requests/${id}/submit`, { version: u.d.version, wv: u.d.wv, attest: true }); is(u, 200); assert.equal(u.d.unsent, false); assert.equal(u.d.submitted_at, at); assert.ok((await outbox()).some(m => /Updated while in review: Tactic/.test(m.subject)));
+    is(await A.call('POST', `/admin/requests/${id}/decision`, { version: seen.version, action: 'approve', confirmed: true }), 409); now = (await A.call('GET', '/admin/requests/' + id)).d; assert.match(now.data.tagline, /version two/); assert.equal(now.uploads.length, 1); assert.equal((await A.call('GET', '/admin/queue')).d.open.find(x => x.id === id).updates, 1);
+    // Discard goes back to what was sent.
+    w = await E.call('PUT', '/requests/' + id, { version: u.d.version, wv: u.d.wv, data: { ...u.d.data, tagline: 'Desk and room booking for hybrid offices, version oops.' } }); const del = await E.call('DELETE', `/uploads/${u.d.uploads[0].id}?version=${w.d.version}&wv=${w.d.wv}`); is(del, 200); assert.equal(del.d.uploads.length, 0); assert.equal((await A.call('GET', '/admin/requests/' + id)).d.uploads.length, 1);
+    const back = await E.call('POST', `/requests/${id}/discard`, { version: del.d.version, wv: del.d.wv }); is(back, 200); assert.match(back.d.data.tagline, /version two/); assert.equal(back.d.uploads.length, 1); assert.equal(back.d.unsent, false);
+    // Newer unsent edits survive the approval as a fresh draft; only the reviewed version is published.
+    w = await E.call('PUT', '/requests/' + id, { version: back.d.version, wv: back.d.wv, data: { ...back.d.data, headquarters: 'Provo, UT' }, vendor_note: 'next' }); is(await E.call('POST', `/requests/${id}/uploads?kind=logo&version=${w.d.version}&wv=${w.d.wv}`, null, { raw: PNG }), 200);
+    const ok = await A.call('POST', `/admin/requests/${id}/decision`, { version: now.version, action: 'approve', confirmed: true }); is(ok, 200); assert.ok(ok.d.draft); is(await E.call('PUT', '/requests/' + id, { version: w.d.version, wv: w.d.wv + 1, data: w.d.data }), 409);
+    t.publish(); const p = rec('tactic'); assert.match(p.tagline, /version two/); assert.ok(p.company.headquarters !== 'Provo, UT'); assert.equal(p.screenshots[0].caption, 'Floor plan'); assert.ok(!/tactic-[0-9a-f]{8}/.test(p.logo_url));
+    d = await draft(E, ok.d.draft); assert.equal(d.status, 'draft'); assert.equal(d.data.headquarters, 'Provo, UT'); assert.match(d.data.tagline, /version two/); assert.equal(d.vendor_note, 'next'); assert.deepEqual(d.uploads.map(x => x.kind), ['logo']); assert.deepEqual(L.diff(d.base, d.data), ['headquarters']);
+    // A request for changes hands back their latest words; a stranger can do none of this.
+    s = await E.call('POST', `/requests/${d.id}/submit`, { version: d.version, wv: d.wv, attest: true }); is(s, 200); w = await E.call('PUT', '/requests/' + d.id, { version: s.d.version, wv: s.d.wv, data: { ...s.d.data, headquarters: 'Ogden, UT' } });
+    const X = new Client(t.base); await X.signIn('z@stranger.test'); is(await X.call('POST', `/requests/${d.id}/discard`, { version: w.d.version, wv: w.d.wv }), 404);
+    is(await A.call('POST', `/admin/requests/${d.id}/decision`, { version: s.d.version, action: 'changes', note: 'Please add a link.' }), 200); const again = await draft(E, d.id); assert.equal(again.status, 'changes_requested'); assert.equal(again.data.headquarters, 'Ogden, UT');
+    is(await E.call('DELETE', '/requests/' + d.id), 200);
+  });
+  await test('a declined new listing can be started again; reviewers can hand over a new listing', async () => {
+    const N = new Client(t.base); await N.signIn('founder@gmail.com'); const id = (await N.call('POST', '/requests', { kind: 'new' })).d.id; let d = await draft(N, id);
+    const data = { ...NEW, title: 'Second Testbed', url: 'https://secondtestbed.com' }; let s = await N.call('PUT', '/requests/' + id, { version: d.version, data }); s = await N.call('POST', `/requests/${id}/submit`, { version: s.d.version, attest: true }); is(s, 200); assert.ok((await outbox()).some(m => m.recipient === 'founder@gmail.com' && /We have your listing/.test(m.subject)));
+    is(await N.call('POST', '/requests', { kind: 'new', copy: id }), 400); is(await A.call('POST', `/admin/requests/${id}/decision`, { version: s.d.version, action: 'reject', note: 'Too new for now, sorry.' }), 200);
+    const c = (await N.call('POST', '/requests', { kind: 'new', copy: id })).d.id; d = await draft(N, c); assert.equal(d.data.title, 'Second Testbed'); s = await N.call('POST', `/requests/${c}/submit`, { version: d.version, attest: true });
+    is(await A.call('POST', `/admin/requests/${c}/decision`, { version: s.d.version, action: 'approve', confirmed: true, independent_source: 'https://press.test/y', pros: ['One', 'Two'], cons: ['Three', 'Four'], grant: true }), 200); t.publish(); assert.ok((await N.call('GET', '/me')).d.access.some(a => a.slug === 'second-testbed' && a.status === 'approved'));
+  });
+  await test('analytics: counts people once a day, ignores bots and other sites, and only the team sees it', async () => {
+    const S = 'http://127.0.0.1:8763', UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15) AppleWebKit/537.36 Chrome/142 Safari/537.36', hit = (b, h = {}) => fetch(t.base + '/t', { method: 'POST', headers: { Origin: S, 'User-Agent': UA, 'Content-Type': 'text/plain', ...h }, body: typeof b === 'string' ? b : JSON.stringify(b) });
+    for (let i = 0; i < 3; i++) assert.equal((await hit({ k: 'v', s: 'tactic', r: '' })).status, 204);
+    await hit({ k: 'v', s: 'tactic', r: 'www.gettactic.com' }, { 'User-Agent': UA + ' Two' }); await hit({ k: 'c', s: 'tactic' }); await hit({ k: 'c', s: 'tactic' });
+    for (const [b, h] of [[{ k: 'v', s: 'tactic' }, { Origin: 'https://evil.example', 'User-Agent': UA + ' Three' }], [{ k: 'v', s: 'tactic' }, { 'User-Agent': 'Googlebot/2.1 (+http://www.google.com/bot.html)' }], [{ k: 'v', s: 'tactic' }, { 'User-Agent': 'HeadlessChrome/142 Mozilla/5.0 something' }], [{ k: 'x', s: 'tactic' }, {}], [{ k: 'v', s: 'no-such-listing' }, {}], ['{nope', {}], ['x'.repeat(900), {}]]) assert.equal((await hit(b, h)).status, 204);
+    assert.equal((await fetch(t.base + '/t')).status, 405);
+    const E = new Client(t.base); await E.signIn('stats@gettactic.com'); await E.call('POST', '/claims', { slug: 'tactic' }); const r = (await E.call('GET', '/listings/tactic/stats?days=7')).d; assert.deepEqual(r.total, { views: 2, clicks: 1, badge: 1 }); assert.equal(r.days.length, 7); assert.equal(r.previous, null); assert.equal((await E.call('GET', '/listings/tactic/stats?days=9999')).d.days.length, 30);
+    const X = new Client(t.base); await X.signIn('w@stranger.test'); is(await X.call('GET', '/listings/tactic/stats'), 403); is(await anon.call('GET', '/listings/tactic/stats'), 401);
+    const raw = JSON.stringify(t.sql('SELECT * FROM stats_seen')) + JSON.stringify(t.sql('SELECT * FROM stats_daily')); assert.ok(!/127\.0\.0\.1|Mozilla|gettactic/.test(raw)); assert.equal(t.sql('SELECT COUNT(*) AS n FROM stats_daily')[0].n, 1);
+  });
+  await test('badge: finds it on the vendor\'s own homepage, never on an address someone typed', async () => {
+    const E = new Client(t.base); await E.signIn('badge@gettactic.com'); await E.call('POST', '/claims', { slug: 'tactic' }); const f = path.join(t.site, 'data/portal/listings/tactic.json'), l = JSON.parse(fs.readFileSync(f, 'utf8')), set = u => fs.writeFileSync(f, JSON.stringify({ ...l, data: { ...l.data, url: u } }));
+    set('http://127.0.0.1:8796/vendor-without'); let r = await E.call('POST', '/listings/tactic/badge-check', { url: 'http://127.0.0.1:8796/vendor-with' }); is(r, 200); assert.equal(r.d.found, false);
+    set('http://127.0.0.1:8796/vendor-with'); r = await E.call('POST', '/listings/tactic/badge-check', {}); assert.equal(r.d.found, true); set('http://127.0.0.1:8796/vendor-broken'); is(await E.call('POST', '/listings/tactic/badge-check', {}), 502);
+    fs.writeFileSync(f, JSON.stringify(l)); const page = (await E.call('GET', '/listings/tactic')).d; assert.equal(page.badge.check.found, 1); assert.ok(page.badge.list.length && page.badge.list[0].src.endsWith('/badges/tactic.svg')); const X = new Client(t.base); await X.signIn('v@stranger.test'); is(await X.call('POST', '/listings/tactic/badge-check', {}), 403);
   });
   await test('code emails are rate limited; pages carry security headers; dev box is local only', async () => {
     const r = []; for (let i = 0; i < 7; i++) r.push((await anon.call('POST', '/auth/code', { email: 'flood@x.test' })).status); assert.ok(r.includes(429), String(r));

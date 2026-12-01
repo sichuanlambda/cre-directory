@@ -2,14 +2,14 @@ import { HttpError, json, now, id, audit, isLocal, MIN, DAY } from './util.js';
 import { notify, admins } from './mail.js';
 import * as data from './data.js';
 import { commitFiles, fileExists, repoAccess } from './publish.js';
-import { syncPublished, uploadsFor, note as cleanNote } from './vendor.js';
+import { syncPublished, uploadsFor, adoptWork, carryOver, note as cleanNote } from './vendor.js';
 import { FIELDS, FIELD_KEYS, checkListing, checkField, diff, emailProvesDomain, hostOf, reviewFlags, same, slugify, validSlug } from '../shared/listing.mjs';
 
 const text = (v, max) => String(v ?? '').trim().slice(0, max);
 
 export async function queue(env, request) {
   await syncPublished(env, isLocal(env, request)).catch(e => console.log('sync', e.message));
-  const list = where => env.DB.prepare(`SELECT r.id, r.kind, r.slug, r.status, r.version, r.data, r.submitted_at, r.decided_at, r.reviewer_note, u.email FROM change_requests r LEFT JOIN users u ON u.id = r.user_id WHERE ${where}`).all()
+  const list = where => env.DB.prepare(`SELECT r.id, r.kind, r.slug, r.status, r.version, r.data, r.submitted_at, r.decided_at, r.reviewer_note, u.email, (SELECT COUNT(*) FROM audit_log l WHERE l.target = r.id AND l.action = 'update') AS updates FROM change_requests r LEFT JOIN users u ON u.id = r.user_id WHERE ${where}`).all()
     .then(x => x.results.map(r => ({ ...r, data: undefined, title: JSON.parse(r.data).title })));
   const [open, recent, claims, asks, old, stats] = await Promise.all([
     list("r.status IN ('submitted','approving','approved','failed') ORDER BY r.status = 'submitted' DESC, r.submitted_at LIMIT 100"),
@@ -40,7 +40,7 @@ export async function show(env, rid) {
     flags.unshift(created ? (months < 12 ? `Domain is under a year old (registered ${created}).` : `Domain registered ${created}.`) : 'Could not read the domain registration date; check WHOIS.');
     for (const p of idx.filter(p => p.domain === host || p.title.toLowerCase() === r.data.title.toLowerCase())) flags.unshift(`Possible duplicate of ${p.title} (/products/${p.slug}/).`);
   }
-  return json({ id: r.id, kind: r.kind, slug: r.slug || slugify(r.data.title), status: r.status, version: r.version, base: r.base, data: r.data, keys, flags, uploads, vendor_note: r.vendor_note, reviewer_note: r.reviewer_note, internal_note: r.internal_note, submitted_at: r.submitted_at, messages: messages.results, events: events.results, others: others.results, live: live && { logo: live.logo, screenshots: live.screenshots || [], pros: live.pros || [], cons: live.cons || [] }, email: r.email, name: r.name, user_id: r.user_id, commit_sha: r.commit_sha, review: r.review && JSON.parse(r.review) });
+  return json({ id: r.id, kind: r.kind, slug: r.slug || slugify(r.data.title), status: r.status, version: r.version, base: r.base, data: r.data, keys, flags, uploads, vendor_note: r.vendor_note, reviewer_note: r.reviewer_note, internal_note: r.internal_note, editing: !!r.work, proof: emailProvesDomain(r.email || '', host), submitted_at: r.submitted_at, messages: messages.results, events: events.results, others: others.results, live: live && { logo: live.logo, screenshots: live.screenshots || [], pros: live.pros || [], cons: live.cons || [] }, email: r.email, name: r.name, user_id: r.user_id, commit_sha: r.commit_sha, review: r.review && JSON.parse(r.review) });
 }
 
 export async function decide(env, request, admin, rid, body) {
@@ -53,8 +53,10 @@ export async function decide(env, request, admin, rid, body) {
   if (body.action === 'changes' || body.action === 'reject') {
     if (msg.length < 5) throw new HttpError(400, 'Write a short note; it is sent to the vendor.');
     const status = body.action === 'reject' ? 'rejected' : 'changes_requested';
-    const u = await set(status, ', reviewer_note = ?, decided_at = ?, decided_by = ?', msg, now(), admin.email);
+    // Unsent edits become the vendor's next draft, so they carry on from their latest words.
+    const u = await set(status, ", reviewer_note = ?, decided_at = ?, decided_by = ?, data = CASE WHEN ? AND work IS NOT NULL THEN json_extract(work, '$.data') ELSE data END, vendor_note = CASE WHEN ? AND work IS NOT NULL THEN json_extract(work, '$.vendor_note') ELSE vendor_note END, work = NULL, work_version = work_version + 1", msg, now(), admin.email, status === 'changes_requested' ? 1 : 0, status === 'changes_requested' ? 1 : 0);
     if (!u.meta.changes) throw new HttpError(409, 'Someone has already handled this one.');
+    await env.DB.batch(adoptWork(env, r.id));
     await audit(env, admin.id, status, r.id, msg);
     if (r.email) await notify(env, local, r.email, status === 'rejected' ? `About your ${r.data.title} submission` : `A change is needed on ${r.data.title}`,
       `Hi,\n\n${status === 'rejected' ? `We are not able to publish your submission for ${r.data.title}.` : `We looked at ${r.data.title} and need a change before it can go live.`}\n\n${msg}\n\n${status === 'rejected' ? '' : `Sign in to update it: ${new URL(request.url).origin}\n\n`}CRE Software Directory`);
@@ -104,7 +106,7 @@ export async function decide(env, request, admin, rid, body) {
   const c = checkListing(next, keys, r.base);
   if (!c.ok) throw new HttpError(400, 'Some fields need fixing.', { errors: c.errors });
   next = { ...next, ...c.value };
-  let { results: images } = await env.DB.prepare('SELECT * FROM uploads WHERE request_id = ? ORDER BY created_at').bind(r.id).all();
+  let { results: images } = await env.DB.prepare('SELECT * FROM uploads WHERE request_id = ? AND staged = 0 ORDER BY created_at').bind(r.id).all();
   if (Array.isArray(body.images)) { if (images.some(x => !body.images.includes(x.id))) review.declined.push('Some images'); images = images.filter(x => body.images.includes(x.id)); }
   if (!keys.length && !images.length) throw new HttpError(400, 'Nothing is left to publish.');
 
@@ -132,11 +134,15 @@ export async function decide(env, request, admin, rid, body) {
   await env.DB.prepare("UPDATE change_requests SET status = 'approved', commit_sha = ?, review = ?, reviewer_note = ?, decided_at = ?, decided_by = ?, updated_at = ? WHERE id = ? AND status = 'approving'")
     .bind(sha, JSON.stringify(review), msg, now(), admin.email, now(), r.id).run();
   await audit(env, admin.id, 'approve', r.id, sha);
-  // A new listing's submitter keeps it only if their email proves the domain; otherwise we decide.
+  // Read after the status changed, so an autosave that landed mid-approval is not lost.
+  const latest = await env.DB.prepare('SELECT work FROM change_requests WHERE id = ?').bind(r.id).first();
+  const draft = await carryOver(env, r, latest?.work ? JSON.parse(latest.work) : null, next, slug);
+  await env.DB.prepare('UPDATE change_requests SET work = NULL WHERE id = ?').bind(r.id).run();
+  // A new listing's submitter manages it if their email proves the domain, or if the reviewer says so.
   if (r.kind === 'new' && r.user_id) await env.DB.prepare("INSERT INTO listing_access (id, user_id, slug, status, method, note, created_at) VALUES (?,?,?,?,?,?,?) ON CONFLICT DO NOTHING")
-    .bind(id(), r.user_id, slug, emailProvesDomain(r.email, hostOf(next.url)) ? 'approved' : 'pending', 'submitted', 'Submitted the original listing.', now()).run();
+    .bind(id(), r.user_id, slug, emailProvesDomain(r.email, hostOf(next.url)) || body.grant === true ? 'approved' : 'pending', 'submitted', 'Submitted the original listing.', now()).run();
   if (review.declined.length && r.email) await notify(env, local, r.email, `Your ${next.title} update was approved in part`, `Hi,\n\nWe approved your update, apart from: ${review.declined.join(', ')}.\n${msg ? `\n${msg}\n` : ''}\nYou can reply or send another change: ${new URL(request.url).origin}/#r/${r.id}\n\nCRE Software Directory`);
-  return json({ ok: true, commit: sha, declined: review.declined });
+  return json({ ok: true, commit: sha, declined: review.declined, draft });
 }
 
 export async function decideClaim(env, request, admin, cid, body) {
@@ -239,7 +245,7 @@ export async function revoke(env, admin, aid) {
   const a = await env.DB.prepare("UPDATE listing_access SET status = 'denied', decided_at = ?, decided_by = ? WHERE id = ? RETURNING user_id, slug").bind(now(), admin.email, String(aid)).first();
   if (!a) throw new HttpError(404, 'Not found.');
   // Their open work on that listing goes back to a draft they can no longer send.
-  await env.DB.prepare("UPDATE change_requests SET status = 'draft', version = version + 1 WHERE user_id = ? AND slug = ? AND kind = 'edit' AND status = 'submitted'").bind(a.user_id, a.slug).run();
+  await env.DB.prepare("UPDATE change_requests SET status = 'draft', version = version + 1, work_version = work_version + 1 WHERE user_id = ? AND slug = ? AND kind = 'edit' AND status = 'submitted'").bind(a.user_id, a.slug).run();
   await audit(env, admin.id, 'revoke', a.slug, a.user_id);
   return json({ ok: true });
 }
@@ -272,6 +278,7 @@ export async function daily(env, at = new Date()) {
     env.DB.prepare("DELETE FROM uploads WHERE request_id IN (SELECT id FROM change_requests WHERE status = 'draft' AND updated_at < ?)").bind(old),
     env.DB.prepare("DELETE FROM change_requests WHERE status = 'draft' AND updated_at < ?").bind(old),
     env.DB.prepare('DELETE FROM invites WHERE created_at < ?').bind(now() - 60 * DAY),
+    env.DB.prepare('DELETE FROM stats_seen WHERE at < ?').bind(now() - 2 * DAY),
     // Images live in the repo once published; the private copies are not needed for long.
     env.DB.prepare("DELETE FROM uploads WHERE request_id IN (SELECT id FROM change_requests WHERE status IN ('published','rejected') AND updated_at < ?)").bind(now() - 90 * DAY),
   ]);

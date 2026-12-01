@@ -20,6 +20,7 @@ export async function start({ port = 8790, aux = 8791, siteUrl = 'http://127.0.0
   const server = http.createServer(async (req, res) => {
     const u = new URL(req.url, 'http://x'), send = (c, o) => { res.writeHead(c, { 'Content-Type': 'application/json' }); res.end(JSON.stringify(o)); };
     if (u.pathname.startsWith('/data/')) { const f = path.join(site, 'data/portal', path.normalize(u.pathname.slice(6))); if (!fs.existsSync(f)) return send(404, {}); res.writeHead(200, { 'Content-Type': 'application/json' }); return res.end(fs.readFileSync(f)); }
+    if (u.pathname.startsWith('/vendor-')) { res.writeHead(u.pathname === '/vendor-broken' ? 500 : 200, { 'Content-Type': 'text/html' }); return res.end(`<html><body>Hi ${u.pathname === '/vendor-with' ? `<a href="${siteUrl}/products/tactic/"><img src="${siteUrl}/badges/tactic.svg"></a>` : `<a href="${siteUrl}/products/tacticless/">no</a>`}</body></html>`); }
     const body = await new Promise(r => { const c = []; req.on('data', x => c.push(x)); req.on('end', () => r(c.length ? JSON.parse(Buffer.concat(c)) : {})); });
     const p = u.pathname.replace(/^\/gh\/repos\/[^/]+\/[^/]+/, '');
     if (gh.fail) return send(500, {});

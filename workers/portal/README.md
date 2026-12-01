@@ -1,32 +1,55 @@
 # Vendor portal
 
-Vendors sign in with a code sent to their email, claim or submit a listing, and propose changes.
-Nothing reaches the site until a reviewer approves it. It is a separate Cloudflare Worker from
-`cre-submit`, so the public form keeps working whatever happens here.
+Vendors sign in with a code sent to their email, then submit or manage their listing. Every change is
+reviewed before it goes live. It is a separate Cloudflare Worker from `cre-submit`, so the public form
+keeps working whatever happens here.
+
+## For vendors
+
+Built for one product per person. A second one is under Account.
+
+- **Overview:** what state the listing is in, the badge, the last 30 days, what is missing.
+- **Edit:** saves as they type. Changes go through review and the live listing stays up meanwhile. While
+  something is in review they can keep editing and send updates.
+- **Analytics:** listing views, clicks to their website, and visits from their own site, per day.
+- **Badge:** the code in several formats, and a check that it is on their homepage.
+- **Questions for our reviewers:** a private thread about one submission. Both sides get an email.
+- **Ask our editors:** for the parts we write (pros, cons, guides).
+
+## For reviewers (`/admin`)
+
+Queue, access requests, editorial requests, the old form's submissions, people, activity and health.
+Approve all or some of the fields and images, fix the wording first, ask for changes, or decline.
 
 ## How a change reaches the site
 
-    vendor saves a draft  ->  sends for review (locked)  ->  reviewer sees live vs proposed
-      ->  ask for changes / decline (vendor is emailed)
+    vendor sends for review (a working copy keeps their later edits apart)
+      ->  reviewer sees live vs proposed, for exactly what was sent
       ->  approve: one commit adds data/portal/approved/<id>.json and any images
             ->  Build workflow: scripts/portal-apply.mjs checks it again and merges it, then build.js
             ->  vendor is emailed that it is live, with the listing and badge links
+            ->  anything they had not sent yet becomes their next draft
 
-- **Vendors can propose:** name, website, descriptions, categories, audience, pricing, features,
-  integrations, company facts, logo and screenshots. The list is `FIELDS` in `shared/listing.mjs`.
+- **Vendors can propose:** the fields in `FIELDS` in `shared/listing.mjs`, a logo and screenshots.
 - **Only we write:** pros, cons, rankings, Featured placement, verification, status, page address.
-- **Access:** an email on the listing's own domain gets edit access at once (edits are still
-  reviewed). Everyone else waits for a reviewer. Free mail and builder hosts never count as proof.
+- **Access:** an email on the listing's own domain gets edit access at once. Everyone else waits for a
+  reviewer. Free mail and builder hosts never count as proof.
 - **New listings** need an independent source plus at least two pros and two cons from the reviewer.
-- **Approvals apply to the version that was on screen.** If the vendor or the live listing changes
-  in between, the approval is refused and the reviewer sees the new comparison.
-- `js/app.js` prints product text without escaping, so `< > \`` and hidden characters are refused when
-  saving, when approving and again when publishing. Do not loosen this without fixing `js/app.js`.
+- **An approval covers the version that was on screen.** If the vendor sends an update or the live
+  listing changes first, it is refused and the reviewer sees the new comparison.
+- `js/app.js` makes product text safe where data loads, and the portal refuses `< > \`` and hidden
+  characters when saving, approving and publishing. Keep both.
+
+## Analytics
+
+`js/listing-stats.js` runs on listing pages only when `data/site.json` has a portal address. A view counts
+once a person has spent a few seconds on the page and done something, once a day. No cookies, nothing about
+visitors is stored. Numbers start the day the portal goes live.
 
 ## Try it locally
 
-    node workers/portal/test/preview.mjs    # portal :8790, site :8792, mail at :8790/dev/outbox
-    node workers/portal/test/e2e.mjs        # full test run
+    node workers/portal/test/preview.mjs --seed   # portal :8790, site :8792, mail at :8790/dev/outbox
+    node workers/portal/test/e2e.mjs              # full test run, also on every pull request
 
 Both use a scratch copy and a stand-in GitHub. Reviewer sign-in is admin@cresoftware.test.
 
@@ -34,22 +57,16 @@ Both use a scratch copy and a stand-in GitHub. Reviewer sign-in is admin@cresoft
 
 Needs an email sender that can send from a domain we control (Resend, with its DNS records added).
 
-    cd workers/portal
-    npx wrangler login
-    npx wrangler d1 migrations apply cre-submissions --remote
-    openssl rand -hex 32 | npx wrangler secret put AUTH_SECRET
-    npx wrangler secret put ADMIN_EMAILS      # reviewers, comma separated
-    npx wrangler secret put GITHUB_TOKEN      # fine-grained, this repo only, Contents read and write
-    npx wrangler secret put RESEND_API_KEY
-    npx wrangler secret put MAIL_FROM         # CRE Software Directory <listings@...>
-    npx wrangler secret put MAIL_REPLY_TO     # optional: an inbox that receives mail
-    npx wrangler deploy
+    ./workers/portal/setup.sh
 
-Without the email settings the portal answers "Email is not set up yet" and nobody can sign in.
-To stop it: `npx wrangler delete --name cre-portal`. The site and its data are not affected.
+It signs in to Cloudflare, adds the tables, deploys, and asks for each secret. Then open `/admin`, check
+Health, try one edit, and put the address in `data/site.json` in a pull request. That switches on the links
+from product pages, the footer and the submit page, and the counter.
+
+To stop it: empty `portal_url`, then `npx wrangler delete --name cre-portal`. The site is not affected.
 
 ## Records
 
-Accounts and drafts live in the private D1 database `cre-submissions`, next to the old `submissions`
-table. The repo only ever receives listing facts: no emails, names or notes. People can delete their
-account from the portal. `audit_log` keeps who decided what, by account id.
+Accounts, drafts and counts live in the private D1 database `cre-submissions`, next to the old
+`submissions` table. The repo only ever receives listing facts: no emails, names or notes. People can
+download their information or delete their account. `/privacy` says what is kept and for how long.

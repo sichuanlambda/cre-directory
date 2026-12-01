@@ -5,6 +5,7 @@ import * as auth from './auth.js';
 import * as vendor from './vendor.js';
 import * as admin from './admin.js';
 import { shell, privacy } from './pages.js';
+import { collect } from './stats.js';
 import { FIELDS, IMAGE_LIMITS } from '../shared/listing.mjs';
 
 async function body(request) {
@@ -32,6 +33,8 @@ async function api(request, env, url) {
   if (m === 'GET' && p === '/duplicates') return vendor.duplicates(env, url);
   if (seg[0] === 'listings' && seg[1]) {
     if (m === 'GET' && seg.length === 2) return vendor.listingPage(env, user, seg[1]);
+    if (m === 'GET' && seg[2] === 'stats') return vendor.listingStats(env, user, seg[1], url);
+    if (m === 'POST' && seg[2] === 'badge-check') { await body(request); return vendor.badgeCheck(env, request, user, seg[1]); }
     if (m === 'POST' && seg[2] === 'invites') return vendor.invite(env, request, user, seg[1], await body(request));
     if (m === 'POST' && seg[2] === 'requests') return vendor.ask(env, request, user, seg[1], await body(request));
     if (m === 'DELETE' && seg[2] === 'access') return vendor.leave(env, user, seg[1]);
@@ -43,6 +46,7 @@ async function api(request, env, url) {
     const rid = seg[1];
     if (seg.length === 2) { if (m === 'GET') return vendor.getRequest(env, user, rid); if (m === 'PUT') return vendor.saveRequest(env, user, rid, await body(request)); if (m === 'DELETE') return vendor.removeRequest(env, user, rid); }
     if (m === 'POST' && seg[2] === 'submit') return vendor.submitRequest(env, request, user, rid, await body(request));
+    if (m === 'POST' && seg[2] === 'discard') return vendor.discard(env, user, rid, await body(request));
     if (m === 'POST' && seg[2] === 'withdraw') return vendor.withdraw(env, user, rid, await body(request));
     if (m === 'POST' && seg[2] === 'messages') return vendor.postMessage(env, request, user, rid, await body(request));
     if (m === 'POST' && seg[2] === 'uploads') return vendor.upload(env, request, user, rid, url);
@@ -79,6 +83,7 @@ export default {
     try {
       if (url.pathname.startsWith('/api/')) return await api(request, env, url);
       if (url.pathname === '/dev/outbox' && isLocal(env, request)) return json((await env.DB.prepare('SELECT * FROM dev_outbox ORDER BY id DESC LIMIT 40').all()).results);
+      if (url.pathname === '/t') return request.method === 'POST' ? await collect(env, request) : new Response(null, { status: 405 });
       if (url.pathname === '/healthz') return new Response('ok', { headers: { 'Cache-Control': 'no-store' } });
       if (request.method === 'GET' && (url.pathname === '/' || url.pathname === '/admin')) return new Response(shell(url.pathname === '/admin' ? 'admin' : 'portal', env), { headers: pageHeaders(env) });
       if (request.method === 'GET' && url.pathname === '/privacy') return new Response(privacy(env), { headers: pageHeaders(env) });
