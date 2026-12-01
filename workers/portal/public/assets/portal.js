@@ -107,15 +107,20 @@ function stateBar(r, live) {
 const amp = t => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 const html = b => `<a href="${SITE}/products/${cur.slug}/" title="${amp(cur.title)} on CRE Software Directory"><img src="${b.src}" alt="${amp(b.alt)}"${b.w ? ` width="${b.w}"` : ''} height="44"></a>`;
 const copy = async (text, label = 'Code copied') => { try { await navigator.clipboard.writeText(text); } catch { const t = h('textarea', {}); t.value = text; document.body.append(t); t.select(); document.execCommand('copy'); t.remove(); } toast(label); };
+const tierOf = b => (b.tier === 1 ? 'No. 1' : `Top ${b.tier || b.of}`);
+const unlocked = l => l.badge.list.filter(b => b.kind === 'top');
+// "New" until they have seen the badge page once.
+const seenBadges = { key: () => 'cre-badges-' + cur.slug, get() { try { return JSON.parse(localStorage.getItem(this.key()) || '[]'); } catch { return []; } }, set(l) { try { localStorage.setItem(this.key(), JSON.stringify(l)); } catch { /* private window */ } } };
 function badgeBox(l, full) {
-  const best = l.badge.list[0], on = l.badge.check?.found, box = h('div', { class: 'badgebox' + (on ? ' done' : '') });
+  const best = l.badge.list[0], won = unlocked(l), on = l.badge.check?.found, box = h('div', { class: 'badgebox' + (on ? ' done' : '') });
   const check = button(on ? 'Check again' : 'I added it, check my site', 'ghost', async () => { const r = await api('POST', `/listings/${cur.slug}/badge-check`, {}); if (r.found) { toast('Found it. Nice!'); route(); } else throw new Error(`Not on ${r.page} yet. We look at your homepage, so put it there, in the footer for example.`); });
-  box.append(h('h2', {}, on ? 'Your badge is on your site' : best.kind === 'top' ? `You are a top ${best.of} pick. Show it.` : 'Show buyers you are listed'), h('p', {}, on ? `We found it on ${l.badge.check.page} on ${when(l.badge.check.checked_at)}.` : best.kind === 'top' ? `Our ${best.guide} guide ranks you. Put this badge on your site and buyers can read why.` : 'Put this badge on your homepage. It links to your profile here.'),
-    h('div', { class: 'show' }, h('img', { src: best.src, alt: best.alt })), h('div', { class: 'acts' }, button('Copy badge code', 'primary', () => copy(html(best))), check, !full && h('a', { class: 'link', href: '#badge' }, 'All formats')), h('p', { class: 'small' }, 'Paste the code into your site, most often the footer. No scripts and no cookies.'));
+  box.append(won.length ? h('span', { class: 'ribbon' }, won.length === 1 ? 'Badge unlocked' : `${won.length} badges unlocked`) : '', h('h2', {}, on ? 'Your badge is on your site' : won.length ? `You are ${best.tier === 1 ? 'No. 1' : `a ${tierOf(best)} pick`} in ${best.guide}` : 'Show buyers you are listed'),
+    h('p', {}, on ? `We found it on ${l.badge.check.page} on ${when(l.badge.check.checked_at)}.` : won.length ? 'Our editors rank you in this guide. Put the badge on your homepage and buyers can read why.' : 'Put this badge on your homepage. It links to your profile here.'),
+    h('div', { class: 'show' }, h('img', { src: best.src, alt: best.alt })), h('div', { class: 'acts' }, button('Copy badge code', 'primary', () => copy(html(best))), check, !full && h('a', { class: 'link', href: '#badge' }, won.length > 1 ? `See all ${won.length + 1} badges` : 'All formats')), h('p', { class: 'small' }, 'Paste the code into your site, most often the footer. No scripts and no cookies.'));
   return box;
 }
-const change = (a, b) => { if (b == null || (!a && !b)) return null; const d = a - b; return h('span', { class: d > 0 ? 'up' : d < 0 ? 'down' : '' }, d === 0 ? 'same as before' : `${d > 0 ? '+' : ''}${d} on the period before`); };
-const tiles = s => { const rate = s.total.views ? Math.round((1000 * s.total.clicks) / s.total.views) / 10 + '%' : 'n/a'; return h('div', { class: 'tiles' }, [['Listing views', s.total.views, s.previous?.views], ['Clicks to your site', s.total.clicks, s.previous?.clicks], ['Click rate', rate, null]].map(([a, b, c]) => h('div', { class: 'tile' }, h('span', {}, a), h('b', {}, b), typeof c === 'number' ? change(b, c) : null))); };
+const change = (a, b) => { if (b == null || (!a && !b)) return null; const d = a - b; return h('span', { class: d > 0 ? 'up' : d < 0 ? 'down' : '' }, d === 0 ? 'same as before' : `${d > 0 ? '+' : ''}${d.toLocaleString()} on the period before`); };
+const tiles = (s, rate) => h('div', { class: 'tiles' + (rate ? ' four' : '') }, [['Impressions', s.total.impressions, s.previous?.impressions], ['Listing views', s.total.views, s.previous?.views], ['Clicks to your site', s.total.clicks, s.previous?.clicks], ...(rate ? [['Click rate', s.total.views ? Math.round((1000 * s.total.clicks) / s.total.views) / 10 + '%' : 'n/a', null]] : [])].map(([a, b, c]) => h('div', { class: 'tile' }, h('span', {}, a), h('b', {}, typeof b === 'number' ? b.toLocaleString() : b), typeof c === 'number' ? change(b, c) : null)));
 
 async function overview() {
   if (cur.isNew) return overviewNew();
@@ -123,7 +128,7 @@ async function overview() {
   const last = cur.last && Date.now() - cur.last.updated_at < 14 * 864e5 ? cur.last : null;
   render(h('div', { class: 'row' }, h('div', { class: 'row grow' }, logoOf(l.logo, l.title), h('div', { class: 'grow' }, h('h1', {}, l.title), h('span', { class: 'small muted' }, l.updated ? `Live, last updated ${when(l.updated)}` : 'Live'))), h('div', { class: 'acts' }, h('a', { class: 'btn', href: `${SITE}/products/${cur.slug}/`, target: '_blank', rel: 'noopener' }, 'View live page'), h('a', { class: 'btn primary', href: '#edit' }, 'Edit listing'))),
     stateBar(r || last, true),
-    h('div', { class: 'duo' }, badgeBox(l), h('div', { class: 'card' }, h('div', { class: 'row head' }, h('h2', { class: 'grow' }, 'Last 30 days'), h('a', { class: 'small', href: '#analytics' }, 'Analytics')), tiles(l.stats), h('p', { class: 'hint gap' }, l.stats.since ? (l.stats.total.badge ? `${l.stats.total.badge} ${l.stats.total.badge === 1 ? 'visit' : 'visits'} came from your own site.` : 'A badge on your site brings your visitors here too.') : 'Counting starts with your next visitor.'), h('div', { class: 'gap' }), h('h3', {}, 'What buyers would miss'), meter(l.complete), l.complete.missing.length ? h('ul', { class: 'todo' }, l.complete.missing.slice(0, 5).map(x => h('li', {}, x))) : h('p', { class: 'small gap' }, 'Nothing obvious. Nice.'))),
+    h('div', { class: 'duo' }, badgeBox(l), h('div', { class: 'card' }, h('div', { class: 'row head' }, h('h2', { class: 'grow' }, 'Last 4 weeks'), h('a', { class: 'small', href: '#analytics' }, 'Analytics')), tiles(l.stats), h('p', { class: 'hint gap' }, l.stats.since ? (l.stats.total.badge ? `${l.stats.total.badge} ${l.stats.total.badge === 1 ? 'visit' : 'visits'} came from your own site.` : 'A badge on your site brings your visitors here too.') : 'Counting starts with your next visitor.'), h('div', { class: 'gap' }), h('h3', {}, 'What buyers would miss'), meter(l.complete), l.complete.missing.length ? h('ul', { class: 'todo' }, l.complete.missing.slice(0, 5).map(x => h('li', {}, x))) : h('p', { class: 'small gap' }, 'Nothing obvious. Nice.'))),
     h('div', { class: 'gap' }), askBox(l), peopleBox(l));
 }
 function askBox(l) {
@@ -141,25 +146,31 @@ async function overviewNew() {
 }
 
 async function analytics() {
-  let n = 30; const body = h('div'), seg = h('div', { class: 'seg', role: 'group', 'aria-label': 'Period' });
+  let n = 12; const body = h('div'), seg = h('div', { class: 'seg', role: 'group', 'aria-label': 'Period' });
+  const pageName = p => { const x = p.replace(/\/$/, '').split('/').filter(Boolean), t = (x.at(-1) || '').replace(/\.html$/, '').replace(/-/g, ' '); return { categories: `${t} category`, guides: `${t} guide`, alternatives: `${t} alternatives`, compare: t, products: `${t} listing`, integrations: `${t} integrations`, 'starter-stacks': `${t} stack` }[x[0]] || t || 'home page'; };
   const draw = async () => {
-    seg.replaceChildren(...[7, 30, 90].map(d => h('button', { type: 'button', 'aria-pressed': String(d === n), onclick: () => { n = d; draw(); } }, `${d} days`)));
-    const s = await api('GET', `/listings/${cur.slug}/stats?days=${n}`), none = !s.total.views && !s.total.clicks;
-    body.replaceChildren(...[h('div', { class: 'card gap' }, tiles(s), s.total.badge > 0 && h('p', { class: 'hint gap' }, `${s.total.badge} of these views came from your own site, usually through your badge.`)),
+    seg.replaceChildren(...[4, 12, 26].map(d => h('button', { type: 'button', 'aria-pressed': String(d === n), onclick: () => { n = d; draw(); } }, `${d} weeks`)));
+    const s = await api('GET', `/listings/${cur.slug}/stats?weeks=${n}`), none = !s.total.views && !s.total.clicks && !s.total.impressions;
+    body.replaceChildren(...[h('div', { class: 'card gap' }, tiles(s, true), s.total.badge > 0 && h('p', { class: 'hint gap' }, `${s.total.badge} of these views came from your own site, usually through your badge.`)),
       none && h('div', { class: 'state' }, h('div', { class: 'grow' }, h('b', {}, s.since ? 'No visits in this period' : 'Counting has just started'), h('p', { class: 'small' }, 'A badge on your site and a complete listing both help.')), h('div', { class: 'acts' }, h('a', { class: 'btn primary', href: '#badge' }, 'Get your badge'))),
-      h('div', { class: 'card gap' }, h('h2', {}, 'Listing views per day'), bars(s.days, 'views', 'Views')), h('div', { class: 'card' }, h('h2', {}, 'Clicks to your website per day'), bars(s.days, 'clicks', 'Clicks')),
-      fold('See the numbers', h('div', { class: 'scroll' }, h('table', {}, h('thead', {}, h('tr', {}, ['Day', 'Views', 'Clicks to your site', 'From your site'].map(x => h('th', {}, x)))), h('tbody', {}, [...s.days].reverse().map(d => h('tr', {}, [d.day, d.views, d.clicks, d.badge].map(x => h('td', {}, x)))))))),
-      h('p', { class: 'hint' }, `A view counts once someone spends a few seconds on your listing, once per person per day. Automated visits are left out, so these are lower than raw page loads.${s.since ? ` Counting began ${when(s.since)}.` : ''} Days are in UTC.`)].filter(Boolean));
+      h('div', { class: 'card gap' }, h('h2', {}, 'Impressions per week'), bars(s.weeks, 'impressions', 'Impressions'), h('p', { class: 'hint gap' }, `Views of the ${s.pages} pages you appear on, such as category lists, guides and comparisons.`, s.places.length ? [' Most seen on: ', s.places.slice(0, 3).map((p, i) => [i ? ', ' : '', h('a', { href: SITE + p.path, target: '_blank', rel: 'noopener' }, pageName(p.path))]), '.'] : '')),
+      h('div', { class: 'card' }, h('h2', {}, 'Listing views per week'), bars(s.weeks, 'views', 'Views')), h('div', { class: 'card' }, h('h2', {}, 'Clicks to your website per week'), bars(s.weeks, 'clicks', 'Clicks')),
+      h('p', { class: 'hint gap' }, `A view counts once someone spends a few seconds on a page, once per person per day. Automated visits are left out, so these are lower than raw page loads. Each bar is seven days.${s.since ? ` Counting began ${when(s.since)}.` : ''}`)].filter(Boolean));
   };
-  render(h('div', { class: 'row' }, h('div', { class: 'grow' }, h('h1', {}, 'Analytics'), h('p', { class: 'lead' }, `How buyers find and leave ${cur.title}.`)), seg), body);
+  render(h('div', { class: 'row' }, h('div', { class: 'grow' }, h('h1', {}, 'Analytics'), h('p', { class: 'lead' }, `How buyers find ${cur.title} and click through.`)), seg), body);
   await draw();
 }
 async function badgePage() {
-  const l = await api('GET', '/listings/' + cur.slug), page = `${SITE}/products/${cur.slug}/`;
+  const l = await api('GET', '/listings/' + cur.slug), page = `${SITE}/products/${cur.slug}/`, won = unlocked(l), listed = l.badge.list.find(b => b.kind === 'listed'), old = seenBadges.get();
   const block = (t, v) => { const a = h('textarea', { rows: 2, readOnly: true, 'aria-label': t }); a.value = v; return h('div', { class: 'gap' }, h('div', { class: 'row' }, h('b', { class: 'grow small' }, t), button('Copy', 'sm', () => copy(v, 'Copied'))), a); };
-  render(h('h1', {}, 'Your badge'), h('p', { class: 'lead' }, 'It links buyers to your profile. Most companies put it in the footer or next to customer logos.'), h('div', { class: 'gap' }), badgeBox(l, true),
-    l.badge.list.map(b => h('div', { class: 'card gap' }, h('div', { class: 'row' }, h('div', { class: 'grow' }, h('h3', {}, b.kind === 'top' ? `Top ${b.of}` : 'Listed'), h('p', { class: 'small muted' }, b.kind === 'top' ? `You are number ${b.rank} of ${b.of} in our ${b.guide} guide.` : 'For every listed product.')), h('img', { src: b.src, alt: b.alt, height: 44 })), block('HTML, for your website', html(b)), block('Markdown, for a README or docs', `[![${b.alt}](${b.src})](${page})`), block('Image address', b.src))),
-    h('p', { class: 'hint gap' }, 'The image updates by itself if your category or ranking changes.'));
+  const formats = b => h('details', { class: 'q' }, h('summary', {}, 'All formats'), block('HTML, for your website', html(b)), block('Markdown, for a README or docs', `[![${b.alt}](${b.src})](${page})`), block('Image address', b.src));
+  const card = (b, title, why) => h('div', { class: 'card won' + (b.tier === 1 ? ' gold' : '') }, h('div', { class: 'row topline' }, h('div', { class: 'grow' }, h('h3', {}, title, b.kind === 'top' && old.length && !old.includes(b.src) ? h('span', { class: 'chip ok' }, 'New') : null), h('p', { class: 'small muted' }, why)), button('Copy code', 'sm', () => copy(html(b)))), h('div', { class: 'shelf' }, h('img', { src: b.src, alt: b.alt })), formats(b));
+  render(h('h1', {}, won.length ? 'Your badges' : 'Your badge'), h('p', { class: 'lead' }, 'Each one links buyers to your profile. Most companies put it in the footer or next to customer logos.'), h('div', { class: 'gap' }), badgeBox(l, true),
+    won.length > 0 && [h('h2', {}, `Unlocked (${won.length})`), h('p', { class: 'small muted' }, 'You earned these by being ranked in our guides. They are only given to products that are.'), h('div', { class: 'shelves gap' }, won.map(b => card(b, `${tierOf(b)} in ${b.guide}`, ['Ranked ', String(b.rank), ' of ', String(b.of), ' in ', h('a', { href: b.page, target: '_blank', rel: 'noopener' }, 'this guide'), '.'])))],
+    listed && [h('h2', {}, won.length ? 'Also yours' : 'Listed'), h('div', { class: 'shelves' }, card(listed, 'Listed', 'For every product in the directory.'))],
+    h('div', { class: 'card locked gap' }, h('h3', {}, won.length ? 'Unlock more' : 'Unlock a ranked badge'), h('p', { class: 'small' }, 'No. 1, Top 3, Top 5 and Top 10 badges unlock when our editors rank you in a guide. There is one for each guide. Nobody can buy a ranking, but you can ask us to look at you for one.'), h('div', { class: 'acts gap' }, h('a', { class: 'btn sm', href: '#' }, 'Ask our editors'))),
+    h('p', { class: 'hint gap' }, 'Images update by themselves. If you leave a guide, that badge turns into your Listed badge.'));
+  seenBadges.set(l.badge.list.map(b => b.src));
 }
 
 function account(all) {

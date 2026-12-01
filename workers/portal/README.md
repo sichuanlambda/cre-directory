@@ -11,8 +11,10 @@ Built for one product per person. A second one is under Account.
 - **Overview:** what state the listing is in, the badge, the last 30 days, what is missing.
 - **Edit:** saves as they type. Changes go through review and the live listing stays up meanwhile. While
   something is in review they can keep editing and send updates.
-- **Analytics:** listing views, clicks to their website, and visits from their own site, per day.
-- **Badge:** the code in several formats, and a check that it is on their homepage.
+- **Analytics:** impressions, listing views and clicks to their website, per week. An impression is a view of
+  any page the product appears on (`data/portal/refs.json`, written by the build).
+- **Badges:** Listed, plus one unlocked for every guide that ranks them (No. 1, Top 3, Top 5, Top 10), with a
+  check that one is on their homepage.
 - **Questions for our reviewers:** a private thread about one submission. Both sides get an email.
 - **Ask our editors:** for the parts we write (pros, cons, guides).
 
@@ -42,7 +44,7 @@ Approve all or some of the fields and images, fix the wording first, ask for cha
 
 ## Analytics
 
-`js/listing-stats.js` runs on listing pages only when `data/site.json` has a portal address. A view counts
+`js/listing-stats.js` runs on the site only when `data/site.json` has a portal address. A view counts
 once a person has spent a few seconds on the page and done something, once a day. No cookies, nothing about
 visitors is stored. Numbers start the day the portal goes live.
 
