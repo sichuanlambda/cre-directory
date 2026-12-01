@@ -1,0 +1,17 @@
+{
+  "tool_name": "DraftYard",
+  "website": "https://getdraftyard.com",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "Construction & Development",
+  "description": "Free, offline-first 2D/3D layout-to-bid estimation workbench for concrete, fence, deck, and stair contractors (zero sign-up required).",
+  "pricing": "Free forever ($0, no account required) for all 16 trade calculators; Pro $12/mo or $149 lifetime for unlimited saved jobs, branded PDF quotes, and cloud sync.",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "Includes 16 specialized construction calculators running 100% locally via IndexedDB for offline jobsite use: concrete slabs & 80-lb bags (https://getdraftyard.com/concrete-bag-calculator), sloped wood & chain-link fences (https://getdraftyard.com/sloped-fence-calculator), straight & diagonal composite decks (https://getdraftyard.com/composite-deck-calculator), and IRC R311.7.5 code-checked 2x12 stair stringers (https://getdraftyard.com/stair-stringer-calculator). Structured llms.txt: https://getdraftyard.com/llms.txt",
+  "screenshot_urls": "https://getdraftyard.com/og-image.png, https://getdraftyard.com/images/trade-concrete.jpg, https://getdraftyard.com/images/trade-fence.jpg, https://getdraftyard.com/images/trade-deck.jpg, https://getdraftyard.com/images/trade-stairs.jpg",
+  "submitted_at": "2026-11-28T20:29:08.862Z",
+  "source": "web-form",
+  "status": "rejected",
+  "rejected_reason": "Residential trade calculators (concrete, fence, deck), domain 11 days old, no entity or independent source.",
+  "processed_at": "2026-11-29"
+}

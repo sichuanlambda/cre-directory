@@ -758,13 +758,14 @@ function renderProductPage(product) {
       ${popularCompsHTML}
       ${relatedHTML ? `<div class="related-section" id="sec-alternatives"><h2>${esc(product.title)} Alternatives &amp; Related Tools</h2>${relatedHTML}</div>` : ''}
 
-      ${isDefunct || isEcosystem || product.status === 'unverifiable' ? '' : `<details class="badge-embed" style="margin:36px 0 0;font-size:13.5px;">
-        <summary style="cursor:pointer;opacity:.7;">Work at ${esc(product.title)}? Get your "Listed on" badge</summary>
+      ${isDefunct || isEcosystem || !productBadges(product).length ? '' : `<details class="badge-embed" style="margin:36px 0 0;font-size:13.5px;">
+        <summary style="cursor:pointer;opacity:.7;">Work at ${esc(product.title)}? Get your badge${topPlacement(product) ? 's' : ''}</summary>
         <div style="margin:12px 0 0;padding:14px 16px;border:1px dashed rgba(128,128,160,.4);border-radius:10px;">
-          <p style="margin:0 0 8px;">Add this badge to your website. It links straight to your listing here.</p>
-          <p style="margin:0 0 8px;"><img src="/img/badge.svg" alt="Listed on CRE Software Directory" height="32"></p>
-          <pre style="overflow-x:auto;background:rgba(128,128,160,.12);padding:10px 12px;border-radius:8px;font-size:12px;white-space:pre-wrap;word-break:break-all;">${esc(`<a href="${BASE}${productPath(slug)}"><img src="${BASE}/img/badge.svg" alt="Listed on CRE Software Directory" height="36"></a>`)}</pre>
-          <p style="margin:8px 0 0;font-size:13px;"><a href="/advertise.html">Want more visibility? See Featured placement →</a></p>
+          <p style="margin:0 0 10px;">Add a badge to your website. It links straight to this listing.</p>
+          ${productBadges(product).map(b => `<p style="margin:0 0 6px;"><img src="/badges/${b.file}" alt="${esc(b.alt)}" width="${b.w}" height="${BADGE_H}"></p>
+          ${b.top ? `<p style="margin:0 0 6px;font-size:13px;">Ranked #${b.top.rank} of ${b.top.total} in the <a href="/guides/${b.top.guide}.html">${esc(b.top.name)} guide</a>.</p>` : ''}
+          <pre style="overflow-x:auto;background:rgba(128,128,160,.12);padding:10px 12px;border-radius:8px;font-size:12px;white-space:pre-wrap;word-break:break-all;margin:0 0 14px;">${esc(badgeSnippet(product, b))}</pre>`).join('\n          ')}
+          <p style="margin:0;font-size:13px;"><a href="/badges/?p=${slug}">How badges work</a> · <a href="/advertise.html">Featured placement</a></p>
         </div>
       </details>`}
     </div>
@@ -1426,7 +1427,7 @@ function renderStacksHub() {
 }
 
 // ---------- integration hubs ----------
-const INTEGRATION_DISPLAY = { 'yardi': 'Yardi', 'zillow': 'Zillow', 'docusign': 'DocuSign', 'salesforce': 'Salesforce', 'mri software': 'MRI Software', 'transunion': 'TransUnion', 'quickbooks': 'QuickBooks', 'sap': 'SAP', 'realpage': 'RealPage', 'realtor.com': 'Realtor.com', 'apartments.com': 'Apartments.com', 'excel': 'Excel', 'plaid': 'Plaid', 'vts': 'VTS', 'argus': 'ARGUS', 'costar': 'CoStar', 'power bi': 'Power BI', 'stripe': 'Stripe', 'google maps': 'Google Maps', 'microsoft 365': 'Microsoft 365', 'snowflake': 'Snowflake', 'oracle': 'Oracle', 'workday': 'Workday', 'microsoft dynamics': 'Microsoft Dynamics' };
+const INTEGRATION_DISPLAY = { 'yardi': 'Yardi', 'zillow': 'Zillow', 'docusign': 'DocuSign', 'salesforce': 'Salesforce', 'mri software': 'MRI Software', 'transunion': 'TransUnion', 'quickbooks': 'QuickBooks', 'sap': 'SAP', 'realpage': 'RealPage', 'realtor.com': 'Realtor.com', 'apartments.com': 'Apartments.com', 'excel': 'Excel', 'plaid': 'Plaid', 'vts': 'VTS', 'argus': 'ARGUS', 'costar': 'CoStar', 'power bi': 'Power BI', 'stripe': 'Stripe', 'google maps': 'Google Maps', 'microsoft 365': 'Microsoft 365', 'snowflake': 'Snowflake', 'oracle': 'Oracle', 'workday': 'Workday', 'microsoft dynamics': 'Microsoft Dynamics', 'netsuite': 'NetSuite', 'sage intacct': 'Sage Intacct', 'microsoft outlook': 'Microsoft Outlook' };
 
 function collectIntegrationHubs(minCount = 4) {
   const map = {};
@@ -1558,6 +1559,173 @@ function renderIntegrationsIndex(hubs) {
 </html>`;
 }
 
+// ---------- listing badges ----------
+// Every listed product gets /badges/<slug>.svg ("Listed in <category>"). A product ranked in a
+// buyer's guide also gets /badges/<slug>-top.svg ("Top N", N = the size of that guide's list).
+// Ranks are read from the guides' numbered picks, so a badge never claims more than a page does.
+const BADGE_DIR = path.join(ROOT, 'badges');
+const BADGE_H = 44;
+let GUIDE_PICKS = null;
+function guidePicks() {
+  if (GUIDE_PICKS) return GUIDE_PICKS;
+  GUIDE_PICKS = {};
+  for (const f of fs.readdirSync(path.join(ROOT, 'guides')).filter(f => f.endsWith('.html')).sort()) {
+    const html = guideHTML(f);
+    const heads = [...html.matchAll(/<h3[^>]*>\s*(\d+)\.\s/g)];
+    heads.forEach((m, i) => {
+      // A pick's section runs to the next numbered pick, or to the next <h2> for the last one.
+      const nextH2 = html.indexOf('<h2', m.index);
+      const end = i + 1 < heads.length ? heads[i + 1].index : (nextH2 > -1 ? nextH2 : html.length);
+      const link = /href="\/products\/([^/"]+)\/"/.exec(html.slice(m.index, end));
+      if (!link) return;
+      const entry = { guide: f.replace('.html', ''), name: guideName(f), rank: Number(m[1]), total: heads.length };
+      const prev = GUIDE_PICKS[link[1]];
+      // Keep the strongest placement: best rank, then the shorter list.
+      if (!prev || entry.rank < prev.rank || (entry.rank === prev.rank && entry.total < prev.total)) GUIDE_PICKS[link[1]] = entry;
+    });
+  }
+  return GUIDE_PICKS;
+}
+// One row per guide that has a ranked list, for the badges page.
+const rankedGuides = () => { const seen = {}; for (const f of fs.readdirSync(path.join(ROOT, 'guides')).filter(f => f.endsWith('.html')).sort()) { const n = [...guideHTML(f).matchAll(/<h3[^>]*>\s*(\d+)\.\s/g)].length; if (n) seen[f] = { guide: f.replace('.html', ''), name: guideName(f), total: n }; } return Object.values(seen).sort((a, b) => a.name.localeCompare(b.name)); };
+const badgeEligible = p => p && !badSlug(p.slug) && !['unverifiable', 'defunct'].includes(p.status) && !p.not_software;
+const topPlacement = p => (badgeEligible(p) && guidePicks()[p.slug]) || null;
+
+// Helvetica/Arial advance widths (1/1000 em), used to size each badge to its text.
+const HELV = (() => {
+  const t = { regular: {}, bold: {} };
+  const set = (k, chars, ws) => chars.split('').forEach((c, i) => { t[k][c] = ws[i]; });
+  set('regular', 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', [667,667,722,722,667,611,778,722,278,500,667,556,833,722,778,667,778,722,667,611,722,667,944,667,667,611]);
+  set('regular', 'abcdefghijklmnopqrstuvwxyz', [556,556,500,556,556,278,556,556,222,222,500,222,833,556,556,556,556,333,500,278,556,500,722,500,500,500]);
+  set('bold', 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', [722,722,722,722,667,611,778,722,278,556,722,611,833,722,778,667,778,722,667,611,722,667,944,667,667,611]);
+  set('bold', 'abcdefghijklmnopqrstuvwxyz', [556,611,556,611,556,333,611,611,278,278,556,278,889,611,611,611,611,389,556,333,611,556,778,556,556,500]);
+  for (const k of ['regular', 'bold']) Object.assign(t[k], { ' ': 278, '&': k === 'bold' ? 722 : 667, '·': 278, '-': 333, '.': 278, ',': 278, '/': 278, '#': 556, "'": 238 });
+  for (let d = 0; d <= 9; d++) { t.regular[d] = 556; t.bold[d] = 556; }
+  return t;
+})();
+const textWidth = (s, size, bold, spacing = 0) => [...s].reduce((w, c) => w + (HELV[bold ? 'bold' : 'regular'][c] || 600), 0) / 1000 * size + spacing * Math.max(0, s.length - 1);
+
+function badgeSVG({ kicker, top }) {
+  const title = 'CRE Software Directory';
+  const kFs = 9.5, kSp = 0.6, tFs = 13.5;
+  const kW = Math.ceil(textWidth(kicker, kFs, true, kSp)), tW = Math.ceil(textWidth(title, tFs, true));
+  const leftW = top ? 52 : 40, textX = leftW + (top ? 12 : 4), W = textX + Math.max(kW, tW) + 14;
+  const label = top ? `Top ${top.total}, ${kicker.toLowerCase()}, ${title}` : `${kicker.toLowerCase()}, ${title}`;
+  const left = top
+    ? `<path d="M8 0H${leftW}V${BADGE_H}H8A8 8 0 0 1 0 ${BADGE_H - 8}V8A8 8 0 0 1 8 0Z" fill="#4f6bff"/>
+  <text x="${leftW / 2}" y="17" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="bold" letter-spacing="1" fill="#e6ebff">TOP</text>
+  <text x="${leftW / 2}" y="35" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="bold" fill="#ffffff">${top.total}</text>`
+    : `<g transform="translate(11,10)" fill="none" stroke="#6384ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-4h6v4"/></g>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${BADGE_H}" viewBox="0 0 ${W} ${BADGE_H}" role="img" aria-label="${esc(label)}">
+  <title>${esc(label)}</title>
+  <rect width="${W}" height="${BADGE_H}" rx="8" fill="#0f1226"/>
+  ${left}
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${BADGE_H - 1}" rx="7.5" fill="none" stroke="#3b82f6" stroke-opacity="0.5"/>
+  <text x="${textX}" y="18" font-family="Helvetica,Arial,sans-serif" font-size="${kFs}" font-weight="bold" letter-spacing="${kSp}" fill="${top ? '#9db0ff' : '#9ca3af'}" textLength="${kW}" lengthAdjust="spacingAndGlyphs">${esc(kicker)}</text>
+  <text x="${textX}" y="34" font-family="Helvetica,Arial,sans-serif" font-size="${tFs}" font-weight="bold" fill="#ffffff" textLength="${tW}" lengthAdjust="spacingAndGlyphs">${title}</text>
+</svg>
+`;
+}
+const svgWidth = svg => Number(/width="(\d+)"/.exec(svg)[1]);
+
+// Badge set for one product: [{kind, file, svg, w, alt}], top badge first when the product has one.
+function productBadges(p) {
+  if (!badgeEligible(p)) return [];
+  const out = [];
+  const top = topPlacement(p);
+  if (top) {
+    const svg = badgeSVG({ kicker: `BEST ${top.name.toUpperCase()} TOOLS · ${YEAR}`, top });
+    out.push({ kind: 'top', file: `${p.slug}-top.svg`, svg, w: svgWidth(svg), alt: `${p.title}: one of the top ${top.total} ${top.name} tools on CRE Software Directory`, top });
+  }
+  const cat = primaryCatOf(p);
+  const svg = badgeSVG({ kicker: cat ? `LISTED IN ${cat.name.toUpperCase()}` : 'LISTED ON' });
+  out.push({ kind: 'listed', file: `${p.slug}.svg`, svg, w: svgWidth(svg), alt: `${p.title} is listed${cat ? ` in ${cat.name}` : ''} on CRE Software Directory` });
+  return out;
+}
+const badgeSnippet = (p, b) => `<a href="${BASE}${productPath(p.slug)}" title="${esc(p.title)} on CRE Software Directory"><img src="${BASE}/badges/${b.file}" alt="${esc(b.alt)}" width="${b.w}" height="${BADGE_H}"></a>`;
+
+function writeBadges() {
+  fs.mkdirSync(BADGE_DIR, { recursive: true });
+  for (const f of fs.readdirSync(BADGE_DIR)) if (f.endsWith('.svg') || f === 'badges.json') fs.unlinkSync(path.join(BADGE_DIR, f));
+  const index = [];
+  let n = 0;
+  for (const p of PRODUCTS) {
+    const set = productBadges(p);
+    if (!set.length) continue;
+    for (const b of set) { fs.writeFileSync(path.join(BADGE_DIR, b.file), b.svg); n++; }
+    index.push({ s: p.slug, t: p.title, b: set.map(b => ({ k: b.kind, f: b.file, w: b.w, a: b.alt, ...(b.top ? { g: b.top.guide, r: b.top.rank, n: b.top.total, gn: b.top.name } : {}) })) });
+  }
+  index.sort((a, b) => a.t.localeCompare(b.t));
+  fs.writeFileSync(path.join(BADGE_DIR, 'badges.json'), JSON.stringify(index));
+  return { files: n, products: index.length, top: index.filter(x => x.b.some(b => b.k === 'top')).length };
+}
+
+function renderBadgesPage() {
+  const canonical = `${BASE}/badges/`;
+  const title = `Listing Badges for Vendors | CRE Software Directory`;
+  const description = `Free "Listed on" and "Top N" badges for software listed on CRE Software Directory. Each badge links to the product's listing. Top badges come only from our ranked buyer's guides.`;
+  const example = PRODUCTS.find(p => topPlacement(p) && topPlacement(p).rank === 1) || PRODUCTS.find(p => topPlacement(p));
+  const exBadges = example ? productBadges(example) : [];
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  ${headHTML({ title, description, canonical })}
+</head>
+<body>
+  ${navHTML('directory')}
+  <section class="category-header">
+    <div class="container">
+      <div class="breadcrumbs"><a href="/">Home</a> / Badges</div>
+      <h1>Badges for Listed Vendors</h1>
+      <p>Listed on CRE Software Directory? Add a badge to your website. Every badge links to your listing, so buyers can read an independent profile of your product.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container" style="max-width:820px">
+      <h2 style="font-size:22px">Two badges, and how each is earned</h2>
+      <p><strong>Listed in a category.</strong> Every product with a live listing gets one. A listing goes live only after we confirm the company exists, the product is available, and what it does.</p>
+      <p><strong>Top N.</strong> Only products ranked in one of our buyer's guides (listed below) get one. N is the size of that guide's list, so a "Top 7" badge means the product is one of the seven picks. Rankings are editorial. No vendor pays for a ranking, and <a href="/advertise.html">Featured placement</a> never changes one.</p>
+      ${exBadges.length ? `<p style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:20px 0">${exBadges.map(b => `<img src="/badges/${b.file}" alt="${esc(b.alt)}" width="${b.w}" height="${BADGE_H}">`).join('')}</p>
+      <p style="font-size:13.5px;opacity:.75;margin-top:-8px">Example: ${esc(example.title)}'s badges.</p>` : ''}
+
+      <details style="margin:8px 0 0"><summary style="cursor:pointer">The ${rankedGuides().length} guides that award Top badges</summary>
+        <ul style="margin:10px 0 0;padding-left:20px;columns:2;column-gap:28px">${rankedGuides().map(g => `<li><a href="/guides/${g.guide}.html">${esc(g.name)}</a> (top ${g.total})</li>`).join('')}</ul>
+      </details>
+
+      <h2 style="font-size:22px;margin-top:36px">Get your badge</h2>
+      <label for="badge-q" style="display:block;font-weight:600;margin:0 0 6px">Find your product</label>
+      <input id="badge-q" list="badge-list" placeholder="Start typing a product name" autocomplete="off" style="width:100%;max-width:420px;padding:10px 12px;border:1px solid var(--gray-300);border-radius:8px;font-size:15px">
+      <datalist id="badge-list"></datalist>
+      <div id="badge-out" style="margin-top:20px"></div>
+      <p style="font-size:14px;margin-top:28px">Not listed yet? <a href="/submit.html">Submit your tool</a>. Badge images update automatically if your category or ranking changes. Questions: <a href="mailto:hello@cresoftware.tech">hello@cresoftware.tech</a>.</p>
+    </div>
+  </section>
+  ${footerHTML()}
+  <script src="/js/app.js"></script>
+  <script>initNav();initBackToTop();initNavSearch();
+  (function(){
+    var q=document.getElementById('badge-q'),list=document.getElementById('badge-list'),out=document.getElementById('badge-out'),data=[];
+    var esc=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');};
+    function show(p){
+      if(!p){out.innerHTML='';return;}
+      out.innerHTML=p.b.map(function(b){
+        var code='<a href="${BASE}/products/'+p.s+'/" title="'+esc(p.t)+' on CRE Software Directory"><img src="${BASE}/badges/'+b.f+'" alt="'+esc(b.a)+'" width="'+b.w+'" height="${BADGE_H}"></a>';
+        var why=b.k==='top'?'Ranked #'+b.r+' of '+b.n+' in the <a href="/guides/'+b.g+'.html">'+esc(b.gn)+' guide</a>.':'Your listing: <a href="/products/'+p.s+'/">cresoftware.tech/products/'+p.s+'/</a>';
+        return '<div style="margin:0 0 22px;padding:16px;border:1px solid var(--gray-200);border-radius:10px"><p style="margin:0 0 10px"><img src="/badges/'+b.f+'" alt="'+esc(b.a)+'" width="'+b.w+'" height="${BADGE_H}"></p><p style="margin:0 0 8px;font-size:13.5px">'+why+'</p><textarea readonly rows="3" style="width:100%;font:12px/1.5 ui-monospace,Menlo,monospace;padding:8px;border:1px solid var(--gray-300);border-radius:6px">'+esc(code)+'</textarea><button type="button" class="badge-copy" style="margin-top:6px;padding:6px 12px;border:1px solid var(--gray-300);border-radius:6px;background:var(--white);cursor:pointer">Copy code</button></div>';
+      }).join('');
+      out.querySelectorAll('.badge-copy').forEach(function(btn){btn.onclick=function(){var t=btn.previousElementSibling;t.select();(navigator.clipboard?navigator.clipboard.writeText(t.value):Promise.reject()).then(function(){btn.textContent='Copied';},function(){document.execCommand('copy');btn.textContent='Copied';});};});
+    }
+    function pick(){var v=q.value.trim().toLowerCase();show(data.find(function(p){return p.t.toLowerCase()===v||p.s===v;}));}
+    fetch('/badges/badges.json').then(function(r){return r.json();}).then(function(d){
+      data=d;list.innerHTML=d.map(function(p){return '<option value="'+esc(p.t)+'">';}).join('');
+      var m=/[?&]p=([a-z0-9-]+)/.exec(location.search);if(m){var p=d.find(function(x){return x.s===m[1];});if(p){q.value=p.t;show(p);}}
+    });
+    q.addEventListener('input',pick);q.addEventListener('change',pick);
+  })();</script>
+</body>
+</html>`;
+}
+
 // ---------- sitemap ----------
 // Image entries: the page's editorial photo plus product screenshots, so Google can index images
 // shown as CSS backgrounds too.
@@ -1683,6 +1851,8 @@ for (const role of STACKS.roles || []) {
   stackCount++;
 }
 if (stackCount) writePage(stackPath(), renderStacksHub());
+const BADGES = writeBadges();
+writePage('/badges/', renderBadgesPage());
 
 // ---------- hand-maintained pages: injected blocks between marker comments ----------
 function injectBetween(file, START, END, inner) {
@@ -1986,4 +2156,4 @@ fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), renderSitemap());
 fs.writeFileSync(path.join(ROOT, 'llms.txt'), renderLlmsTxt());
 saveLastmod();
 
-console.log(`Built ${productCount} product pages, ${categoryCount} category pages, ${altCount} alternatives pages + hub, ${cmpCount} comparison pages, ${HUBS.length} integration hubs, ${stackCount} starter stacks + hub, ${popCount} popular comparisons on compare.html, ${footerCount} shared footers, sitemap.xml, llms.txt`);
+console.log(`Built ${productCount} product pages, ${categoryCount} category pages, ${altCount} alternatives pages + hub, ${cmpCount} comparison pages, ${HUBS.length} integration hubs, ${stackCount} starter stacks + hub, ${popCount} popular comparisons on compare.html, ${footerCount} shared footers, ${BADGES.files} badges for ${BADGES.products} products (${BADGES.top} with a Top badge), sitemap.xml, llms.txt`);
