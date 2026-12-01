@@ -1,0 +1,520 @@
+{
+ "kind": "buyers",
+ "short": "Property Owner Lookup",
+ "category": "data-analytics",
+ "photo": "data-analytics",
+ "seo_title": "Best Property Owner Lookup Software for Brokers and Buyers",
+ "seo_description": "Find the person behind an LLC and a working contact. Compare ownership research, skip tracing, map-first and API tools, with prices and calling rules.",
+ "h1": "Best Property Owner Lookup Software for Brokers and Land Buyers",
+ "published": "2026-12-01",
+ "tldr": "For commercial property held in LLCs, start with Reonomy, which sells entity research and ranked contacts, or Prospect by Buildout, which publishes monthly prices and an owner contact allowance. For land buyers who begin with a map, Plotzy ties owner contact lookups to parcel search from $85 a month. For high-volume skip tracing with a do-not-call scrub, BatchData publishes record-based plans. PropStream and PropertyRadar cost less, but their pages say little about entity research. The federal beneficial ownership filing is no longer a source for U.S. companies, so you still work from deeds and state filings.",
+ "intro": [
+  "The county record gives you a name, and for commercial property that name is usually an LLC. What a broker or land buyer needs is the person who decides, and a phone number or email that works. Software helps in three ways: it assembles the public records faster, it adds contact data from other sources, and it lets you filter and export a list.",
+  "This guide separates four kinds of product, explains how the LLC trail works, and sets out the federal calling rules that apply once you have a number. It is desk research from vendor and agency pages in December 2026. Vendors rarely publish how often their phone numbers connect, so none is rated on accuracy."
+ ],
+ "before": [
+  {
+   "h2": "Four Kinds of Owner Lookup Tool",
+   "blocks": [
+    {
+     "table": {
+      "columns": [
+       "Type",
+       "Starts from",
+       "What you get",
+       "Tools in this guide"
+      ],
+      "rows": [
+       [
+        "Commercial ownership research",
+        "A property or an owner",
+        "Entity links, portfolios, loans and contacts for commercial assets",
+        "[Reonomy](/products/reonomy/), [Prospect by Buildout](/products/prospect-by-buildout/), [Actovia](/products/actovia/)"
+       ],
+       [
+        "Parcel-map-first prospecting",
+        "A map and filters",
+        "Parcels filtered by zoning and lot size, then an owner contact lookup",
+        "[Plotzy](/products/Plotzy/), [LandVision](/products/landvision/)"
+       ],
+       [
+        "Skip tracing",
+        "A named owner or a list",
+        "Phones, emails and mailing addresses appended in volume",
+        "[BatchData](/products/batchdata/), [PropertyRadar](/products/propertyradar/), [PropStream](/products/propstream/)"
+       ],
+       [
+        "API and bulk data",
+        "Your own system",
+        "Ownership and parcel records delivered as files or calls",
+        "[Regrid](/products/regrid/), [ATTOM](/products/attom/), [BatchData](/products/batchdata/)"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Skip tracing is the common term for finding a phone, email or mailing address for a named person. BatchData, for example, lists phones, emails, mailing addresses, do-not-call status and a litigator scrub in its skip tracing plans.[^8] Residential investor tools lean on it. Commercial tools lean on entity research. Land buyers often need both."
+    }
+   ]
+  },
+  {
+   "h2": "How LLC Unmasking Works",
+   "blocks": [
+    {
+     "p": "No tool conjures an owner from nowhere. Each combines public records in a fixed order. Knowing the order lets you check a vendor's answer yourself."
+    },
+    {
+     "ol": [
+      "**County assessor or tax record.** It gives the owner of record, the parcel number and the mailing address for the tax bill. For commercial property this is usually an entity.",
+      "**The deed.** A company cannot sign a deed, so a person signs for it, often as manager or president. One vendor's guide calls this signature block the fastest route to a name.[^21]",
+      "**Recorded mortgages.** Lenders record them against the parcel, and they frequently list guarantors by name.[^21]",
+      "**State business filings.** What a filing shows depends on the state. Texas's certificate of formation asks for the name and address of each initial manager or member.[^19] Florida requires an annual report with the name, title and address of at least one person with authority to manage the company.[^20] Other states ask for less.",
+      "**Layers.** If the owner is another entity, repeat the search. Software speeds this up by linking records, which is what a vendor means when it says it unwinds shell entities."
+     ]
+    },
+    {
+     "note": "Do not expect a federal shortcut. FinCEN states that, under its final rule effective August 14, 2026, U.S. companies are exempt from beneficial ownership reporting and are no longer required to file reports.[^15] The database that was meant to list owners will not cover domestic LLCs."
+    }
+   ]
+  },
+  {
+   "h2": "Calling and Texting Rules",
+   "blocks": [
+    {
+     "p": "Finding a number is the easy half. Using it is regulated. This section summarizes what two federal agencies say. It is not legal advice, and state rules were not verified for this guide, so check yours and ask counsel before a large campaign."
+    },
+    {
+     "ul": [
+      "**Cell phones and automated calls.** The FCC says the Telephone Consumer Protection Act generally prohibits non-emergency calls using an artificial or prerecorded voice to wireless numbers without prior express consent, and the same applies to autodialed calls to wireless numbers.[^16] The Commission has also said the law covers text messages.[^16]",
+      "**Written consent for marketing.** FCC rules require prior express written consent for prerecorded or artificial-voice advertising or telemarketing calls to wireless numbers and residential lines.[^16]",
+      "**Do Not Call.** The FCC says its do-not-call rules apply to all telemarketing calls to numbers on the national registry, whether the line is wired or wireless and whatever technology places the call.[^16] The FTC says the registry is for personal numbers and does not cover business numbers or fax lines.[^17]",
+      "**Business-to-business exemption.** The FTC says most calls to a business made to solicit sales from that business are exempt from the Do Not Call provisions.[^18] A cell number found for an LLC's owner may be a personal line, which is why vendors that scrub against the registry matter.",
+      "**Revoking consent.** The FCC says a 2024 order strengthened consumers' ability to revoke consent and requires callers to act on requests in a timely manner.[^16]"
+     ]
+    },
+    {
+     "p": "None of PropertyRadar's, PropStream's or BatchLeads' pricing pages mention a do-not-call scrub. BatchData lists DNC status verification and a litigator scrub in its skip tracing plans.[^8] Ask any vendor what it checks, and keep your own suppression list."
+    }
+   ]
+  },
+  {
+   "h2": "What to Look For",
+   "blocks": [
+    {
+     "ul": [
+      "**Entity depth.** Does it show the registered agent, the manager and the other properties the same owner holds, or only the LLC name?",
+      "**Contact limits.** Many plans cap owner contact lookups per month. Plotzy allows 15, 30 or 50 a month by plan.[^3] Prospect by Buildout allows 50 to 500 owner contact credits.[^2] Compare the cap to your list size.",
+      "**Source and freshness of the number.** Plotzy says its agent searches Whitepages, Secretary of State filings, LinkedIn and Google Businesses.[^4] Actovia sends weekly alerts when contacts change.[^6] Few vendors state a hit rate.",
+      "**Compliance tooling.** Look for DNC and litigator scrubs, and an export you can load into your own suppression list.",
+      "**Coverage.** Commercial tools cover all property types. Residential investor tools may not describe entity research at all.",
+      "**Price per usable contact.** A plan that includes 250 contacts a month and another that includes 25,000 leads are different products."
+     ]
+    },
+    {
+     "p": "For how AI assistants and agents now pull this kind of data, see [agent-ready CRE data](/guides/agent-ready-cre-data.html). For a head-to-head, see [Plotzy vs Reonomy](/compare/Plotzy-vs-reonomy/) and [Plotzy vs LandVision](/compare/Plotzy-vs-landvision/)."
+    }
+   ]
+  }
+ ],
+ "table": {
+  "columns": [
+   "Tool",
+   "Best for",
+   "Type",
+   "Contact data",
+   "Published pricing"
+  ],
+  "rows": [
+   [
+    "[Reonomy](/products/reonomy/)",
+    "LLC research on commercial assets",
+    "Ownership research",
+    "Ranked phone, email, mailing",
+    "Not shown on pricing page"
+   ],
+   [
+    "[Plotzy](/products/Plotzy/)",
+    "Land buyers starting from a map",
+    "Parcel-map-first",
+    "AI lookup, 15 to 50 a month",
+    "$85 to $300/mo"
+   ],
+   [
+    "[Prospect by Buildout](/products/prospect-by-buildout/)",
+    "Brokers who want published prices",
+    "Ownership research",
+    "50 to 500 owner contact credits",
+    "$299/mo; $199/mo billed annually"
+   ],
+   [
+    "[LandVision](/products/landvision/)",
+    "Map, debt and ownership in one view",
+    "Parcel-map-first",
+    "Ownership and portfolio data",
+    "Request a demo"
+   ],
+   [
+    "[Actovia](/products/actovia/)",
+    "NYC and CMBS-focused brokers",
+    "Ownership research",
+    "Cell numbers, emails",
+    "Not published"
+   ],
+   [
+    "[BatchData](/products/batchdata/)",
+    "Volume skip tracing and API",
+    "Skip tracing, API",
+    "Phone, email, DNC, litigator scrub",
+    "From $2,000/mo for skip tracing"
+   ],
+   [
+    "[PropertyRadar](/products/propertyradar/)",
+    "Mixed residential and commercial lists",
+    "Skip tracing",
+    "250 to 2,500 phones and emails a month",
+    "$99/mo billed annually"
+   ],
+   [
+    "[PropStream](/products/propstream/)",
+    "Residential investor lists",
+    "Skip tracing",
+    "12 cents per contact add-on",
+    "$99/mo; $81/mo billed annually"
+   ]
+  ],
+  "note": "Prices are those shown on each vendor's own site in December 2026. Promotions and plan limits change."
+ },
+ "picks_h2": "The 8 Best Property Owner Lookup Tools",
+ "picks_intro": "Ranked for brokers, acquisitions teams and land buyers who need the person behind an LLC and a working contact. Tools built for residential investors rank lower for that job.",
+ "picks": [
+  {
+   "slug": "reonomy",
+   "best_for": "Researching who is behind commercial LLCs",
+   "paras": [
+    "Reonomy is built for commercial ownership research. It says its data comes from direct integrations with all 3,100 county assessors and Secretary of States, plus partners.[^1] Its pitch is to reach the decision-maker, not the LLC on the deed: it says machine learning unwinds shell entities, holding companies and trusts, shows portfolios across parcels, and returns phone, email and mailing contacts ranked by reliability.[^1] Those are vendor claims, and the page gives no hit rate.",
+    "The pricing page lists a monthly web plan, an annual plan with 1,000 monthly exports, bulk data feeds and an API, but shows no dollar amounts in the text checked.[^1] Reonomy's pages link back to Altus Group.[^1] See [Plotzy vs Reonomy](/compare/Plotzy-vs-reonomy/) and [Reonomy alternatives](/alternatives/reonomy/)."
+   ],
+   "good": [
+    "Entity unwinding and portfolio views are the core product[^1]",
+    "Contacts ranked by reliability, per the vendor[^1]",
+    "Web app, bulk files and API options on one page[^1]"
+   ],
+   "bad": [
+    "Prices are not shown on the pricing page checked",
+    "No contact accuracy figure is published",
+    "Built for commercial assets; thin for raw land lists"
+   ],
+   "pricing": "Monthly, annual (1,000 monthly exports included), bulk data feeds and API plans are listed. Dollar amounts were not shown on the page checked.[^1]"
+  },
+  {
+   "slug": "Plotzy",
+   "best_for": "Land buyers who start with a map and need the owner",
+   "paras": [
+    "Plotzy starts from the parcel. You filter 150M+ parcels by zoning, lot size, land use and owner type, click one, and look up the owner.[^3] For LLC-owned sites, the homepage describes several contact paths, including the registered agent, principal contacts and mailing addresses.[^3] Its AI agent searches Whitepages, Secretary of State filings, LinkedIn, Google Businesses and other public sources.[^4]",
+    "The limits are the monthly owner lookups and the lack of published accuracy. The homepage example uses placeholder contact details. See [Plotzy vs LandVision](/compare/Plotzy-vs-landvision/)."
+   ],
+   "good": [
+    "Search by zoning and lot size, then look up the owner in the same view[^3]",
+    "Published plans with owner lookup limits and a free trial[^3]",
+    "Folders, notes and CSV export for outreach lists[^4]"
+   ],
+   "bad": [
+    "Owner lookups are capped at 15, 30 or 50 a month by plan[^3]",
+    "Contact accuracy and hit rate are not stated",
+    "Not a commercial portfolio or debt database"
+   ],
+   "pricing": "Scout $85/mo (300 parcel lookups, 15 owner lookups). Starter $180/mo (750, 30). Production $300/mo (1,250, 50). Scale custom. Free trial: 50 parcel and 5 owner lookups.[^3]"
+  },
+  {
+   "slug": "prospect-by-buildout",
+   "best_for": "Brokers who want an entity-aware tool with published prices",
+   "paras": [
+    "Prospect by Buildout publishes its plans. Regional access to 3 counties is $299 a month with 50 owner contact credits, and national access is $499 a month with 100.[^2] Billed annually, regional access to 5 counties is $199 a month with 200 credits, and national is $349 with 500.[^2] An owner credit returns phones, emails and mailing addresses, and the vendor says LLC and corporate data is high confidence.[^2]",
+    "Its login notice points ProspectNow users to the same place.[^2] The 7-day free trial applies to every plan.[^2]"
+   ],
+   "good": [
+    "Plain published prices for monthly and annual billing[^2]",
+    "Owner contact credits aimed at LLCs and corporate entities[^2]",
+    "Likely-seller predictions and loan history on all plans[^2]"
+   ],
+   "bad": [
+    "Regional plans limit you to a few counties[^2]",
+    "Owner contact credits run out: 50 to 500 a month[^2]",
+    "High-confidence LLC data is a vendor claim with no figure"
+   ],
+   "pricing": "Monthly: Regional $299 (3 counties, 50 credits), National $499 (100 credits). Annual billing: Regional $199/mo (5 counties, 200 credits), National $349/mo (500 credits).[^2]"
+  },
+  {
+   "slug": "landvision",
+   "name": "LightBox Vision (LandVision)",
+   "best_for": "Map-based ownership, debt and portfolio research",
+   "paras": [
+    "LandVision is now called LightBox Vision.[^5] It puts properties, owners and seller signals on a map you control, with filters by debt, transaction history and ownership, plus zoning overlays and assemblage detection.[^5] It also shows portfolio visibility at the parcel level, which helps when one LLC family owns several lots.[^5]",
+    "The page lists no prices and asks you to request a demo. It does not describe how contact data is sourced or how phone and email are verified."
+   ],
+   "good": [
+    "Portfolio and ownership view on a map[^5]",
+    "Filters by debt and transaction history[^5]",
+    "Data also offered by API, Snowflake and bulk feeds[^5]"
+   ],
+   "bad": [
+    "No published price",
+    "Contact data sourcing and accuracy are not described",
+    "Enterprise sales process"
+   ],
+   "pricing": "Request a demo. Not published.[^5]"
+  },
+  {
+   "slug": "actovia",
+   "best_for": "Brokers working New York and CMBS-backed assets",
+   "paras": [
+    "Actovia combines commercial and residential ownership data with mortgage and CMBS loan data.[^6,7] It advertises cell phone numbers and emails for owners, searchable lead lists, and weekly email alerts when contacts or portfolios change.[^6] Its markets page lists New York City, New York, New Jersey, CMBS loans and a national set.[^7]",
+    "It offers a free trial. The pages checked show no prices and no contact accuracy figure.[^6]"
+   ],
+   "good": [
+    "Weekly alerts on contact changes and permits[^6]",
+    "Loan and CMBS data beside ownership[^7]",
+    "Free trial[^6]"
+   ],
+   "bad": [
+    "Pricing is not published",
+    "Strongest in the New York area per its market list[^7]",
+    "No accuracy figure for owner contacts"
+   ],
+   "pricing": "Not published. Free trial offered.[^6]"
+  },
+  {
+   "slug": "batchdata",
+   "best_for": "High-volume skip tracing and API delivery",
+   "paras": [
+    "BatchData sells data by the record. Skip tracing starts at $2,000 a month for up to 100,000 skip traces, with phones, emails, mailing addresses, DNC status verification, a litigator scrub, carrier information and API access.[^8] The Professional tier is $5,000 a month for up to 300,000.[^8] Property data starts at $1,000 a month for 100,000 records.[^8]",
+    "This is infrastructure for a team with its own CRM and outbound process, not a map for browsing. It is also residential-led in its add-ons, such as a score for likely residential sellers.[^8]"
+   ],
+   "good": [
+    "Published record-based prices[^8]",
+    "DNC verification and litigator scrub in the skip trace plans[^8]",
+    "API and MCP server options[^8]"
+   ],
+   "bad": [
+    "Entry price of $2,000 a month is high for a small team[^8]",
+    "No map or owner-portfolio interface in the plans shown",
+    "Residential focus in several add-ons[^8]"
+   ],
+   "pricing": "Skip Tracing: Growth $2,000/mo (100,000 skip traces), Professional $5,000/mo (300,000). Property Data: from $1,000/mo (100,000 records). Contact Enrichment add-on $5,000/mo on property data plans.[^8]"
+  },
+  {
+   "slug": "propertyradar",
+   "best_for": "Smaller teams that mix residential and commercial lists",
+   "paras": [
+    "PropertyRadar publishes three plans. Solo is $99 a month prepaid annually or $119 monthly, with 10,000 monthly exports and 250 phones and emails a month.[^9] Team and Business raise the contact allowance to 500 and 2,500.[^9] Extra phone numbers cost 8 cents a contact on Solo.[^9]",
+    "Its site lists commercial agent plays such as Distressed Commercial, Owner-User Exits and Portfolio Owners.[^22] The pricing page does not mention a do-not-call scrub."
+   ],
+   "good": [
+    "Clear plan limits and add-on prices[^9]",
+    "Commercial agent plays beside investor lists[^22]",
+    "5-day free trial[^9]"
+   ],
+   "bad": [
+    "Contact allowance is small on Solo: 250 a month[^9]",
+    "Entity research depth is not described on the pages checked",
+    "No DNC scrub mentioned"
+   ],
+   "pricing": "Solo $99/mo annual ($119 monthly). Team $199/mo annual ($249). Business $549/mo annual ($599). Extra phones and emails 8 cents on Solo.[^9]"
+  },
+  {
+   "slug": "propstream",
+   "best_for": "Residential investors who want a low entry price",
+   "paras": [
+    "PropStream's Essentials plan is $99 a month, or $81 a month billed annually, with 25,000 monthly saves and exports. Skip tracing is an add-on at 12 cents a contact.[^10] Its Pro and Elite plans include PropStream Connect with free skip tracing.[^23]",
+    "It is aimed at investors, wholesalers, agents and lenders. The pages checked do not describe entity unmasking or a do-not-call scrub, so for LLC-owned commercial property it is a weaker fit than the tools above."
+   ],
+   "good": [
+    "Lowest published monthly entry among the tools here[^10]",
+    "Per-contact skip tracing prices[^10]",
+    "7-day free trial[^10]"
+   ],
+   "bad": [
+    "Entity research is not described on the pages checked",
+    "No DNC scrub mentioned",
+    "Extra team members cost $30 a month each on Essentials[^10]"
+   ],
+   "pricing": "Essentials $99/mo ($81/mo billed annually). Skip tracing 12 cents per contact. Additional team members $30/mo.[^10]"
+  }
+ ],
+ "after": [
+  {
+   "h2": "Also Worth Knowing",
+   "blocks": [
+    {
+     "ul": [
+      "**[BatchLeads](/products/batchleads/).** Plans from $119 a month with phone numbers and emails included on every plan and 10,000 monthly leads, per its pricing page.[^11] Residential-investor oriented.",
+      "**[DealMachine](/products/dealmachine/).** A driving-for-dollars and mailing tool with a Scale package of $599 a month for 100,000 records and 10 seats.[^12]",
+      "**[Regrid](/products/regrid/) and [ATTOM](/products/attom/).** Parcel and property data providers for developers and data teams. Regrid lists a parcel API and daily ownership updates as products.[^13] ATTOM lists ownership and recorder deed data.[^14] Neither is a lookup tool for a broker.",
+      "**[PropertyShark](/products/propertyshark/) and [CoStar](/products/costar/).** Listed in this directory. PropertyShark's site blocked automated access and CoStar was not checked, so neither is rated here."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "How to Choose",
+   "blocks": [
+    {
+     "ul": [
+      "**Choose Reonomy** for commercial assets when entity research is the main job and a quote is acceptable.",
+      "**Choose Prospect by Buildout** if you want published monthly prices and a clear owner credit allowance.",
+      "**Choose Plotzy** if you source land by zoning and lot size and want owner lookups in the same view.",
+      "**Choose LandVision** if you want debt, ownership and portfolio data on a map.",
+      "**Choose Actovia** if your market is New York or CMBS-heavy.",
+      "**Choose BatchData** for high-volume skip tracing, a DNC scrub or an API.",
+      "**Choose PropertyRadar or PropStream** for lower-cost lists, and test entity coverage on your own LLC targets in a trial first.",
+      "**Before any call or text campaign**, scrub against the registry, keep your own suppression list and read the FCC and FTC pages cited here."
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I find the person behind an LLC that owns a property?",
+   "a": "Start with the county tax record for the owner of record, then read the deed to see who signed for the entity. Next check recorded mortgages and the state business filings. Texas's certificate of formation lists initial managers or members, and Florida's annual report names at least one person with authority to manage. Tools such as Reonomy and Prospect by Buildout combine these steps."
+  },
+  {
+   "q": "Is there a federal database of LLC owners I can search?",
+   "a": "Not for U.S. companies. FinCEN says its final rule, effective August 14, 2026, exempts U.S. companies from beneficial ownership reporting, so they no longer file reports. Rely on deeds, mortgages and state filings."
+  },
+  {
+   "q": "Can I cold call a property owner's cell phone?",
+   "a": "It depends on how you call and who owns the number. The FCC says the TCPA restricts prerecorded and autodialed calls to wireless numbers without consent, and its do-not-call rules apply to telemarketing calls to listed numbers, wired or wireless. The FTC says most calls to a business to solicit sales from that business are exempt from Do Not Call. This is not legal advice, so ask counsel."
+  },
+  {
+   "q": "Which tools check numbers against the Do Not Call registry?",
+   "a": "BatchData lists DNC status verification and a litigator scrub in its skip tracing plans. The PropertyRadar, PropStream and BatchLeads pricing pages checked do not mention one. Ask each vendor and keep your own suppression list."
+  },
+  {
+   "q": "How much does owner contact data cost?",
+   "a": "Published prices vary. Plotzy is $85 to $300 a month with 15 to 50 owner lookups. Prospect by Buildout is $199 to $499 a month with 50 to 500 credits. PropStream charges 12 cents a contact for skip tracing. BatchData skip tracing starts at $2,000 a month for 100,000 records. Reonomy, LandVision and Actovia do not show prices on the pages checked."
+  },
+  {
+   "q": "Is residential skip tracing software good enough for commercial LLCs?",
+   "a": "Often not alone. PropStream, PropertyRadar and BatchLeads are built around investor and agent lists, and the pages checked do not describe entity unmasking. Test with a few of your own LLC-owned targets before you commit."
+  }
+ ],
+ "method": "Desk research in December 2026 from vendor pricing and product pages, FinCEN's beneficial ownership page, an FCC consumer FAQ on the TCPA, FTC guidance on the Do Not Call Registry, the Texas Secretary of State's Form 205 and the Florida Statutes. No product was tested and no contact accuracy was measured. The FCC material comes from an FCC consumer document on docs.fcc.gov. PropertyShark's site blocked automated access. CoStar was not checked. Reonomy's pricing page showed no dollar amounts in the text read. State privacy and anti-solicitation laws were not verified and are left out. The deed and mortgage steps come from one vendor's guide, and the state filing examples come from official forms and statutes for Texas and Florida only.",
+ "sources": [
+  {
+   "title": "Reonomy pricing",
+   "url": "https://www.reonomy.com/pricing",
+   "detail": "Vendor pricing page, checked December 2026"
+  },
+  {
+   "title": "Prospect by Buildout pricing",
+   "url": "https://www.prospect-by-buildout.com/pricing",
+   "detail": "Vendor pricing page, checked December 2026"
+  },
+  {
+   "title": "Plotzy: AI site selection and zoning software",
+   "url": "https://plotzy.ai",
+   "detail": "Vendor homepage and pricing, checked December 2026"
+  },
+  {
+   "title": "Plotzy Prospecting",
+   "url": "https://www.plotzy.ai/products/prospecting",
+   "detail": "Vendor product page, checked December 2026"
+  },
+  {
+   "title": "LightBox Vision (formerly LandVision)",
+   "url": "https://www.lightboxre.com/product/landvision/",
+   "detail": "Vendor product page, checked December 2026"
+  },
+  {
+   "title": "Actovia homepage",
+   "url": "https://actovia.com/",
+   "detail": "Vendor homepage, checked December 2026"
+  },
+  {
+   "title": "Actovia markets",
+   "url": "https://actovia.com/our-markets/",
+   "detail": "Vendor page, checked December 2026"
+  },
+  {
+   "title": "BatchData pricing",
+   "url": "https://batchdata.io/pricing",
+   "detail": "Vendor pricing page, checked December 2026"
+  },
+  {
+   "title": "PropertyRadar pricing",
+   "url": "https://www.propertyradar.com/pricing",
+   "detail": "Vendor pricing page, checked December 2026"
+  },
+  {
+   "title": "PropStream pricing",
+   "url": "https://www.propstream.com/pricing",
+   "detail": "Vendor pricing page, checked December 2026"
+  },
+  {
+   "title": "BatchLeads pricing",
+   "url": "https://batchleads.io/pricing",
+   "detail": "Vendor pricing page, checked December 2026"
+  },
+  {
+   "title": "DealMachine pricing",
+   "url": "https://www.dealmachine.com/pricing",
+   "detail": "Vendor pricing page, checked December 2026"
+  },
+  {
+   "title": "Regrid homepage",
+   "url": "https://regrid.com/",
+   "detail": "Vendor homepage, checked December 2026"
+  },
+  {
+   "title": "ATTOM homepage",
+   "url": "https://www.attomdata.com",
+   "detail": "Vendor homepage, checked December 2026"
+  },
+  {
+   "title": "FinCEN: Beneficial Ownership Information Reporting",
+   "url": "https://www.fincen.gov/boi",
+   "detail": "U.S. Treasury FinCEN, page updated August 11, 2026"
+  },
+  {
+   "title": "FCC: One-to-One Consent Rule for TCPA Prior Express Written Consent FAQ",
+   "url": "https://docs.fcc.gov/public/attachments/DOC-408396A1.pdf",
+   "detail": "FCC Consumer and Governmental Affairs Bureau"
+  },
+  {
+   "title": "FTC: National Do Not Call Registry FAQs",
+   "url": "https://consumer.ftc.gov/national-do-not-call-registry-faqs",
+   "detail": "Federal Trade Commission, article dated September 2023"
+  },
+  {
+   "title": "FTC: Q&A for Telemarketers and Sellers About DNC Provisions in the TSR",
+   "url": "https://www.ftc.gov/business-guidance/resources/qa-telemarketers-sellers-about-dnc-provisions-tsr-0",
+   "detail": "Federal Trade Commission business guidance"
+  },
+  {
+   "title": "Texas Secretary of State: Form 205 Certificate of Formation, Limited Liability Company",
+   "url": "https://www.sos.state.tx.us/corp/forms/205_boc.pdf",
+   "detail": "Texas Secretary of State, revised 09/26"
+  },
+  {
+   "title": "Florida Statutes 605.0212: Annual report for department",
+   "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0605/Sections/0605.0212.html",
+   "detail": "Florida Legislature, 2026 Florida Statutes"
+  },
+  {
+   "title": "Plotzy: How to find out who owns a commercial property",
+   "url": "https://www.plotzy.ai/blog/how-to-find-commercial-property-owners",
+   "detail": "Vendor guide by Plotzy, updated September 5, 2026"
+  },
+  {
+   "title": "PropertyRadar homepage",
+   "url": "https://www.propertyradar.com/",
+   "detail": "Vendor homepage, checked December 2026"
+  },
+  {
+   "title": "PropStream homepage",
+   "url": "https://www.propstream.com/",
+   "detail": "Vendor homepage, checked December 2026"
+  }
+ ]
+}

@@ -72,16 +72,18 @@ export function thread(list, me, send, title = 'Messages', hint = '') {
   return h('details', { class: 'card fold', open: list.length > 0 }, h('summary', {}, title, list.length ? h('span', { class: 'chip info' }, list.length) : null), hint && h('p', { class: 'hint' }, hint), box, t, h('div', { class: 'acts gap' }, button('Send', 'sm', async () => { draw(await send(t.value)); t.value = ''; toast('Sent'); })));
 }
 const svg = (t, a = {}, ...k) => { const e = document.createElementNS('http://www.w3.org/2000/svg', t); for (const [n, v] of Object.entries(a)) e.setAttribute(n, v); e.append(...k); return e; };
-// One measure, one chart. Hover, touch or arrow keys read a day; the table below has every value.
-export function bars(days, key, label) {
-  const W = 720, H = 190, L = 34, B = 24, T = 10, max = Math.max(...days.map(d => d[key])), step = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000].find(x => x * 4 >= max) || Math.ceil(max / 4), top = Math.max(step * Math.ceil(max / step), step * (max ? 1 : 4)), n = days.length, bw = (W - L) / n, y = v => T + (H - B - T) * (1 - v / top);
-  const fmt = d => new Date(d + 'T00:00:00Z').toLocaleDateString(undefined, { day: 'numeric', month: 'short', timeZone: 'UTC' });
-  const root = svg('svg', { viewBox: `0 0 ${W} ${H}`, class: 'chart', role: 'img', tabindex: '0', 'aria-label': `${label} per day, ${fmt(days[0].day)} to ${fmt(days.at(-1).day)}. Total ${days.reduce((t, d) => t + d[key], 0)}. Use arrow keys to read each day.` });
-  for (let v = 0; v <= top; v += step) { root.append(svg('line', { x1: L, x2: W, y1: y(v), y2: y(v), class: v ? 'grid' : 'base' }), svg('text', { x: L - 8, y: y(v) + 4, 'text-anchor': 'end' }, String(v))); }
-  const w = Math.max(2, Math.min(24, bw - 2)), marks = days.map((d, i) => { const x = L + i * bw + (bw - w) / 2, yy = y(d[key]), hh = H - B - yy, r = Math.min(4, w / 2, hh); const m = svg('path', { class: 'bar1', d: hh > 0 ? `M${x} ${H - B}V${yy + r}Q${x} ${yy} ${x + r} ${yy}H${x + w - r}Q${x + w} ${yy} ${x + w} ${yy + r}V${H - B}Z` : '' }); root.append(m); return m; });
-  [0, Math.floor((n - 1) / 2), n - 1].forEach((i, k) => root.append(svg('text', { x: k === 0 ? L : k === 2 ? W : L + i * bw + bw / 2, y: H - 6, 'text-anchor': ['start', 'middle', 'end'][k] }, fmt(days[i].day))));
+// One measure, one chart, one bar a week. Hover, touch or arrow keys read a week.
+const dayText = d => new Date(d + 'T00:00:00Z').toLocaleDateString(undefined, { day: 'numeric', month: 'short', timeZone: 'UTC' });
+export function bars(weeks, key, label) {
+  const W = 720, H = 180, L = 34, B = 24, T = 10, max = Math.max(...weeks.map(d => d[key])), step = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000, 10000].find(x => x * 4 >= max) || Math.ceil(max / 4), top = Math.max(step * Math.ceil(max / step), step * (max ? 1 : 4)), n = weeks.length, bw = (W - L) / n, y = v => T + (H - B - T) * (1 - v / top);
+  const say = w => `${dayText(w.from)} to ${dayText(w.to)}`;
+  const root = svg('svg', { viewBox: `0 0 ${W} ${H}`, class: 'chart', role: 'img', tabindex: '0', 'aria-label': `${label} per week, ${say({ from: weeks[0].from, to: weeks.at(-1).to })}. Total ${weeks.reduce((t, d) => t + d[key], 0)}. Use arrow keys to read each week.` });
+  for (let v = 0; v <= top; v += step) root.append(svg('line', { x1: L, x2: W, y1: y(v), y2: y(v), class: v ? 'grid' : 'base' }), svg('text', { x: L - 8, y: y(v) + 4, 'text-anchor': 'end' }, v >= 1000 ? `${v / 1000}k` : String(v)));
+  const w = Math.max(6, Math.min(40, bw * 0.62)), marks = weeks.map((d, i) => { const x = L + i * bw + (bw - w) / 2, yy = y(d[key]), hh = H - B - yy, r = Math.min(4, w / 2, hh); const m = svg('path', { class: 'bar1', d: hh > 0 ? `M${x} ${H - B}V${yy + r}Q${x} ${yy} ${x + r} ${yy}H${x + w - r}Q${x + w} ${yy} ${x + w} ${yy + r}V${H - B}Z` : '' }); root.append(m); return m; });
+  const every = n <= 4 ? 1 : n <= 12 ? 3 : 6;
+  weeks.forEach((d, i) => { if ((n - 1 - i) % every === 0) root.append(svg('text', { x: L + i * bw + bw / 2, y: H - 6, 'text-anchor': 'middle' }, dayText(d.to))); });
   const tip = h('div', { class: 'tip', hidden: true }), box = h('div', { class: 'plot' }, root, tip); let at = -1;
-  const show1 = i => { marks[at]?.classList.remove('on'); at = i; if (i < 0) { tip.hidden = true; return; } marks[i].classList.add('on'); tip.hidden = false; tip.replaceChildren(h('b', {}, days[i][key]), ` ${label.toLowerCase()}, ${fmt(days[i].day)}`); const r = root.getBoundingClientRect(), x = ((L + i * bw + bw / 2) / W) * r.width; tip.style.left = Math.min(Math.max(x, 70), r.width - 70) + 'px'; };
+  const show1 = i => { marks[at]?.classList.remove('on'); at = i; if (i < 0) { tip.hidden = true; return; } marks[i].classList.add('on'); tip.hidden = false; tip.replaceChildren(h('b', {}, weeks[i][key]), ` ${label.toLowerCase()}, ${say(weeks[i])}`); const r = root.getBoundingClientRect(), x = ((L + i * bw + bw / 2) / W) * r.width; tip.style.left = Math.min(Math.max(x, 100), r.width - 100) + 'px'; };
   const pos = e => { const r = root.getBoundingClientRect(), x = ((e.clientX - r.left) / r.width) * W; show1(x < L ? -1 : Math.min(n - 1, Math.floor((x - L) / bw))); };
   root.addEventListener('pointermove', pos); root.addEventListener('pointerdown', pos); root.addEventListener('pointerleave', () => show1(-1)); root.addEventListener('blur', () => show1(-1));
   root.addEventListener('keydown', e => { const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (d) { e.preventDefault(); show1(Math.min(n - 1, Math.max(0, at < 0 ? n - 1 : at + d))); } });

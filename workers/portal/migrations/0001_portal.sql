@@ -60,6 +60,8 @@ CREATE TABLE stats_daily (
   slug TEXT NOT NULL, day TEXT NOT NULL, views INTEGER NOT NULL DEFAULT 0, clicks INTEGER NOT NULL DEFAULT 0,
   badge INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (slug, day)
 );
+-- Views per page. Impressions are worked out from these: a view of any page a product appears on.
+CREATE TABLE stats_pages (path TEXT NOT NULL, day TEXT NOT NULL, views INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (path, day));
 CREATE TABLE stats_seen (key TEXT PRIMARY KEY, at INTEGER NOT NULL);
 CREATE TABLE badge_checks (slug TEXT PRIMARY KEY, found INTEGER NOT NULL, page TEXT NOT NULL DEFAULT '', checked_at INTEGER NOT NULL);
 CREATE TABLE audit_log (

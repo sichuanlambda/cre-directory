@@ -1,0 +1,953 @@
+{
+ "hub": {
+  "h1": "Free CRE Tools and Calculators",
+  "seo_title": "Free CRE Calculators and Software Buying Tools",
+  "seo_description": "Free calculators and buying tools for commercial real estate: loan sizing, CAM, net effective rent, Local Law 97, rent rolls, software costs, RFPs and more.",
+  "intro": "Calculators for CRE work, and tools for choosing and managing the software you buy. They run in your browser, need no sign-up, and save to your workspace on this device."
+ },
+ "groups": [
+  {
+   "id": "buying",
+   "name": "Choose and manage software",
+   "text": "From a first shortlist to the renewal date."
+  },
+  {
+   "id": "deals",
+   "name": "Deals, leases and loans",
+   "text": "Quick math with the working shown."
+  },
+  {
+   "id": "compliance",
+   "name": "Accounting and compliance",
+   "text": "Estimates before you pay for the full version."
+  }
+ ],
+ "tools": [
+  {
+   "slug": "cre-software-finder",
+   "group": "buying",
+   "name": "CRE software finder",
+   "scripts": [],
+   "h1": "CRE Software Finder",
+   "seo_title": "CRE Software Finder: Build a Shortlist",
+   "seo_description": "Filter 500+ commercial real estate software tools by job, role, company size, property type, price and integrations, with the reason each one matched.",
+   "lead": "Say what you need, who you are and what it has to connect to. The finder ranks the directory by fit and shows why each tool matched and what its listing does not say.",
+   "sections": [
+    {
+     "h2": "How the ranking works",
+     "blocks": [
+      {
+       "p": "Every tool starts with its listing: category, roles, company sizes, property types, published pricing, integrations and features. Points are added for each filter it matches. Some filters are strict: if you ask for a free plan, a free trial or a published price, tools without one are removed."
+      },
+      {
+       "ul": [
+        "**Main category** counts more than a secondary category.",
+        "**An integration you name** counts most of the optional filters, because a missing connection is the hardest thing to fix later.",
+        "**Gaps are shown, not hidden.** A grey note such as \"Role not listed\" means the listing does not say so. The vendor still may."
+       ]
+      },
+      {
+       "p": "Payment does not change the order. Featured placement on category pages is sold and labeled there, and it is not used here."
+      }
+     ]
+    },
+    {
+     "h2": "What to do with the shortlist",
+     "blocks": [
+      {
+       "ol": [
+        "Save three to five tools. They go to your [workspace](/workspace/).",
+        "Build your questions with the [RFP and demo question builder](/free-tools/software-rfp-builder/).",
+        "Score each demo with the [vendor scorecard](/free-tools/vendor-scorecard/).",
+        "Before signing, read [how contract terms compare](/guides/cre-software-contract-terms.html) and set the notice date with the [renewal calculator](/free-tools/contract-renewal-calculator/)."
+       ]
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do I find the right commercial real estate software?",
+     "a": "Start with the job, not the vendor: pick one category, your role and the system it must connect to. That usually cuts several hundred tools to fewer than 20. Then compare three to five on must-have features, export of your data, total cost over three years and contract terms."
+    },
+    {
+     "q": "Can vendors pay to rank higher in the finder?",
+     "a": "No. Results are ordered by how well each listing matches your filters."
+    },
+    {
+     "q": "Why is a tool I know missing?",
+     "a": "It may not be listed, or its listing may not mention the filter you chose. Remove a filter, or suggest the tool on the submit page."
+    },
+    {
+     "q": "Does the finder store my answers?",
+     "a": "Only if you press Remember or Save, and then only in this browser."
+    }
+   ],
+   "related": [
+    "software-rfp-builder",
+    "vendor-scorecard",
+    "software-stack-checker"
+   ],
+   "guides": [
+    "cre-software-contract-terms",
+    "agent-ready-cre-data"
+   ],
+   "card": "Filter 500+ tools by job, role, price and integrations, and see why each one matched.",
+   "categories": []
+  },
+  {
+   "slug": "property-management-software-cost-calculator",
+   "group": "buying",
+   "name": "Property management software cost calculator",
+   "scripts": [
+    "pm-pricing-data"
+   ],
+   "h1": "Property Management Software Cost Calculator",
+   "seo_title": "Property Management Software Cost Calculator",
+   "seo_description": "Compare published monthly prices for AppFolio, Buildium, DoorLoop, Yardi Breeze, Propertyware and others at your unit count, with minimums and setup fees.",
+   "lead": "Enter your units to compare the prices vendors publish, with their minimums, starting prices and setup fees applied.",
+   "sections": [
+    {
+     "h2": "How the numbers are built",
+     "blocks": [
+      {
+       "p": "Each price is read from the vendor's own pricing page on December 1, 2026 and turned into a formula, for example $1 a unit with a $250 monthly minimum. Nothing is estimated. Vendors that quote on request are named but not priced."
+      },
+      {
+       "ul": [
+        "**From** means the vendor calls it a starting price, or applies a minimum it does not publish. Treat it as a floor.",
+        "**Yearly** prices are shown per month, so they can be compared. They usually need a year paid or committed up front.",
+        "**First year** adds a published setup fee where there is one. Propertyware, for example, charges an implementation fee of twice the monthly price[^1]."
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "What the subscription leaves out",
+     "blocks": [
+      {
+       "p": "For many managers the transaction fees cost more than the license. Buildium, for example, publishes a fee for each incoming bank payment that falls from its Essential plan to its Growth and Premium plans, and a setup fee for each bank account[^2]. Ask every vendor for these five in writing:"
+      },
+      {
+       "ul": [
+        "Incoming and outgoing bank payment (ACH) fees, and who can be charged.",
+        "Card fees, and whether residents pay them.",
+        "Screening, e-signature and bank account setup.",
+        "Onboarding, data migration and training.",
+        "Texting, AI assistants and API access."
+       ]
+      },
+      {
+       "p": "See also the [property management buyer's guide](/guides/property-management.html), the [switching guide](/guides/switch-property-management-software.html) and [AppFolio vs Buildium](/compare/appfolio-vs-buildium/)."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How much does property management software cost per unit?",
+     "a": "Published prices checked on December 1, 2026 include Yardi Breeze at $1 a unit ($100 monthly minimum) for residential, Propertyware from $1 a unit ($250 minimum), AppFolio from $1.49 a unit with a 50 unit minimum, and DoorLoop from $2.50 a unit. Minimums matter more than the unit price for small portfolios."
+    },
+    {
+     "q": "Is there free property management software?",
+     "a": "Yes for owners who manage their own rentals: Innago, Stessa and TurboTenant all have a free plan. TenantCloud became part of TurboTenant in August 2026. They earn from payments, screening or upgrades. They are not built for managers who need owner statements and trust accounting."
+    },
+    {
+     "q": "Why is my quote higher than the published price?",
+     "a": "Most vendors publish a starting price. The quote adds a minimum spend, units counted differently from how you count them, onboarding, add-on modules and transaction fees."
+    },
+    {
+     "q": "Which vendors do not publish prices?",
+     "a": "Rent Manager, ResMan, Entrata, RealPage, MRI Software and Yardi Voyager quote on request."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Propertyware pricing",
+     "url": "https://www.propertyware.com/pricing/",
+     "detail": "checked December 1, 2026"
+    },
+    {
+     "title": "Buildium pricing",
+     "url": "https://www.buildium.com/pricing/",
+     "detail": "checked December 1, 2026"
+    }
+   ],
+   "plan_sources": true,
+   "related": [
+    "software-stack-checker",
+    "contract-renewal-calculator",
+    "software-rfp-builder"
+   ],
+   "guides": [
+    "property-management",
+    "switch-property-management-software"
+   ],
+   "card": "Compare published prices at your unit count, with minimums and setup fees.",
+   "categories": [
+    "property-management"
+   ]
+  },
+  {
+   "slug": "software-rfp-builder",
+   "group": "buying",
+   "name": "Software RFP and demo question builder",
+   "scripts": [
+    "rfp-questions"
+   ],
+   "h1": "Software RFP and Demo Question Builder",
+   "seo_title": "CRE Software RFP and Demo Question Builder",
+   "seo_description": "Build a software RFP or demo script for commercial real estate in minutes: questions on fit, price, data, security, AI and rollout, ready for Excel or email.",
+   "lead": "Pick what you are buying. You get a question list for that kind of software plus the questions every CRE software contract needs. Edit it, mark must-haves and send it.",
+   "sections": [
+    {
+     "h2": "How to use it",
+     "blocks": [
+      {
+       "ol": [
+        "Choose the category and cut anything that does not matter to you. Twenty sharp questions get better answers than eighty.",
+        "Mark five to eight must-haves. A vendor that fails one is out.",
+        "Send the CSV to each vendor with a date. It has one answer column per vendor.",
+        "Run the demo from your own list, with your own rent roll, lease or budget. Ask to see the step, not a slide."
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "Questions people forget",
+     "blocks": [
+      {
+       "ul": [
+        "**Can the unit or seat count go down?** Many contracts only let it rise.",
+        "**What is the largest increase at renewal?** Get a number in the order form.",
+        "**Can we export everything ourselves, today?** Ask to see it during the demo.",
+        "**What happens if you are acquired?** Several CRE products have changed owners. See [who owns your CRE software](/who-owns-cre-software/).",
+        "**Is our data used to train AI models?** Ask for the clause, not a verbal answer."
+       ]
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What should a commercial real estate software RFP include?",
+     "a": "Your portfolio and current systems, five to eight must-haves, questions on fit, price, data migration and export, security, AI features, rollout and support, and a request for three references with a similar portfolio. Ask for a price with every module and fee on its own line for three years."
+    },
+    {
+     "q": "How many vendors should I invite?",
+     "a": "Three to five. Fewer gives you no price pressure, and more means shallow demos."
+    },
+    {
+     "q": "Do I need a formal RFP for a small purchase?",
+     "a": "Usually not. Use the same list as a demo script and ask for written answers to the must-haves and the contract questions."
+    },
+    {
+     "q": "Is my draft shared?",
+     "a": "No. It is kept in this browser until you clear it."
+    }
+   ],
+   "related": [
+    "vendor-scorecard",
+    "cre-software-finder",
+    "contract-renewal-calculator"
+   ],
+   "guides": [
+    "cre-software-contract-terms",
+    "cre-software-public-contract-prices"
+   ],
+   "card": "Build a question list for vendors and demos, ready for Excel or email.",
+   "categories": []
+  },
+  {
+   "slug": "vendor-scorecard",
+   "group": "buying",
+   "name": "Software vendor scorecard",
+   "scripts": [],
+   "h1": "Software Vendor Scorecard",
+   "seo_title": "Software Vendor Scorecard: Weighted Comparison",
+   "seo_description": "Score software vendors against weighted criteria, see whether the result depends on your weights, and download the comparison. Free, no sign-up.",
+   "lead": "Score up to six vendors on your own criteria. The scorecard weights them, flags close calls and tells you when the winner depends on the weights.",
+   "sections": [
+    {
+     "h2": "How the score is calculated",
+     "blocks": [
+      {
+       "p": "Each score from 0 to 5 is multiplied by the weight of its row. The total is shown out of 100 and uses only the rows you filled in, so a vendor you have not finished scoring is not pushed down. The page lists any vendor that is not fully scored."
+      },
+      {
+       "note": "Check the weights before the demos, not after. The page also works out the winner with every weight equal and warns you if it is different."
+      }
+     ]
+    },
+    {
+     "h2": "Scoring well",
+     "blocks": [
+      {
+       "ul": [
+        "**Agree what a 5 means** for each row before anyone scores.",
+        "**Have daily users score ease of use.** The buyer rarely is one.",
+        "**Score what you saw.** A promise on the roadmap is a 0 or 1.",
+        "**Treat a gap under three points as a tie** and settle it with reference calls and contract terms."
+       ]
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What criteria should I use to compare CRE software?",
+     "a": "Start with coverage of your must-haves, ease of use, three year cost, integrations, data import and export, reporting, security, support, vendor stability and contract terms. Remove rows that do not differ between your vendors."
+    },
+    {
+     "q": "How should I set the weights?",
+     "a": "Give 5 to anything that would make the project fail, 3 to things that matter every week and 1 to nice-to-haves. If most rows are a 5, the weights do nothing."
+    },
+    {
+     "q": "Can several people score?",
+     "a": "Yes. Have each person score on their own, then average the numbers into one sheet or compare the downloads."
+    }
+   ],
+   "related": [
+    "software-rfp-builder",
+    "cre-software-finder",
+    "software-stack-checker"
+   ],
+   "guides": [
+    "cre-software-contract-terms"
+   ],
+   "card": "Score vendors on weighted criteria and see if the result depends on the weights.",
+   "categories": []
+  },
+  {
+   "slug": "software-stack-checker",
+   "group": "buying",
+   "name": "CRE software stack checker",
+   "scripts": [],
+   "h1": "CRE Software Stack Checker",
+   "seo_title": "CRE Software Stack Checker: Overlaps and Owners",
+   "seo_description": "Add the CRE software you use to see overlapping tools, listed integrations, products with the same owner and what the stack costs each year.",
+   "lead": "Add the software you already pay for. See which tools do the same job, which ones list a connection to each other, and which belong to the same owner.",
+   "sections": [
+    {
+     "h2": "What it checks",
+     "blocks": [
+      {
+       "ul": [
+        "**Overlap:** two tools with the same main category. Not always a mistake, but worth asking who uses which.",
+        "**Connections:** an integration named on either product's listing. Two tools with no listed connection often have a person in between, retyping.",
+        "**Same owner:** products that now belong to one company, from our [ownership research](/who-owns-cre-software/). Negotiate them together.",
+        "**Cost:** what you enter. Prices you type stay in this browser and are left out of copied links."
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "A yearly check that pays for itself",
+     "blocks": [
+      {
+       "ol": [
+        "List every tool with a recurring charge, including ones on personal cards.",
+        "Find the overlaps and pick one owner for each decision.",
+        "Put each renewal and notice date in the [renewal calculator](/free-tools/contract-renewal-calculator/).",
+        "Ask vendors with the same parent for one renewal date and one price."
+       ]
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do I audit my real estate tech stack?",
+     "a": "List every tool with its owner, users, annual cost, renewal date and what it connects to. Mark tools in the same category, tools nobody has opened in 90 days and tools where data is retyped by hand. Cancel or merge the overlaps first, because those savings need no new software."
+    },
+    {
+     "q": "Does a listed integration mean data syncs both ways?",
+     "a": "No. It means one vendor names the other. Ask which records move, in which direction, how often, and who supports it."
+    },
+    {
+     "q": "Why does a product say quote on request?",
+     "a": "The vendor does not publish a price. Enter what you pay to include it in your total."
+    }
+   ],
+   "related": [
+    "contract-renewal-calculator",
+    "cre-software-finder",
+    "property-management-software-cost-calculator"
+   ],
+   "guides": [
+    "cre-software-public-contract-prices"
+   ],
+   "card": "Find overlaps, listed connections and shared owners in the software you use.",
+   "categories": []
+  },
+  {
+   "slug": "contract-renewal-calculator",
+   "group": "buying",
+   "name": "Contract renewal and notice date calculator",
+   "scripts": [
+    "contract-terms-data"
+   ],
+   "example": {
+    "asof": "2026-12-01"
+   },
+   "h1": "Software Contract Renewal and Notice Date Calculator",
+   "seo_title": "Software Contract Renewal and Notice Date Calculator",
+   "seo_description": "Find the last day to stop an auto-renewing software contract, what missing it costs, and add review and notice dates to your calendar.",
+   "lead": "Enter the start date, term and notice period. Get the last day to give notice, a review schedule and a calendar file with reminders.",
+   "sections": [
+    {
+     "h2": "How the date is worked out",
+     "blocks": [
+      {
+       "p": "The first term is counted in calendar months from the start date, then each renewal is added. The notice date is that many calendar days before the renewal. If this year's notice date has already passed, the calculator says so and shows the next one."
+      },
+      {
+       "p": "Contracts vary. Look for these in the notice clause:"
+      },
+      {
+       "ul": [
+        "Calendar days or business days.",
+        "Notice sent by the date, or received by it.",
+        "The method: email, portal, certified mail, or a named address.",
+        "Whether the term runs from signature, go-live or first invoice."
+       ]
+      }
+     ]
+    },
+    {
+     "h2": "What vendors' public terms say",
+     "blocks": [
+      {
+       "p": "We read the public terms of 18 CRE software vendors and compared renewal, notice and data export clauses in [CRE software contract terms compared](/guides/cre-software-contract-terms.html). Pick a vendor above to fill in its notice days. Your signed order form can override the public terms, so check it first."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do I stop a software contract from auto-renewing?",
+     "a": "Find the renewal clause, count back the notice days from the renewal date, and send written notice by the method the contract names before that day. Ask for a reply confirming the end date, and keep it."
+    },
+    {
+     "q": "What is a notice period?",
+     "a": "The number of days before renewal by which you must tell the vendor you are not renewing. Miss it and the contract usually renews for another full term."
+    },
+    {
+     "q": "When should I start reviewing a renewal?",
+     "a": "About 90 days before the notice date for a system other teams depend on. That leaves time to get a competing quote and plan a data export."
+    },
+    {
+     "q": "Will the calendar file remind me?",
+     "a": "Yes. It adds the review date and the notice date, with reminders 30, 14 and 3 days before notice is due, in calendar apps that support alarms."
+    }
+   ],
+   "related": [
+    "software-stack-checker",
+    "software-rfp-builder",
+    "property-management-software-cost-calculator"
+   ],
+   "guides": [
+    "cre-software-contract-terms",
+    "switch-property-management-software"
+   ],
+   "card": "Get the last day to give notice, with a calendar file and reminders.",
+   "categories": [
+    "legal-compliance"
+   ]
+  },
+  {
+   "slug": "rent-roll-analyzer",
+   "group": "deals",
+   "name": "Rent roll analyzer",
+   "scripts": [],
+   "h1": "Rent Roll Analyzer",
+   "seo_title": "Free Rent Roll Analyzer: WALT, Expirations, Checks",
+   "seo_description": "Paste a rent roll to get occupancy, WALT, expirations by year, tenant concentration and a list of errors. Runs in your browser; nothing is uploaded.",
+   "lead": "Paste a commercial rent roll or open a CSV. Get occupancy, WALT, expirations, concentration and a list of lines that need a second look. The file never leaves your browser.",
+   "sections": [
+    {
+     "h2": "What it calculates",
+     "blocks": [
+      {
+       "ul": [
+        "**Occupancy** by square feet.",
+        "**WALT**, the weighted average remaining lease term, by rent and by area, from the date you choose.",
+        "**Expirations by year**, with square feet, rent and share of rent.",
+        "**Concentration**: largest tenant, top five, and rent expiring within 24 months."
+       ]
+      },
+      {
+       "p": "Columns are recognized from their headers and you can change the match. Rent can be yearly, monthly or per square foot. Dates are read in US order, month first."
+      }
+     ]
+    },
+    {
+     "h2": "What it checks for",
+     "blocks": [
+      {
+       "ul": [
+        "Lease end dates that have passed, are missing or cannot be read.",
+        "Missing or zero rent and missing square feet.",
+        "Start dates after end dates.",
+        "Vacant lines that carry rent.",
+        "A suite listed twice.",
+        "Rent per square foot far from the middle of the building."
+       ]
+      },
+      {
+       "p": "It does not read PDFs, options, step rents or recoveries. For those, see [AI underwriting software](/guides/ai-underwriting-software.html) and [AI lease abstraction software](/guides/ai-lease-abstraction-software.html)."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How is WALT calculated?",
+     "a": "For each lease, multiply the years left by its rent (or its square feet), add those up, then divide by the total rent (or square feet) of the same leases. Vacant space and expired leases are left out."
+    },
+    {
+     "q": "Is it safe to paste a confidential rent roll here?",
+     "a": "The analysis runs in your browser and the rent roll is not sent to any server. Save keeps only the summary numbers, on this device. Check your own company's policy before pasting confidential data into any website."
+    },
+    {
+     "q": "What format does the rent roll need?",
+     "a": "A header row and one line per lease, as CSV or copied from Excel. Title rows above the header and total rows are skipped."
+    },
+    {
+     "q": "What should I check on a rent roll first?",
+     "a": "That total rent ties to the operating statement, that expired leases are explained, that the largest tenants' leases match their abstracts, and how much rent expires in the first 24 months."
+    }
+   ],
+   "related": [
+    "cre-loan-sizing-calculator",
+    "net-effective-rent-calculator",
+    "cam-reconciliation-calculator"
+   ],
+   "guides": [
+    "ai-underwriting-software",
+    "ai-lease-abstraction-software",
+    "investment-valuation"
+   ],
+   "card": "Paste a rent roll for WALT, expirations, concentration and error checks. Nothing is uploaded.",
+   "categories": [
+    "investment-valuation",
+    "ai-automation"
+   ]
+  },
+  {
+   "slug": "cre-loan-sizing-calculator",
+   "group": "deals",
+   "name": "CRE loan sizing calculator",
+   "scripts": [],
+   "h1": "CRE Loan Sizing Calculator",
+   "seo_title": "CRE Loan Sizing Calculator: DSCR, LTV, Debt Yield",
+   "seo_description": "Size a commercial mortgage by DSCR, loan to value and debt yield, see which test limits the loan, the refinance gap and how the rate changes it.",
+   "lead": "Enter NOI, value and terms. See the largest loan that passes the DSCR, loan to value and debt yield tests, which one limits you, and how the answer moves with the rate.",
+   "sections": [
+    {
+     "h2": "The three tests",
+     "blocks": [
+      {
+       "ul": [
+        "**Loan to value:** value times the maximum percentage.",
+        "**DSCR:** NOI divided by the minimum coverage is the most you can pay in a year. The payment formula turns that into a loan.",
+        "**Debt yield:** NOI divided by the minimum debt yield. It ignores the rate and amortization, which is why lenders use it as a floor."
+       ]
+      },
+      {
+       "p": "The lowest of the three is the loan. For a refinance, enter the existing balance to see cash out or the gap to fund."
+      }
+     ]
+    },
+    {
+     "h2": "Reading the result",
+     "blocks": [
+      {
+       "ul": [
+        "If **DSCR** limits the loan, a lower rate, longer amortization or interest-only period raises proceeds.",
+        "If **debt yield** limits it, only more NOI helps.",
+        "If **loan to value** limits it, the appraisal decides."
+       ]
+      },
+      {
+       "p": "Software that does this across a portfolio is covered in [CRE debt management software](/guides/cre-debt-management-software.html) and, for lenders, [loan servicing software](/guides/cre-loan-servicing-software.html)."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is a good DSCR for a commercial loan?",
+     "a": "Each lender sets its own minimum, and it varies by property type and program. Use the figure in your term sheet. The calculator starts at 1.25x only as an example."
+    },
+    {
+     "q": "What is debt yield?",
+     "a": "Net operating income divided by the loan amount. A $7,000,000 loan on $630,000 of NOI has a 9 percent debt yield."
+    },
+    {
+     "q": "How is the DSCR loan amount calculated?",
+     "a": "Divide annual NOI by the minimum DSCR, then by 12, to get the largest monthly payment. Divide that by the monthly payment per dollar of loan, which is r / (1 - (1 + r)^-n), with r the monthly rate and n the number of payments."
+    },
+    {
+     "q": "Why did my refinance proceeds fall?",
+     "a": "At a higher rate the same NOI supports a smaller payment, so the DSCR test allows a smaller loan even if the value has not changed."
+    }
+   ],
+   "related": [
+    "rent-roll-analyzer",
+    "net-effective-rent-calculator",
+    "lease-liability-calculator"
+   ],
+   "guides": [
+    "cre-debt-management-software",
+    "cre-loan-servicing-software",
+    "ai-underwriting-software"
+   ],
+   "card": "Size a loan by DSCR, loan to value and debt yield, and see which one limits you.",
+   "categories": [
+    "lending-debt",
+    "investment-valuation"
+   ]
+  },
+  {
+   "slug": "net-effective-rent-calculator",
+   "group": "deals",
+   "name": "Net effective rent calculator",
+   "scripts": [],
+   "h1": "Net Effective Rent Calculator",
+   "seo_title": "Net Effective Rent Calculator: Compare Two Offers",
+   "seo_description": "Compare two lease offers by net effective rent, with free rent, tenant improvements, commissions and present value for both landlord and tenant.",
+   "lead": "Compare two lease offers side by side. Free rent, increases, improvement allowance and commissions are all included, as a simple average and as a present value.",
+   "sections": [
+    {
+     "h2": "How it works",
+     "blocks": [
+      {
+       "ul": [
+        "**Landlord, simple average:** base rent paid, less landlord-paid expenses, allowance and commissions, divided by square feet and years.",
+        "**Landlord, present value:** the same cash flows discounted to day one, turned back into a level rent per square foot.",
+        "**Tenant:** base rent paid less the allowance, divided by square feet and years."
+       ]
+      },
+      {
+       "p": "Free months come first, increases apply every 12 months, and the allowance and commissions are paid on day one."
+      }
+     ]
+    },
+    {
+     "h2": "Why the two views can disagree",
+     "blocks": [
+      {
+       "p": "A longer lease with a bigger allowance can be better for one side and worse for the other, because the landlord pays early and collects late. Compare the present value rows when the terms differ, and use the same discount rate both sides would accept."
+      },
+      {
+       "p": "Leasing teams track this in systems such as those in the [broker tools guide](/guides/broker-tools.html) and the [property management guide](/guides/property-management.html)."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do you calculate net effective rent?",
+     "a": "Add the base rent actually paid over the lease, subtract the landlord's costs (tenant improvements, commissions and any expenses the landlord pays), then divide by the square feet and the number of years. A present value version discounts each payment first."
+    },
+    {
+     "q": "Is net effective rent the same for landlord and tenant?",
+     "a": "No. The landlord subtracts commissions and other leasing costs. The tenant cares about rent paid less the allowance, plus its own moving and build-out costs."
+    },
+    {
+     "q": "Does free rent lower net effective rent more than a lower face rent?",
+     "a": "It depends on the term and the increases. Free months at the start cost the landlord more in present value than the same dollars spread over the lease."
+    },
+    {
+     "q": "What discount rate should I use?",
+     "a": "Landlords often use their cost of capital for the building. Tenants often use their borrowing rate. Use one rate for both offers so the comparison is fair."
+    }
+   ],
+   "related": [
+    "cam-reconciliation-calculator",
+    "lease-liability-calculator",
+    "rent-roll-analyzer"
+   ],
+   "guides": [
+    "broker-tools",
+    "lease-accounting-software"
+   ],
+   "card": "Compare two lease offers with free rent, allowances and present value.",
+   "categories": [
+    "broker-tools",
+    "workplace-space-management"
+   ]
+  },
+  {
+   "slug": "cam-reconciliation-calculator",
+   "group": "deals",
+   "name": "CAM reconciliation calculator",
+   "scripts": [],
+   "h1": "CAM Reconciliation Calculator",
+   "seo_title": "CAM Reconciliation Calculator With Gross-Up and Caps",
+   "seo_description": "Work out a tenant's CAM balance with pro rata share, gross-up, caps on controllable expenses, admin fee, base year or expense stop, step by step.",
+   "lead": "Work out what one tenant owes for the year. Covers gross-up, a cap on controllable expenses, an administrative fee, base year and expense stop, with every step shown.",
+   "sections": [
+    {
+     "h2": "The order of the steps",
+     "blocks": [
+      {
+       "ol": [
+        "Gross up the expenses that vary with occupancy, if the lease allows it and occupancy is below the target.",
+        "Apply the cap to controllable expenses.",
+        "Add expenses that are not controllable, such as property tax and insurance.",
+        "Add the administrative fee.",
+        "Subtract the base year or expense stop, if there is one.",
+        "Multiply by the tenant's share and by the months in occupancy.",
+        "Subtract the estimates already paid."
+       ]
+      },
+      {
+       "p": "Leases differ on that order and on what counts as controllable. Follow the lease."
+      }
+     ]
+    },
+    {
+     "h2": "Where disputes start",
+     "blocks": [
+      {
+       "ul": [
+        "A share based on **leased** area combined with a gross-up, which can charge for the same vacancy twice.",
+        "A gross-up applied to fixed costs such as insurance.",
+        "A cap measured from the wrong year.",
+        "An administrative fee charged on taxes when the lease limits it to CAM.",
+        "Capital items charged in one year instead of amortized."
+       ]
+      },
+      {
+       "p": "For software that does this for a whole building, see the [CAM reconciliation software guide](/guides/cam-reconciliation-software.html)."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How is a tenant's pro rata share calculated?",
+     "a": "Tenant square feet divided by the denominator in the lease, usually the building's total rentable area, sometimes the leased area. 4,000 square feet in an 80,000 square foot center is 5 percent."
+    },
+    {
+     "q": "What is a CAM gross-up?",
+     "a": "An adjustment that raises expenses that vary with occupancy to what they would have been if the building were, for example, 95 percent occupied. At 85 percent occupancy, $120,000 of variable cost grossed up to 95 percent is $134,118."
+    },
+    {
+     "q": "Which expenses should be grossed up?",
+     "a": "Only ones that change with occupancy, such as janitorial, trash and tenant utilities. Property tax, insurance and landscaping usually are not."
+    },
+    {
+     "q": "What is a cap on controllable expenses?",
+     "a": "A lease limit on how much the landlord's controllable costs can rise from one year to the next. This calculator models a non-cumulative cap measured from the prior year."
+    }
+   ],
+   "related": [
+    "rent-roll-analyzer",
+    "net-effective-rent-calculator",
+    "lease-liability-calculator"
+   ],
+   "guides": [
+    "cam-reconciliation-software",
+    "property-management",
+    "accounting-finance"
+   ],
+   "card": "Work out a tenant balance with gross-up, caps, admin fee and base year.",
+   "categories": [
+    "property-management",
+    "accounting-finance"
+   ]
+  },
+  {
+   "slug": "lease-liability-calculator",
+   "group": "compliance",
+   "name": "ASC 842 lease liability calculator",
+   "scripts": [],
+   "h1": "ASC 842 Lease Liability Calculator",
+   "seo_title": "ASC 842 Lease Liability and ROU Asset Calculator",
+   "seo_description": "Calculate the lease liability, right-of-use asset and yearly schedule for a property lease under ASC 842, for operating and finance leases. Free.",
+   "lead": "Enter the rent, term and discount rate. Get the lease liability, right-of-use asset, straight-line cost and a year by year schedule for operating and finance treatment.",
+   "sections": [
+    {
+     "h2": "What it calculates",
+     "blocks": [
+      {
+       "ul": [
+        "**Lease liability:** the present value of fixed payments at your discount rate, compounded monthly.",
+        "**Right-of-use asset:** the liability plus initial direct costs, less incentives received.",
+        "**Operating lease cost:** the total cost spread evenly over the term.",
+        "**Finance lease cost:** interest plus straight-line amortization, so it is higher in the early years."
+       ]
+      },
+      {
+       "p": "If rent is paid at the start of each month, the page also shows the liability after the first payment."
+      }
+     ]
+    },
+    {
+     "h2": "What it leaves out",
+     "blocks": [
+      {
+       "p": "Variable rent, percentage rent, purchase options, residual guarantees, modifications, impairment and foreign currency. Those, and the disclosures, are why companies with many leases buy [lease accounting software](/guides/lease-accounting-software.html). Classification and the discount rate need your accountant's judgment."
+      },
+      {
+       "p": "The US rules are FASB Topic 842; the board's own review report describes how it works in practice[^1]. IFRS 16 uses a single model for lessees that is close to the finance column here[^2]."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How do I calculate a lease liability under ASC 842?",
+     "a": "List the fixed payments over the lease term, then discount each one to the commencement date using the rate implicit in the lease or, if you cannot determine it, your incremental borrowing rate. The sum is the liability."
+    },
+    {
+     "q": "How is the right-of-use asset calculated?",
+     "a": "Start with the lease liability, add payments made at or before commencement and initial direct costs, and subtract lease incentives received."
+    },
+    {
+     "q": "Do leases of 12 months or less go on the balance sheet?",
+     "a": "A lessee can elect not to record leases with a term of 12 months or less that have no purchase option it is reasonably certain to exercise."
+    },
+    {
+     "q": "What is the difference between an operating and a finance lease here?",
+     "a": "The liability is the same. An operating lease shows one level cost. A finance lease shows interest and amortization, so expense starts higher and falls."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Post-Implementation Review: Topic 842, Leases",
+     "url": "https://storage.fasb.org/PIR%20Report_Leases.pdf",
+     "detail": "FASB staff report, PDF"
+    },
+    {
+     "title": "IFRS 16 Leases",
+     "url": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/",
+     "detail": "IFRS Foundation"
+    }
+   ],
+   "related": [
+    "net-effective-rent-calculator",
+    "contract-renewal-calculator",
+    "cam-reconciliation-calculator"
+   ],
+   "guides": [
+    "lease-accounting-software",
+    "accounting-finance"
+   ],
+   "card": "Lease liability, right-of-use asset and schedule for operating and finance leases.",
+   "categories": [
+    "accounting-finance"
+   ]
+  },
+  {
+   "slug": "ll97-penalty-calculator",
+   "group": "compliance",
+   "name": "NYC Local Law 97 penalty calculator",
+   "scripts": [
+    "ll97-data"
+   ],
+   "h1": "NYC Local Law 97 Penalty Calculator",
+   "seo_title": "Local Law 97 Penalty Calculator (NYC)",
+   "seo_description": "Estimate NYC Local Law 97 emissions, limits and penalties for 2024 to 2029 and 2030 to 2034 from annual energy use, with the city's own factors.",
+   "lead": "Enter floor area by use and a year of energy. See emissions against the limit and the maximum penalty for 2024 to 2029 and 2030 to 2034, using the limits and factors in the city's rule.",
+   "sections": [
+    {
+     "h2": "How it works",
+     "blocks": [
+      {
+       "ul": [
+        "**Limit:** each use's floor area times its limit for the period, added up[^1].",
+        "**Emissions:** each energy source times its factor. Electricity is 0.000288962 metric tons of CO2 equivalent per kWh for 2024 to 2029[^2] and 0.000145 for 2030 to 2034[^1].",
+        "**Penalty:** tons over the limit times $268 a year[^2].",
+        "**Late report:** a separate penalty of $0.50 per square foot for each month, up to 12 months after May 1, if the report is more than 60 days late[^1]."
+       ]
+      },
+      {
+       "p": "Gas, steam and oil are converted to kBtu with the ENERGY STAR Portfolio Manager factors[^3]."
+      }
+     ]
+    },
+    {
+     "h2": "Why 2030 is the number to watch",
+     "blocks": [
+      {
+       "p": "The office limit falls from 0.00758 to 0.002690852 tons per square foot and the multifamily limit from 0.00675 to 0.00334664[^1]. The electricity factor also falls by about half, so buildings that run on electricity get part of that back and buildings that run on gas or steam do not."
+      },
+      {
+       "p": "The result is an estimate of the maximum. It leaves out credits, offsets, adjustments, mitigation for good faith efforts and the separate rules for some affordable housing and houses of worship. For tracking software see the [building performance standards guide](/guides/building-performance-standards-software.html), and for dates see the [CRE deadline calendar](/cre-deadlines/)."
+      }
+     ]
+    },
+    {
+     "h2": "Limits for every property type",
+     "blocks": [
+      {
+       "p": "Metric tons of CO2 equivalent per square foot per year[^1]. The rule sets later limits too, but not yet the energy factors for 2035 and after."
+      }
+     ],
+     "ll97_table": true
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is the penalty for exceeding Local Law 97 limits?",
+     "a": "Up to $268 for each metric ton of CO2 equivalent over the building's annual limit, every year. A building 150 tons over its limit faces a maximum of $40,200 a year."
+    },
+    {
+     "q": "Which buildings does Local Law 97 cover?",
+     "a": "In general, buildings over 25,000 gross square feet, and groups of two or more buildings on one tax lot or under one condo board that together exceed 50,000 square feet, with exceptions. The city publishes the covered buildings list."
+    },
+    {
+     "q": "When is the Local Law 97 report due?",
+     "a": "May 1 each year for the previous calendar year's emissions. The first reports, for 2024, were due May 1, 2025."
+    },
+    {
+     "q": "Does switching from gas to electricity help?",
+     "a": "It usually lowers emissions under the 2030 to 2034 factors, because the electricity factor is about half the 2024 to 2029 figure and efficient heat pumps use less energy. Model your own building with an engineer before spending."
+    },
+    {
+     "q": "Can I use renewable energy credits or offsets?",
+     "a": "The law and rules allow some, with limits. This calculator does not model them."
+    }
+   ],
+   "sources": [
+    {
+     "title": "1 RCNY 103-14, Requirements for Reporting Annual Greenhouse Gas Emissions",
+     "url": "https://www.nyc.gov/assets/buildings/rules/1_RCNY_103-14.pdf",
+     "detail": "NYC Department of Buildings, read December 1, 2026"
+    },
+    {
+     "title": "Local Law 97 of 2019 (Admin. Code 28-320)",
+     "url": "https://www.nyc.gov/assets/buildings/local_laws/ll97of2019.pdf",
+     "detail": "NYC Department of Buildings"
+    },
+    {
+     "title": "Thermal Energy Conversions technical reference",
+     "url": "https://portfoliomanager.energystar.gov/pdf/reference/Thermal%20Conversions.pdf",
+     "detail": "ENERGY STAR Portfolio Manager"
+    },
+    {
+     "title": "Greenhouse Gas Emissions Reductions (LL97)",
+     "url": "https://www.nyc.gov/site/buildings/codes/ll97-greenhouse-gas-emissions-reductions.page",
+     "detail": "NYC Department of Buildings"
+    }
+   ],
+   "related": [
+    "lease-liability-calculator",
+    "cam-reconciliation-calculator",
+    "contract-renewal-calculator"
+   ],
+   "guides": [
+    "building-performance-standards-software",
+    "building-operations-cmms-software"
+   ],
+   "card": "Estimate emissions, limits and penalties through 2034 with the city factors.",
+   "categories": [
+    "energy-sustainability"
+   ]
+  }
+ ]
+}

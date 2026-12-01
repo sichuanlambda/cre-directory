@@ -55,7 +55,7 @@ nav {
 .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 56px; }
 nav .logo { color: var(--white); font-size: 18px; font-weight: 700; letter-spacing: -0.3px; display: flex; align-items: center; gap: 8px; }
 nav .logo span { color: var(--accent); }
-.logo-icon { color: var(--accent); flex-shrink: 0; }
+nav .logo img { display: block; height: 24px; width: auto; }
 nav .nav-links { display: flex; gap: 8px; align-items: center; }
 nav .nav-links a {
   color: var(--gray-400);

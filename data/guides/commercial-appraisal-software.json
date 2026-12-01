@@ -1,0 +1,502 @@
+{
+ "kind": "buyers",
+ "short": "Appraisal Software",
+ "category": "investment-valuation",
+ "photo": "investment-valuation",
+ "seo_title": "Best Appraisal Software for Firms and Review Desks",
+ "seo_description": "Appraisal software compared by job: form-filling, commercial report writing, comp data, and order management. Includes UAD 3.6 dates and published prices.",
+ "h1": "The Best Appraisal Software for Appraisers, Firms and Lender Review Desks",
+ "published": "2026-12-01",
+ "tldr": "As of December 1, 2026, UAD 3.6 is mandatory for new residential appraisal reports submitted to UCDP, and only lenders with a GSE policy exception can still send UAD 2.6 until May 19, 2027.[^1,2] Residential form-filling (TOTAL, Appraise-It Pro, NightHawk, DataMaster) must produce UAD 3.6. Commercial narrative plus comps is a separate buy: Valcre ($167 to $417 per user per month) or Realquantum ($2,500 to $2,800 per user per year).[^17,19] Lender desks and AMCs need Reggora or ValueLink, both quote-only.",
+ "intro": [
+  "Searches for appraisal software return tools that do not compete. A residential appraiser needs something that fills the redesigned URAR and delivers a file the GSEs accept. A commercial appraiser needs a comp database, a calculation engine and a Word report. A lender review desk or appraisal management company (AMC) needs to order, review and pay vendors. Most firms need two of these, not one.",
+  "This guide splits the market by job, ranks nine listed tools, and spends real space on the live trigger: the move from UAD 2.6 to UAD 3.6 and the redesigned URAR.[^2] The dates come from joint Fannie Mae and Freddie Mac documents hosted on Freddie Mac's site.[^5] Prices are only those vendors show publicly today."
+ ],
+ "before": [
+  {
+   "h2": "The Four Jobs Appraisal Software Does",
+   "blocks": [
+    {
+     "p": "Sort your need into one of these before you compare features. Vendors blur the lines in their marketing."
+    },
+    {
+     "ul": [
+      "**Form-filling (residential).** You type or import data into a standard form and deliver an XML or PDF file. TOTAL, Appraise-It Pro, ClickFORMS, NightHawk and ACI Report sit here.",
+      "**Narrative and commercial report writing, with a comp database.** You build sales, lease and income comps, run the approaches and write a long report in Word. Valcre and Realquantum sit here.",
+      "**Data import and analysis.** Tools that pull MLS and public records into the report and support adjustments and market charts. DataMaster is the clearest example in this list, and TOTAL and NightHawk include import wizards.",
+      "**Order management and AMC platforms.** Lenders and AMCs place orders, match vendors, review reports and pay appraisers. Reggora, ValueLink and AppraisalWorks sit here. Appraisal Inbox is the small-firm version: order tracking, scheduling and billing for the appraiser's own office."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "UAD 3.6 and the Redesigned URAR: The Dates That Matter",
+   "blocks": [
+    {
+     "p": "The Uniform Appraisal Dataset (UAD) 3.6 is the new data standard behind the redesigned Uniform Residential Appraisal Report (URAR). The GSEs say it becomes mandatory for all new appraisal reports submitted to the Uniform Collateral Data Portal (UCDP) on or after November 2, 2026.[^2] That is the trigger date. The mandate is based on the UCDP submission date, not the loan application date or the effective date of the appraisal.[^2]"
+    },
+    {
+     "p": "A joint announcement dated September 30, 2026 added a one-time policy exception. These are the dates in it:[^1]"
+    },
+    {
+     "ol": [
+      "**November 2, 2026 to February 28, 2027.** Lenders with an approved exception may submit UAD 2.6 reports to UCDP.",
+      "**March 1, 2027 to May 19, 2027.** UAD 2.6 reports are still accepted, but the collateral risk score returned is 99 in Freddie Mac's Loan Collateral Advisor and 999 in Fannie Mae's Collateral Underwriter, and those loans are not eligible for representation and warranty relief for value.",
+      "**May 20, 2027.** UAD 3.6 is mandatory. Until June 27, 2027 only resubmissions of earlier UAD 2.6 reports are allowed.",
+      "**June 28, 2027.** UAD 2.6 is retired and no UAD 2.6 report will be processed."
+     ]
+    },
+    {
+     "p": "Only Sellers request the exception, not appraisers, and the GSEs call it one-time and not to be extended.[^1] An appraiser cannot assume a lender holds one. The mandate is already in force for any lender without an exception."
+    },
+    {
+     "h3": "What changes for form software"
+    },
+    {
+     "ul": [
+      "**Form numbers go away.** The legacy 1004, 1073, 1025 and related forms are retired and replaced by one data-driven structure, so the subject property data drives the report instead of a form type.[^2]",
+      "**New required inputs.** The GSEs publish job aids on photo and image requirements and ANSI reporting requirements, and the FAQ says the legacy rent schedule is no longer a separate form.[^3,2]",
+      "**New file format.** The Restricted Appraisal Update Report and Completion Report must be submitted in UAD 3.6 ZIP format and tied to an existing UAD 3.6 URAR in UCDP.[^2]",
+      "**Old files do not carry over cleanly.** Bradford says old XML files and saved comments should not be reused for UAD 3.6 because the new report needs new inputs.[^7]"
+     ]
+    },
+    {
+     "h3": "Which products are on Freddie Mac's list"
+    },
+    {
+     "p": "Freddie Mac publishes a list of UAD software providers. On the copy we read in December 2026, it showed TOTAL by a la mode (UAD 2.6 and 3.6), Appraise-It Pro (UAD 2.6 and 3.6), Bradford's NightHawk (UAD 3.6), DataMaster (UAD 3.6), Reggora Forms (UAD 3.6) and ACI Sky (UAD 2.6 and 3.6 through UCDP). Bradford's ClickFORMS and ACI Report were listed for UAD 2.6 only.[^4] Test your own workflow in a trial."
+    },
+    {
+     "note": "Valcre, Realquantum and the AMC platforms are not form-fillers, so the UAD mandate does not decide that purchase."
+    }
+   ]
+  },
+  {
+   "h2": "What to Look For",
+   "blocks": [
+    {
+     "ul": [
+      "**UAD 3.6 status in writing.** Ask whether the product is listed by the GSEs, which plan includes it, and whether you pay extra for the redesigned form.",
+      "**Exit and data ownership.** Ask how you export comps, past reports and contacts. Commercial platforms hold your comp database, which is the asset you rebuild if you leave.",
+      "**Price unit.** Per appraiser per month and per user per year are both in use. Price a full year for your real headcount."
+     ]
+    }
+   ]
+  }
+ ],
+ "table": {
+  "columns": [
+   "Tool",
+   "Job",
+   "Best for",
+   "UAD 3.6 (Freddie Mac list)",
+   "Published pricing"
+  ],
+  "rows": [
+   [
+    "[Valcre](/products/valcre/)",
+    "Commercial reports and comps",
+    "Commercial firms and bank appraisal groups",
+    "Not applicable",
+    "$167 or $417 per user per month; Enterprise custom"
+   ],
+   [
+    "[Realquantum](/products/realquantum/)",
+    "Commercial reports and comps",
+    "Commercial appraisers who want a per-user annual price",
+    "Not applicable",
+    "$2,500 or $2,800 per user per year"
+   ],
+   [
+    "[TOTAL by a la mode](/products/total-by-a-la-mode/)",
+    "Residential form-filling",
+    "Appraisers who want the most used form-filler",
+    "Listed (UAD 2.6, 3.6)",
+    "TOTAL price not shown on page read; Titan Office $199"
+   ],
+   [
+    "[Appraise-It Pro](/products/appraise-it-pro/)",
+    "Residential form-filling",
+    "Independent appraisers who want a fixed monthly price",
+    "Listed (UAD 2.6, 3.6); public beta per vendor",
+    "$49, $69 or $99 per month"
+   ],
+   [
+    "[DataMaster](/products/datamaster/)",
+    "Data import and UAD 3.6 reports",
+    "Appraisers who want MLS data and analysis in one tool",
+    "Listed (UAD 3.6)",
+    "$99 or $149 per appraiser per month"
+   ],
+   [
+    "[ClickFORMS](/products/clickforms/)",
+    "Residential form-filling",
+    "Existing ClickFORMS users on UAD 2.6 and non-UAD work",
+    "UAD 2.6 only; NightHawk for 3.6",
+    "$79 per month; NightHawk plans $99 to $249"
+   ],
+   [
+    "[ACI](/products/aci/)",
+    "Residential form-filling",
+    "Appraisers who need UAD 2.6 and legacy forms",
+    "ACI Report: 2.6 only; ACI Sky listed",
+    "$649 per year; company plan $849"
+   ],
+   [
+    "[Reggora](/products/reggora/)",
+    "Order management",
+    "Mortgage lenders and servicers",
+    "Reggora Forms listed (UAD 3.6)",
+    "Quote on request; Reggora Forms free"
+   ],
+   [
+    "[ValueLink](/products/valuelink/)",
+    "Order management",
+    "AMCs and lenders with high volume",
+    "Not applicable; says UAD 3.6 in production",
+    "Not published"
+   ]
+  ],
+  "note": "UAD status is taken from Freddie Mac's software providers list as read in December 2026. Prices are as shown on each vendor's site in December 2026."
+ },
+ "picks_h2": "The 9 Best Appraisal Software Tools by Job",
+ "picks_intro": "Ranked for commercial and residential appraisers, appraisal firms and lender review desks. Commercial platforms rank first because they are hardest to replace once your comp data is inside.",
+ "picks": [
+  {
+   "slug": "valcre",
+   "best_for": "Commercial appraisal firms and bank appraisal groups that want comps, models and reports in one system",
+   "paras": [
+    "Valcre is a cloud platform for commercial appraisers. It combines a property and comp database, Excel valuation workbooks and Word report templates, with a mobile app for inspections.[^17] Plans are priced per user: Essentials is $167 per user per month and Professional is $417 per user per month, with Enterprise on custom pricing.[^17] Narrative Writer, branded Word and Excel templates and DCF with Rockport VAL and Argus start at Professional.[^17]",
+    "Valcre says every plan includes data migration with a dedicated specialist for 90 days, and lists SOC 2 and ISO 27001 certification.[^17] Its last funding event we found was a $12.7 million Series A in November 2022 led by Avenue Growth Partners.[^18] We found no acquisition."
+   ],
+   "good": [
+    "Database, workbook and Word report are one connected system, so comps are not re-keyed",
+    "Government and bank pricing exist alongside appraiser plans"
+   ],
+   "bad": [
+    "Narrative Writer is not in Essentials; the narrative tool costs $417 per user per month",
+    "Annual contract and a one-time implementation fee apply; the fee amount is not published"
+   ],
+   "pricing": "Essentials $167 per user per month ($1,670 per month for 10 users). Professional $417 per user per month. Enterprise custom. Priced monthly with an annual contract.[^17]"
+  },
+  {
+   "slug": "realquantum",
+   "best_for": "Commercial appraisers and public-sector teams who prefer a per-user annual price",
+   "paras": [
+    "Realquantum is a web-based commercial appraisal platform with a property database, a calculation engine and an integrated report generator.[^19] The pricing page lists RQ Pro at $2,500 per user per year and RQ Premium at $2,800 per user per year. Premium raises the property database cap from 20,000 to 100,000 and adds an AI assistant and flood maps.[^19]",
+    "Plans are one-year purchases with a 30-day money-back guarantee. Rockport VAL for DCF is sold separately.[^19] It also sells to commercial lenders and the public sector.[^20] We found no acquisition."
+   ],
+   "good": [
+    "Annual per-user price is easy to budget against Valcre's monthly price",
+    "Public-sector and lender use cases are built in, with multiple scenarios for eminent domain"
+   ],
+   "bad": [
+    "The pricing page shows overlapping old and new tables, and the database-only tier carries a stale 'Coming May 2026' label, so confirm the current plan names",
+    "Rockport VAL is an extra purchase for DCF"
+   ],
+   "pricing": "RQ Pro $2,500 per user per year. RQ Premium $2,800 per user per year. RQ Base listed at $1,500 per user per year. One-year plans.[^19]"
+  },
+  {
+   "slug": "total-by-a-la-mode",
+   "name": "TOTAL by a la mode",
+   "best_for": "Residential appraisers who want the most widely used form-filler, now UAD 3.6 ready",
+   "paras": [
+    "TOTAL is the desktop form-filling product from a la mode, which operates as Cotality | a la mode. The company says it completed GSE verification for UAD 3.6 and announced it on December 16, 2025.[^9] It adapted the existing TOTAL platform and added an errors and omissions tool.[^9]",
+    "The site offers a free 30-day trial.[^8] The store text we read showed Titan Office at $199 against $299, but no TOTAL price, so ask for the bundle price.[^10] New purchases carry a 100-day money-back guarantee.[^10]"
+   ],
+   "good": [
+    "Verified for UAD 3.6 and listed with both 2.6 and 3.6 support",
+    "Mobile app mirrors the new report structure for field data capture"
+   ],
+   "bad": [
+    "TOTAL's own price was not visible on the pages we read, only add-ons such as Titan Office",
+    "Residential only; no commercial narrative or comp database"
+   ],
+   "pricing": "TOTAL price not shown in the page text read. Titan Office listed at $199 (was $299). 100-day money-back guarantee on new purchases.[^10]"
+  },
+  {
+   "slug": "appraise-it-pro",
+   "name": "Appraise-It Pro",
+   "best_for": "Independent appraisers who want a fixed monthly price and no per-seat charge for non-signing staff",
+   "paras": [
+    "Appraise-It Pro is SFREP's desktop appraisal report writer, with comp, image and sketch managers.[^13] SFREP's home page says UAD 3.6 reports are available in a public beta, with more features to come, and offers six months free to try it.[^13]",
+    "Pricing is shown as three monthly tiers per signing appraiser: Silver $49, Gold $69 and Platinum $99, with yearly totals of $588, $828 and $1,188.[^14] SFREP says staff who do not sign reports, extra seats and network environments are free.[^14]"
+   ],
+   "good": [
+    "Published tiers from $49 per month, with no charge for non-signing staff or extra seats",
+    "Listed for both UAD 2.6 and 3.6"
+   ],
+   "bad": [
+    "SFREP describes its UAD 3.6 support as a public beta",
+    "Desktop-first product; check the cloud and mobile options against your workflow"
+   ],
+   "pricing": "Silver $49 per month ($588 per year). Gold $69 per month ($828). Platinum $99 per month ($1,188). Price is per signing appraiser.[^14]"
+  },
+  {
+   "slug": "datamaster",
+   "best_for": "Appraisers who want MLS and public-record data, adjustments and UAD 3.6 reports in one tool",
+   "paras": [
+    "DataMaster began as a data tool and now calls itself a GSE-verified UAD 3.6 platform that can complete the redesigned URAR start to finish.[^15,16] It imports comps from MLS and public records, adds non-linear time adjustments and market charts, and includes an AI assistant and sketching.[^15]",
+    "Plans are month to month. Core is $99 per month and Complete is $149 per month per appraiser. Complete adds sales-grid support for UAD 2.6 and general-purpose reports and export to TOTAL, Appraise-It Pro, ClickForms and ACI Sky.[^16] Additional MLS connections are $20 per month each, and assistant seats are $20 per month.[^16] Enterprise pricing is annual and custom.[^16]"
+   ],
+   "good": [
+    "Month-to-month billing with no long-term contract",
+    "Imports MLS and public-record data and can hand work to other form software on Complete"
+   ],
+   "bad": [
+    "The Core plan does not support UAD 2.6 reports",
+    "The mobile app is listed as coming soon"
+   ],
+   "pricing": "Core $99 per appraiser per month. Complete $149 per appraiser per month. Extra MLS $20 per month. Assistant seat $20 per month. Enterprise custom.[^16]"
+  },
+  {
+   "slug": "clickforms",
+   "name": "ClickFORMS and NightHawk",
+   "best_for": "Current ClickFORMS users who need to keep filing UAD 2.6 and non-UAD work while moving to NightHawk",
+   "paras": [
+    "Bradford Technologies sells ClickFORMS for form-filling. Its home page describes ClickFORMS as covering non-UAD 3.6 needs, and points UAD 3.6 work to a separate browser-based product called NightHawk.[^6,7]",
+    "For 2027, Bradford lists ClickFORMS alone at $79 per month and NightHawk plans at $99, $149, $199 and $249 per month, all with a 12-month commitment. The $149 and $199 plans include 12 and 25 NightHawk units, with extra units at $12.50 and $10.00 each. NightHawk's usage fee for 2026 is free.[^7]"
+   ],
+   "good": [
+    "Free 30-day trial, and free software for trainees and assistants per Bradford",
+    "Clear tiered prices for 2027"
+   ],
+   "bad": [
+    "NightHawk is browser-based and needs an internet connection, and does not import old XML or saved comments",
+    "UAD 3.6 and legacy work run in two products, so the higher NightHawk plans bundle both"
+   ],
+   "pricing": "ClickFORMS only $79 per month. NightHawk 1 $99, NightHawk 2 $149, NightHawk 3 $199, NightHawk 4 $249 per month. 12-month commitment; sales tax may apply.[^7]"
+  },
+  {
+   "slug": "aci",
+   "name": "ACI (First American)",
+   "best_for": "Appraisers who need UAD 2.6 and legacy forms today and can wait on ACI's UAD 3.6 return",
+   "paras": [
+    "ACI is First American's appraisal suite and sells ACI Report, a desktop product for UAD 2.6 and legacy forms.[^11] The ACI home page says its UAD 3.6 solution for appraisers is planned to return in Spring 2027, while Sky Review and Sky Delivery offer UAD 3.6 compliance review for enterprise customers.[^11] ACI announced in June 2026 that ACI Sky Workbench was verified for UAD 3.6, so ask ACI which product and plan you would receive.[^26]",
+    "Individual U.S. appraisers pay $649 per year. Company plans start at $849 per year with 2 licenses and $49 per year for each additional license.[^12]"
+   ],
+   "good": [
+    "Low annual price, with a company plan that adds licenses for $49 each",
+    "Forms suite, public record data and digital signature are included"
+   ],
+   "bad": [
+    "The appraiser UAD 3.6 product is described as returning in Spring 2027, which is after the mandate",
+    "ACI Report is listed by Freddie Mac for UAD 2.6 only"
+   ],
+   "pricing": "Appraiser $649 per year (1 license). Company $849 per year (2 licenses, $49 per year each additional). Enterprise on request.[^12]"
+  },
+  {
+   "slug": "reggora",
+   "best_for": "Mortgage lenders and servicers who want order management, vendor routing, review and payments",
+   "paras": [
+    "Reggora is an appraisal management platform for lenders. Its product list covers valuation order management, an appraisal marketplace, a 24-hour appraisal product, virtual inspection, AI-powered appraisal review and a payment product.[^21] It also offers Reggora Forms, which it describes as free all-in-one UAD 3.6 appraisal form software for appraisers.[^21]",
+    "Reggora acquired Appreeze, a virtual inspection company, per its press page.[^22]"
+   ],
+   "good": [
+    "Covers order, review and payment in one lender platform",
+    "Reggora Forms gives appraisers a free UAD 3.6 option"
+   ],
+   "bad": [
+    "No published prices; every lender plan is a quote",
+    "Focused on mortgage lending; the site does not describe commercial valuation orders"
+   ],
+   "pricing": "Not published. Reggora Forms for appraisers is described as free.[^21]"
+  },
+  {
+   "slug": "valuelink",
+   "best_for": "AMCs and lenders with high order volume who want a long-running order and QC platform",
+   "paras": [
+    "ValueLink sells end-to-end appraisal management software for lenders, AMCs and appraisers. Its site says it processes 1 in 4 U.S. mortgage valuations each year and describes a marketplace of more than 40,000 appraisers.[^23] It says UAD 3.6 broad production is live.[^23]"
+   ],
+   "good": [
+    "Scale claims are large: 1 in 4 U.S. mortgage valuations per its own site",
+    "UAD 3.6 resource kit and lender readiness checklist are public"
+   ],
+   "bad": [
+    "No pricing is published",
+    "Volume figures are the vendor's own and not independently confirmed"
+   ],
+   "pricing": "Not published. Request a demo.[^23]"
+  }
+ ],
+ "after": [
+  {
+   "h2": "Also Worth Knowing",
+   "blocks": [
+    {
+     "ul": [
+      "**[AppraisalWorks](/products/appraisalworks/).** Order and appraisal management for lenders. Its site says you choose whether data sits in the cloud or behind your firewall, and that it handles all real estate appraisal and loan types, residential and commercial.[^24] No price is published.",
+      "**[Appraisal Inbox](/products/appraisal-inbox/).** Office software for appraisal practices: order tracking, scheduling, assignment, accounting and client management. It markets a Report Assist feature that prefills up to 300 fields of a UAD 3.6 report.[^25] No price is published, and its pricing page returned an error when we checked."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "How to Choose",
+   "blocks": [
+    {
+     "ul": [
+      "**Pick Valcre if** you run a commercial firm or a bank appraisal group and want database, workbook and Word report together,.",
+      "**Pick Realquantum if** you want a published annual per-user price for commercial work.",
+      "**Pick TOTAL if** you do residential lender work and will get a bundle quote.",
+      "**Pick Appraise-It Pro if** you want the lowest clear monthly price and are comfortable with a public beta for UAD 3.6.",
+      "**Pick DataMaster if** MLS import, adjustments and market charts are where your time goes.",
+      "**Stay on ClickFORMS or ACI Report only for** UAD 2.6 and non-UAD work, and price the second product you need for UAD 3.6.",
+      "**Pick Reggora or ValueLink if** you are the lender or AMC placing orders, not the appraiser filing them. Ask both about commercial order support before you assume it."
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "When did UAD 3.6 become mandatory?",
+   "a": "The GSEs set November 2, 2026 as the date UAD 3.6 became mandatory for new appraisal reports submitted to UCDP.[^2] A one-time policy exception lets approved lenders keep submitting UAD 2.6 reports until May 19, 2027, and UAD 3.6 is mandatory for everyone from May 20, 2027.[^1]"
+  },
+  {
+   "q": "Does UAD 3.6 apply to commercial appraisals?",
+   "a": "No. The retired forms the GSEs list are residential: the 1004, 1073, 1025 and similar forms.[^2] Commercial narrative reports are not on that list, so Valcre and Realquantum are not UAD products."
+  },
+  {
+   "q": "What is the cheapest appraisal form-filling software with UAD 3.6?",
+   "a": "Among tools with a public price, Appraise-It Pro Silver at $49 per month is the lowest, though SFREP calls its UAD 3.6 support a public beta.[^14,13] DataMaster Core at $99 per month and Bradford's ClickFORMS plus NightHawk plans from $99 per month are the next published prices.[^16,7]"
+  },
+  {
+   "q": "How much does commercial appraisal software cost?",
+   "a": "Valcre lists $167 or $417 per user per month, with Enterprise on custom pricing.[^17] Realquantum lists $2,500 or $2,800 per user per year.[^19] Both are quoted per user, so a 10-person firm pays about $20,000 to $50,000 a year on Valcre's listed plans.[^17]"
+  }
+ ],
+ "method": "Researched in December 2026 from vendor sites, the Freddie Mac UAD pages and the joint Fannie Mae and Freddie Mac announcements hosted by Freddie Mac. Fannie Mae's own pages returned an access block, so none were used. Prices are those on vendor pricing pages read in December 2026. We did not find a TOTAL price in the a la mode store text, Appraisal Inbox's pricing page returned an error, and Reggora, ValueLink and AppraisalWorks do not publish prices. Realquantum's pricing page mixes old and new tables, so confirm plan names. Ownership was checked on vendor pages and press releases and by searching for acquisitions. This is desk research and nothing here was tested hands on. Confirm UAD and policy details on the GSE sites before you rely on them.",
+ "sources": [
+  {
+   "title": "Temporary Policy Exception for Sellers Unable to Meet UAD 3.6 Mandate",
+   "url": "https://sf.freddiemac.com/docs/pdf/uad-temporary-policy-exception-sept-2026.pdf",
+   "detail": "Freddie Mac and Fannie Mae joint announcement, September 30, 2026"
+  },
+  {
+   "title": "UAD and Forms Redesign FAQs",
+   "url": "https://sf.freddiemac.com/faqs/uad-and-forms-redesign",
+   "detail": "Freddie Mac, updated September 30, 2026"
+  },
+  {
+   "title": "Uniform Appraisal Dataset (UAD)",
+   "url": "https://sf.freddiemac.com/tools-learning/uniform-mortgage-data-program/uad",
+   "detail": "Freddie Mac"
+  },
+  {
+   "title": "Software Providers list, Uniform Appraisal Dataset",
+   "url": "https://sf.freddiemac.com/tools-learning/integration-partners/software-providers",
+   "detail": "Freddie Mac, read December 2026"
+  },
+  {
+   "title": "UAD and Forms Redesign: Enhanced Timeline and Updated FAQs",
+   "url": "https://sf.freddiemac.com/docs/pdf/uad-may-2026-update_timeline_faqs_announcement.pdf",
+   "detail": "Freddie Mac and Fannie Mae joint announcement, May 5, 2026"
+  },
+  {
+   "title": "Bradford Technologies home page",
+   "url": "https://www.bradfordsoftware.com",
+   "detail": "Bradford Technologies"
+  },
+  {
+   "title": "NightHawk and ClickFORMS 2027 membership plans",
+   "url": "https://www.bradfordsoftware.com/nighthawk",
+   "detail": "Bradford Technologies"
+  },
+  {
+   "title": "a la mode home page",
+   "url": "https://www.alamode.com",
+   "detail": "Cotality | a la mode"
+  },
+  {
+   "title": "Cotality | a la mode completes verification to support UAD 3.6 specifications",
+   "url": "https://www.cotality.com/press-releases/cotality-a-la-mode-completes-verification-to-support-uad-3-6-specifications",
+   "detail": "Cotality, December 16, 2025"
+  },
+  {
+   "title": "a la mode store",
+   "url": "https://www.alamode.com/store",
+   "detail": "Cotality | a la mode"
+  },
+  {
+   "title": "ACI home page",
+   "url": "https://www.aciweb.com",
+   "detail": "ACI, a First American company"
+  },
+  {
+   "title": "ACI membership plans",
+   "url": "https://www.aciweb.com/membership-plans",
+   "detail": "ACI"
+  },
+  {
+   "title": "SFREP home page",
+   "url": "https://www.sfrep.com",
+   "detail": "Software for Real Estate Professionals"
+  },
+  {
+   "title": "SFREP pricing",
+   "url": "https://www.sfrep.com/pricing",
+   "detail": "Software for Real Estate Professionals"
+  },
+  {
+   "title": "DataMaster home page",
+   "url": "https://datamasterusa.com",
+   "detail": "DataMaster"
+  },
+  {
+   "title": "DataMaster pricing",
+   "url": "https://datamasterusa.com/pricing",
+   "detail": "DataMaster"
+  },
+  {
+   "title": "Valcre pricing",
+   "url": "https://www.valcre.com/pricing",
+   "detail": "Valcre"
+  },
+  {
+   "title": "Valcre Raises $12.7 Million in Series A Funding Round",
+   "url": "https://www.valcre.com/press/valcre-raises-12-7-million",
+   "detail": "Valcre, November 15, 2022"
+  },
+  {
+   "title": "Realquantum pricing",
+   "url": "https://realquantum.com/pricing",
+   "detail": "Realquantum"
+  },
+  {
+   "title": "Realquantum home page",
+   "url": "https://realquantum.com",
+   "detail": "Realquantum"
+  },
+  {
+   "title": "Reggora home page",
+   "url": "https://www.reggora.com",
+   "detail": "Reggora"
+  },
+  {
+   "title": "Reggora Enhances Valuation Platform with Acquisition of Virtual Inspection Pioneer Appreeze",
+   "url": "https://www.reggora.com/press/reggora-enhances-valuation-platform-with-acquisition-of-virtual-inspection-pioneer-appreeze",
+   "detail": "Reggora press page"
+  },
+  {
+   "title": "ValueLink home page",
+   "url": "https://valuelinksoftware.com",
+   "detail": "ValueLink Software"
+  },
+  {
+   "title": "AppraisalWorks home page",
+   "url": "https://appraisalworks.com",
+   "detail": "AppraisalWorks"
+  },
+  {
+   "title": "Appraisal Inbox home page",
+   "url": "https://appraisalinbox.com",
+   "detail": "Appraisal Inbox"
+  },
+  {
+   "title": "ACI news archive",
+   "url": "https://www.aciweb.com/news/",
+   "detail": "ACI, read December 2026"
+  }
+ ]
+}

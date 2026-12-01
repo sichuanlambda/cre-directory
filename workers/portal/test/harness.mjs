@@ -3,6 +3,7 @@
 import { spawn, execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import http from 'node:http';
+import net from 'node:net';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -11,7 +12,13 @@ export const PORTAL = path.join(path.dirname(fileURLToPath(import.meta.url)), '.
 const REPO = path.join(PORTAL, '..', '..');
 const git = (cwd, ...a) => execFileSync('git', a, { cwd, encoding: 'utf8', maxBuffer: 1 << 28 }).trim();
 
-export async function start({ port = 8790, aux = 8791, siteUrl = 'http://127.0.0.1:8763' } = {}) {
+const freePort = () => new Promise((ok, no) => { const s = net.createServer(); s.once('error', no); s.listen(0, '127.0.0.1', () => { const { port } = s.address(); s.close(() => ok(port)); }); });
+const taken = port => new Promise(ok => { const s = net.createServer(); s.once('error', () => ok(true)); s.listen(port, '127.0.0.1', () => s.close(() => ok(false))); });
+
+// Without ports it picks free ones, so two runs never share a server.
+export async function start({ port, aux, siteUrl = 'http://127.0.0.1:8763' } = {}) {
+  port ||= await freePort(); aux ||= await freePort();
+  for (const p of [port, aux]) if (await taken(p)) throw new Error(`Port ${p} is in use. Stop the other server first.`);
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'cre-portal-')), site = path.join(tmp, 'site');
   fs.cpSync(REPO, site, { recursive: true, filter: f => !/(^|\/)(\.git|node_modules|\.wrangler|\.dev\.vars)(\/|$)/.test(path.relative(REPO, f)) });
   git(site, 'init', '-q', '-b', 'main'); git(site, 'config', 'user.email', 't@example.test'); git(site, 'config', 'user.name', 'test'); git(site, 'add', '-A'); git(site, 'commit', '-qm', 'start');
@@ -51,11 +58,13 @@ export async function start({ port = 8790, aux = 8791, siteUrl = 'http://127.0.0
   const log = []; child.stdout.on('data', x => log.push(String(x))); child.stderr.on('data', x => log.push(String(x)));
   const base = `http://localhost:${port}`;
   for (let i = 0; ; i++) { try { if ((await fetch(base)).ok) break; } catch { /* starting */ } if (i > 120) throw new Error('worker did not start\n' + log.join('').slice(-3000)); await new Promise(r => setTimeout(r, 500)); }
+  const stop = () => { try { process.kill(-child.pid, 'SIGKILL'); } catch { /* gone */ } server.close(); fs.rmSync(tmp, { recursive: true, force: true, maxRetries: 5 }); };
+  // Never leave a server behind, even when the run is cut short.
+  for (const sig of ['SIGINT', 'SIGTERM', 'SIGHUP']) process.once(sig, () => { stop(); process.exit(1); });
   return {
-    base, site, gh, git: (...a) => git(site, ...a), log, d1, sql: s => JSON.parse(d1('execute', 'cre-submissions', '--json', '--command', s))[0].results,
+    base, site, gh, aux, stop, git: (...a) => git(site, ...a), log, d1, sql: s => JSON.parse(d1('execute', 'cre-submissions', '--json', '--command', s))[0].results,
     publish() { const o = execFileSync('node', ['scripts/portal-apply.mjs'], { cwd: site, encoding: 'utf8' }); return o; },
     build() { return execFileSync('node', ['scripts/build.js'], { cwd: site, encoding: 'utf8', maxBuffer: 1 << 28 }); },
-    stop() { try { process.kill(-child.pid, 'SIGTERM'); } catch { /* gone */ } server.close(); fs.rmSync(tmp, { recursive: true, force: true }); },
   };
 }
 export class Client {

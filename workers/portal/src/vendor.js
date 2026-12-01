@@ -329,7 +329,7 @@ export async function listingPage(env, user, slug) {
     env.DB.prepare("SELECT id, status, updated_at FROM change_requests WHERE slug = ? AND user_id = ? ORDER BY updated_at DESC LIMIT 20").bind(slug, user.id).all(),
     env.DB.prepare('SELECT found, page, checked_at FROM badge_checks WHERE slug = ?').bind(slug).first(),
     stats.badges(env, slug, l.data.title),
-    stats.forListing(env, slug, 30),
+    stats.forListing(env, slug, 4),
   ]);
   return json({ slug, title: l.data.title, data: l.data, logo: l.logo, screenshots: l.screenshots || [], pros: l.pros || [], cons: l.cons || [], updated: l.updated, complete: completeness(l.data, { logo: l.logo, screenshots: l.screenshots?.length }), team: team.results, invited: invited.results, asks: asks.results, requests: reqs.results, badge: { check, list: badges }, stats: numbers });
 }
@@ -378,7 +378,7 @@ export async function exportMe(env, user) {
 }
 export async function listingStats(env, user, slug, url) {
   await needAccess(env, user, slug);
-  return json(await stats.forListing(env, slug, Number(url.searchParams.get('days'))));
+  return json(await stats.forListing(env, slug, Number(url.searchParams.get('weeks'))));
 }
 export async function badgeCheck(env, request, user, slug) {
   await needAccess(env, user, slug);

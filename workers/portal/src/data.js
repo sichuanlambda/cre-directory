@@ -9,6 +9,7 @@ async function getJson(env, path, fresh) {
   return r.json();
 }
 export const index = (env, fresh) => getJson(env, 'index.json', fresh).then(x => x || []);
+export const refs = env => getJson(env, 'refs.json').then(x => x || { pages: [], by: {} });
 export const ledger = env => getJson(env, 'applied.json', true).then(x => x || {});
 export async function listing(env, slug, fresh) {
   if (!validSlug(slug)) throw new HttpError(404, 'Listing not found.');

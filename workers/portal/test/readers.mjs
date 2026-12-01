@@ -1,16 +1,16 @@
 // node workers/portal/test/readers.mjs
-// Reader accounts. Ports differ from e2e.mjs and preview.mjs, so all three can run at once.
+// Reader accounts. Every port is free when the run starts, so this can run beside e2e.mjs and preview.mjs.
 import assert from 'node:assert/strict';
 import http from 'node:http';
 import { start, Client } from './harness.mjs';
 import { sourceOf, clean } from '../src/readers.js';
 
-const SITE = 'http://127.0.0.1:8799';
 // The public site, as far as the worker is concerned: one file that the tests change day by day.
 let feed = null;
 const web = http.createServer((q, r) => { if (q.url.split('?')[0] !== '/data/tool-index.json' || feed === null) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'Content-Type': 'application/json' }); r.end(typeof feed === 'string' ? feed : JSON.stringify(feed)); });
-await new Promise(r => web.listen(8799, '127.0.0.1', r));
-const t = await start({ port: 8797, aux: 8798, siteUrl: SITE }); let n = 0, bad = 0;
+await new Promise(r => web.listen(0, '127.0.0.1', r));
+const SITE = `http://127.0.0.1:${web.address().port}`;
+const t = await start({ siteUrl: SITE }); let n = 0, bad = 0;
 const exec = s => t.d1('execute', 'cre-submissions', '--command', s), one = s => t.sql(s)[0];
 const clear = () => exec("DELETE FROM rate_limits WHERE key LIKE 'code-%' OR key LIKE 'verify-ip:%'");
 const test = async (name, fn) => { try { clear(); await fn(); n++; console.log('ok   ' + name); } catch (e) { bad++; console.log('FAIL ' + name + '\n     ' + (e.stack || String(e)).split('\n').slice(0, 7).join('\n     ')); } };
@@ -202,8 +202,8 @@ try {
     for (const [a, b] of [['a@x.co.uk', 'b@mail.x.co.uk'], ['A.B+c@Gmail.com', 'ab@googlemail.com'], ['x+1@outlook.com', 'x@outlook.com']]) assert.equal(sourceOf(a), sourceOf(b)); for (const [a, b] of [['a@x.co.uk', 'a@y.co.uk'], ['a.b@outlook.com', 'ab@outlook.com'], ['a@gmail.com', 'b@gmail.com']]) assert.notEqual(sourceOf(a), sourceOf(b));
   });
   await test('vendors see how many saved their listing, from five up, and never who', async () => {
-    const V = new Client(t.base); await V.signIn('ann@spacebaseapp.com'); await V.call('POST', '/claims', { slug: 'spacebase' }); const saves = async () => (await V.call('GET', '/listings/spacebase/stats?days=7')).d; exec("DELETE FROM reader_tools WHERE slug='spacebase'");
-    exec([1, 2, 3, 4].map(i => `INSERT INTO reader_tools (user_id, slug, status, added, updated) VALUES ('sv${i}','spacebase','using',1,1)`).join(';')); assert.equal((await saves()).saves, null); is(await P.put({ spacebase: tool({ note: 'private' }) }), 200); const s = await saves(); assert.equal(s.saves, 5); assert.ok(!/payer|sv1|private/.test(JSON.stringify(s))); assert.equal(s.days.length, 7);
+    const V = new Client(t.base); await V.signIn('ann@spacebaseapp.com'); await V.call('POST', '/claims', { slug: 'spacebase' }); const saves = async () => (await V.call('GET', '/listings/spacebase/stats?weeks=4')).d; exec("DELETE FROM reader_tools WHERE slug='spacebase'");
+    exec([1, 2, 3, 4].map(i => `INSERT INTO reader_tools (user_id, slug, status, added, updated) VALUES ('sv${i}','spacebase','using',1,1)`).join(';')); assert.equal((await saves()).saves, null); is(await P.put({ spacebase: tool({ note: 'private' }) }), 200); const s = await saves(); assert.equal(s.saves, 5); assert.ok(!/payer|sv1|private/.test(JSON.stringify(s))); assert.equal(s.weeks.length, 4);
     const page = (await V.call('GET', '/listings/spacebase')).d; assert.equal(page.stats.saves, 5); assert.ok(!/payer@/.test(JSON.stringify(page))); is(await P.put({}), 200); assert.equal((await saves()).saves, null);
   });
 

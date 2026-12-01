@@ -1,0 +1,537 @@
+{
+ "kind": "buyers",
+ "short": "Zoning & Feasibility",
+ "category": "site-selection",
+ "photo": "land",
+ "seo_title": "Best Zoning and Feasibility Software for Developers",
+ "seo_description": "Zoning lookup, parcel search, 3D massing, pro forma and verification reports compared: what each tool covers, how it cites the code, and what it costs.",
+ "h1": "Best Zoning and Feasibility Software for Land Buyers and Developers",
+ "published": "2026-12-01",
+ "tldr": "Pick by the question you are asking. To test whether a site works, Deepblocks puts zoning, 3D massing and a pro forma in one tool for the cities you request, and links its figures to the ordinance. For generative site plans and a live pro forma on sites you already know, choose TestFit. To find parcels by zoning and get answers that cite the section of the ordinance, choose Plotzy; it also builds feasibility as a custom workflow, outside its self-serve plans. For zoning data at scale or an API, look at Zoneomics or Gridics. For a report a lender will accept, order a PZR from LightBox. No dataset replaces the municipal code or a letter from the city, so confirm before you close.",
+ "intro": [
+  "\"What can I build here, and does it pencil\" is two questions. The first is legal: which uses, height, density and setbacks the zoning allows. The second is arithmetic: what a building on that lot costs and returns. Most tools answer only one.",
+  "This guide splits the market into five jobs, shows what each vendor says about coverage, update frequency and citations, and lists published prices. It is desk research from vendor sites and documentation in December 2026. Where a vendor does not state something, the guide says so."
+ ],
+ "before": [
+  {
+   "h2": "Five Jobs, Five Kinds of Tool",
+   "blocks": [
+    {
+     "p": "A zoning data API and a 3D massing app are not substitutes. Sort your need first."
+    },
+    {
+     "table": {
+      "columns": [
+       "Job",
+       "What you get",
+       "Tools in this guide"
+      ],
+      "rows": [
+       [
+        "Zoning lookup and code data",
+        "District, permitted uses, setbacks, height and floor area ratio for a parcel, in an app or by API",
+        "[Zoneomics](/products/zoneomics/), [Gridics](/products/gridics/), [Plotzy](/products/Plotzy/), [Buildability](/products/buildability/)"
+       ],
+       [
+        "Parcel search by zoning",
+        "Filter a market by district, lot size and owner type to build a target list",
+        "[Plotzy](/products/Plotzy/), [Gridics](/products/gridics/) PropZone, [LandVision](/products/landvision/)"
+       ],
+       [
+        "3D massing and site planning",
+        "Sketch or generate a building on the lot and count units, parking and yield",
+        "[TestFit](/products/testfit/), [Giraffe](/products/giraffe/), [Deepblocks](/products/deepblocks/)"
+       ],
+       [
+        "Pro forma feasibility",
+        "Cost and return tied to the scheme",
+        "[TestFit](/products/testfit/) Pro Forma add-on, [Deepblocks](/products/deepblocks/), [Plotzy](/products/Plotzy/) AI Workflows (feasibility memos, as a custom build)"
+       ],
+       [
+        "Verification letters and reports",
+        "A document a lender, title company or buyer can rely on",
+        "[LightBox](/products/lightbox/) PZR, [Zoneomics](/products/zoneomics/), [Gridics](/products/gridics/)"
+       ]
+      ],
+      "note": "Several vendors cover more than one row. The table shows where each is strongest."
+     }
+    }
+   ]
+  },
+  {
+   "h2": "Zoning Data Is Not the Ordinance",
+   "blocks": [
+    {
+     "p": "Every vendor here turns municipal code text and zoning maps into structured data. Regrid, which distributes zoning data from Zoneomics, states the limit plainly: the date on a zoning polygon is when the polygon was last updated, and it does not correspond to the official ordinance date.[^7] It adds that not every municipality can be updated in real time, and that many parcels in a county may not be subject to a zoning ordinance at all.[^7]"
+    },
+    {
+     "p": "Treat any tool's output as a screen. For a purchase, read the code section it relies on and confirm with the planning department, or order a verification letter or a lender-grade report. The table below shows what each vendor says about coverage, update frequency and citation. \"Not stated\" means the pages checked do not say."
+    },
+    {
+     "table": {
+      "columns": [
+       "Vendor",
+       "Coverage stated",
+       "Update frequency stated",
+       "Cites the ordinance section"
+      ],
+      "rows": [
+       [
+        "Plotzy",
+        "150M+ parcels, 3,200+ counties for parcels. Zoning AI municipality count not stated[^1,2]",
+        "Parcels bi-weekly. Zoning not stated[^1]",
+        "Yes. Zoning AI cites the section and subsection, and AI Workflows cite the code section[^2,24]"
+       ],
+       [
+        "Zoneomics",
+        "27,000+ cities, 136M+ parcels[^5]",
+        "Publishes weekly lists of updated cities[^6]",
+        "Not stated"
+       ],
+       [
+        "Gridics",
+        "No count on the pages checked",
+        "Not stated",
+        "Not stated. Converts code text to rules in its engine[^8]"
+       ],
+       [
+        "Deepblocks",
+        "Cities you request, live in 0 to 3 business days[^12]",
+        "Not stated",
+        "Yes, each figure links to the source page[^12]"
+       ],
+       [
+        "Buildability",
+        "82 jurisdictions with cited standards. District named in 39 cities across 11 states[^15]",
+        "Shows a last-read date per jurisdiction[^15]",
+        "Yes, each standard carries the code sentence[^15]"
+       ],
+       [
+        "TestFit",
+        "Not stated",
+        "Not stated",
+        "Not stated"
+       ],
+       [
+        "LightBox PZR",
+        "Claims deep ties to 99% of municipalities[^17]",
+        "Report prepared per order",
+        "Report is supported by municipal documentation[^17]"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h2": "What to Look For",
+   "blocks": [
+    {
+     "ul": [
+      "**A citation you can click.** If a figure for height or setback has no code section behind it, you cannot check it. Deepblocks, Buildability and Plotzy show sources. Most data vendors do not say.",
+      "**Coverage for your cities.** Ask for the city list before you pay. Zoneomics and Regrid publish counts. Deepblocks builds cities on request. Buildability lists every jurisdiction it has read.",
+      "**A date you can find.** Look for a per-polygon or per-city last-updated date, not a general claim of fresh data.",
+      "**Planned developments and overlays.** These often need a human read of the ordinance, whatever the tool shows.",
+      "**The output you need.** A lender wants a report. A partner meeting wants a massing image. An acquisitions analyst wants a filtered list.",
+      "**Licence terms.** Zoneomics says API data is for internal business and research use only, with no republishing or resale.[^3] Check this before you put zoning data in a client product."
+     ]
+    },
+    {
+     "p": "For the wider workflow of screening markets and parcels before you reach this step, see the [site selection guide](/guides/site-selection.html). Head-to-head pages exist for [Plotzy vs Zoneomics](/compare/Plotzy-vs-zoneomics/) and [TestFit vs Deepblocks](/compare/testfit-vs-deepblocks/)."
+    }
+   ]
+  }
+ ],
+ "table": {
+  "columns": [
+   "Tool",
+   "Best for",
+   "Jobs covered",
+   "Zoning source stated",
+   "Published pricing"
+  ],
+  "rows": [
+   [
+    "[Deepblocks](/products/deepblocks/)",
+    "Testing a site in a requested city",
+    "Zoning, massing, pro forma",
+    "Links to ordinance page",
+    "From $99.99/mo"
+   ],
+   [
+    "[Plotzy](/products/Plotzy/)",
+    "Finding parcels by zoning, answers that cite the ordinance",
+    "Parcel search, zoning lookup; feasibility as a custom workflow",
+    "Cites ordinance section and subsection",
+    "$85 to $300/mo; Scale custom"
+   ],
+   [
+    "[TestFit](/products/testfit/)",
+    "Site plans and live pro forma",
+    "Massing, pro forma, zoning data add-on",
+    "Not stated",
+    "From $75/mo; Site Solver from $15,000/yr"
+   ],
+   [
+    "[Zoneomics](/products/zoneomics/)",
+    "Zoning data, API, certified reports",
+    "Lookup, API, reports",
+    "Not stated",
+    "$888/yr; reports $1,100 each"
+   ],
+   [
+    "[Gridics](/products/gridics/)",
+    "Development capacity and architect-prepared reports",
+    "Lookup, API, reports, 3D",
+    "Not stated",
+    "Reports $999 and $1,499"
+   ],
+   [
+    "[Buildability](/products/buildability/)",
+    "Quick screen with cited factors",
+    "Lookup, risk screen, report",
+    "Cites each standard",
+    "Free score; $99 per report"
+   ],
+   [
+    "[LightBox](/products/lightbox/) PZR",
+    "Lender and title zoning reports",
+    "Verification reports",
+    "Municipal documents",
+    "Quote on request"
+   ]
+  ],
+  "note": "Prices are those shown on each vendor's own site in December 2026. Plans and limits change; confirm before buying."
+ },
+ "picks_h2": "The 7 Best Zoning and Feasibility Tools",
+ "picks_intro": "Ranked for a developer, acquisitions team, architect or land broker asking whether a site works and whether it pencils. A tool that answers only one half ranks lower for that question, even if it is excellent at its half.",
+ "picks": [
+  {
+   "slug": "deepblocks",
+   "best_for": "Testing whether a site works, in cities you can request",
+   "paras": [
+    "Deepblocks is the one tool here that puts both halves in the same flow. Its development product analyzes zoning and parcel potential with 3D massing, feasibility studies and financial models.[^12] The company's line is \"Know where you can build. And whether it pencils.\"[^12] It says zoning is built from the ordinance, with a link back to the source page, so a figure can be checked.[^12]",
+    "The catch is how coverage works. You request cities, and the company says each is live within 0 to 3 business days.[^12] A requested city counts toward your plan as soon as building starts.[^13] Several products on the site, including a parcel-level Zoning Report, a Data API and a Zoning Signals monitor, are marked Coming Soon.[^12] Plan sizes are approximate: about 2, 14 or 25 cities.[^12]"
+   ],
+   "good": [
+    "Zoning, massing and financial model in one product, with source links on figures[^12]",
+    "Published monthly prices with a city allowance, and a plan you can cancel at any time[^13]",
+    "Cities on request, so a market you care about is not blocked by a fixed list"
+   ],
+   "bad": [
+    "Coverage is city by city, and each city needs activation and billing per product[^12]",
+    "Parcel-level zoning report, data API and highest and best use are listed as Coming Soon[^12]",
+    "City counts per plan are estimates, and usage beyond the allowance is billed at the standard rate[^13]"
+   ],
+   "pricing": "Feasibility Studies: about 2 cities $99.99/mo, about 14 cities $299.99/mo, about 25 cities $499.99/mo. Site selection (AIM) is a separate product at the same price points.[^12]"
+  },
+  {
+   "slug": "Plotzy",
+   "best_for": "Finding parcels by zoning, with answers that cite the ordinance",
+   "paras": [
+    "Plotzy starts with the parcel. It searches 150M+ parcels, filters by lot size, zoning, land use and owner type, and shows the owner of record, assessed value and last sale on click.[^1] Zoning AI answers plain-English questions and cites the section and subsection of the ordinance behind each answer.[^2] That makes it a fit for land teams who need a target list that already meets a zoning test, then an answer on the shortlist they can check against the code. A free address check on its zoning pages also shows what the zoning allows, plus access, flood, wetlands and soils.[^25]",
+    "Feasibility is not part of the self-serve plans. Plotzy sells it as AI Workflows, which run the same zoning analysis across many parcels, cite the code section, work out buildable area and roll zoning, flood, wetlands, utilities and impact fees into a feasibility memo per parcel.[^24] Those are scoped on a call, with no published price. Zoning AI coverage is described as growing, with the option to request a municipality or upload your own documents, and the page gives no count of municipalities.[^2] Zoning AI chat is in beta and included from the Production plan.[^1] See [Plotzy vs Zoneomics](/compare/Plotzy-vs-zoneomics/)."
+   ],
+   "good": [
+    "Zoning filters on parcel search, with sub-level filters on Production[^1]",
+    "Zoning AI answers cite section and subsection of the code[^2]",
+    "Month-to-month plans with a free trial of 50 parcel lookups[^1]"
+   ],
+   "bad": [
+    "Feasibility is a custom workflow sold on a call, not part of the self-serve plans[^24]",
+    "Number of municipalities with Zoning AI is not stated[^2]",
+    "Zoning AI chat is labeled beta[^1]"
+   ],
+   "pricing": "Scout $85/mo (300 parcel lookups). Starter $180/mo (750 lookups). Production $300/mo (1,250 lookups, sub-level zoning filters, Zoning AI in beta). Scale custom. Pre-launch pricing.[^1] AI Workflows, including feasibility, are quoted on a call.[^24]"
+  },
+  {
+   "slug": "testfit",
+   "best_for": "Generative site plans and a live pro forma on a known site",
+   "paras": [
+    "TestFit is the deepest option for the second question. Site Solver generates building layouts and runs generative design within your zoning and code rules.[^11] A Pro Forma add-on links financials to the site plan.[^11]",
+    "The first question is thinner. A Site Intelligence add-on at $150 a month pulls zoning and environmental data, but the pricing page does not say which cities it covers or whether each rule cites the code.[^11] You supply the rules, so the output is only as good as the zoning you enter. For the zoning half, pair it with a lookup tool. See [TestFit vs Deepblocks](/compare/testfit-vs-deepblocks/) and [TestFit alternatives](/alternatives/testfit/)."
+   ],
+   "good": [
+    "Generates unit and parking layouts and updates yield as you edit[^11]",
+    "Pro Forma add-on keeps financials linked to the plan[^11]",
+    "Self-serve monthly entry tiers before the $15,000 organization plans[^11]"
+   ],
+   "bad": [
+    "Multi-family, industrial and retail typologies are not in the $75 and $195 tiers[^11]",
+    "Zoning coverage and sourcing for Site Intelligence are not described on the pricing page[^11]",
+    "Full generative design starts at $15,000 per year per organization[^11]"
+   ],
+   "pricing": "Urban Planner $75/mo per user. Parking Solver $195/mo per user. Add-ons: Site Intelligence +$150/mo, Pro Forma +$170/mo, MCP Connection +$100/mo. Site Solver from $15,000/yr per org. Site Solver Portfolio from $20,000/yr.[^11]"
+  },
+  {
+   "slug": "zoneomics",
+   "best_for": "Zoning data at scale, an API, and certified reports",
+   "paras": [
+    "Zoneomics says it has digitized zoning for 27,000+ cities and covers 136 million+ parcels.[^5] It sells a search app, an API, and zoning reports that range from briefs to certified letters.[^5] It also publishes weekly lists of cities it has recently updated or added, which is the most visible update trail among the data vendors.[^6] Regrid distributes the data and says it updates monthly.[^7]",
+    "The pages checked do not say whether each figure links to an ordinance section, so treat the data as a screen and use the report for anything you rely on. Read the licence: API data is for internal business and research use only.[^3] The data platform and reports are priced publicly. See [Plotzy vs Zoneomics](/compare/Plotzy-vs-zoneomics/) and [Zoneomics alternatives](/alternatives/zoneomics/)."
+   ],
+   "good": [
+    "Large stated coverage and a public weekly update log[^5,6]",
+    "Published prices for search, reports and API tiers[^3,4]",
+    "Analyst-authenticated reports, including ALTA-oriented reports[^4]"
+   ],
+   "bad": [
+    "Section-level citation per data point is not stated on the pages checked",
+    "Searches are capped by plan: 25 a month on Essentials, 150 on Advanced[^3]",
+    "A full zoning report is $1,100 pay-as-you-go[^4]"
+   ],
+   "pricing": "Essentials $888/yr (25 searches a month, 1 report). Advanced $2,676/yr (150 searches, 5 reports). Zoning Brief $65 or $55 each beyond the allowance. Full report $1,100 each, or Insight Plan $7,128/yr with 12 reports. API from $1,340/yr.[^3,4,22]"
+  },
+  {
+   "slug": "gridics",
+   "best_for": "Development capacity data and architect-prepared reports",
+   "paras": [
+    "Gridics converts zoning code text into parcel-level data through a rules engine and sells to both cities and private buyers.[^8] Its Zoning Data API returns development capacity, lot attributes, setbacks and allowed uses, billed per call, and its engine can calculate 10,000 parcels an hour.[^10] PropZone is its search and site-selection app.[^8]",
+    "For one-off needs, it sells reports prepared by its architects in under 48 hours. A Property Zoning Report is $999 and a Development Feasibility Report is $1,499 for one property, and the page says price can vary with site size and complexity.[^9] The pages checked give no coverage count and no subscription price for PropZone or the API. You will need to ask which of your cities are calibrated."
+   ],
+   "good": [
+    "Calculates by-right capacity, not just the district name[^10]",
+    "Published per-property report prices[^9]",
+    "Says municipal governments use it as well as private buyers[^8]"
+   ],
+   "bad": [
+    "No coverage count or city list on the pages checked",
+    "PropZone and API pricing are not published[^10]",
+    "Report prices are per property and can vary[^9]"
+   ],
+   "pricing": "Property Zoning Report $999 per property. Development Feasibility Report $1,499 per property. Custom reports vary. API is pay per use with rates not shown. PropZone not published.[^9,10]"
+  },
+  {
+   "slug": "buildability",
+   "best_for": "A cited first screen on a single address, with honest limits",
+   "paras": [
+    "Buildability scores an address from 0 to 100 using cited public data, and the score is free.[^14] A $99 report adds zoning limits, hazards and ownership, with every finding cited to a source.[^14] It is unusually open about its own gaps. Its atlas lists 82 jurisdictions and 1,703 cited standards, and says the district can be named in 39 cities across 11 states.[^15]",
+    "Its published backtest covers one metro, Austin, and says zoning and utilities were untested.[^16] That makes it a good screen and a poor basis for a decision in a city not on its list. Coverage varies by address, and the free score shows it first.[^14]"
+   ],
+   "good": [
+    "Free score and a pay-per-parcel report, no subscription needed[^14]",
+    "Every standard in the zoning atlas carries the sentence of code it came from[^15]",
+    "Publishes its validation and its limits[^16]"
+   ],
+   "bad": [
+    "Buildable-envelope detail exists only where the district's code has been read[^14]",
+    "Zoning coverage is narrow next to data vendors: 82 jurisdictions[^15]",
+    "Backtest is one metro, and zoning was untested[^16]"
+   ],
+   "pricing": "Score free. Property Report $99 each ($89 each at 3 or more, $79 each at 10 or more). Pro $289/mo with 3 reports a month and up to 25 people.[^14]"
+  },
+  {
+   "slug": "lightbox",
+   "name": "LightBox PZR Report",
+   "best_for": "Lender and title company zoning reports for a closing",
+   "paras": [
+    "PZR is the report format many lenders know, and it is now part of LightBox.[^17] The full report reviews municipal requirements against the survey and states conformance for use, setbacks, height, density and parking. It includes documents obtained from the municipality, such as a zoning verification letter with the zone map, variances and certificates of occupancy.[^17] LightBox says it is accepted by every major lender and title company, and that it supports the zoning endorsements.[^17]",
+    "This is documentation, not a screening tool. Price is not published. Turnaround for the full report is not stated. A lighter Title Insurer Zoning Packet is usually within one week, lists the applicable code sections and includes no municipal documents. A use analysis report is offered for raw land when no survey exists.[^17]"
+   ],
+   "good": [
+    "Built around documents from the municipality, not only a database[^17]",
+    "Designed for lender and title requirements[^17]",
+    "Use analysis option when no survey is available[^17]"
+   ],
+   "bad": [
+    "Price and full-report turnaround are not published",
+    "Not a search or modeling tool",
+    "The 99 percent municipal ties figure is the vendor's own claim[^17]"
+   ],
+   "pricing": "Quote on request.[^17]"
+  }
+ ],
+ "after": [
+  {
+   "h2": "Also Worth Knowing",
+   "blocks": [
+    {
+     "ul": [
+      "**[Giraffe](/products/giraffe/).** A map-based design tool for architects and planners. Its pricing page shows US pricing of $45 a month, or $450 a year, per designer. The company says it includes thousands of searchable layers, including parcels and zoning, but the pages checked do not describe code-level rules or citations.[^19,23]",
+      "**[LandVision](/products/landvision/).** Now called LightBox Vision (formerly LandVision). A map product with zoning overlays, assemblage detection and ownership across 300+ attributes per property. Pricing is by demo request.[^18]",
+      "**[OpenCounter](/products/opencounter/).** Sells to cities, not buyers. Its permit guide tells applicants where their project is allowed and which permits apply.[^20] Useful to know if your city runs it.",
+      "**[Archistar](/products/archistar/).** Its homepage now leads with AI PreCheck, plan review software for local governments.[^21] It is not a buyer-side feasibility tool there.",
+      "**[Regrid](/products/regrid/).** A parcel data vendor that sells Zoneomics-sourced standardized zoning as an add-on, with monthly updates.[^7]"
+     ]
+    },
+    {
+     "p": "Autodesk Forma Site Design is a listed massing tool, but Autodesk's site blocked automated checks, so this guide does not rate it."
+    }
+   ]
+  },
+  {
+   "h2": "How to Choose",
+   "blocks": [
+    {
+     "ul": [
+      "**Choose Deepblocks** if your target cities are on its list or you can request them, and you want zoning, massing and returns in one place.",
+      "**Choose TestFit** if you already know the zoning and need layouts, unit counts and a linked pro forma. Add a lookup tool for the rules.",
+      "**Choose Plotzy** if you start with a market and need parcels that pass a zoning filter, then answers that cite the ordinance. Ask about AI Workflows if you want feasibility run across a whole list.",
+      "**Choose Zoneomics or Gridics** if you need data at volume, an API, or reports on a few high-stakes parcels.",
+      "**Choose Buildability** for a free, cited first look at an address in a city it has read.",
+      "**Order a PZR or a certified report** before closing when a lender, title company or investment committee needs paper.",
+      "**Always confirm with the planning department** on any parcel you plan to buy, whatever the tool says."
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What software tells me what I can build on a parcel?",
+   "a": "Zoning lookup tools show the district, permitted uses and development standards. Plotzy, Zoneomics, Gridics and Buildability do this, with different coverage. Deepblocks and TestFit then test a building on the lot, and Plotzy does feasibility as a custom workflow. None replaces the municipal code, so confirm with the planning department."
+  },
+  {
+   "q": "Is zoning data from software accurate enough to rely on?",
+   "a": "Use it as a screen. Regrid, which distributes zoning data from Zoneomics, says its polygon date is when the polygon was last updated, not the official ordinance date, and that currency varies by county. Only the city can confirm the current rule."
+  },
+  {
+   "q": "Which tool shows the ordinance section behind a zoning figure?",
+   "a": "Deepblocks links figures to the source page of the ordinance. Buildability attaches the sentence of code to each standard it holds. Plotzy's Zoning AI cites the section and subsection, and its AI Workflows cite the code section on each result. Zoneomics and Gridics do not say on the pages checked."
+  },
+  {
+   "q": "How much do zoning verification reports cost?",
+   "a": "Zoneomics lists a full zoning report at $1,100 pay-as-you-go. Gridics lists a Property Zoning Report at $999 and a Development Feasibility Report at $1,499 per property. LightBox PZR does not publish a price."
+  },
+  {
+   "q": "Can I get a feasibility study with a pro forma without hiring an architect?",
+   "a": "Yes, for early screening. Deepblocks produces feasibility studies with 3D massing and financial models, from $99.99 a month. TestFit links a pro forma to a site plan as a $170 a month add-on. Hire a professional before you commit capital."
+  },
+  {
+   "q": "What is the difference between a zoning verification letter and a zoning report?",
+   "a": "A verification letter is obtained from the municipality. A zoning report is prepared by a vendor and compares the property to the code. LightBox lists the municipality's zoning verification letter among the documents its full PZR report includes.[^17]"
+  },
+  {
+   "q": "Do these tools cover every US city?",
+   "a": "No. Zoneomics claims 27,000+ cities. Buildability lists 82 jurisdictions. Deepblocks builds cities on request. Ask each vendor for your cities before you pay."
+  }
+ ],
+ "method": "Desk research in December 2026 from each vendor's own pricing, product and documentation pages, plus Regrid's support documentation on standardized zoning. We did not test any product. Prices are as published on those pages that month. Autodesk's site (Forma) blocked automated access, so Forma is not rated. CityBldr's site did not load and it is marked defunct in this directory, so it is not included. Gridics, TestFit, Zoneomics and LightBox do not state coverage lists or per-figure citations on the pages checked, and the table says so. Zoning coverage and update claims are vendor statements that were not independently audited.",
+ "sources": [
+  {
+   "title": "Plotzy: AI site selection and zoning software",
+   "url": "https://plotzy.ai",
+   "detail": "Vendor homepage and pricing, checked December 2026"
+  },
+  {
+   "title": "Plotzy Zoning AI",
+   "url": "https://www.plotzy.ai/products/zoning-ai",
+   "detail": "Vendor product page, checked December 2026"
+  },
+  {
+   "title": "Zoneomics pricing: zoning search",
+   "url": "https://www.zoneomics.com/pricing/zoning-search",
+   "detail": "Vendor pricing page, checked December 2026"
+  },
+  {
+   "title": "Zoneomics pricing: zoning due diligence reports",
+   "url": "https://www.zoneomics.com/pricing/reports",
+   "detail": "Vendor pricing page, checked December 2026"
+  },
+  {
+   "title": "Zoneomics homepage",
+   "url": "https://www.zoneomics.com/",
+   "detail": "Vendor homepage, checked December 2026"
+  },
+  {
+   "title": "Zoneomics weekly data updates",
+   "url": "https://www.zoneomics.com/blog/tag/data-update",
+   "detail": "Vendor blog index, entries dated January and February 2026"
+  },
+  {
+   "title": "Regrid support: Standardized Zoning",
+   "url": "https://support.regrid.com/parcel-data/zoning",
+   "detail": "Regrid documentation, checked December 2026"
+  },
+  {
+   "title": "Gridics homepage",
+   "url": "https://gridics.com/",
+   "detail": "Vendor homepage, checked December 2026"
+  },
+  {
+   "title": "Gridics Property Zoning Reports",
+   "url": "https://gridics.com/property-zoning-reports/",
+   "detail": "Vendor product page, checked December 2026"
+  },
+  {
+   "title": "Gridics Zoning Data API",
+   "url": "https://gridics.com/zoning-data-api/",
+   "detail": "Vendor product page, checked December 2026"
+  },
+  {
+   "title": "TestFit pricing",
+   "url": "https://www.testfit.io/pricing",
+   "detail": "Vendor pricing page, checked December 2026"
+  },
+  {
+   "title": "Deepblocks homepage",
+   "url": "https://deepblocks.com/",
+   "detail": "Vendor homepage, checked December 2026"
+  },
+  {
+   "title": "Deepblocks pricing",
+   "url": "https://deepblocks.com/pricing",
+   "detail": "Vendor pricing page, checked December 2026"
+  },
+  {
+   "title": "Buildability pricing",
+   "url": "https://buildability.us/pricing",
+   "detail": "Vendor pricing page, checked December 2026"
+  },
+  {
+   "title": "Buildability Zoning Atlas",
+   "url": "https://buildability.us/atlas",
+   "detail": "Vendor coverage ledger, entries read through October 2026"
+  },
+  {
+   "title": "Buildability accuracy and methodology",
+   "url": "https://buildability.us/accuracy",
+   "detail": "Vendor methodology page, reviewed October 16, 2026"
+  },
+  {
+   "title": "LightBox PZR Report",
+   "url": "https://lightboxre.com/product/pzr/",
+   "detail": "Vendor product page, checked December 2026"
+  },
+  {
+   "title": "LightBox Vision (formerly LandVision)",
+   "url": "https://www.lightboxre.com/product/landvision/",
+   "detail": "Vendor product page, checked December 2026"
+  },
+  {
+   "title": "Giraffe pricing",
+   "url": "https://www.giraffe.build/pricing",
+   "detail": "Vendor pricing page, checked December 2026"
+  },
+  {
+   "title": "OpenCounter permit discovery",
+   "url": "https://www.opencounter.com",
+   "detail": "Vendor homepage, checked December 2026"
+  },
+  {
+   "title": "Archistar homepage",
+   "url": "https://www.archistar.ai",
+   "detail": "Vendor homepage, checked December 2026"
+  },
+  {
+   "title": "Zoneomics pricing: zoning data APIs",
+   "url": "https://www.zoneomics.com/pricing/api",
+   "detail": "Vendor pricing page, checked December 2026"
+  },
+  {
+   "title": "Giraffe homepage",
+   "url": "https://www.giraffe.build",
+   "detail": "Vendor homepage, checked December 2026"
+  },
+  {
+   "title": "AI zoning analysis: screen every parcel against your buy box",
+   "url": "https://www.plotzy.ai/solutions/ai-zoning-analysis",
+   "detail": "Plotzy, accessed December 2026"
+  },
+  {
+   "title": "Zoning feasibility study guide, with the free address check",
+   "url": "https://www.plotzy.ai/zoning/guides/zoning-feasibility-study",
+   "detail": "Plotzy, accessed December 2026"
+  }
+ ]
+}

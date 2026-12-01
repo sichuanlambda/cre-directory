@@ -1,0 +1,410 @@
+{
+ "kind": "buyers",
+ "short": "Investor Portals",
+ "category": "crowdfunding-investing",
+ "photo": "crowdfunding-investing",
+ "seo_title": "Best Investor Portal Software for Sponsors and Fund Managers",
+ "seo_description": "Investor portals for syndicators and fund managers compared on waterfalls, capital calls, K-1s, e-sign, published prices, contract terms and data exit.",
+ "h1": "The Best Investor Portal Software for Sponsors, Syndicators and Fund Managers",
+ "published": "2026-12-01",
+ "tldr": "Pick Covercy if you want published entity-based prices ($498 per month for 2 entities on Raise) and written export terms.[^2,1] Pick Agora for a published floor ($749 per month, one-year auto-renewing term).[^3] Pick Cash Flow Portal for the lowest published floor among full portals ($699 per month, free start).[^5] Pick Juniper Square for larger institutional funds and accept a quote.[^11] SyndicationPro is now SponsorCloud and sells by quote.[^7,8] Avestor suits first-time fund launches and publishes setup fees.[^13] Exit terms are thin almost everywhere: only Covercy documents a data export window.[^1]",
+ "intro": [
+  "An investor portal does five jobs for a sponsor: it collects subscriptions with e-signature, tracks capital calls, runs the distribution waterfall, delivers K-1s, and gives limited partners a login to see all of it. Vendors sell this as a bundle with a CRM, fundraising pages and often fund administration. The prices, contract terms and exit rights vary far more than the feature lists.",
+  "This guide compares seven listed vendors on those five jobs, then on what the vendor publishes about price, minimum commitment and getting your data out. Several names have changed: SyndicationPro now trades as SponsorCloud, IMS is sold under the RealPage brand, and Dynamo has bought a French platform this year.[^7,15,17] Where a vendor publishes nothing, this guide says so. We did not test any product."
+ ],
+ "before": [
+  {
+   "h2": "What a Portal Needs to Do",
+   "blocks": [
+    {
+     "ul": [
+      "**Subscription e-sign.** Offering page, subscription agreement, accreditation check and KYC/AML in one flow. Check whether accreditation verification carries a per-check fee.",
+      "**Capital calls.** Notices, tracking, collection and a record of who has funded. Not every sponsor-focused portal lists them as a feature.",
+      "**Waterfall and distributions.** Preferred return, catch-up and splits calculated from your operating agreement, then paid by ACH. Ask whether custom tiers are included or need a higher plan.",
+      "**K-1 delivery.** Secure upload and assignment of K-1s and 1099s to each investor. Tax preparation is usually a separate service.",
+      "**Investor experience.** Branded portal, document sharing, dashboards, and support for IRA investors."
+     ]
+    },
+    {
+     "p": "Ask each vendor to run your actual waterfall on a sample deal before you sign. A feature checkbox does not show whether the product handles your tiers."
+    }
+   ]
+  },
+  {
+   "h2": "Price, Minimum Commitment and Exit",
+   "blocks": [
+    {
+     "p": "Published prices here run from $400 to $749 per month for the entry plans, and several vendors publish nothing. The commitment and exit terms matter more once you are live, because investors, K-1 history and bank links are inside the system."
+    },
+    {
+     "ul": [
+      "**Minimum commitment.** Covercy's standard and professional plans carry a default 12-month term that you can leave only in the first 30 days; it auto-renews for 12 months unless you give 30 days' notice.[^1] Agora's term is one year, renews automatically, and needs 30 days' notice before the end.[^3] Cash Flow Portal's terms say subscriptions renew until cancelled.[^6]",
+      "**Price increases.** Covercy's terms allow increases of up to 5% before any new term.[^1] No other vendor in this guide states a cap.",
+      "**Data on exit.** Covercy's agreement lets you request an export of contacts, past contributions and past distributions at any time during the term and for six months after termination.[^1] Agora's terms say you keep your intellectual property rights in customer data but describe no export process.[^4] SponsorCloud's terms say you keep ownership of uploaded data and describe no export process.[^9] We found no export terms for the others."
+     ]
+    },
+    {
+     "note": "The Juniper Square terms we found are website terms of use, not the customer contract. Ask for the master agreement and the data return clause before you sign with any vendor."
+    }
+   ]
+  }
+ ],
+ "table": {
+  "columns": [
+   "Tool",
+   "Best for",
+   "Waterfall and distributions",
+   "Published pricing",
+   "Term and exit"
+  ],
+  "rows": [
+   [
+    "[Covercy](/products/covercy/)",
+    "CRE syndicators and funds that want prices and terms in writing",
+    "Waterfall calculation and ACH payments",
+    "From $498 per month (Raise, 2 entities)",
+    "12-month default term; export for 6 months after exit"
+   ],
+   [
+    "[Agora](/products/agora-real-estate/)",
+    "Real estate firms that want portal plus accounting services",
+    "Waterfall automation, capital call notices, K-1 uploads",
+    "From $749 per month",
+    "1-year auto-renewal, 30 days' notice; no export process stated"
+   ],
+   [
+    "[Cash Flow Portal](/products/cash-flow-portal/)",
+    "Small syndicators who want to start on a free account",
+    "Advanced waterfall modeling, ACH, K-1 delivery",
+    "From $699 per month",
+    "Renews until cancelled; term length not published"
+   ],
+   [
+    "[Juniper Square](/products/juniper-square/)",
+    "Larger funds that want fund administration and a deep portal",
+    "Not detailed on pages read",
+    "Not published",
+    "Not published"
+   ],
+   [
+    "[SponsorCloud (SyndicationPro)](/products/syndicationpro/)",
+    "Syndicators who want CRM, portal and CPA services",
+    "Waterfall calculator, ACH and check distributions",
+    "Quote only",
+    "You keep data ownership; no export process stated"
+   ],
+   [
+    "[Avestor](/products/avestor/)",
+    "First-time fund and SPV launches",
+    "Cap table, ACH, K-1 upload manager",
+    "From $400 per month plus $2,000 setup",
+    "Not stated"
+   ],
+   [
+    "[Investor Management Services](/products/investor-management-services/)",
+    "Larger investment firms already using RealPage tools",
+    "Automated waterfall calculations",
+    "Not published",
+    "Not stated"
+   ]
+  ],
+  "note": "Prices are as shown on vendor sites in December 2026. Entry prices are not like-for-like: scope, entity counts and payment fees differ."
+ },
+ "picks_h2": "The 7 Best Investor Portal Tools for Sponsors",
+ "picks_intro": "Ranked for sponsors, syndicators and fund managers who need a portal now and want to know what it costs and how to leave. A product that publishes price and exit terms ranks above one that does not.",
+ "picks": [
+  {
+   "slug": "covercy",
+   "best_for": "CRE syndicators and funds that want published prices, a trial and written data-export terms",
+   "paras": [
+    "Covercy sells one platform with an investor portal, fundraising, distributions with waterfall calculation, and optional fund administration, banking and transfer-agent services.[^18] Pricing is per legal entity. The Raise plan is $249 per entity per month, which is $498 per month for 2 entities, Manage is $566 per month for 2 entities, and Raise + Manage is $812 per month for 2 entities. A 14-day trial is offered, and fund administration is contact-sales.[^2] The page text we read showed the 2-entity prices and not the higher entity counts.[^2]",
+    "The GP agreement is the most complete we found. Raise is cancellable on 90 days' notice. Manage and Professional run a default 12-month term, with an opt-out only in the first 30 days, and early exit means paying the rest of the term.[^1] On exit you can request an export of contacts, past contributions and past distributions for six months after termination, and Covercy says it will not sell your data.[^1]"
+   ],
+   "good": [
+    "Entity-based prices and a 14-day trial are public",
+    "Export right documented, with a six-month window after termination",
+    "Fund administration, K-1 and tax support, and ILPA-format statements are offered in the same system"
+   ],
+   "bad": [
+    "Manage and Professional lock you in for the full term after the first 30 days, and early exit means paying the remainder",
+    "Price increases of up to 5% before a new term are allowed",
+    "The documented export covers contacts, contributions and distributions, not every document or ledger"
+   ],
+   "pricing": "Raise $249 per entity per month ($498 for 2 entities). Manage $566 per month for 2 entities. Raise + Manage $812 per month for 2 entities. Fund administration on request. 14-day trial.[^2]"
+  },
+  {
+   "slug": "agora-real-estate",
+   "name": "Agora",
+   "best_for": "Real estate sponsors who want portal, waterfall and capital calls with accounting services available",
+   "paras": [
+    "Agora's Essential plan starts at $749 per month and lists an investor portal, CRM, fundraising suite, K-1 management, cap table, waterfall automation and integrated payments.[^3] Its feature list also shows capital call and distribution notices and automatic K-1 and 1099 uploads.[^3] Pro and Enterprise are quote-based.[^3] Agora describes its product as software plus dedicated experts who help teams raise capital, serve investors and close the books.[^19]",
+    "The fee is based on your equity under management and/or the number of projects, billed in four quarterly installments on a one-year term that renews automatically. You must give 30 days' notice before the year ends to cancel.[^3] Onboarding and document migration cost an added fee, and ACH payments carry a small per-transaction fee.[^3] Agora's terms say you keep your intellectual property rights in customer data, but they do not describe an export process.[^4]"
+   ],
+   "good": [
+    "Capital calls, waterfall automation and K-1 uploads are all listed as features",
+    "Published floor price and a clear cancellation notice period",
+    "Accounting and tax services are offered alongside the software"
+   ],
+   "bad": [
+    "Annual term with automatic renewal; you pay for the year even if you leave early",
+    "Data warehouse exports and API access are listed as priced separately",
+    "No export process in the terms we read"
+   ],
+   "pricing": "Essential from $749 per month, based on equity under management and/or number of projects. Pro quote-based. Enterprise custom. One-year term paid quarterly.[^3]"
+  },
+  {
+   "slug": "cash-flow-portal",
+   "name": "Cash Flow Portal",
+   "best_for": "Small and mid-size syndicators who want a free starting point and a bundle of portal, accounting and CRM",
+   "paras": [
+    "Cash Flow Portal's Syndication Suite starts at $699 per month and lists unlimited deals, subscription workflow with integrated e-signatures, accreditation verification, KYC/AML, a branded investor portal, automated K-1 distribution and a distribution engine with advanced waterfall modeling.[^5] The site also offers a start-for-free option.[^5] Fund Admin Suite adds accounting services and is sold by demo, and Enterprise is custom.[^5]",
+    "The pricing page lists a white-glove migration service for a one-time fee. It does not list capital calls as a named feature, so ask for a demo of a capital call before you buy.[^5] The terms say paid subscriptions renew until you cancel and do not state a term length, so confirm it in the order form.[^6]"
+   ],
+   "good": [
+    "Lowest published floor of the full portals here, plus a free start",
+    "Waterfall modeling, e-sign, K-1 delivery and accreditation are on the same page",
+    "Includes AI underwriting, property management and accounting in the suite"
+   ],
+   "bad": [
+    "Capital calls are not a named feature on the pricing page",
+    "Term length and exit terms are not published",
+    "The Fund Admin Suite has no published price"
+   ],
+   "pricing": "Syndication Suite from $699 per month. Fund Admin Suite and Enterprise by quote. Free start available. White-glove migration for a one-time fee, amount not published.[^5]"
+  },
+  {
+   "slug": "juniper-square",
+   "name": "Juniper Square",
+   "best_for": "Larger funds and institutional-facing managers who want software plus fund administration",
+   "paras": [
+    "Juniper Square says more than 2,300 GPs, 750,000 LPs and 45,000 investment entities run on it. It offers an investor CRM, data rooms, investor onboarding, an investor portal, reporting, fund administration, AML/KYC and AI agents.[^11] Real estate is one of five asset classes it lists.[^11]",
+    "The site does not publish prices.[^11] The only terms we could read are the website terms of use, which let you close your account by email and let Juniper erase your information from the website at its discretion. They are not the customer agreement.[^12] We found no ownership statement on the pages we read."
+   ],
+   "good": [
+    "Largest scale claims in the group, with real estate, PE, VC and credit clients",
+    "Fund administration, investor services and AML/KYC are offered by the same vendor",
+    "Large-firm case studies are published, including Tishman Speyer and Greystar"
+   ],
+   "bad": [
+    "No published price, minimum or contract term",
+    "Built for scale; a small syndicator may pay for more than needed",
+    "No data export or exit terms found"
+   ],
+   "pricing": "Not published. Request an intro call.[^11]"
+  },
+  {
+   "slug": "syndicationpro",
+   "name": "SponsorCloud (SyndicationPro)",
+   "best_for": "Syndicators who want CRM, portal and in-house CPA and fund administration services from one vendor",
+   "paras": [
+    "SyndicationPro's site now says it is SponsorCloud. The platform lists a GP and LP portal, SEC-compliant CRM, e-sign, soft reservations, K-1 and document uploads, ACH and check distributions, and a waterfall calculator.[^7,8] SponsorCloud also sells fund administration, tax and K-1 services and cost segregation.[^8]",
+    "Pricing is quoted case by case and no price list is published. The pricing page says there are no setup costs and that complete data migration is included.[^8] The terms say customers keep ownership of data they upload, and no refunds are issued unless required by law.[^9] The security page says databases are backed up twice every 24 hours.[^10]"
+   ],
+   "good": [
+    "Migration and onboarding are stated as included, with no setup cost",
+    "Supports funding from self-directed IRAs through Equity Trust Company, per its site",
+    "In-house CPA services for tax and K-1 work"
+   ],
+   "bad": [
+    "No published price",
+    "No refund policy beyond what law requires, and no export process in the terms",
+    "The SyndicationPro and SponsorCloud names are both in use, which can confuse vendor research"
+   ],
+   "pricing": "Quote only. The pricing page says it does not publish a price list.[^8]"
+  },
+  {
+   "slug": "avestor",
+   "name": "Avestor",
+   "best_for": "First-time fund managers and SPV sponsors who want legal structure, portal and training together",
+   "paras": [
+    "Avestor sells investment vehicles with software. Its Customizable Fund plan starts at $600 per month with $8,500 for fund setup and training, plus partner attorney fees it estimates at $10,000 or more.[^13] The Syndication or SPV base plan is $400 per month with a $2,000 setup fee and includes 4 syndications or SPVs. Premium is $700 per month and includes 5.[^13]",
+    "Plans list an investor portal, e-sign, KYC/AML, unlimited ACH transfers, cap table management and a K-1 upload manager. A waterfall calculator is not listed on the pricing page.[^13] Its terms allow it to delete content you posted when it terminates an account.[^14]"
+   ],
+   "good": [
+    "Setup fees and monthly prices are public",
+    "Includes training, community and fund structure support",
+    "Per-SPV pricing with no assets-under-management charge on the base plan"
+   ],
+   "bad": [
+    "Waterfall and capital call features are not listed on the pricing page",
+    "Setup fees and attorney costs make year one expensive",
+    "Terms let Avestor delete content you posted if it ends your account"
+   ],
+   "pricing": "Customizable Fund from $600 per month plus $8,500 setup and training. Syndication or SPV base $400 per month plus $2,000 setup (4 SPVs). Premium $700 per month plus $2,000 setup (5 SPVs). 12-month prepay discount.[^13]"
+  },
+  {
+   "slug": "investor-management-services",
+   "name": "Investor Management Services (RealPage IMS)",
+   "best_for": "Larger real estate investment firms that already use RealPage or want an established investor portal vendor",
+   "paras": [
+    "IMS is now sold on RealPage's site as Realpage IMS. RealPage says it serves 550+ customers and 85,000 investors in 98 countries and lists automated waterfall calculations, self-service investor dashboards, pipeline tracking and integration with the RealPage Financial Suite.[^15]",
+    "No price, minimum term or exit terms are published on the page we read."
+   ],
+   "good": [
+    "Vendor says 550+ customers and over $50 billion in equity",
+    "Automated waterfall calculations and document and K-1 resend support are listed",
+    "Integrates with RealPage's financial suite"
+   ],
+   "bad": [
+    "No published price or term",
+    "Only a marketing page was available, with few product details",
+    "No data export terms found"
+   ],
+   "pricing": "Not published.[^15]"
+  }
+ ],
+ "after": [
+  {
+   "h2": "Also Worth Knowing",
+   "blocks": [
+    {
+     "ul": [
+      "**[InvestNext](/products/investnext/).** An established vendor for sponsors and funds that raised a $15 million Series B in February 2025.[^16] Its site blocked our automated checks, so we did not read its prices, features or terms and it is not rated here.",
+      "**[Dynamo Software](/products/dynamo-software/).** An alternatives platform with CRM, fundraising and an LP portal for larger managers. It announced the purchase of InvestHub on May 12, 2026, adding subscription, capital call and distribution workflows.[^17] Its website blocked our checks, and no price is published.",
+      "**[Pereview](/products/pereview/).** An asset management platform for equity and debt portfolios, not a sponsor portal with e-sign and waterfall. Its site blocked our checks, so we did not confirm ownership or price."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "How to Choose",
+   "blocks": [
+    {
+     "ul": [
+      "**Pick Covercy if** you want a trial, published entity-based prices and a written export right, and can accept a 12-month term.",
+      "**Pick Agora if** you want capital call notices, waterfall automation and K-1 uploads with accounting services behind them.",
+      "**Pick Cash Flow Portal if** you are a small sponsor who wants to start free and add accounting and CRM, and will confirm capital calls in a demo.",
+      "**Pick Juniper Square if** you run an institutional fund and need fund administration, and are comfortable negotiating price and terms.",
+      "**Pick SponsorCloud if** you want CPA services and included migration and will accept a quote.",
+      "**Pick Avestor if** you are launching your first fund or SPV and need structure and training, not just software.",
+      "**Before you sign anyone:** ask for the customer agreement, the export clause, the renewal notice period, and a run of your own waterfall on a sample deal."
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How much does investor portal software cost for a syndicator?",
+   "a": "Published entry prices in this guide are $400 per month (Avestor's SPV base plan, plus a $2,000 setup fee), $498 per month (Covercy Raise, 2 entities), $699 per month (Cash Flow Portal) and $749 per month (Agora).[^13,2,5,3] Juniper Square, SponsorCloud and RealPage IMS do not publish prices.[^11,8,15]"
+  },
+  {
+   "q": "Is SyndicationPro still around?",
+   "a": "Its website says SyndicationPro is now SponsorCloud, and the pricing page carries the SponsorCloud, LLC name.[^7,8] The product is still sold, by quote only.[^8]"
+  },
+  {
+   "q": "What happens to my data if I leave an investor portal?",
+   "a": "It depends on the contract. Covercy's GP agreement lets you request an export of contacts, past contributions and past distributions for six months after termination.[^1] Agora and SponsorCloud say you keep ownership of your data but describe no export process, and Avestor's terms allow deleting your content.[^4,9,14] Ask for a written export clause."
+  },
+  {
+   "q": "Do investor portals include K-1 delivery?",
+   "a": "Most deliver K-1s to investors but do not prepare them. Agora lists automatic K-1 and 1099 uploads, Cash Flow Portal lists automated K-1 distribution, and SponsorCloud and Avestor list K-1 upload tools.[^3,5,7,13] Preparation is usually a separate tax or fund administration service."
+  },
+  {
+   "q": "What is the minimum contract length?",
+   "a": "Covercy defaults to 12 months on its Manage and Professional plans with an opt-out only in the first 30 days.[^1] Agora is a one-year auto-renewing term with 30 days' notice.[^3] Cash Flow Portal says subscriptions renew until cancelled and does not state a term.[^6]"
+  },
+  {
+   "q": "Who owns IMS now?",
+   "a": "Investor Management Services is sold on RealPage's website as Realpage IMS.[^15]"
+  }
+ ],
+ "method": "Researched in December 2026 from vendor pricing pages, vendor terms and agreements, and press coverage. Prices are only those shown on vendor sites that month. InvestNext, Pereview and Dynamo Software blocked automated access, so we read no first-party pages for them and say so in the entries. We did not search news for acquisitions of Juniper Square, Covercy, Agora, Cash Flow Portal or Avestor. We found no acquisition notice on their sites, but that is not a full check. Juniper's terms are website terms, not its customer agreement. This is desk research and nothing here was tested hands on. Not legal, tax or investment advice.",
+ "sources": [
+  {
+   "title": "Covercy GP Terms and Conditions",
+   "url": "https://www.covercy.com/covercy-gp-terms-and-conditions/",
+   "detail": "Covercy"
+  },
+  {
+   "title": "Covercy Investment Management Pricing",
+   "url": "https://www.covercy.com/pricing",
+   "detail": "Covercy"
+  },
+  {
+   "title": "Agora pricing",
+   "url": "https://agorareal.com/pricing",
+   "detail": "Agora"
+  },
+  {
+   "title": "Agora Terms and Conditions",
+   "url": "https://agorareal.com/terms-conditions/",
+   "detail": "Agora"
+  },
+  {
+   "title": "Cash Flow Portal pricing",
+   "url": "https://www.cashflowportal.com/pricing",
+   "detail": "Cash Flow Portal"
+  },
+  {
+   "title": "Cash Flow Portal Terms",
+   "url": "https://www.cashflowportal.com/terms",
+   "detail": "Cash Flow Portal"
+  },
+  {
+   "title": "SyndicationPro home page",
+   "url": "https://syndicationpro.com",
+   "detail": "SponsorCloud"
+  },
+  {
+   "title": "SponsorCloud pricing",
+   "url": "https://syndicationpro.com/pricing",
+   "detail": "SponsorCloud"
+  },
+  {
+   "title": "SyndicationPro Terms of Services",
+   "url": "https://syndicationpro.com/terms-of-services",
+   "detail": "SponsorCloud"
+  },
+  {
+   "title": "SyndicationPro security",
+   "url": "https://syndicationpro.com/security",
+   "detail": "SponsorCloud"
+  },
+  {
+   "title": "Juniper Square home page",
+   "url": "https://www.junipersquare.com",
+   "detail": "Juniper Square"
+  },
+  {
+   "title": "Juniper Square Terms of Use",
+   "url": "https://www.junipersquare.com/terms-of-use",
+   "detail": "Juniper Square, website terms"
+  },
+  {
+   "title": "Avestor pricing",
+   "url": "https://avestorinc.com/pricing",
+   "detail": "Avestor"
+  },
+  {
+   "title": "Avestor Terms of Use",
+   "url": "https://avestorinc.com/terms-of-use",
+   "detail": "Avestor"
+  },
+  {
+   "title": "Investor Management Services (IMS)",
+   "url": "https://www.realpage.com/investment-management/investor-management-services/",
+   "detail": "RealPage"
+  },
+  {
+   "title": "InvestNext Raises $15M Series B to Expand Platform",
+   "url": "https://www.credaily.com/?p=11658",
+   "detail": "CRE Daily, February 10, 2025"
+  },
+  {
+   "title": "Dynamo Software Acquires InvestHub To Expand Private Markets Operations Capabilities",
+   "url": "https://pulse2.com/dynamo-software-acquires-investhub-to-expand-private-markets-operations-capabilities/",
+   "detail": "Pulse 2.0, May 13, 2026"
+  },
+  {
+   "title": "Covercy home page",
+   "url": "https://www.covercy.com",
+   "detail": "Covercy"
+  },
+  {
+   "title": "Agora home page",
+   "url": "https://agorareal.com",
+   "detail": "Agora"
+  }
+ ]
+}

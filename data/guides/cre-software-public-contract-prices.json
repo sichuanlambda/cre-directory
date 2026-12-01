@@ -1,0 +1,1724 @@
+{
+ "kind": "explainer",
+ "short": "What Public Agencies Pay",
+ "category": "data-analytics",
+ "photo": "data-analytics",
+ "seo_title": "What Public Agencies Pay for CRE Software: Contract Records",
+ "seo_description": "Contract records for CoStar, Yardi, Placer.ai, Procore, Kahua, Esri, Regrid, Trepp and more: amounts, terms, seats and a link to each official record.",
+ "h1": "What Public Agencies Pay for CRE Software",
+ "published": "2026-12-01",
+ "tldr": "Public contracts show prices that many CRE vendors do not publish. CoStar is the clearest: 14 records that state a license count run from $3,972 to $15,639 per license a year, and federal licenses at the common price went from $12,120 in 2024 to $12,732 in 2025 and $13,368 in 2026. Placer.ai runs $13,500 to $55,667 a year across 9 records. Federal parcel data licenses run $89,250 to $202,592 (5 records). Yardi runs $26,008 to $349,653 (4 records). Construction platforms run $9,527 to $674,876, and the largest include setup. ARGUS, RealPage, Reonomy, CompStak, Visual Lease and Planon have one record each. Nothing since 2022 turned up for VTS, Nakisa, Northspyre, Cherre or OpenSpace.",
+ "intro": [
+  "Many enterprise CRE vendors sell by quote only. Public buyers leave a paper trail. Federal agencies report contract awards, city and county boards vote on contracts in public, and New York law makes its authorities report procurement contracts[^16]. This page collects 103 of those records in force between 2022 and 2026, across 31 vendor brands, each linked to the official source.",
+  "Every amount is copied from the record. Every per-year or per-license figure is our arithmetic, done only where the record states the term or the count."
+ ],
+ "before": [
+  {
+   "h2": "How to Read These Numbers",
+   "blocks": [
+    {
+     "ul": [
+      "**Three kinds of amount.** USAspending shows dollars obligated. Board items often show a ceiling, marked \"ceiling\" below, which may never be spent. New York authority filings show what was paid in a fiscal year.",
+      "**Options.** Many awards are one base year plus option years. Where we list an option year, the amount is that year's action in the award's transaction history, not the running total.",
+      "**Bundles.** Rows marked \"includes setup\" or \"includes implementation\" mix one-time work with subscription, so the per-year figure overstates the subscription. We left out awards that are mostly services, such as HUD's $40.4 million Yardi award for real estate owned case management[^17].",
+      "**Public pricing is different.** Federal schedule prices are stated net of discount[^18]. Some awards run through resellers, so the figure includes a margin the record does not show. Few records state seats, which is why most rows cannot be compared per user.",
+      "**An award is not an outcome.** Mesa, Arizona picked Procore in 2022, dropped it after a year of implementation, and moved to buy Kahua in 2024[^19]. City and county rows are staff reports or board items, and some are only recommendations.",
+      "**Records contain mistakes.** Contra Costa's 2024 CoStar item approves $57,774.72 but quotes $4,564.56 a month, which is $54,774.72 a year[^20]. Bellevue's e-Builder memo totals $1,503,089 in one place and $1,521,089 in another[^21]. Read the whole document."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "CoStar: Price per License",
+   "blocks": [
+    {
+     "p": "These are the records that state a license or user count. All are one-year amounts, so price per license is the amount divided by the count. The same price appears at several federal agencies: $12,732 at ICE, the IRS and GSA for terms starting in 2025 or January 2026, and $13,368 at APHIS, GSA and NIH for terms starting later in 2026. That looks like a common federal price, though no record calls it one."
+    },
+    {
+     "table": {
+      "columns": [
+       "Buyer",
+       "Amount on record",
+       "Years",
+       "Licenses",
+       "Per license",
+       "Coverage"
+      ],
+      "rows": [
+       [
+        "FBI",
+        "$125,109.12[^1]",
+        "1 (2026 to 2027)",
+        "8",
+        "$15,639",
+        "\"CoStar MLS services\", coverage not stated"
+       ],
+       [
+        "USDA APHIS",
+        "$40,104[^2]",
+        "1 (2026 to 2027)",
+        "3",
+        "$13,368",
+        "National data"
+       ],
+       [
+        "GSA, Office of Leasing",
+        "$200,520[^3]",
+        "1 (2026 to 2027)",
+        "15",
+        "$13,368",
+        "National user licenses"
+       ],
+       [
+        "ICE",
+        "$89,124[^4]",
+        "1 (2026)",
+        "7",
+        "$12,732",
+        "CoStar Suite"
+       ],
+       [
+        "IRS",
+        "$254,640[^5]",
+        "1 (2025 to 2026)",
+        "20",
+        "$12,732",
+        "Online subscriptions"
+       ],
+       [
+        "GSA Region 8",
+        "$60,600[^6]",
+        "1 (2024 to 2025)",
+        "5",
+        "$12,120",
+        "Portfolio and leasing staff"
+       ],
+       [
+        "USDA Rural Housing",
+        "$21,000[^7]",
+        "1 (2026 to 2027)",
+        "2",
+        "$10,500",
+        "USA All Data"
+       ],
+       [
+        "Veterans Affairs",
+        "$252,000[^8]",
+        "1 (2025 to 2026)",
+        "25",
+        "$10,080",
+        "Database subscription"
+       ],
+       [
+        "NIH",
+        "$13,368[^9]",
+        "1 (2026 to 2027)",
+        "1",
+        "$13,368",
+        "One license"
+       ],
+       [
+        "NYC City Planning",
+        "$41,440[^10]",
+        "1 (2026)",
+        "5",
+        "$8,288",
+        "Coverage not stated"
+       ],
+       [
+        "NYC Management and Budget",
+        "$46,738[^11]",
+        "1 (2026)",
+        "6",
+        "$7,790",
+        "Coverage not stated"
+       ],
+       [
+        "Contra Costa County Assessor",
+        "$57,458.64[^12]",
+        "1 (2025 to 2026)",
+        "10",
+        "$5,746",
+        "All California counties"
+       ],
+       [
+        "Monterey County Assessor",
+        "$16,680[^13,14]",
+        "1 (2025 to 2026)",
+        "3",
+        "$5,560",
+        "CoStar Suite, \"All Data\""
+       ],
+       [
+        "San Bernardino County Assessor",
+        "$194,649[^15]",
+        "1 (year 2 of 3)",
+        "49",
+        "$3,972",
+        "Online appraisal data"
+       ]
+      ],
+      "note": "GSA paid $190,980 for the same 15 licenses the year before ($12,732 each). Veterans Affairs paid $240,000 in its base year ($9,600 each). NIH paid $21,960 for two licenses in fiscal 2025 ($10,980 each), then $12,732 for one in fiscal 2026. Monterey's attached agreement lists three users at $1,390 a month."
+     }
+    },
+    {
+     "p": "Agency-wide deals without a count: San Francisco's citywide contract is $2,830,000 for October 2021 to September 2028, or $404,286 a year, with $1,756,321.55 paid so far[^22]. Cook County approved $2,050,355.52 for three offices. Their budgets add up to $650,390.40, $682,909.80 and $717,055.32 for three fiscal years, 5 percent more each year, although the stated period is two years[^23]. Phoenix approved $147,660 plus taxes for one year from June 2023[^24]. Snohomish County's assessor pays $33,901.92 a year[^25]; its 2020 agreement listed 8 users in the Seattle market at $2,095 a month[^26]."
+    }
+   ]
+  },
+  {
+   "h2": "Market and Transaction Data",
+   "blocks": [
+    {
+     "p": "HUD buys three apartment data sets, which makes a rare side by side: [RealPage](/products/realpage/) at $181,294, CoStar at $338,580 and Moody's at $452,622 for the current year. The records do not state seats or markets, so they show budget size, not value."
+    },
+    {
+     "table": {
+      "columns": [
+       "Product",
+       "Buyer",
+       "Amount on record",
+       "Years",
+       "Per year",
+       "What the record says"
+      ],
+      "rows": [
+       [
+        "[RealPage apartments](/products/realpage/)",
+        "HUD",
+        "$181,294[^27]",
+        "1 (2026 to 2027)",
+        "$181,294",
+        "Apartment data licenses"
+       ],
+       [
+        "[CoStar apartments](/products/costar/)",
+        "HUD research office",
+        "$338,580[^28]",
+        "1 (2026 to 2027)",
+        "$338,580",
+        "Apartment market database; same price three years running"
+       ],
+       [
+        "[Moody's apartments](/products/moodys-reis/)",
+        "HUD",
+        "$452,622[^29]",
+        "1 (2026 to 2027)",
+        "$452,622",
+        "Apartment data licenses; $390,992 in 2023"
+       ],
+       [
+        "[Moody's CRE](/products/moodys-reis/)",
+        "GSA",
+        "$104,900[^30]",
+        "1 (2026 to 2027)",
+        "$104,900",
+        "CRE data; $95,147 in 2024"
+       ],
+       [
+        "[Moody's REIS](/products/moodys-reis/)",
+        "Treasury",
+        "$96,594[^31]",
+        "1 (2023 to 2024)",
+        "$96,594",
+        "REIS data"
+       ],
+       [
+        "[TreppInsights](/products/trepp/)",
+        "Treasury",
+        "$111,264[^32]",
+        "1 (2026 to 2027)",
+        "$111,264",
+        "Renewal"
+       ],
+       [
+        "[TreppLoan](/products/trepp/)",
+        "GSA",
+        "$160,680[^33]",
+        "1 (2022 to 2023)",
+        "$160,680",
+        "60 users ($2,678 each)"
+       ],
+       [
+        "[Trepp data](/products/trepp/)",
+        "Cook County Assessor",
+        "$204,057[^34]",
+        "2 (2026 to 2028)",
+        "$102,028",
+        "Property data files; $270,300 for the prior 3 years"
+       ],
+       [
+        "[TreppCRE](/products/trepp/)",
+        "NYC Citywide Administrative Services",
+        "$20,000[^35]",
+        "Not stated",
+        "Not computed",
+        "New York only"
+       ],
+       [
+        "[MSCI Real Capital Analytics](/products/msci-rca/)",
+        "Treasury",
+        "$30,900[^36]",
+        "1 (2026 to 2027)",
+        "$30,900",
+        "Data subscription; was $49,000[^37]"
+       ],
+       [
+        "[MSCI Real Capital Analytics](/products/msci-rca/)",
+        "State Department",
+        "$46,500[^38]",
+        "1 (2022 to 2023)",
+        "$46,500",
+        "Up to 15 users ($3,100 each)"
+       ],
+       [
+        "[Commercial Mortgage Alert](/products/green-street/)",
+        "OCC",
+        "$26,795[^39]",
+        "1 (2026 to 2027)",
+        "$26,795",
+        "Enterprise subscription; $21,400 in 2021[^40]"
+       ],
+       [
+        "[Green Street data](/products/green-street/)",
+        "Treasury",
+        "$41,328.55[^41]",
+        "1 (2025 to 2026)",
+        "$41,329",
+        "Scope not stated"
+       ],
+       [
+        "[ARGUS Enterprise cloud](/products/argus/)",
+        "NYC Economic Development Corp.",
+        "$7,980[^42]",
+        "1 (fiscal 2024)",
+        "$7,980",
+        "AE Cloud, users not stated"
+       ],
+       [
+        "[Reonomy](/products/reonomy/)",
+        "Treasury",
+        "$15,836.31[^43]",
+        "1 (2023 to 2024)",
+        "$15,836",
+        "2 licenses ($7,918 each), through a reseller"
+       ],
+       [
+        "[CompStak](/products/compstak/)",
+        "GSA",
+        "$18,975[^44]",
+        "1 (2022 to 2023)",
+        "$18,975",
+        "Lease comparables"
+       ],
+       [
+        "[PropertyShark](/products/propertyshark/)",
+        "NYC Citywide Administrative Services",
+        "$9,685[^45]",
+        "Not stated",
+        "Not computed",
+        "Users not stated"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h2": "Property Management and Accounting",
+   "blocks": [
+    {
+     "p": "Yardi and MRI show up as housing authority and public landlord systems, not office portfolios. Modules and unit counts are rarely stated. The three [MRI](/products/mri-software/) rows are housing program software, so do not read them as MRI's commercial suite."
+    },
+    {
+     "table": {
+      "columns": [
+       "Product",
+       "Buyer",
+       "Amount on record",
+       "Years",
+       "Per year",
+       "What the record says"
+      ],
+      "rows": [
+       [
+        "[Yardi](/products/yardi/)",
+        "Brooklyn Navy Yard",
+        "$111,825.38[^46]",
+        "1 (2024 to 2025)",
+        "$111,825",
+        "Subscription, modules not stated"
+       ],
+       [
+        "[Yardi](/products/yardi/)",
+        "Governors Island",
+        "$26,008.33[^47]",
+        "1 (fiscal 2024)",
+        "$26,008",
+        "IT and software services"
+       ],
+       [
+        "[Yardi Voyager](/products/yardi/)",
+        "San Francisco PUC",
+        "$725,938[^48]",
+        "15 (2013 to 2028)",
+        "$48,396",
+        "Voyager subscription; contract ceiling, $380,341 paid"
+       ],
+       [
+        "[Yardi SaaS platform](/products/yardi/)",
+        "New York MTA",
+        "$2,447,569[^49]",
+        "7 (2018 to 2025)",
+        "$349,653",
+        "SaaS platform"
+       ],
+       [
+        "[Yardi Voyager](/products/yardi/)",
+        "NYC Parks",
+        "$94,586[^50]",
+        "Not stated",
+        "Not computed",
+        "Voyager cloud licenses"
+       ],
+       [
+        "[Yardi add-on modules](/products/yardi/)",
+        "Yonkers housing authority",
+        "$110,000[^51]",
+        "Not stated",
+        "Not computed",
+        "Ceiling for five add-on modules"
+       ],
+       [
+        "[MRI housing](/products/mri-software/)",
+        "Long Beach housing authority",
+        "$1,100,000[^52]",
+        "3 (2023 award)",
+        "$366,667",
+        "Ceiling; includes implementation, hosting and training"
+       ],
+       [
+        "[MRI HAPPY](/products/mri-software/)",
+        "El Dorado County housing authority",
+        "$69,921.05[^53]",
+        "2 (2025 to 2027)",
+        "$34,961",
+        "Voucher software licensing and support"
+       ],
+       [
+        "[MRI Happy](/products/mri-software/)",
+        "Fairport Urban Renewal Agency",
+        "$21,457.18[^54]",
+        "1 (fiscal 2024)",
+        "$21,457",
+        "Software support"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h2": "Lease Accounting and Workplace",
+   "blocks": [
+    {
+     "p": "The FinQuery and LeaseQuery records state a lease record count, which is the meter to ask about. [Visual Lease](/products/visuallease/) has one record, and it is a maintenance fee."
+    },
+    {
+     "table": {
+      "columns": [
+       "Product",
+       "Buyer",
+       "Amount on record",
+       "Years",
+       "Per year",
+       "What the record says"
+      ],
+      "rows": [
+       [
+        "[Visual Lease](/products/visuallease/)",
+        "New York Power Authority",
+        "$8,600[^55]",
+        "1 (2024 to 2025)",
+        "$8,600",
+        "GASB 87 and 96 maintenance"
+       ],
+       [
+        "[FinQuery](/products/leasequery/)",
+        "DC Courts",
+        "$30,180[^56]",
+        "1 (2026 to 2027)",
+        "$30,180",
+        "Up to 12 records"
+       ],
+       [
+        "[LeaseQuery](/products/leasequery/)",
+        "Monterey County",
+        "$29,784[^57]",
+        "1 (2023 to 2024)",
+        "$29,784",
+        "GASB 87 and 96 leases"
+       ],
+       [
+        "[LeaseQuery](/products/leasequery/)",
+        "San Bernardino County",
+        "$326,400[^58]",
+        "5 (from 2022)",
+        "$65,280",
+        "Up to 1,000 records; includes $25,000 setup"
+       ],
+       [
+        "[Planon Mobile Field Services](/products/planon/)",
+        "Interior Department",
+        "$37,699.92[^59]",
+        "1 (2026)",
+        "$37,700",
+        "Annual license, users not stated"
+       ],
+       [
+        "[Archibus](/products/archibus/)",
+        "FAA",
+        "$752,282[^60]",
+        "5 (2023 to 2028)",
+        "$150,456",
+        "Ceiling; includes technical services"
+       ],
+       [
+        "[Archibus](/products/archibus/)",
+        "Veterans Affairs",
+        "$849,860.40[^61]",
+        "1 (2026 to 2027)",
+        "$849,860",
+        "Facility management software, through a reseller"
+       ],
+       [
+        "ManagerPlus",
+        "Battery Park City Authority",
+        "$16,920[^62]",
+        "1 (fiscal 2024)",
+        "$16,920",
+        "Same amount in fiscal 2023"
+       ],
+       [
+        "[Maintenance Connection](/products/accruent/)",
+        "Santa Barbara County",
+        "$316,291[^63]",
+        "5 (2026 to 2031)",
+        "$63,258",
+        "Ceiling; $55,000 in year 1, $72,094 in year 5"
+       ],
+       [
+        "[Accruent EMS](/products/accruent/)",
+        "USDA",
+        "$36,263.15[^64]",
+        "1 (2026 to 2027)",
+        "$36,263",
+        "Enterprise event management"
+       ],
+       [
+        "[IBM TRIRIGA](/products/ibm-tririga/)",
+        "Cook County",
+        "$5,902,420.32[^65]",
+        "5 (2023 to 2028)",
+        "$1,180,484",
+        "Includes implementation; 19.5 million square feet"
+       ],
+       [
+        "[IBM TRIRIGA](/products/ibm-tririga/)",
+        "NASA",
+        "$36,927.40[^66]",
+        "1 (2026)",
+        "$36,927",
+        "Renewal, through a reseller"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h2": "Construction and Capital Projects",
+   "blocks": [
+    {
+     "p": "The best document here is Solano County's signed [Kahua](/products/kahua/) agreement, which prints unit prices from Kahua's GSA contract: $1,265.64 per user per year for the standard license, plus $190.58 for cost management and $195.47 for design review. The county still gets unlimited users, priced on $60 million of annual construction. Year 2 is $131,799, up 14 percent, and year 5 is $152,573[^67]."
+    },
+    {
+     "table": {
+      "columns": [
+       "Product",
+       "Buyer",
+       "Amount on record",
+       "Years",
+       "Per year",
+       "What the record says"
+      ],
+      "rows": [
+       [
+        "[Procore](/products/procore/)",
+        "DC Courts",
+        "$42,136.73[^68]",
+        "1 (2026 to 2027)",
+        "$42,137",
+        "Was $79,072 in 2022 to 2023[^69]"
+       ],
+       [
+        "[Procore](/products/procore/)",
+        "NY Convention Center",
+        "$35,176[^70]",
+        "1 (2023 renewal)",
+        "$35,176",
+        "Annual renewal; $30,083 the year before"
+       ],
+       [
+        "[Procore](/products/procore/)",
+        "Energy Department",
+        "$67,955.71[^71]",
+        "About 13 months",
+        "Not computed",
+        "With invoice, analytics and financials modules; reseller"
+       ],
+       [
+        "[Procore](/products/procore/)",
+        "New York Power Authority",
+        "$2,496,088[^72]",
+        "5 (2022 to 2027)",
+        "$499,218",
+        "Includes implementation"
+       ],
+       [
+        "[Procore](/products/procore/)",
+        "City of Mesa",
+        "$803,240, then $321,100 a year[^73]",
+        "5 (2022 award)",
+        "$417,528",
+        "Year 1 includes setup. Later dropped"
+       ],
+       [
+        "[e-Builder](/products/trimble-unity-construct/)",
+        "National Gallery of Art",
+        "$9,527.29[^74]",
+        "1 (2025 to 2026)",
+        "$9,527",
+        "License count not stated; $28,581.86 the year before[^75]"
+       ],
+       [
+        "[e-Builder](/products/trimble-unity-construct/)",
+        "City of Sunnyvale",
+        "$420,000[^76]",
+        "2 (2024 award)",
+        "$210,000",
+        "Unlimited users; was $173,125 for 135 licenses"
+       ],
+       [
+        "[e-Builder](/products/trimble-unity-construct/)",
+        "City of Bellevue",
+        "$1,521,089[^77]",
+        "5 (2024 award)",
+        "$304,218",
+        "Ceiling; includes setup"
+       ],
+       [
+        "[e-Builder](/products/trimble-unity-construct/)",
+        "Cook County highways",
+        "$501,366[^78]",
+        "1 (2026 to 2027)",
+        "$501,366",
+        "License and service renewal"
+       ],
+       [
+        "[e-Builder](/products/trimble-unity-construct/)",
+        "City of Fort Worth",
+        "$3,374,380[^79]",
+        "5 (2022 award)",
+        "$674,876",
+        "Includes setup; four departments"
+       ],
+       [
+        "[Kahua](/products/kahua/)",
+        "Solano County",
+        "$115,613[^80]",
+        "1 (2025 to 2026)",
+        "$115,613",
+        "Unlimited users, $60 million annual construction volume"
+       ],
+       [
+        "[Kahua Standard License](/products/kahua/)",
+        "NASA",
+        "$111,923.85[^81]",
+        "1 (2026 to 2027)",
+        "$111,924",
+        "License count not stated"
+       ],
+       [
+        "[Kahua](/products/kahua/)",
+        "Veterans Affairs",
+        "$129,500.95[^82]",
+        "1 (2026 to 2027)",
+        "$129,501",
+        "Annual subscription, through a reseller"
+       ],
+       [
+        "[Kahua](/products/kahua/)",
+        "DeKalb County water utility",
+        "$2,015,000[^83]",
+        "5 (2025 award)",
+        "$403,000",
+        "Ceiling for recurring licenses"
+       ],
+       [
+        "[Kahua](/products/kahua/)",
+        "Secret Service",
+        "$421,000[^84]",
+        "1 (2026 to 2027)",
+        "$421,000",
+        "Annual subscription; $456,000 the year before"
+       ],
+       [
+        "[Matterport](/products/matterport/)",
+        "NOAA",
+        "$14,160[^85]",
+        "1 (2026 to 2027)",
+        "$14,160",
+        "Digital twin service, through a reseller"
+       ]
+      ],
+      "note": "Mesa's five years add up to $2,087,640. Fort Worth's total rose to $4,217,975 with a 2025 amendment of $843,595[^86]. Trimble now sells e-Builder's successor as Trimble Unity Construct[^87]."
+     }
+    }
+   ]
+  },
+  {
+   "h2": "GIS and Parcel Data",
+   "blocks": [
+    {
+     "p": "Esri prices small governments by population. The quotes attached to two rows show the tiers: $38,500 in year 2 for 25,001 to 50,000 people in Coppell[^88] and $90,300 for 100,001 to 125,000 in Clearwater[^89]. Naperville and Hollywood pay the same $120,300."
+    },
+    {
+     "table": {
+      "columns": [
+       "Product",
+       "Buyer",
+       "Amount on record",
+       "Years",
+       "Per year",
+       "What the record says"
+      ],
+      "rows": [
+       [
+        "[Esri agreement](/products/esri/)",
+        "Coppell, TX",
+        "$100,200[^90]",
+        "3 (2023 award)",
+        "$33,400",
+        "Tier: 25,001 to 50,000 people"
+       ],
+       [
+        "[Esri agreement](/products/esri/)",
+        "Alameda, CA",
+        "$180,900[^91]",
+        "3 (2025 award)",
+        "$60,300",
+        "Flat fee for the city"
+       ],
+       [
+        "[Esri agreement](/products/esri/)",
+        "Ann Arbor, MI",
+        "$262,800[^92]",
+        "3 (2025 award)",
+        "$87,600",
+        "Software, support, maintenance"
+       ],
+       [
+        "[Esri agreement](/products/esri/)",
+        "Clearwater, FL",
+        "$285,900[^93]",
+        "3 (2025 to 2028)",
+        "$95,300",
+        "Tier: 100,001 to 125,000 people, plus an add-on"
+       ],
+       [
+        "[Esri agreement](/products/esri/)",
+        "Naperville, IL",
+        "$360,900[^94]",
+        "3 (2025 to 2028)",
+        "$120,300",
+        "10 percent above the prior agreement"
+       ],
+       [
+        "[Esri agreement](/products/esri/)",
+        "Hollywood, FL",
+        "$360,900[^95]",
+        "3 (2025 award)",
+        "$120,300",
+        "Licenses and support"
+       ],
+       [
+        "[Esri Business Analyst Pro](/products/esri/)",
+        "Secret Service",
+        "$16,648.87[^96]",
+        "1 (2025 to 2026)",
+        "$16,649",
+        "With US national data; same price three years"
+       ],
+       [
+        "[LightBox parcel data](/products/lightbox/)",
+        "Forest Service",
+        "$89,250[^97]",
+        "1 (2026 to 2027)",
+        "$89,250",
+        "US parcel ownership; $85,000 in year 1"
+       ],
+       [
+        "[Regrid](/products/regrid/)",
+        "Census Bureau",
+        "$360,000[^98]",
+        "3 (2025 to 2028)",
+        "$120,000",
+        "Building and parcel data"
+       ],
+       [
+        "[Regrid](/products/regrid/)",
+        "USDA",
+        "$149,350[^99]",
+        "1 (2026 to 2027)",
+        "$149,350",
+        "Land parcel data; $145,000 in year 1"
+       ],
+       [
+        "[Regrid](/products/regrid/)",
+        "Interior Department",
+        "$150,000[^100]",
+        "1 (2026 to 2027)",
+        "$150,000",
+        "Scope not stated; same price in year 1"
+       ],
+       [
+        "[Cotality parcels](/products/corelogic/)",
+        "USDA APHIS",
+        "$202,591.59[^101]",
+        "1 (2025 to 2026)",
+        "$202,592",
+        "National dataset; $180,000 in 2021"
+       ],
+       [
+        "[ATTOM property data](/products/attom/)",
+        "FAA",
+        "$1,225,000[^102]",
+        "5 (2021 to 2026)",
+        "$245,000",
+        "Real property data; same price every year"
+       ],
+       [
+        "[LandVision](/products/landvision/)",
+        "IRS",
+        "$38,760.75[^103]",
+        "1 (2026 to 2027)",
+        "$38,761",
+        "National CRE edition; $36,225 in 2025, $34,500 in 2024[^104]"
+       ],
+       [
+        "[LandVision](/products/landvision/)",
+        "Army Corps of Engineers",
+        "$130,287.60[^105]",
+        "1 (2025 to 2026)",
+        "$130,288",
+        "Agency-wide licenses; $94,786.20 in 2022"
+       ],
+       [
+        "[Cotality RealQuest](/products/corelogic/)",
+        "State Department",
+        "$23,685[^106]",
+        "1 (2026 to 2027)",
+        "$23,685",
+        "5,000 custom searches a month"
+       ],
+       [
+        "[Cotality RealQuest Pro](/products/corelogic/)",
+        "DEA",
+        "$2,286.60[^107]",
+        "1 (2025 to 2026)",
+        "$2,287",
+        "License renewal"
+       ],
+       [
+        "[Nearmap](/products/nearmap/)",
+        "NASA",
+        "$144,594.45[^108]",
+        "1 (2026 to 2027)",
+        "$144,594",
+        "Subscription renewal"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h2": "Location Analytics",
+   "blocks": [
+    {
+     "p": "[Placer.ai](/products/placer/) has the most local records after CoStar, and price tracks the size of the buyer: one park, then small cities, then counties and Phoenix."
+    },
+    {
+     "table": {
+      "columns": [
+       "Product",
+       "Buyer",
+       "Amount on record",
+       "Years",
+       "Per year",
+       "What the record says"
+      ],
+      "rows": [
+       [
+        "[Placer.ai](/products/placer/)",
+        "Madeira Beach, FL",
+        "$40,500[^109]",
+        "3 (2025 proposal)",
+        "$13,500",
+        "$12,000, then $13,500, then $15,000; proposed"
+       ],
+       [
+        "[Placer.ai](/products/placer/)",
+        "Brooklyn Bridge Park",
+        "$13,925[^110]",
+        "1 (fiscal 2024)",
+        "$13,925",
+        "Single park; $12,500 in 2023"
+       ],
+       [
+        "[Placer.ai](/products/placer/)",
+        "Toledo, OH",
+        "$18,500[^111]",
+        "1 (2023)",
+        "$18,500",
+        "Renewals rise about 5 percent a year"
+       ],
+       [
+        "[Placer.ai](/products/placer/)",
+        "Muskegon, MI",
+        "$18,522[^112]",
+        "1 (2026 to 2027)",
+        "$18,522",
+        "List price $22,750 less a $4,228 discount"
+       ],
+       [
+        "[Placer.ai](/products/placer/)",
+        "Cooper City, FL",
+        "$64,922[^113]",
+        "3 (2026 proposal)",
+        "$21,641",
+        "$19,999, then $21,598, then $23,325; recommended"
+       ],
+       [
+        "[Placer.ai](/products/placer/)",
+        "National Gallery of Art",
+        "$34,177[^114]",
+        "1 (2025 to 2026)",
+        "$34,177",
+        "Services; $32,550 the term before[^115]"
+       ],
+       [
+        "[Placer.ai](/products/placer/)",
+        "MSD, Utah",
+        "$52,462[^116]",
+        "1 (2026 request)",
+        "$52,462",
+        "Renewal, board request"
+       ],
+       [
+        "[Placer.ai](/products/placer/)",
+        "San Bernardino County",
+        "$107,534[^117]",
+        "2 (2024 to 2026)",
+        "$53,767",
+        "With a $7,534 tourism report"
+       ],
+       [
+        "[Placer.ai](/products/placer/)",
+        "Phoenix, AZ",
+        "$167,000[^118]",
+        "3 (from 2026)",
+        "$55,667",
+        "Ceiling, citywide"
+       ],
+       [
+        "[Placer.ai](/products/placer/)",
+        "NYC City Planning",
+        "$99,000[^119]",
+        "Not stated",
+        "Not computed",
+        "Mobility data platform"
+       ],
+       [
+        "[StreetLight](/products/streetlight-data/)",
+        "New York MTA",
+        "$515,764[^120]",
+        "4 (2022 to 2026)",
+        "$128,941",
+        "Data subscription"
+       ],
+       [
+        "[StreetLight](/products/streetlight-data/)",
+        "Madison, WI",
+        "$131,456[^121]",
+        "1 (2026)",
+        "$131,456",
+        "Regional transportation analytics"
+       ],
+       [
+        "[StreetLight](/products/streetlight-data/)",
+        "Lexington, KY",
+        "$148,918[^122]",
+        "1 (fiscal 2026)",
+        "$148,918",
+        "Fayette County"
+       ],
+       [
+        "[Buxton](/products/buxton/)",
+        "Mansfield, TX",
+        "$35,000[^123]",
+        "Not stated",
+        "Not computed",
+        "Retail recruitment data"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h2": "What Drives the Spread",
+   "blocks": [
+    {
+     "ul": [
+      "**Buyer and coverage.** CoStar licenses cost $12,120 to $15,639 at most federal agencies, $7,790 to $8,288 in New York City, and $3,972 to $5,746 at three California assessors. Coverage explains part of it: Contra Costa buys California only. Monterey's agreement says All Data, at $5,560 a user, so coverage is not the whole story.",
+      "**Volume.** San Bernardino's 49 licenses are the cheapest per seat, though the record does not state coverage. NIH went from two licenses to one and its unit price rose from $10,980 to $12,732[^9].",
+      "**The escalator.** Five percent a year is common: CoStar at GSA and Cook County, Green Street at the OCC. Cotality's parcel data and Regrid's at USDA rose 3 percent, Accruent's Santa Barbara deal rises 7 percent, and Cooper City's Placer.ai offer rises 8 percent[^40][^101,99,63,113].",
+      "**Flat deals exist.** HUD's CoStar data, ATTOM at the FAA, Business Analyst at the Secret Service and CoStar at Rural Housing held one price for two to five years[^28,102,96,7][^124].",
+      "**Prices also fall.** Treasury's Real Capital Analytics data went from $49,000 to $30,000 in the last option year and $30,900 in the new award[^36][^37]. DC Courts' Procore went from $79,072 to $42,136.73[^68][^69].",
+      "**The meter.** Users, construction volume (Kahua), population (Esri), lease records (FinQuery). Sunnyvale moved from 135 paid licenses at $173,125 to unlimited users at $210,000 after using 184[^76]."
+     ]
+    }
+   ]
+  }
+ ],
+ "after": [
+  {
+   "h2": "How to Use a Record in Your Negotiation",
+   "blocks": [
+    {
+     "ol": [
+      "**Match the product, the meter and the geography** before quoting a number. A California-only CoStar seat says little about a national one.",
+      "**Ask for the escalator in writing** and point to a deal with 3 percent or none. Our [contract terms comparison](/guides/cre-software-contract-terms.html) shows which vendors cap renewals.",
+      "**Split setup from subscription.** Bellevue's memo separates the first year, $353,464, from about $1,149,625 for years two through five[^21].",
+      "**Ask for option years at fixed prices.** Solano's agreement lists all five.",
+      "**Bring the document, not the headline.** Vendors can fairly say a public deal has different terms, so ask what would change for yours.",
+      "**Put the renewal date in a calendar** with the [contract renewal calculator](/free-tools/contract-renewal-calculator/)."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "How to Find More Records Yourself",
+   "blocks": [
+    {
+     "ol": [
+      "**Federal.** On USAspending.gov, use Advanced Search with award type Contracts. Search the legal name, not the brand: CoStar Realty Information, Placer Labs, Loveland Technologies (Regrid), LightBox Parent, CoreLogic Solutions (Cotality), e-Builder Inc, Environmental Systems Research Institute (Esri), Argus Software.",
+      "**Resellers.** Search the brand as a keyword to catch Carahsoft, Redhawk and others. Open the award and read Transaction History for option years and seat counts.",
+      "**The API.** POST to api.usaspending.gov/api/v2/search/spending_by_award/ with recipient_search_text or keywords. No key is needed.",
+      "**Cities and counties.** Many use Legistar. Try [place].legistar.com, or query webapi.legistar.com with a filter such as substringof('Placer',MatterTitle)[^125]. Open the attachments: order forms hold seats and unit prices.",
+      "**New York.** data.ny.gov has procurement reports for state, local and development authorities, covering transactions of $5,000 or more a year[^16]. City Record Online has award notices.",
+      "**San Francisco.** The DataSF Supplier Contracts dataset shows ceilings and payments.",
+      "**GSA price lists.** The files posted for Esri and Cotality point to a separate price list instead of printing product prices[^18,126]. Order attachments, like Solano's, often print them.",
+      "**Anything else.** Ask the agency for the order form under its public records law."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "No Record Found",
+   "blocks": [
+    {
+     "p": "Our searches returned no 2022 to 2026 purchase for Nakisa, Northspyre, Cherre or OpenSpace. For VTS the only records are older: the Brooklyn Navy Yard paid $17,808.40 in fiscal 2019 for an annual leasing subscription priced per rentable square foot[^127]. OpenGov has many records, but for city budgeting, permitting and asset management, so we left them out. One record each means one data point: ARGUS, RealPage, Reonomy, CompStak, PropertyShark, Visual Lease, Planon, ManagerPlus, Matterport, ATTOM, Nearmap and Buxton."
+    }
+   ]
+  },
+  {
+   "h2": "Limits",
+   "blocks": [
+    {
+     "p": "This is a sample, not a census. Title search misses contracts named after a project, and many agencies do not use Legistar. Housing authorities and universities are thin here. Federal offices and tax assessors are over-represented, and neither buys like a brokerage or an owner. Descriptions are short, so a missing seat count is the norm. A federal obligation can be reduced later, and several of these were. Treat every figure as a reference point for a question, not a quote."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How much does CoStar cost per user?",
+   "a": "CoStar does not publish prices, but public contracts do. In 14 records that state a license count, the cost runs from $3,972 to $15,639 per license per year. Several federal agencies paid $13,368 per license for terms starting in 2026. Three California county assessors paid $3,972 to $5,746."
+  },
+  {
+   "q": "How much does Placer.ai cost for a city?",
+   "a": "Nine public records with a stated term run from $13,500 to $55,667 a year. Muskegon, Michigan paid $18,522 after a discount from $22,750. Toledo paid $18,500. San Bernardino County paid $53,767 a year and Phoenix approved up to $167,000 over three years."
+  },
+  {
+   "q": "What does Yardi cost a public landlord?",
+   "a": "Four records give a yearly figure: $26,008 at Governors Island, $48,396 a year on San Francisco PUC's 15-year ceiling, $111,825 at the Brooklyn Navy Yard, and $349,653 a year at the New York MTA. None states a unit count, so they cannot be turned into a price per unit."
+  },
+  {
+   "q": "How much does Kahua cost per user?",
+   "a": "Solano County's 2025 agreement prints a GSA price of $1,265.64 per user per year for the standard license. The county's own deal was $115,613 for the first year with unlimited users, based on $60 million of annual construction volume, rising to $152,573 in year 5."
+  },
+  {
+   "q": "How much does Procore cost a public agency?",
+   "a": "DC Courts pay $42,136.73 for August 2026 to August 2027, down from $79,072 in 2022. New York's convention center paid $35,176 for its 2023 renewal. The New York Power Authority's five-year contract is $2,496,088 and includes implementation."
+  },
+  {
+   "q": "What does national parcel data cost?",
+   "a": "Five federal licenses run from $89,250 to $202,592 a year: LightBox at the Forest Service, Regrid at the Census Bureau ($120,000), USDA ($149,350) and Interior ($150,000), and Cotality at USDA APHIS. Scope and redistribution rights differ and are not fully stated."
+  },
+  {
+   "q": "Can a private company get the public price?",
+   "a": "Do not count on it. These contracts were signed with public agencies, often through government purchasing schedules, and their terms differ from commercial ones. A public record is still useful for checking whether a quote, an annual increase or a setup fee is in line with what other buyers signed."
+  }
+ ],
+ "method": "How this was researched: in December 2026 we searched USAspending.gov by vendor and by keyword, searched agenda titles at 124 city, county and agency Legistar sites, and searched three New York authority procurement datasets, New York City's City Record, and open contract data for San Francisco, Chicago, Oregon, Austin and Montgomery County, Maryland. We opened each record used. Option-year amounts come from USAspending transaction histories, which load in the browser and are not in the static page. General web search was limited, so agencies outside these systems are under-covered and \"no record found\" is weak evidence. Yardi records at the San Diego Housing Commission, the San Francisco Board of Supervisors, Clackamas County and Los Angeles County, and council items at Savannah, could not be opened by automated checks and are left out. Awards that bundle mostly services are left out, as are partial-year awards where a yearly figure would mislead, except one marked row.",
+ "sources": [
+  {
+   "title": "USAspending award: Federal Bureau of Investigation, CoStar (recorded as CoStar MLS services)",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_15F06726P0000308_1549_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2026-05-28"
+  },
+  {
+   "title": "USAspending award: USDA Animal and Plant Health Inspection Service, CoStar",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_12639526C0028_12K3_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2026-05-14"
+  },
+  {
+   "title": "USAspending award: GSA Public Buildings Service, Office of Leasing and others, CoStar",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_47PB0125F0007_4740_47PB0124A0001_4740",
+   "detail": "USAspending.gov, signed 2026-03-31"
+  },
+  {
+   "title": "USAspending award: U.S. Immigration and Customs Enforcement, CoStar Suite",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSW26P00000005_7012_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2025-12-31"
+  },
+  {
+   "title": "USAspending award: Internal Revenue Service, CoStar Realty Database",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_2043FY25P00246_2050_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2025-05-09"
+  },
+  {
+   "title": "USAspending award: GSA Public Buildings Service, Region 8, CoStar",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_47PJ0024F0186_4740_47PB0124A0001_4740",
+   "detail": "USAspending.gov, signed 2024-03-28"
+  },
+  {
+   "title": "USAspending award: USDA Rural Housing Service, CoStar USA All Data",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_12C0BZ26P0002_12E3_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2026-02-03"
+  },
+  {
+   "title": "USAspending award: Department of Veterans Affairs, CoStar Realty Database",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C24924P1179_3600_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2025-09-09"
+  },
+  {
+   "title": "USAspending award: National Institutes of Health, CoStar",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_75N99024P00107_7529_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2026-10-20"
+  },
+  {
+   "title": "City Record Online: City Planning, CoStar subscription award",
+   "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20260226016",
+   "detail": "New York City, published March 4, 2026"
+  },
+  {
+   "title": "City Record Online: Management and Budget, CoStar subscription award",
+   "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20260113008",
+   "detail": "New York City, published January 20, 2026"
+  },
+  {
+   "title": "Contra Costa County file 25-2875: CoStar purchase order",
+   "url": "https://contra-costa.legistar.com/LegislationDetail.aspx?ID=7490618&GUID=DFBAC523-6E87-4058-8947-B81B8D52F6C1",
+   "detail": "Board of Supervisors, passed July 22, 2025"
+  },
+  {
+   "title": "Monterey County file A 25-178: CoStar agreement",
+   "url": "https://monterey.legistar.com/LegislationDetail.aspx?ID=7437524&GUID=B0F64526-EB76-4944-BC2F-17A4AA9B6600",
+   "detail": "Board of Supervisors, passed June 24, 2025"
+  },
+  {
+   "title": "Monterey County proposed CoStar license agreement",
+   "url": "https://legistar.granicus.com/Monterey/attachments/4bca457e-b68f-4e76-83c1-728358893e57.pdf",
+   "detail": "Attached to file A 25-178"
+  },
+  {
+   "title": "San Bernardino County item 13671: CoStar amendment",
+   "url": "https://sanbernardino.legistar.com/LegislationDetail.aspx?ID=7926054&GUID=434FF77B-D5E1-41BB-B1F6-71B89EE9A717",
+   "detail": "Board of Supervisors, passed February 24, 2026"
+  },
+  {
+   "title": "Procurement Report for State Authorities, dataset description",
+   "url": "https://data.ny.gov/api/views/ehig-g5x3.json",
+   "detail": "Authorities Budget Office, data.ny.gov"
+  },
+  {
+   "title": "USAspending award: HUD, Yardi REO case management",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_86615623C00005_8600_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed March 10, 2023"
+  },
+  {
+   "title": "Esri GSA Schedule terms and price list file, contract GS-35F-253CA",
+   "url": "https://www.gsaadvantage.gov/ref_text/GS35F253CA/GS35F253CA_GSA_termsandconditions_catalog_20260401.pdf",
+   "detail": "GSA Advantage, effective April 1, 2026"
+  },
+  {
+   "title": "City of Mesa file 24-0136: Kahua purchase and Procore history",
+   "url": "https://legistar1.granicus.com/Mesa/attachments/c3da1887-f498-419c-8d55-c42dfab40b8a.docx",
+   "detail": "Council report, February 26, 2024"
+  },
+  {
+   "title": "Contra Costa County file 24-3429: CoStar purchase order, 2024",
+   "url": "https://contra-costa.legistar.com/LegislationDetail.aspx?ID=6898934&GUID=7953209A-1BCE-4D9E-A47D-07F01DE5F79F",
+   "detail": "Board of Supervisors, passed October 22, 2024"
+  },
+  {
+   "title": "City of Bellevue agenda memo: e-Builder agreement",
+   "url": "https://legistar2.granicus.com/bellevue/attachments/d2b1af25-5699-4b49-8594-7f844dc9c1cc.docx",
+   "detail": "City Council, March 2024"
+  },
+  {
+   "title": "DataSF Supplier Contracts: contract 1000020820",
+   "url": "https://data.sf.gov/resource/cqi5-hm2d.json?contract_no=1000020820",
+   "detail": "City and County of San Francisco, data as of November 29, 2026"
+  },
+  {
+   "title": "Cook County file 26-0215: CoStar contract",
+   "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=8007520&GUID=0425136D-20BB-45DB-8258-7A49E0087502",
+   "detail": "Board of Commissioners, approved May 14, 2026"
+  },
+  {
+   "title": "City of Phoenix file 23-1045: CoStar subscription",
+   "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=6230325&GUID=2B7E83F8-3D4F-4994-930B-7A03B5376BCD",
+   "detail": "City Council, adopted May 31, 2023"
+  },
+  {
+   "title": "Snohomish County file 2026-0499: CoStar agreement",
+   "url": "https://snohomish.legistar.com/LegislationDetail.aspx?ID=7921782&GUID=6B83FB9D-CA89-4BB3-99F3-35BDDD971B07",
+   "detail": "County Council, approved February 25, 2026"
+  },
+  {
+   "title": "Snohomish County CoStar subscription agreement, 2020",
+   "url": "https://snohomish.legistar1.com/snohomish/attachments/8e4fa55c-690e-456d-b3ce-2791828deaa2.pdf",
+   "detail": "Attached to file 2026-0499"
+  },
+  {
+   "title": "USAspending award: HUD (contract now at GSA), RealPage apartment data",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_47QACA26C0024_4732_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2026-02-26"
+  },
+  {
+   "title": "USAspending award: HUD Policy Development and Research (contract now at GSA), CoStar apartment market database",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_47QACA26C0064_4732_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2026-09-24"
+  },
+  {
+   "title": "USAspending award: HUD (contract now at GSA), Moody's apartment data",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_47QACA26C0067_4732_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2026-09-22"
+  },
+  {
+   "title": "USAspending award: GSA Public Buildings Service, Moody's CRE data",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_47PB0124C0002_4740_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2026-07-27"
+  },
+  {
+   "title": "USAspending award: Department of the Treasury, Moody's REIS",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_20341523F00015_2036_20341518D00001_2036",
+   "detail": "USAspending.gov, signed 2022-12-13"
+  },
+  {
+   "title": "USAspending award: Department of the Treasury, TreppInsights",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_2099CJ26C00004_2099_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2026-09-30"
+  },
+  {
+   "title": "USAspending award: GSA Public Buildings Service, TreppLoan",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_47PA0121C0005_4740_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2022-09-19"
+  },
+  {
+   "title": "Cook County file 26-2158: Trepp renewal",
+   "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=8217008&GUID=2BFA1CB2-6959-4B59-8F3F-7233291C2B15",
+   "detail": "Board of Commissioners, approved September 24, 2026"
+  },
+  {
+   "title": "City Record Online: Citywide Administrative Services, TreppCRE award",
+   "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20241213011",
+   "detail": "New York City, published December 19, 2024"
+  },
+  {
+   "title": "USAspending award: Department of the Treasury, Real Capital Analytics",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_2099CJ26P00002_2099_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2026-09-30"
+  },
+  {
+   "title": "USAspending award: Treasury, Real Capital Analytics, 2021 to 2026",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_20341521P00026_2036_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed September 30, 2021"
+  },
+  {
+   "title": "USAspending award: Department of State, Real Capital Analytics",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM22P0862_1900_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2022-07-20"
+  },
+  {
+   "title": "USAspending award: Office of the Comptroller of the Currency, Commercial Mortgage Alert",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_2031JW27P00050_2046_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2026-10-02"
+  },
+  {
+   "title": "USAspending award: OCC, Commercial Mortgage Alert, 2021 to 2026",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_2031JW22P00006_2046_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed October 5, 2021"
+  },
+  {
+   "title": "USAspending award: Department of the Treasury, Green Street data",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_20341525P00002_2036_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2024-12-10"
+  },
+  {
+   "title": "NY procurement report, Argus Software, Inc. (NYCEDC)",
+   "url": "https://data.ny.gov/resource/d84c-dk28.json?vendor_name=Argus%20Software%2C%20Inc.",
+   "detail": "Authorities Budget Office, data.ny.gov"
+  },
+  {
+   "title": "USAspending award: Department of the Treasury, Reonomy web service",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_2032H321C00016_2001_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2023-03-14"
+  },
+  {
+   "title": "USAspending award: GSA Public Buildings Service, CompStak",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_47PM0921P0016_4740_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2022-09-02"
+  },
+  {
+   "title": "City Record Online: Citywide Administrative Services, PropertyShark award",
+   "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20260812015",
+   "detail": "New York City, published August 18, 2026"
+  },
+  {
+   "title": "NY procurement report, Yardi Systems Inc. (Brooklyn Navy Yard), fiscal 2024",
+   "url": "https://data.ny.gov/resource/d84c-dk28.json?authority_name=Brooklyn%20Navy%20Yard%20Development%20Corporation&vendor_name=Yardi%20Systems%20Inc.&fiscal_year_end_date=2024-06-30T00%3A00%3A00.000",
+   "detail": "Authorities Budget Office, data.ny.gov"
+  },
+  {
+   "title": "NY procurement report, Yardi Systems, Inc (Governors Island), fiscal 2024",
+   "url": "https://data.ny.gov/resource/d84c-dk28.json?authority_name=Governors%20Island%20Corporation&vendor_name=Yardi%20Systems%2C%20Inc",
+   "detail": "Authorities Budget Office, data.ny.gov"
+  },
+  {
+   "title": "DataSF Supplier Contracts: contract 1000000070",
+   "url": "https://data.sf.gov/resource/cqi5-hm2d.json?contract_no=1000000070",
+   "detail": "City and County of San Francisco, data as of November 29, 2026"
+  },
+  {
+   "title": "NY procurement report, Yardi Systems Inc (MTA), fiscal 2024",
+   "url": "https://data.ny.gov/resource/ehig-g5x3.json?vendor_name=YARDI%20SYSTEMS%20INC&fiscal_year_end_date=2024-12-31T00%3A00%3A00.000",
+   "detail": "Authorities Budget Office, data.ny.gov"
+  },
+  {
+   "title": "City Record Online: Parks and Recreation, Yardi Voyager award",
+   "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20250421005",
+   "detail": "New York City, published April 25, 2025"
+  },
+  {
+   "title": "Yonkers housing authority Resolution 1 of 2024: Yardi software",
+   "url": "https://www.mhacy.org/wp-content/uploads/2024/03/Resolution-1-2024-Yardi-Software-updates.pdf",
+   "detail": "Adopted March 29, 2024"
+  },
+  {
+   "title": "Long Beach file 23-0206: MRI Software award",
+   "url": "https://longbeach.legistar.com/LegislationDetail.aspx?ID=6054894&GUID=78A017EC-22F9-45B1-BB80-86AC8D36B958",
+   "detail": "Housing Authority Commission, passed March 14, 2023"
+  },
+  {
+   "title": "El Dorado County file 25-1298: MRI (HAPPY Software) amendment",
+   "url": "https://eldorado.legistar.com/LegislationDetail.aspx?ID=7521459&GUID=1BB266CE-053A-4E27-B0E4-7A932745B401",
+   "detail": "Board of Commissioners, approved August 26, 2025"
+  },
+  {
+   "title": "NY procurement report, Happy Software/MRI Software LLC (Fairport), fiscal 2024",
+   "url": "https://data.ny.gov/resource/8w5p-k45m.json?vendor_name=Happy%20Software%2FMRI%20Software%20LLC&fiscal_year_end_date=2024-09-30T00%3A00%3A00.000",
+   "detail": "Authorities Budget Office, data.ny.gov"
+  },
+  {
+   "title": "NY procurement report, Visual Lease LLC (New York Power Authority)",
+   "url": "https://data.ny.gov/resource/ehig-g5x3.json?vendor_name=VISUAL%20LEASE%20LLC",
+   "detail": "Authorities Budget Office, data.ny.gov"
+  },
+  {
+   "title": "USAspending award: District of Columbia Courts, FinQuery",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_95C67826P0254_9534_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2026-06-15"
+  },
+  {
+   "title": "Monterey County file 23-249: LeaseQuery renewal",
+   "url": "https://monterey.legistar.com/LegislationDetail.aspx?ID=6121662&GUID=801472F8-4571-499F-921D-5EC785F315BB",
+   "detail": "Board of Supervisors, passed April 18, 2023"
+  },
+  {
+   "title": "San Bernardino County item 6602: LeaseQuery agreement",
+   "url": "https://sanbernardino.legistar.com/LegislationDetail.aspx?ID=5765084&GUID=B8B53BCC-EA15-4AD6-934E-17C8D05B1CE1",
+   "detail": "Board of Supervisors, passed August 23, 2022"
+  },
+  {
+   "title": "USAspending award: Department of the Interior, Planon Mobile Field Services",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_140D0426P0022_1406_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2025-12-30"
+  },
+  {
+   "title": "USAspending award: Federal Aviation Administration, Archibus",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_692M1523C00004_6920_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2023-02-24"
+  },
+  {
+   "title": "USAspending award: Department of Veterans Affairs, Archibus",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C10B26F0094_3600_NNG15SD42B_8000",
+   "detail": "USAspending.gov, signed 2026-03-13"
+  },
+  {
+   "title": "NY procurement report, Eptura, Inc (Battery Park City Authority)",
+   "url": "https://data.ny.gov/resource/ehig-g5x3.json?vendor_name=Eptura%2C%20Inc",
+   "detail": "Authorities Budget Office, data.ny.gov"
+  },
+  {
+   "title": "Santa Barbara County file 26-00445: Accruent agreement",
+   "url": "https://santabarbara.legistar.com/LegislationDetail.aspx?ID=8007126&GUID=362A9C3E-A336-4B1A-901A-785EDC7B9ABD",
+   "detail": "Board of Supervisors, passed May 12, 2026"
+  },
+  {
+   "title": "USAspending award: USDA Marketing and Regulatory Programs, Accruent EMS",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_12314427P0001_1205_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2026-10-15"
+  },
+  {
+   "title": "Cook County file 23-0228: IBM TRIRIGA contract",
+   "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=5960931&GUID=652DC24A-3254-47EA-BE38-0C59ED125818",
+   "detail": "Board of Commissioners, approved January 26, 2023"
+  },
+  {
+   "title": "USAspending award: NASA, TRIRIGA",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_80NSSC26FA113_8000_NNG15SC82B_8000",
+   "detail": "USAspending.gov, signed 2026-01-13"
+  },
+  {
+   "title": "Solano County executed agreement with Kahua, with GSA unit prices",
+   "url": "https://legistar1.granicus.com/solano/attachments/a22d5a30-b37e-4d42-bb16-da01f6d9b9e7.pdf",
+   "detail": "Contract date June 24, 2025"
+  },
+  {
+   "title": "USAspending award: District of Columbia Courts, Procore",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_95C67826P0289_9534_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2026-07-15"
+  },
+  {
+   "title": "USAspending award: DC Courts, Procore, 2022 to 2023",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_95C67822P0477_9534_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed September 28, 2022"
+  },
+  {
+   "title": "NY procurement report, Procore Technologies Inc (Convention Center), fiscal 2023",
+   "url": "https://data.ny.gov/resource/ehig-g5x3.json?authority_name=New%20York%20Convention%20Center%20Operating%20Corporation&vendor_name=PROCORE%20TECHNOLOGIES%20INC&fiscal_year_end_date=2023-03-31T00%3A00%3A00.000",
+   "detail": "Authorities Budget Office, data.ny.gov"
+  },
+  {
+   "title": "USAspending award: Department of Energy, Procore",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_89503025FWA401082_8900_NNG15SC27B_8000",
+   "detail": "USAspending.gov, signed 2025-09-09"
+  },
+  {
+   "title": "NY procurement report, Procore Technologies Inc (New York Power Authority), fiscal 2024",
+   "url": "https://data.ny.gov/resource/ehig-g5x3.json?authority_name=Power%20Authority%20of%20the%20State%20of%20New%20York&vendor_name=PROCORE%20TECHNOLOGIES%20INC&fiscal_year_end_date=2024-12-31T00%3A00%3A00.000",
+   "detail": "Authorities Budget Office, data.ny.gov"
+  },
+  {
+   "title": "City of Mesa file 22-0392: Procore award",
+   "url": "https://mesa.legistar.com/LegislationDetail.aspx?ID=5517944&GUID=9EB58E56-46D4-4846-ADF7-D9D5BEA48FAC",
+   "detail": "City Council, March 21, 2022"
+  },
+  {
+   "title": "USAspending award: National Gallery of Art, e-Builder",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_33301125FSS0075_3355_GS35F408AA_4732",
+   "detail": "USAspending.gov, signed 2025-09-03"
+  },
+  {
+   "title": "USAspending award: National Gallery of Art, e-Builder, fiscal 2025",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_33301124FSS0084_3355_GS35F408AA_4732",
+   "detail": "USAspending.gov, signed September 18, 2024"
+  },
+  {
+   "title": "City of Sunnyvale file 24-0866: e-Builder award",
+   "url": "https://sunnyvaleca.legistar.com/LegislationDetail.aspx?ID=6868661&GUID=A660F8AB-E368-4BD8-8733-2CEFD150D52B",
+   "detail": "City Council, passed September 24, 2024"
+  },
+  {
+   "title": "City of Bellevue file RES 10370: e-Builder agreement",
+   "url": "https://bellevue.legistar.com/LegislationDetail.aspx?ID=6587768&GUID=2AAA9569-D96D-407E-90B8-8957CFE7A159",
+   "detail": "City Council agenda item, March 2024"
+  },
+  {
+   "title": "Cook County file 26-1788: e-Builder renewal",
+   "url": "https://cook-county.legistar.com/LegislationDetail.aspx?ID=8131857&GUID=6A6C569F-B11B-4012-91A0-C7B071ED3FE7",
+   "detail": "Board of Commissioners, approved September 24, 2026"
+  },
+  {
+   "title": "City of Fort Worth M&C 22-0517: e-Builder purchase",
+   "url": "https://fortworthgov.legistar.com/LegislationDetail.aspx?ID=5702870&GUID=AA513287-613D-49F7-AAE1-8702817E1D0A",
+   "detail": "City Council, passed June 28, 2022"
+  },
+  {
+   "title": "Solano County file 25-554: Kahua and VM3 Consulting contracts",
+   "url": "https://solano.legistar.com/LegislationDetail.aspx?ID=7444188&GUID=63703E95-7871-4E6D-B933-8482BDEA99A0",
+   "detail": "Board of Supervisors, approved June 24, 2025"
+  },
+  {
+   "title": "USAspending award: NASA, Kahua Standard License",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_80NSSC26F0010_8000_47QTCA19D00CF_4732",
+   "detail": "USAspending.gov, signed 2025-12-15"
+  },
+  {
+   "title": "USAspending award: Department of Veterans Affairs, Kahua",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_36C24926F0229_3600_NNG15SD38B_8000",
+   "detail": "USAspending.gov, signed 2026-08-28"
+  },
+  {
+   "title": "DeKalb County file 2025-0341: Kahua purchase",
+   "url": "https://dekalbcountyga.legistar.com/LegislationDetail.aspx?ID=7262689&GUID=AB606E30-BB87-492E-BA64-7EA190F2341C",
+   "detail": "Board of Commissioners, April 22, 2025"
+  },
+  {
+   "title": "USAspending award: U.S. Secret Service, Kahua",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70US0925F2GSA2280_7009_47QTCA19D00CF_4732",
+   "detail": "USAspending.gov, signed 2026-09-02"
+  },
+  {
+   "title": "USAspending award: National Oceanic and Atmospheric Administration, Matterport digital twins",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_1333MK24P0166_1330_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2026-11-04"
+  },
+  {
+   "title": "City of Fort Worth M&C 25-0561: e-Builder fourth amendment",
+   "url": "https://fortworthgov.legistar.com/LegislationDetail.aspx?ID=7440704&GUID=BFBB1872-FA3A-4970-84C0-8EE0CC3C5054",
+   "detail": "City Council, June 2025"
+  },
+  {
+   "title": "Trimble Unity Construct product page",
+   "url": "https://www.trimble.com/en/products/trimble-unity-construct",
+   "detail": "Trimble, viewed December 2026"
+  },
+  {
+   "title": "Esri quote to the City of Coppell",
+   "url": "https://legistar1.granicus.com/Coppell/attachments/25e593ed-7efd-411d-ad6e-ccc388003f4b.pdf",
+   "detail": "Attached to file 2023-7090"
+  },
+  {
+   "title": "Esri quote to the City of Clearwater",
+   "url": "https://legistar2.granicus.com/clearwater/attachments/c8b742fb-ab95-49c7-a4ea-f52490969bf4.pdf",
+   "detail": "Quote valid December 20, 2024 to March 20, 2025"
+  },
+  {
+   "title": "City of Coppell file 2023-7090: Esri agreement",
+   "url": "https://coppell.legistar.com/LegislationDetail.aspx?ID=6343238&GUID=7293E347-3909-4668-90DA-38EBABF311DE",
+   "detail": "City Council, passed 2023"
+  },
+  {
+   "title": "City of Alameda file 2025-4974: Esri agreement",
+   "url": "https://alameda.legistar.com/LegislationDetail.aspx?ID=7428984&GUID=C963D5CB-DAE9-4915-B0B8-AADC657F8A14",
+   "detail": "City Council agenda item, 2025"
+  },
+  {
+   "title": "City of Ann Arbor file 25-0316: Esri agreement",
+   "url": "https://a2gov.legistar.com/LegislationDetail.aspx?ID=7144176&GUID=D79D1438-70BC-44A6-A7D5-F1303A85B74B",
+   "detail": "City Council, passed March 3, 2025"
+  },
+  {
+   "title": "City of Clearwater file 25-0091: Esri renewal",
+   "url": "https://clearwater.legistar.com/LegislationDetail.aspx?ID=7134706&GUID=12F16776-2509-4EAD-BACF-E7F16BD90102",
+   "detail": "City Council, passed February 20, 2025"
+  },
+  {
+   "title": "City of Naperville file 25-0700: Esri agreement",
+   "url": "https://naperville.legistar.com/LegislationDetail.aspx?ID=7411674&GUID=571E91DD-2B78-4EC0-851D-0D419C9F8F40",
+   "detail": "City Council, passed June 3, 2025"
+  },
+  {
+   "title": "City of Hollywood file R-2025-440: Esri agreement",
+   "url": "https://hollywoodfl.legistar.com/LegislationDetail.aspx?ID=7773150&GUID=30B5E33C-DB28-4660-B401-B9C4D728E1CF",
+   "detail": "City Commission, passed December 10, 2025"
+  },
+  {
+   "title": "USAspending award: U.S. Secret Service, ArcGIS Business Analyst Pro",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70US0923F2GSA2208_7009_GS35F253CA_4732",
+   "detail": "USAspending.gov, signed 2025-07-29"
+  },
+  {
+   "title": "USAspending award: USDA Forest Service, LightBox parcel data",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_12444825C0003_12C2_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2026-09-01"
+  },
+  {
+   "title": "USAspending award: U.S. Census Bureau, Regrid building and parcel data",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_13PDRD25C00000017_1323_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2025-06-12"
+  },
+  {
+   "title": "USAspending award: USDA Office of the Chief Financial Officer, Regrid parcel data",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_12314425P0061_1205_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2026-06-24"
+  },
+  {
+   "title": "USAspending award: Department of the Interior, Regrid data",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_140D0425P0135_1406_-NONE-_-NONE-",
+   "detail": "USAspending.gov, option exercised August 10, 2026"
+  },
+  {
+   "title": "USAspending award: USDA Animal and Plant Health Inspection Service, National parcel dataset",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_12639521C0053_12K3_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2025-08-18"
+  },
+  {
+   "title": "USAspending award: Federal Aviation Administration, ATTOM property data",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_692M1522P00003_6920_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2021-11-23"
+  },
+  {
+   "title": "USAspending award: Internal Revenue Service, LandVision (LightBox Vision), CRE edition",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_2043FY25P00326_2050_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2026-06-04"
+  },
+  {
+   "title": "USAspending award: IRS, LandVision, 2024 to 2025",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_2023H224P00212_2050_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed June 17, 2024"
+  },
+  {
+   "title": "USAspending award: U.S. Army Corps of Engineers, LandVision, CRE edition",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_W912PL22P0008_9700_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2025-09-25"
+  },
+  {
+   "title": "USAspending award: Department of State, RealQuest",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM23P0466_1900_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2026-04-27"
+  },
+  {
+   "title": "USAspending award: Drug Enforcement Administration, RealQuest Pro",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_15DDSD25F00000026_1524_GS23F0032U_4730",
+   "detail": "USAspending.gov, signed 2025-09-13"
+  },
+  {
+   "title": "USAspending award: NASA, Nearmap",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_80NSSC26P0235_8000_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2026-02-11"
+  },
+  {
+   "title": "Madeira Beach staff report: Placer.AI software proposal",
+   "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/mdrabchfl-meet-c9ab72d6fae44db48567c64af440696a/ITEM-Attachment-001-0b6536358f9a495694d41bbd65d928e5.pdf",
+   "detail": "Board of Commissioners, October 22, 2025"
+  },
+  {
+   "title": "NY procurement report, Placer Labs, Inc. (Brooklyn Bridge Park)",
+   "url": "https://data.ny.gov/resource/d84c-dk28.json?vendor_name=Placer%20Labs%2C%20Inc.",
+   "detail": "Authorities Budget Office, data.ny.gov"
+  },
+  {
+   "title": "City of Toledo file O-415-23: Placer Labs subscription",
+   "url": "https://toledo.legistar.com/LegislationDetail.aspx?ID=6308035&GUID=E5840BBF-6BE8-4B61-8194-8E4C1307488C",
+   "detail": "City Council, approved August 15, 2023"
+  },
+  {
+   "title": "City of Muskegon: amendment from Placer Labs, Inc.",
+   "url": "https://muskegon-mi.gov/documents/view/63/6552/",
+   "detail": "City Commission, March 10, 2026"
+  },
+  {
+   "title": "Cooper City staff report: Placer Labs Contract BW2026-1",
+   "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/coopercity-meet-84ce1049647e4656bdc939ffb45e08ef/ITEM-Attachment-001-1bc40234dd80433ea4c63a8466444682.pdf",
+   "detail": "City Commission, May 26, 2026"
+  },
+  {
+   "title": "USAspending award: National Gallery of Art, Placer.ai",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_33301125PFP0081_3355_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed 2025-08-15"
+  },
+  {
+   "title": "USAspending award: National Gallery of Art, Placer.ai, 2024 to 2025",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_33301124PFP0049_3355_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed June 4, 2024"
+  },
+  {
+   "title": "Utah Public Notice: MSD request for Placer.ai renewal",
+   "url": "https://www.utah.gov/pmn/files/1413901.pdf",
+   "detail": "Board request, file dated April 3, 2026"
+  },
+  {
+   "title": "San Bernardino County item 12111: Placer Labs amendment",
+   "url": "https://sanbernardino.legistar.com/LegislationDetail.aspx?ID=7404792&GUID=78D0C255-93A2-4134-885B-7D92AD834C36",
+   "detail": "Board of Supervisors, passed May 20, 2025"
+  },
+  {
+   "title": "City of Phoenix file 26-0620: Placer Labs contract",
+   "url": "https://phoenix.legistar.com/LegislationDetail.aspx?ID=7982281&GUID=F14A0EB8-26EE-4AD2-8B55-F8B2F3C7C863",
+   "detail": "City Council, adopted April 22, 2026"
+  },
+  {
+   "title": "City Record Online: City Planning, Placer Labs award",
+   "url": "https://a856-cityrecord.nyc.gov/RequestDetail/20260408012",
+   "detail": "New York City, published April 14, 2026"
+  },
+  {
+   "title": "NY procurement report, StreetLight Data Inc (MTA), fiscal 2024",
+   "url": "https://data.ny.gov/resource/ehig-g5x3.json?vendor_name=STREETLIGHT%20DATA%20INC&authority_name=Metropolitan%20Transportation%20Authority&fiscal_year_end_date=2024-12-31T00%3A00%3A00.000",
+   "detail": "Authorities Budget Office, data.ny.gov"
+  },
+  {
+   "title": "City of Madison file 91700: StreetLight contract",
+   "url": "https://madison.legistar.com/LegislationDetail.aspx?ID=7863808&GUID=1E9CF5D8-2C67-48F4-8CFA-CF80FC07C3D2",
+   "detail": "Common Council, passed February 24, 2026"
+  },
+  {
+   "title": "Lexington file 0837-25: StreetLight renewal",
+   "url": "https://lexington.legistar.com/LegislationDetail.aspx?ID=7647177&GUID=C0136BF9-7541-4FDA-B4C1-A19B1513905B",
+   "detail": "Urban County Council, approved September 11, 2025"
+  },
+  {
+   "title": "Mansfield file 22-5087: Buxton subscription",
+   "url": "https://mansfield.legistar.com/LegislationDetail.aspx?ID=5952494&GUID=C73F31BD-C01A-45E3-B819-84E5CD03A871",
+   "detail": "Economic development board, December 6, 2022"
+  },
+  {
+   "title": "USAspending award: USDA Rural Housing, CoStar, 2024 to 2025",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_12C0BZ25C0003_12E3_-NONE-_-NONE-",
+   "detail": "USAspending.gov, signed November 4, 2024"
+  },
+  {
+   "title": "Legistar Web API: example title search, Phoenix",
+   "url": "https://webapi.legistar.com/v1/phoenix/matters?%24filter=substringof%28%27Placer%27%2CMatterTitle%29",
+   "detail": "Granicus Legistar, public API used by city and county clerks"
+  },
+  {
+   "title": "CoreLogic (Cotality) GSA Schedule file, contract GS-23F-0032U",
+   "url": "https://www.gsaadvantage.gov/ref_text/GS23F0032U/GS23F0032U_TC_File_CLS_GSA_MAS_Mod_54.pdf",
+   "detail": "GSA Advantage, effective June 3, 2026"
+  },
+  {
+   "title": "NY procurement report, VTS Inc (Brooklyn Navy Yard), fiscal 2018 and 2019",
+   "url": "https://data.ny.gov/resource/d84c-dk28.json?vendor_name=VTS%20INC%20%28VIEW%20THE%20SPACE%29",
+   "detail": "Authorities Budget Office, data.ny.gov"
+  }
+ ]
+}

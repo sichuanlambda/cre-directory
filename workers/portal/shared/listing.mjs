@@ -47,7 +47,7 @@ export function hostOf(url) {
   try { return new URL(url).hostname.toLowerCase().replace(/^www\./, ''); } catch { return ''; }
 }
 export const slugify = s => String(s).toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g, '').replace(/[\s_]+/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
-export const validSlug = s => typeof s === 'string' && /^[a-z0-9][a-z0-9-]{0,59}$/.test(s);
+export const validSlug = s => typeof s === 'string' && /^[a-z0-9][a-z0-9-]{0,59}$/i.test(s);
 
 const BUILDER_HOSTS = ['github.io', 'vercel.app', 'netlify.app', 'pages.dev', 'workers.dev', 'web.app', 'firebaseapp.com', 'herokuapp.com', 'onrender.com', 'fly.dev', 'rork.app', 'lovable.app', 'replit.app', 'notion.site', 'webflow.io', 'framer.website', 'framer.app', 'wixsite.com', 'wordpress.com', 'squarespace.com', 'myshopify.com', 'carrd.co', 'bubbleapps.io', 'zilla.so', 'here.now', 'chatgpt.site', 'sites.google.com', 'blogspot.com'];
 const FREE_MAIL = ['gmail.com', 'googlemail.com', 'outlook.com', 'hotmail.com', 'live.com', 'msn.com', 'yahoo.com', 'ymail.com', 'icloud.com', 'me.com', 'mac.com', 'aol.com', 'proton.me', 'protonmail.com', 'pm.me', 'gmx.com', 'gmx.de', 'mail.com', 'zoho.com', 'yandex.com', 'yandex.ru', 'qq.com', '163.com', '126.com', 'mail.ru', 'fastmail.com', 'hey.com', 'duck.com', 'tutanota.com'];
