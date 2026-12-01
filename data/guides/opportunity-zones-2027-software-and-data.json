@@ -314,8 +314,8 @@
        ],
        [
         "[Plotzy](/products/Plotzy/)",
-        "Parcel search by location, lot size, zoning and owner type, with owner contacts. The pages we read do not mention Opportunity Zones[^32]",
-        "No. Use it to check zoning and owners once you know the tract"
+        "Parcel search by location, lot size, zoning and owner type, with owner contacts.[^32] The app also filters parcels by Opportunity Zone and shows the flag on each one, using the 2018 zones",
+        "Not yet. The company says the 2027 tracts are being added"
        ]
       ]
      }
@@ -373,14 +373,14 @@
   },
   {
    "q": "Which software already has the 2027 Opportunity Zone tracts?",
-   "a": "As of December 1, 2026, none of the listed products whose public pages we could read states that the 2027 tracts are loaded. Regrid's zone fields are documented as the 2018 definition, but its parcels carry a 2020 census tract number that can be matched to Treasury's list.[^22]"
+   "a": "As of December 1, 2026, none of the listed products whose public pages we could read states that the 2027 tracts are loaded. Regrid's zone fields are documented as the 2018 definition, but its parcels carry a 2020 census tract number that can be matched to Treasury's list.[^22] Plotzy filters by the 2018 zones today and says the 2027 tracts are being added."
   },
   {
    "q": "What are the penalties for not filing Opportunity Fund reports?",
    "a": "For returns due in 2027, $510 a day up to $10,000 per return, or $51,000 for a fund with gross assets above $10,230,000. Intentional disregard costs more.[^10]"
   }
  ],
- "method": "Built from primary sources in December 2026: the statute, IRS notices and revenue procedures, the proposed reporting rules, and Treasury, CDFI Fund, HUD and state agency pages. State counts are our own tally of the appendix to Notice 2026-67, checked against Treasury's totals. The 180-day example is our arithmetic. Vendor statements come from each vendor's own public pages; we did not log in to or run any product. Six state agency sites (Florida, Kansas, Washington, Missouri, Massachusetts, West Virginia) and Crexi, LoopNet, CoStar, PropertyShark, InvestNext and Dealpath blocked automated checks, so nothing is claimed about them. We found no final rules on reporting, rural funds or the transition. The IRS FAQ page still describes the old rules in places. Nothing here is tax, legal or investment advice.",
+ "method": "Built from primary sources in December 2026: the statute, IRS notices and revenue procedures, the proposed reporting rules, and Treasury, CDFI Fund, HUD and state agency pages. State counts are our own tally of the appendix to Notice 2026-67, checked against Treasury's totals. The 180-day example is our arithmetic. Vendor statements come from each vendor's own public pages, except the note on Plotzy's Opportunity Zone filter, which comes from the company. We did not log in to or run any product. Six state agency sites (Florida, Kansas, Washington, Missouri, Massachusetts, West Virginia) and Crexi, LoopNet, CoStar, PropertyShark, InvestNext and Dealpath blocked automated checks, so nothing is claimed about them. We found no final rules on reporting, rural funds or the transition. The IRS FAQ page still describes the old rules in places. Nothing here is tax, legal or investment advice.",
  "sources": [
   {
    "title": "Public Law 119-21, section 70421 (139 Stat. 223)",

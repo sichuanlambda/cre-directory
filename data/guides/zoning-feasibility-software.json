@@ -7,7 +7,7 @@
  "seo_description": "Zoning lookup, parcel search, 3D massing, pro forma and verification reports compared: what each tool covers, how it cites the code, and what it costs.",
  "h1": "Best Zoning and Feasibility Software for Land Buyers and Developers",
  "published": "2026-12-01",
- "tldr": "Pick by the question you are asking. To test whether a site works, Deepblocks puts zoning, 3D massing and a pro forma in one tool for the cities you request, and links its figures to the ordinance. For generative site plans and a live pro forma on sites you already know, choose TestFit. To find parcels by zoning and ask cited code questions, choose Plotzy. For zoning data at scale or an API, look at Zoneomics or Gridics. For a report a lender will accept, order a PZR from LightBox. No dataset replaces the municipal code or a letter from the city, so confirm before you close.",
+ "tldr": "Pick by the question you are asking. To test whether a site works, Deepblocks puts zoning, 3D massing and a pro forma in one tool for the cities you request, and links its figures to the ordinance. For generative site plans and a live pro forma on sites you already know, choose TestFit. To find parcels by zoning and get answers that cite the section of the ordinance, choose Plotzy; it also builds feasibility as a custom workflow, outside its self-serve plans. For zoning data at scale or an API, look at Zoneomics or Gridics. For a report a lender will accept, order a PZR from LightBox. No dataset replaces the municipal code or a letter from the city, so confirm before you close.",
  "intro": [
   "\"What can I build here, and does it pencil\" is two questions. The first is legal: which uses, height, density and setbacks the zoning allows. The second is arithmetic: what a building on that lot costs and returns. Most tools answer only one.",
   "This guide splits the market into five jobs, shows what each vendor says about coverage, update frequency and citations, and lists published prices. It is desk research from vendor sites and documentation in December 2026. Where a vendor does not state something, the guide says so."
@@ -45,7 +45,7 @@
        [
         "Pro forma feasibility",
         "Cost and return tied to the scheme",
-        "[TestFit](/products/testfit/) Pro Forma add-on, [Deepblocks](/products/deepblocks/)"
+        "[TestFit](/products/testfit/) Pro Forma add-on, [Deepblocks](/products/deepblocks/), [Plotzy](/products/Plotzy/) AI Workflows (feasibility memos, as a custom build)"
        ],
        [
         "Verification letters and reports",
@@ -80,7 +80,7 @@
         "Plotzy",
         "150M+ parcels, 3,200+ counties for parcels. Zoning AI municipality count not stated[^1,2]",
         "Parcels bi-weekly. Zoning not stated[^1]",
-        "Yes, in Zoning AI answers[^2]"
+        "Yes. Zoning AI cites the section and subsection, and AI Workflows cite the code section[^2,24]"
        ],
        [
         "Zoneomics",
@@ -128,7 +128,7 @@
    "blocks": [
     {
      "ul": [
-      "**A citation you can click.** If a figure for height or setback has no code section behind it, you cannot check it. Deepblocks, Buildability and Plotzy's Zoning AI show sources. Most data vendors do not say.",
+      "**A citation you can click.** If a figure for height or setback has no code section behind it, you cannot check it. Deepblocks, Buildability and Plotzy show sources. Most data vendors do not say.",
       "**Coverage for your cities.** Ask for the city list before you pay. Zoneomics and Regrid publish counts. Deepblocks builds cities on request. Buildability lists every jurisdiction it has read.",
       "**A date you can find.** Look for a per-polygon or per-city last-updated date, not a general claim of fresh data.",
       "**Planned developments and overlays.** These often need a human read of the ordinance, whatever the tool shows.",
@@ -159,18 +159,18 @@
     "From $99.99/mo"
    ],
    [
+    "[Plotzy](/products/Plotzy/)",
+    "Finding parcels by zoning, answers that cite the ordinance",
+    "Parcel search, zoning lookup; feasibility as a custom workflow",
+    "Cites ordinance section and subsection",
+    "$85 to $300/mo; Scale custom"
+   ],
+   [
     "[TestFit](/products/testfit/)",
     "Site plans and live pro forma",
     "Massing, pro forma, zoning data add-on",
     "Not stated",
     "From $75/mo; Site Solver from $15,000/yr"
-   ],
-   [
-    "[Plotzy](/products/Plotzy/)",
-    "Finding parcels by zoning, cited code Q&A",
-    "Parcel search, zoning lookup",
-    "Cites code sections in Zoning AI",
-    "$85 to $300/mo; Scale custom"
    ],
    [
     "[Zoneomics](/products/zoneomics/)",
@@ -226,6 +226,25 @@
    "pricing": "Feasibility Studies: about 2 cities $99.99/mo, about 14 cities $299.99/mo, about 25 cities $499.99/mo. Site selection (AIM) is a separate product at the same price points.[^12]"
   },
   {
+   "slug": "Plotzy",
+   "best_for": "Finding parcels by zoning, with answers that cite the ordinance",
+   "paras": [
+    "Plotzy starts with the parcel. It searches 150M+ parcels, filters by lot size, zoning, land use and owner type, and shows the owner of record, assessed value and last sale on click.[^1] Zoning AI answers plain-English questions and cites the section and subsection of the ordinance behind each answer.[^2] That makes it a fit for land teams who need a target list that already meets a zoning test, then an answer on the shortlist they can check against the code. A free address check on its zoning pages also shows what the zoning allows, plus access, flood, wetlands and soils.[^25]",
+    "Feasibility is not part of the self-serve plans. Plotzy sells it as AI Workflows, which run the same zoning analysis across many parcels, cite the code section, work out buildable area and roll zoning, flood, wetlands, utilities and impact fees into a feasibility memo per parcel.[^24] Those are scoped on a call, with no published price. Zoning AI coverage is described as growing, with the option to request a municipality or upload your own documents, and the page gives no count of municipalities.[^2] Zoning AI chat is in beta and included from the Production plan.[^1] See [Plotzy vs Zoneomics](/compare/Plotzy-vs-zoneomics/)."
+   ],
+   "good": [
+    "Zoning filters on parcel search, with sub-level filters on Production[^1]",
+    "Zoning AI answers cite section and subsection of the code[^2]",
+    "Month-to-month plans with a free trial of 50 parcel lookups[^1]"
+   ],
+   "bad": [
+    "Feasibility is a custom workflow sold on a call, not part of the self-serve plans[^24]",
+    "Number of municipalities with Zoning AI is not stated[^2]",
+    "Zoning AI chat is labeled beta[^1]"
+   ],
+   "pricing": "Scout $85/mo (300 parcel lookups). Starter $180/mo (750 lookups). Production $300/mo (1,250 lookups, sub-level zoning filters, Zoning AI in beta). Scale custom. Pre-launch pricing.[^1] AI Workflows, including feasibility, are quoted on a call.[^24]"
+  },
+  {
    "slug": "testfit",
    "best_for": "Generative site plans and a live pro forma on a known site",
    "paras": [
@@ -243,25 +262,6 @@
     "Full generative design starts at $15,000 per year per organization[^11]"
    ],
    "pricing": "Urban Planner $75/mo per user. Parking Solver $195/mo per user. Add-ons: Site Intelligence +$150/mo, Pro Forma +$170/mo, MCP Connection +$100/mo. Site Solver from $15,000/yr per org. Site Solver Portfolio from $20,000/yr.[^11]"
-  },
-  {
-   "slug": "Plotzy",
-   "best_for": "Finding parcels by zoning and asking cited code questions",
-   "paras": [
-    "Plotzy starts with the parcel. It searches 150M+ parcels, filters by lot size, zoning, land use and owner type, and shows the owner of record, assessed value and last sale on click.[^1] Zoning AI answers plain-English questions and returns section references from the municipal code.[^2] That makes it a fit for land teams who need a target list that already meets a zoning test, then a cited answer on the shortlist.",
-    "It does not model a building or a pro forma. Zoning AI coverage is described as growing, with the option to request a municipality or upload your own documents, and the page gives no count of municipalities.[^2] Zoning AI chat is in beta and included from the Production plan.[^1] See [Plotzy vs Zoneomics](/compare/Plotzy-vs-zoneomics/)."
-   ],
-   "good": [
-    "Zoning filters on parcel search, with sub-level filters on Production[^1]",
-    "Zoning AI answers cite section and subsection of the code[^2]",
-    "Month-to-month plans with a free trial of 50 parcel lookups[^1]"
-   ],
-   "bad": [
-    "No massing or financial model, so it answers 'what is allowed' and not 'does it pencil'",
-    "Number of municipalities with Zoning AI is not stated[^2]",
-    "Zoning AI chat is labeled beta[^1]"
-   ],
-   "pricing": "Scout $85/mo (300 parcel lookups). Starter $180/mo (750 lookups). Production $300/mo (1,250 lookups, sub-level zoning filters, Zoning AI in beta). Scale custom. Pre-launch pricing.[^1]"
   },
   {
    "slug": "zoneomics",
@@ -366,7 +366,7 @@
      "ul": [
       "**Choose Deepblocks** if your target cities are on its list or you can request them, and you want zoning, massing and returns in one place.",
       "**Choose TestFit** if you already know the zoning and need layouts, unit counts and a linked pro forma. Add a lookup tool for the rules.",
-      "**Choose Plotzy** if you start with a market and need parcels that pass a zoning filter, then a cited answer on the shortlist.",
+      "**Choose Plotzy** if you start with a market and need parcels that pass a zoning filter, then answers that cite the ordinance. Ask about AI Workflows if you want feasibility run across a whole list.",
       "**Choose Zoneomics or Gridics** if you need data at volume, an API, or reports on a few high-stakes parcels.",
       "**Choose Buildability** for a free, cited first look at an address in a city it has read.",
       "**Order a PZR or a certified report** before closing when a lender, title company or investment committee needs paper.",
@@ -379,7 +379,7 @@
  "faq": [
   {
    "q": "What software tells me what I can build on a parcel?",
-   "a": "Zoning lookup tools show the district, permitted uses and development standards. Plotzy, Zoneomics, Gridics and Buildability do this, with different coverage. Deepblocks and TestFit then test a building on the lot. None replaces the municipal code, so confirm with the planning department."
+   "a": "Zoning lookup tools show the district, permitted uses and development standards. Plotzy, Zoneomics, Gridics and Buildability do this, with different coverage. Deepblocks and TestFit then test a building on the lot, and Plotzy does feasibility as a custom workflow. None replaces the municipal code, so confirm with the planning department."
   },
   {
    "q": "Is zoning data from software accurate enough to rely on?",
@@ -387,7 +387,7 @@
   },
   {
    "q": "Which tool shows the ordinance section behind a zoning figure?",
-   "a": "Deepblocks links figures to the source page of the ordinance. Buildability attaches the sentence of code to each standard it holds. Plotzy's Zoning AI returns section references. Zoneomics and Gridics do not say on the pages checked."
+   "a": "Deepblocks links figures to the source page of the ordinance. Buildability attaches the sentence of code to each standard it holds. Plotzy's Zoning AI cites the section and subsection, and its AI Workflows cite the code section on each result. Zoneomics and Gridics do not say on the pages checked."
   },
   {
    "q": "How much do zoning verification reports cost?",
@@ -522,6 +522,16 @@
    "title": "Giraffe homepage",
    "url": "https://www.giraffe.build",
    "detail": "Vendor homepage, checked December 2026"
+  },
+  {
+   "title": "AI zoning analysis: screen every parcel against your buy box",
+   "url": "https://www.plotzy.ai/solutions/ai-zoning-analysis",
+   "detail": "Plotzy, accessed December 2026"
+  },
+  {
+   "title": "Zoning feasibility study guide, with the free address check",
+   "url": "https://www.plotzy.ai/zoning/guides/zoning-feasibility-study",
+   "detail": "Plotzy, accessed December 2026"
   }
  ]
 }

@@ -8199,6 +8199,10 @@
           {
             "name": "Saved Searches",
             "description": "Revisit saved searches at no credit cost."
+          },
+          {
+            "name": "Opportunity Zone Filter",
+            "description": "Filter parcels by Opportunity Zone and see the flag on each one. Uses the 2018 zones; the 2027 tracts are being added."
           }
         ]
       },
@@ -8215,7 +8219,11 @@
           },
           {
             "name": "Zoning AI Chat",
-            "description": "Ask zoning questions in plain language instead of reading the ordinance."
+            "description": "Ask zoning questions in plain language and get answers that cite the section and subsection of the ordinance."
+          },
+          {
+            "name": "AI Workflows",
+            "description": "Custom builds that run zoning analysis and feasibility across many parcels, with the code section cited. Scoped on a call, outside the self-serve plans."
           }
         ]
       },
