@@ -51,7 +51,7 @@
   "/alternatives/vts/": {"hash":"f558d4fa9947a4d3","date":"2026-11-29","first":"2026-08-29"},
   "/alternatives/yardi/": {"hash":"ac1a08af15bbeb50","date":"2026-11-29","first":"2026-08-29"},
   "/alternatives/zoneomics/": {"hash":"f0a2c14adfbac16d","date":"2026-11-29","first":"2026-09-03"},
-  "/badges/": {"hash":"5d25b57c30ce76f2","date":"2026-11-29","first":"2026-11-29"},
+  "/badges/": {"hash":"a35e79efef20eb82","date":"2026-12-01","first":"2026-11-29"},
   "/categories/accounting-finance/": {"hash":"da417808601b0e55","date":"2026-11-29","first":"2026-08-28"},
   "/categories/ai-automation/": {"hash":"510b657d8206f803","date":"2026-11-29","first":"2026-08-28"},
   "/categories/broker-tools/": {"hash":"9aaf674ef5cb36df","date":"2026-11-29","first":"2026-08-28"},
@@ -749,5 +749,5 @@
   "/starter-stacks/small-developer-land-team/": {"hash":"c26178dad6bc0536","date":"2026-11-02","first":"2026-10-25"},
   "/starter-stacks/small-residential-landlord/": {"hash":"534752ec9c765fe2","date":"2026-11-02","first":"2026-10-25"},
   "/starter-stacks/solo-commercial-broker/": {"hash":"d941488cb6034c5f","date":"2026-11-02","first":"2026-10-25"},
-  "/submit.html": {"hash":"c773a4e9607f622e","date":"2026-10-03","first":"2026-02-17"}
+  "/submit.html": {"hash":"c83547ed2f135228","date":"2026-12-01","first":"2026-02-17"}
 }

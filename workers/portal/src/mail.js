@@ -18,4 +18,12 @@ export async function send(env, local, to, subject, body) {
 export async function notify(env, local, to, subject, body) {
   try { await send(env, local, to, subject, body); } catch (e) { console.log('notice not sent:', e.message); }
 }
+// Reviewers choose an email each time, one a day, or none. Anyone who has never signed in gets each one.
+export async function notifyReviewers(env, local, subject, body) {
+  const list = admins(env);
+  if (!list.length) return;
+  const { results } = await env.DB.prepare(`SELECT email, notify FROM users WHERE email IN (${list.map(() => '?').join(',')})`).bind(...list).all();
+  const pref = Object.fromEntries(results.map(r => [r.email, r.notify]));
+  for (const a of list) if ((pref[a] || 'each') === 'each') await notify(env, local, a, subject, body);
+}
 export const admins = env => String(env.ADMIN_EMAILS || '').toLowerCase().split(',').map(s => s.trim()).filter(Boolean);

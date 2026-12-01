@@ -104,7 +104,7 @@ writeIfChanged(at('data/portal/index.json'), '[\n' + idx.map(x => JSON.stringify
 const want = new Set();
 for (const p of products.filter(open)) {
   want.add(`${p.slug}.json`);
-  writeIfChanged(at('data/portal/listings', `${p.slug}.json`), JSON.stringify({ slug: p.slug, logo: p.logo_url || '', data: project(p) }) + '\n');
+  writeIfChanged(at('data/portal/listings', `${p.slug}.json`), JSON.stringify({ slug: p.slug, logo: p.logo_url || '', screenshots: (Array.isArray(p.screenshots) ? p.screenshots : []).map(s => (typeof s === 'string' ? { src: s, caption: '' } : { src: s.src || '', caption: s.caption || '' })).filter(s => s.src), updated: p.last_updated || '', pros: p.pros || [], cons: p.cons || [], data: project(p) }) + '\n');
 }
 for (const f of fs.readdirSync(at('data/portal/listings'))) if (!want.has(f)) fs.unlinkSync(at('data/portal/listings', f));
 if (!fs.existsSync(at('data/portal/applied.json'))) writeIfChanged(at('data/portal/applied.json'), '{}\n');

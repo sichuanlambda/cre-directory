@@ -23,6 +23,8 @@ export async function start({ port = 8790, aux = 8791, siteUrl = 'http://127.0.0
     const body = await new Promise(r => { const c = []; req.on('data', x => c.push(x)); req.on('end', () => r(c.length ? JSON.parse(Buffer.concat(c)) : {})); });
     const p = u.pathname.replace(/^\/gh\/repos\/[^/]+\/[^/]+/, '');
     if (gh.fail) return send(500, {});
+    if (p === '') return send(200, { permissions: { push: true } });
+    if (p.startsWith('/contents/')) return send(fs.existsSync(path.join(site, p.slice(10))) ? 200 : 404, {});
     if (p === '/git/blobs') { const s = sha(); gh.blobs.set(s, Buffer.from(body.content, 'base64')); return send(201, { sha: s }); }
     if (p === '/git/ref/heads/main') return send(200, { object: { sha: git(site, 'rev-parse', 'HEAD') } });
     if (p.startsWith('/git/commits/')) return send(200, { tree: { sha: 'base' } });
@@ -31,7 +33,7 @@ export async function start({ port = 8790, aux = 8791, siteUrl = 'http://127.0.0
     if (p === '/git/refs/heads/main') {
       if (gh.raced > 0) { gh.raced--; return send(422, {}); }
       const c = gh.commits.get(body.sha); gh.messages.push(c.message);
-      for (const t of gh.trees.get(c.tree)) { const f = path.join(site, t.path); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, gh.blobs.get(t.sha)); }
+      for (const t of gh.trees.get(c.tree)) { const f = path.join(site, t.path); if (t.sha === null) { fs.unlinkSync(f); continue; } fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, gh.blobs.get(t.sha)); }
       git(site, 'add', '-A'); git(site, 'commit', '-qm', c.message); return send(200, {});
     }
     send(404, {});

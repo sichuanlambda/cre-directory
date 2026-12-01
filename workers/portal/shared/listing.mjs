@@ -152,7 +152,8 @@ export function checkListing(data, keys = FIELD_KEYS, base = null) {
     value[k] = r.value;
     if (r.errors.length) errors[k] = r.errors;
   }
-  if (keys.includes('starting_price') && value.starting_price && (value.pricing_model ?? data?.pricing_model) === 'Quote-based') errors.starting_price = ['Leave the starting price empty when pricing is quote-based.'];
+  const now = k => (k in value ? value[k] : data?.[k]);
+  if ((keys.includes('starting_price') || keys.includes('pricing_model')) && now('starting_price') && now('pricing_model') === 'Quote-based') errors.starting_price = ['Leave the starting price empty when pricing is quote-based.'];
   return { value, errors, ok: !Object.keys(errors).length };
 }
 
@@ -171,6 +172,17 @@ export function project(p) {
     integrations: names(p.integrations), company_name: t(co.name), founded: Number.isInteger(co.founded) && co.founded > 0 ? co.founded : null, headquarters: t(co.headquarters),
     api_docs_url: isObj(p.api) ? t(p.api.docs_url) : '',
   };
+}
+
+// What a buyer would miss. Shown to vendors as a checklist; it has no effect on ranking or review.
+export function completeness(d, { logo, screenshots } = {}) {
+  const checks = [
+    ['Plain tagline', !!d.tagline], ['Full description of 300 characters or more', (d.description || '').length >= 300], ['Who uses it', (d.roles || []).length > 0], ['Company sizes', (d.company_sizes || []).length > 0],
+    ['Property types', (d.property_types || []).length > 0], ['Price or plans', !!d.starting_price || (d.plans || []).length > 0 || d.pricing_model === 'Quote-based' || d.pricing_model === 'Free'],
+    ['Two feature groups', (d.feature_groups || []).length >= 2], ['Integrations', (d.integrations || []).length > 0], ['Company name and headquarters', !!d.company_name && !!d.headquarters], ['Year founded', !!d.founded],
+    ['Logo', !!logo], ['A screenshot', (screenshots || 0) > 0],
+  ];
+  return { score: Math.round(100 * checks.filter(c => c[1]).length / checks.length), missing: checks.filter(c => !c[1]).map(c => c[0]) };
 }
 
 export function diff(base, next) {

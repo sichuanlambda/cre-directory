@@ -5,8 +5,9 @@ import path from 'node:path';
 import { start, Client } from './harness.mjs';
 import * as L from '../shared/listing.mjs';
 
-const t = await start(); let n = 0, bad = 0;
-const test = async (name, fn) => { try { await fn(); n++; console.log('ok   ' + name); } catch (e) { bad++; console.log('FAIL ' + name + '\n     ' + (e.message || e).split('\n').slice(0, 6).join('\n     ')); } };
+const t = await start({ port: 8795, aux: 8796 }); let n = 0, bad = 0;
+// The tests sign many people in from one address, so clear that one counter between groups.
+const test = async (name, fn) => { try { t.d1('execute', 'cre-submissions', '--command', "DELETE FROM rate_limits WHERE key LIKE 'code-ip:%' OR key LIKE 'verify-ip:%'"); await fn(); n++; console.log('ok   ' + name); } catch (e) { bad++; console.log('FAIL ' + name + '\n     ' + (e.message || e).split('\n').slice(0, 6).join('\n     ')); } };
 const is = (r, s) => assert.equal(r.status, s, `expected ${s}, got ${r.status}: ${JSON.stringify(r.d).slice(0, 220)}`);
 const outbox = async () => (await fetch(t.base + '/dev/outbox')).json();
 const PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==', 'base64');
@@ -159,10 +160,85 @@ try {
     is(await O.signIn('mallory@other.test'), 403);
     const old = G.cookie; is(await G.call('POST', '/auth/sign-out', {}), 200); G.cookie = old; is(await G.call('GET', '/me'), 401);
     is(await V.call('DELETE', '/me'), 200); is(await V.call('GET', '/me'), 401);
-    const all = ['users', 'login_challenges', 'listing_access', 'uploads', 'sessions'].map(x => JSON.stringify(t.sql(`SELECT * FROM ${x === 'uploads' ? '(SELECT id,user_id FROM uploads)' : x}`))).join(''); assert.ok(!all.includes('ann@spacebaseapp.com')); assert.equal(t.sql(`SELECT user_id FROM change_requests WHERE id='${rid}'`)[0].user_id, null);
+    const all = ['users', 'login_challenges', 'listing_access', 'uploads', 'sessions', 'messages', 'editorial_requests', 'invites'].map(x => JSON.stringify(t.sql(`SELECT * FROM ${x === 'uploads' ? '(SELECT id,user_id FROM uploads)' : x}`))).join(''); assert.ok(!all.includes('ann@spacebaseapp.com')); assert.equal(t.sql(`SELECT user_id FROM change_requests WHERE id='${rid}'`)[0].user_id, null);
+  });
+  const W = new Client(t.base);
+  await test('partial approval: only ticked fields and images go live; the vendor is told', async () => {
+    await W.signIn('lee@spacebaseapp.com'); await W.call('POST', '/claims', { slug: 'spacebase' }); const id = (await W.call('POST', '/requests', { kind: 'edit', slug: 'spacebase' })).d.id; let d = await draft(W, id);
+    let u = await W.call('POST', `/requests/${id}/uploads?kind=logo&version=${d.version}`, null, { raw: PNG }); const logoId = u.d.id;
+    let s = await W.call('PUT', '/requests/' + id, { version: u.d.version, data: { ...d.data, short_description: 'Lease accounting software that the reviewer accepts.', company_name: 'Not This Inc' } }); assert.deepEqual(s.d.changed, ['short_description', 'company_name']); assert.ok(s.d.complete.score > 0);
+    s = await W.call('POST', `/requests/${id}/submit`, { version: s.d.version, attest: true }); const was = rec('spacebase');
+    const r = await A.call('POST', `/admin/requests/${id}/decision`, { version: s.d.version, action: 'approve', confirmed: true, accept: ['short_description'], images: [], note: 'We keep the legal name as filed.' }); is(r, 200); assert.deepEqual(r.d.declined, ['Company legal or trading name', 'Some images']);
+    assert.match(t.publish(), /applied edit spacebase \(1 fields\)/); const p = rec('spacebase'); assert.match(p.short_description, /reviewer accepts/); assert.equal(p.company.name, was.company.name); assert.equal(p.logo_url, was.logo_url);
+    assert.ok((await outbox()).some(m => m.recipient === 'lee@spacebaseapp.com' && /approved in part/.test(m.subject) && /Company legal or trading name/.test(m.body) && /as filed/.test(m.body)));
+    await W.call('GET', '/me'); assert.deepEqual((await draft(W, id)).declined, ['Company legal or trading name', 'Some images']); is(await W.call('GET', '/uploads/' + logoId), 200);
+    const id2 = (await W.call('POST', '/requests', { kind: 'edit', slug: 'spacebase' })).d.id; d = await draft(W, id2); s = await W.call('PUT', '/requests/' + id2, { version: d.version, data: { ...d.data, headquarters: 'Boise, ID' } }); s = await W.call('POST', `/requests/${id2}/submit`, { version: s.d.version, attest: true });
+    is(await A.call('POST', `/admin/requests/${id2}/decision`, { version: s.d.version, action: 'approve', confirmed: true, accept: [] }), 400); is(await A.call('POST', `/admin/requests/${id2}/decision`, { version: s.d.version, action: 'reject', note: 'Not this time, thanks.' }), 200);
+  });
+  await test('messages: both sides, only on their own submission; internal notes stay internal', async () => {
+    const id = (await W.call('POST', '/requests', { kind: 'edit', slug: 'spacebase' })).d.id; let d = await draft(W, id); is(await W.call('POST', `/requests/${id}/messages`, { body: 'hello there' }), 400);
+    let s = await W.call('PUT', '/requests/' + id, { version: d.version, data: { ...d.data, headquarters: 'Boise, ID' } }); s = await W.call('POST', `/requests/${id}/submit`, { version: s.d.version, attest: true });
+    is(await W.call('POST', `/requests/${id}/messages`, { body: 'Our filing is here: https://example.test <b>' }), 200); is(await A.call('POST', `/admin/requests/${id}/messages`, { body: 'Thanks, checking.' }), 200);
+    const X = new Client(t.base); await X.signIn('x@stranger.test'); is(await X.call('POST', `/requests/${id}/messages`, { body: 'let me in' }), 404); is(await X.call('POST', `/admin/requests/${id}/messages`, { body: 'x y z' }), 404);
+    is(await A.call('PUT', `/admin/requests/${id}/note`, { internal_note: 'SECRET-NOTE check WHOIS' }), 200); const seen = JSON.stringify(await draft(W, id)); assert.ok(seen.includes('Thanks, checking.') && !seen.includes('SECRET-NOTE') && !seen.includes('admin@'));
+    assert.ok((await outbox()).some(m => m.recipient === 'lee@spacebaseapp.com' && /A question about/.test(m.subject))); assert.equal((await A.call('GET', '/admin/requests/' + id)).d.messages.length, 2);
+    const dump = JSON.stringify((await W.call('GET', '/me/export')).d); assert.ok(dump.includes('Our filing') && !dump.includes('SECRET-NOTE')); is(await W.call('POST', `/requests/${id}/withdraw`, { version: s.d.version }), 200);
+  });
+  await test('team: invitations follow the same proof rules; outsiders see nothing', async () => {
+    const X = new Client(t.base); await X.signIn('y@stranger.test'); is(await X.call('GET', '/listings/spacebase'), 403); is(await X.call('POST', '/listings/spacebase/invites', { email: 'a@b.test' }), 403); is(await X.call('POST', '/listings/spacebase/requests', { topic: 'Correct a pro or con', body: 'x'.repeat(40) }), 403);
+    is(await W.call('POST', '/listings/spacebase/invites', { email: 'not-an-email' }), 400); is(await W.call('POST', '/listings/spacebase/invites', { email: 'new@spacebaseapp.com' }), 200); is(await W.call('POST', '/listings/spacebase/invites', { email: 'agency@partner.test' }), 200);
+    const N = new Client(t.base), P = new Client(t.base); await N.signIn('new@spacebaseapp.com'); await P.signIn('agency@partner.test');
+    assert.equal((await N.call('GET', '/me')).d.access[0].status, 'approved'); assert.equal((await P.call('GET', '/me')).d.access[0].status, 'pending'); is(await P.call('POST', '/requests', { kind: 'edit', slug: 'spacebase' }), 403);
+    const l = (await N.call('GET', '/listings/spacebase')).d; assert.deepEqual(l.team.map(x => x.email).sort(), ['lee@spacebaseapp.com', 'new@spacebaseapp.com']); assert.ok(l.complete.score > 0 && l.pros.length);
+    is(await N.call('DELETE', '/listings/spacebase/access'), 200); is(await N.call('GET', '/listings/spacebase'), 403);
+    let last; for (let i = 0; i < 12; i++) last = await W.call('POST', '/listings/spacebase/invites', { email: `p${i}@many.test` }); is(last, 429);
+  });
+  await test('editorial requests: asked, answered once, vendor is told', async () => {
+    is(await W.call('POST', '/listings/spacebase/requests', { topic: 'Free money', body: 'x'.repeat(40) }), 400); is(await W.call('POST', '/listings/spacebase/requests', { topic: 'Correct a pro or con', body: 'short' }), 400);
+    is(await W.call('POST', '/listings/spacebase/requests', { topic: 'Correct a pro or con', body: 'The con about ERP is out of date, see our docs page.' }), 200);
+    const a = (await A.call('GET', '/admin/queue')).d.asks[0]; is(await W.call('POST', '/admin/asks/' + a.id, { action: 'done', reply: 'self serve' }), 404); is(await A.call('POST', '/admin/asks/' + a.id, { action: 'done', reply: '' }), 400);
+    is(await A.call('POST', '/admin/asks/' + a.id, { action: 'done', reply: 'Updated, thank you.' }), 200); is(await A.call('POST', '/admin/asks/' + a.id, { action: 'done', reply: 'Updated, thank you.' }), 409);
+    assert.equal((await W.call('GET', '/listings/spacebase')).d.asks[0].reply, 'Updated, thank you.'); assert.ok((await outbox()).some(m => m.recipient === 'lee@spacebaseapp.com' && /About your request/.test(m.subject)));
+  });
+  await test('old form: seen by reviewers, continued only by its sender, repo queue kept in step', async () => {
+    for (const [i, n, w, e] of [['2026-12-01-old-one', 'Old One', 'https://oldone.test', 'pat@oldone.test'], ['2026-12-01-junk', 'Junk', 'https://junk.test', 'j@junk.test'], ['2026-12-01-sb', 'Spacebase', 'https://spacebaseapp.com', 'z@spacebaseapp.com']]) {
+      t.d1('execute', 'cre-submissions', '--command', `INSERT INTO submissions (id, tool_name, website, email, category, description, pricing, notes, submitted_at) VALUES ('${i}','${n}','${w}','${e}','Property Management, Nonsense','A tool that does a useful thing.','From 5','n','2026-12-01T00:00:00Z')`);
+      fs.writeFileSync(path.join(t.site, `data/submissions/pending/${i}.json`), '{}'); }
+    t.git('add', '-A'); t.git('commit', '-qm', 'old');
+    is(await W.call('GET', '/admin/legacy'), 404); const l = (await A.call('GET', '/admin/legacy')).d; assert.equal(l.length, 3); assert.equal(l.find(x => x.tool_name === 'Spacebase').listed.slug, 'spacebase'); assert.equal((await A.call('GET', '/admin/queue')).d.old, 3);
+    is(await W.call('POST', '/requests', { kind: 'new', from: '2026-12-01-old-one' }), 404);
+    is(await A.call('POST', '/admin/legacy/2026-12-01-old-one', { action: 'invite' }), 200); assert.ok((await outbox()).some(m => m.recipient === 'pat@oldone.test' && /\?draft=2026-12-01-old-one/.test(m.body)));
+    const P = new Client(t.base); await P.signIn('pat@oldone.test'); const id = (await P.call('POST', '/requests', { kind: 'new', from: '2026-12-01-old-one' })).d.id; const d = await draft(P, id); assert.equal(d.data.title, 'Old One'); assert.deepEqual(d.data.categories, ['Property Management']); assert.equal((await P.call('POST', '/requests', { kind: 'new', from: '2026-12-01-old-one' })).d.id, id);
+    is(await A.call('POST', '/admin/legacy/2026-12-01-junk', { action: 'reject', reason: '' }), 400); is(await A.call('POST', '/admin/legacy/2026-12-01-junk', { action: 'reject', reason: 'Not real estate software.' }), 200); is(await A.call('POST', '/admin/legacy/2026-12-01-junk', { action: 'reject', reason: 'Not real estate software.' }), 409);
+    assert.ok(!fs.existsSync(path.join(t.site, 'data/submissions/pending/2026-12-01-junk.json'))); const f = fs.readFileSync(path.join(t.site, 'data/submissions/rejected/2026-12-01-junk.json'), 'utf8'); assert.ok(f.includes('Not real estate') && !f.includes('j@junk.test'));
+    is(await A.call('POST', '/admin/legacy/2026-12-01-sb', { action: 'done', slug: 'nope-nope' }), 400); is(await A.call('POST', '/admin/legacy/2026-12-01-sb', { action: 'done', slug: 'spacebase' }), 200); assert.ok(fs.existsSync(path.join(t.site, 'data/submissions/processed/2026-12-01-sb.json')));
+  });
+  await test('people, removing access, activity and health are reviewer-only and work', async () => {
+    for (const p of ['people', 'activity', 'health', 'legacy']) is(await W.call('GET', '/admin/' + p), 404);
+    const id = (await W.call('POST', '/requests', { kind: 'edit', slug: 'spacebase' })).d.id; let d = await draft(W, id), s = await W.call('PUT', '/requests/' + id, { version: d.version, data: { ...d.data, headquarters: 'Fargo, ND' } }); s = await W.call('POST', `/requests/${id}/submit`, { version: s.d.version, attest: true });
+    const u = (await A.call('GET', '/admin/people?q=lee@')).d[0]; is(await A.call('POST', `/admin/access/${u.access.find(a => a.slug === 'spacebase').id}/revoke`, {}), 200);
+    is(await A.call('POST', `/admin/requests/${id}/decision`, { version: s.d.version, action: 'approve', confirmed: true }), 404); d = await draft(W, id); is(await W.call('POST', `/requests/${id}/submit`, { version: d.version, attest: true }), 403); assert.equal((await W.call('POST', '/claims', { slug: 'spacebase' })).d.status, 'denied');
+    const act = (await A.call('GET', '/admin/activity')).d; assert.ok(act.some(e => e.action === 'revoke') && !act.some(e => e.action === 'sign_in')); const h = (await A.call('GET', '/admin/health')).d; assert.ok(h.every(x => x.ok), JSON.stringify(h));
+    const m = (await A.call('GET', '/admin/people?q=mallory')).d[0]; is(await A.call('POST', `/admin/users/${m.id}/unblock`, {}), 200); is(await new Client(t.base).signIn('mallory@other.test'), 200);
+  });
+  await test('review emails: once a day or off is respected; sign out everywhere works', async () => {
+    is(await A.call('PATCH', '/me', { name: 'Rev', role: 'Editor', notify: 'off' }), 200); const n = (await outbox()).filter(m => /^Access request/.test(m.subject)).length; const X = new Client(t.base); await X.signIn('q@quiet.test'); is(await X.call('POST', '/claims', { slug: 'spacebase', note: 'I run marketing there' }), 200); assert.equal((await outbox()).filter(m => /^Access request/.test(m.subject)).length, n);
+    is(await X.call('PATCH', '/me', { notify: 'daily' }), 200); assert.equal((await X.call('GET', '/me')).d.user.notify, 'each'); const Y = new Client(t.base); await Y.signIn('q@quiet.test'); is(await X.call('POST', '/auth/sign-out-everywhere', {}), 200); is(await Y.call('GET', '/me'), 401);
+  });
+  await test('duplicate check, privacy page and health check', async () => {
+    const X = new Client(t.base); await X.signIn('d@dup.test'); assert.equal((await X.call('GET', '/duplicates?url=' + encodeURIComponent('https://www.spacebaseapp.com/x'))).d[0].slug, 'spacebase'); assert.deepEqual((await X.call('GET', '/duplicates?url=&title=')).d, []);
+    const p = await fetch(t.base + '/privacy'); assert.equal(p.status, 200); assert.match(p.headers.get('content-security-policy'), /default-src 'none'/); assert.equal(await (await fetch(t.base + '/healthz')).text(), 'ok');
+  });
+  await test('site: off means no portal links; on adds them; badges never break; browser data is made safe', () => {
+    const page = f => fs.readFileSync(path.join(t.site, f), 'utf8'); t.build(); for (const f of ['products/spacebase/index.html', 'submit.html', 'badges/index.html']) assert.ok(!/vendors\.example\.test|Vendor sign-in/.test(page(f)), f);
+    fs.writeFileSync(path.join(t.site, 'data/site.json'), '{"portal_url":"https://vendors.example.test/"}'); const iss = path.join(t.site, 'data/badges-issued.json'); fs.writeFileSync(iss, JSON.stringify([...JSON.parse(fs.readFileSync(iss, 'utf8')), 'spacebase'])); t.build();
+    assert.ok(page('products/spacebase/index.html').includes('https://vendors.example.test/?claim=spacebase') && !page('products/spacebase/index.html').includes('Submit a correction or claim')); assert.match(page('submit.html'), /Sign in to the vendor portal/); assert.match(page('about.html'), /Vendor sign-in/);
+    assert.equal(page('badges/spacebase-top.svg'), page('badges/spacebase.svg')); assert.ok(page('badges/procore-top.svg') !== page('badges/procore.svg'));
+    const safeData = new Function(/function safeData[\s\S]*?\n}\n/.exec(page('js/app.js'))[0] + 'return safeData;')(); const x = safeData({ title: '"><script>', url: 'javascript:alert(1)', a: [{ src: 'data:text/html,1' }], logo_url: '//evil.test/x.png', ok_url: 'https://a.test', n: 3 }); assert.deepEqual(x, { title: '&quot;&gt;&lt;script&gt;', url: '', a: [{ src: '' }], logo_url: '', ok_url: 'https://a.test', n: 3 });
   });
   await test('code emails are rate limited; pages carry security headers; dev box is local only', async () => {
     const r = []; for (let i = 0; i < 7; i++) r.push((await anon.call('POST', '/auth/code', { email: 'flood@x.test' })).status); assert.ok(r.includes(429), String(r));
+    const many = []; for (let i = 0; i < 12; i++) many.push((await anon.call('POST', '/auth/code', { email: `n${i}@spray.test` })).status); assert.ok(many.includes(429), 'per-address limit: ' + many);
     const p = await fetch(t.base + '/'); for (const [k, v] of [['content-security-policy', /script-src 'self'/], ['x-frame-options', /DENY/], ['x-robots-tag', /noindex/]]) assert.match(p.headers.get(k), v);
     assert.ok(!/unsafe-inline/.test(p.headers.get('content-security-policy')));
   });

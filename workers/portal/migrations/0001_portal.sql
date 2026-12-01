@@ -1,6 +1,7 @@
 -- Vendor portal tables. They live beside the existing "submissions" table in cre-submissions.
 CREATE TABLE users (
-  id TEXT PRIMARY KEY, email TEXT NOT NULL UNIQUE, name TEXT NOT NULL DEFAULT '',
+  id TEXT PRIMARY KEY, email TEXT NOT NULL UNIQUE, name TEXT NOT NULL DEFAULT '', role TEXT NOT NULL DEFAULT '',
+  notify TEXT NOT NULL DEFAULT 'each',
   status TEXT NOT NULL DEFAULT 'active', created_at INTEGER NOT NULL, last_login_at INTEGER
 );
 -- One-time sign-in codes. Only a keyed hash of the code is stored.
@@ -22,7 +23,7 @@ CREATE TABLE listing_access (
 CREATE TABLE change_requests (
   id TEXT PRIMARY KEY, user_id TEXT, kind TEXT NOT NULL, slug TEXT, status TEXT NOT NULL DEFAULT 'draft',
   version INTEGER NOT NULL DEFAULT 1, base TEXT, data TEXT NOT NULL, vendor_note TEXT NOT NULL DEFAULT '',
-  reviewer_note TEXT NOT NULL DEFAULT '', review TEXT, publish_id TEXT, commit_sha TEXT,
+  reviewer_note TEXT NOT NULL DEFAULT '', internal_note TEXT NOT NULL DEFAULT '', source_submission TEXT, review TEXT, publish_id TEXT, commit_sha TEXT,
   created_at INTEGER NOT NULL, updated_at INTEGER NOT NULL, submitted_at INTEGER, decided_at INTEGER, decided_by TEXT
 );
 CREATE INDEX change_requests_user ON change_requests (user_id, updated_at);
@@ -35,10 +36,25 @@ CREATE TABLE uploads (
   ext TEXT NOT NULL, bytes BLOB NOT NULL, caption TEXT NOT NULL DEFAULT '', created_at INTEGER NOT NULL
 );
 CREATE INDEX uploads_request ON uploads (request_id);
+-- Conversation between a vendor and our reviewers about one submission.
+CREATE TABLE messages (
+  id TEXT PRIMARY KEY, request_id TEXT NOT NULL, author TEXT NOT NULL, user_id TEXT, body TEXT NOT NULL, at INTEGER NOT NULL
+);
+CREATE INDEX messages_request ON messages (request_id, at);
+-- Things only we can change: guide inclusion, pros and cons, other corrections.
+CREATE TABLE editorial_requests (
+  id TEXT PRIMARY KEY, user_id TEXT, slug TEXT NOT NULL, topic TEXT NOT NULL, body TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'open',
+  reply TEXT NOT NULL DEFAULT '', created_at INTEGER NOT NULL, decided_at INTEGER, decided_by TEXT
+);
+CREATE INDEX editorial_open ON editorial_requests (status, created_at);
+CREATE TABLE invites (
+  id TEXT PRIMARY KEY, email TEXT NOT NULL, slug TEXT NOT NULL, invited_by TEXT NOT NULL, created_at INTEGER NOT NULL, UNIQUE (email, slug)
+);
 CREATE TABLE audit_log (
   id INTEGER PRIMARY KEY AUTOINCREMENT, at INTEGER NOT NULL, actor TEXT NOT NULL, action TEXT NOT NULL,
   target TEXT NOT NULL, detail TEXT NOT NULL DEFAULT ''
 );
+CREATE INDEX audit_target ON audit_log (target, at);
 CREATE TABLE rate_limits (
   key TEXT PRIMARY KEY, window_start INTEGER NOT NULL, count INTEGER NOT NULL
 );

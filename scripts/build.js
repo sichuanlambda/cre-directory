@@ -24,6 +24,8 @@ const TODAY = new Date().toISOString().slice(0, 10);
 const ALL_PRODUCTS = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/products.json'), 'utf8'));
 const PRODUCTS = ALL_PRODUCTS.filter(p => p.status !== 'unverifiable');
 const CATEGORIES = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/categories.json'), 'utf8'));
+// Vendor portal address. While it is empty no page links to the portal and the output is unchanged.
+const PORTAL = (fs.existsSync(path.join(ROOT, 'data/site.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/site.json'), 'utf8')).portal_url || '' : '').replace(/\/$/, '');
 // Editorial photography (data/photos.json): free-license images, self-hosted under img/photos/, credited on the page.
 const PHOTOS = fs.existsSync(path.join(ROOT, 'data/photos.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'data/photos.json'), 'utf8')) : {};
 const UTM = 'utm_source=cresoftware&utm_medium=referral';
@@ -298,7 +300,8 @@ function footerHTML() {
         <div class="footer-col"><h4>Comparisons</h4>${cmpLinks}</div>
         <div class="footer-col"><h4>CRE Software Directory</h4>
           <a href="/about.html">About & methodology</a>
-          <a href="/submit.html">Submit a tool</a>
+          <a href="/submit.html">Submit a tool</a>${PORTAL ? `
+          <a href="${PORTAL}/">Vendor sign-in</a>` : ''}
           <a href="/advertise.html">Advertise</a>
           <a href="/compare.html">Compare tools</a>
           <a href="/market-map.html">Market map</a>
@@ -316,7 +319,7 @@ function footerHTML() {
 const ORG_LD = { "@context": "https://schema.org", "@type": "Organization", "name": "CRE Software Directory", "url": BASE, "logo": `${BASE}/img/apple-touch-icon.png`, "email": "hello@cresoftware.tech" };
 
 function headHTML({ title, description, canonical, ogType = 'website', og = null, preload = '', jsonLd = [] }) {
-  const ld = jsonLd.concat([ORG_LD]).map(o => `<script type="application/ld+json">${JSON.stringify(o)}</script>`).join('\n  ');
+  const ld = jsonLd.concat([ORG_LD]).map(o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`).join('\n  ');
   return `<meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${esc(title)}</title>
@@ -750,7 +753,7 @@ function renderProductPage(product) {
       ${editorialBoxHTML(product)}
       <div class="bottom-cta">
         ${isDefunct ? '' : `<a href="${esc(outUrl)}" target="_blank" rel="${outRel}" class="cta-btn">Visit ${esc(product.title)} →</a>`}
-        <a href="mailto:hello@cresoftware.tech?subject=${encodeURIComponent('Listing update: ' + product.title)}" class="claim-link">Submit a correction or claim this listing</a>
+        <a href="${PORTAL ? `${PORTAL}/?claim=${product.slug}` : `mailto:hello@cresoftware.tech?subject=${encodeURIComponent('Listing update: ' + product.title)}`}" class="claim-link">${PORTAL ? 'Work here? Update this listing' : 'Submit a correction or claim this listing'}</a>
       </div>
       ${product.affiliate_url ? `<p style="font-size:12.5px;opacity:.65;margin:8px 0 0;">Disclosure: outbound links for this product are partner links. Partner relationships never change how a product is described.</p>` : ''}
 
@@ -1646,6 +1649,8 @@ const badgeSnippet = (p, b) => `<a href="${BASE}${productPath(p.slug)}" title="$
 
 function writeBadges() {
   fs.mkdirSync(BADGE_DIR, { recursive: true });
+  const issuedFile = path.join(ROOT, 'data/badges-issued.json');
+  const issued = new Set(fs.existsSync(issuedFile) ? JSON.parse(fs.readFileSync(issuedFile, 'utf8')) : []);
   for (const f of fs.readdirSync(BADGE_DIR)) if (f.endsWith('.svg') || f === 'badges.json') fs.unlinkSync(path.join(BADGE_DIR, f));
   const index = [];
   let n = 0;
@@ -1653,9 +1658,12 @@ function writeBadges() {
     const set = productBadges(p);
     if (!set.length) continue;
     for (const b of set) { fs.writeFileSync(path.join(BADGE_DIR, b.file), b.svg); n++; }
+    // A product that leaves a guide keeps a working image at its old Top address: the plain listed badge.
+    if (set[0].kind === 'top') issued.add(p.slug); else if (issued.has(p.slug)) { fs.writeFileSync(path.join(BADGE_DIR, `${p.slug}-top.svg`), set[0].svg); n++; }
     index.push({ s: p.slug, t: p.title, b: set.map(b => ({ k: b.kind, f: b.file, w: b.w, a: b.alt, ...(b.top ? { g: b.top.guide, r: b.top.rank, n: b.top.total, gn: b.top.name } : {}) })) });
   }
   index.sort((a, b) => a.t.localeCompare(b.t));
+  fs.writeFileSync(issuedFile, JSON.stringify([...issued].sort(), null, 0) + '\n');
   fs.writeFileSync(path.join(BADGE_DIR, 'badges.json'), JSON.stringify(index));
   return { files: n, products: index.length, top: index.filter(x => x.b.some(b => b.k === 'top')).length };
 }
@@ -1677,13 +1685,13 @@ function renderBadgesPage() {
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a> / Badges</div>
       <h1>Badges for Listed Vendors</h1>
-      <p>Listed on CRE Software Directory? Add a badge to your website. Every badge links to your listing, so buyers can read an independent profile of your product.</p>
+      <p>Listed on CRE Software Directory? Add a badge to your website. Every badge links to your listing, so buyers can read more about your product.</p>
     </div>
   </section>
   <section class="section">
     <div class="container" style="max-width:820px">
       <h2 style="font-size:22px">Two badges, and how each is earned</h2>
-      <p><strong>Listed in a category.</strong> Every product with a live listing gets one. A listing goes live only after we confirm the company exists, the product is available, and what it does.</p>
+      <p><strong>Listed in a category.</strong> Every product with a live listing gets one. It says the product is in the directory. It is not an award or an endorsement.</p>
       <p><strong>Top N.</strong> Only products ranked in one of our buyer's guides (listed below) get one. N is the size of that guide's list, so a "Top 7" badge means the product is one of the seven picks. Rankings are editorial. No vendor pays for a ranking, and <a href="/advertise.html">Featured placement</a> never changes one.</p>
       ${exBadges.length ? `<p style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:20px 0">${exBadges.map(b => `<img src="/badges/${b.file}" alt="${esc(b.alt)}" width="${b.w}" height="${BADGE_H}">`).join('')}</p>
       <p style="font-size:13.5px;opacity:.75;margin-top:-8px">Example: ${esc(example.title)}'s badges.</p>` : ''}
@@ -1697,7 +1705,7 @@ function renderBadgesPage() {
       <input id="badge-q" list="badge-list" placeholder="Start typing a product name" autocomplete="off" style="width:100%;max-width:420px;padding:10px 12px;border:1px solid var(--gray-300);border-radius:8px;font-size:15px">
       <datalist id="badge-list"></datalist>
       <div id="badge-out" style="margin-top:20px"></div>
-      <p style="font-size:14px;margin-top:28px">Not listed yet? <a href="/submit.html">Submit your tool</a>. Badge images update automatically if your category or ranking changes. Questions: <a href="mailto:hello@cresoftware.tech">hello@cresoftware.tech</a>.</p>
+      <p style="font-size:14px;margin-top:28px">Not listed yet? <a href="${PORTAL ? `${PORTAL}/` : '/submit.html'}">Submit your tool</a>. The image updates if your category or ranking changes. A Top badge becomes a Listed badge if the product leaves the guide. Questions: <a href="mailto:hello@cresoftware.tech">hello@cresoftware.tech</a>.</p>
     </div>
   </section>
   ${footerHTML()}
@@ -1852,6 +1860,7 @@ for (const role of STACKS.roles || []) {
 }
 if (stackCount) writePage(stackPath(), renderStacksHub());
 const BADGES = writeBadges();
+injectBetween('submit.html', '<!-- PORTAL:START -->', '<!-- PORTAL:END -->', PORTAL ? `<div class="buyer-tip" style="margin:0 0 24px"><strong>Work for the company?</strong> <a href="${PORTAL}/">Sign in to the vendor portal</a> to add your product, follow its review and keep it up to date. Use the form below to suggest someone else's tool.</div>` : '');
 writePage('/badges/', renderBadgesPage());
 
 // ---------- hand-maintained pages: injected blocks between marker comments ----------

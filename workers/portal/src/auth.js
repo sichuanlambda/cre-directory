@@ -1,5 +1,7 @@
 import { HttpError, id, json, now, MIN, HOUR, DAY, hmac, equal, randomToken, limit, audit, isEmail, isLocal } from './util.js';
 import { send, admins } from './mail.js';
+import { index } from './data.js';
+import { emailProvesDomain } from '../shared/listing.mjs';
 
 const COOKIE = '__Host-cre_session';
 const VENDOR_SESSION = 14 * DAY, ADMIN_SESSION = 12 * HOUR;
@@ -41,6 +43,18 @@ export async function verifyCode(env, request, body) {
     .bind(id(), ch.email, now(), now()).run();
   const user = await env.DB.prepare('SELECT * FROM users WHERE email = ?').bind(ch.email).first();
   if (user.status !== 'active') throw new HttpError(403, 'This account is closed.');
+  // Invitations from a colleague: the same proof rules apply as for anyone else.
+  const { results: invites } = await env.DB.prepare('SELECT * FROM invites WHERE email = ?').bind(user.email).all();
+  if (invites.length) {
+    const idx = await index(env).catch(() => []);
+    for (const v of invites) {
+      const p = idx.find(x => x.slug === v.slug && x.open);
+      if (!p) continue;
+      await env.DB.prepare('INSERT INTO listing_access (id, user_id, slug, status, method, note, created_at) VALUES (?,?,?,?,?,?,?) ON CONFLICT DO NOTHING')
+        .bind(id(), user.id, v.slug, emailProvesDomain(user.email, p.domain) ? 'approved' : 'pending', 'invite', `Invited by ${v.invited_by}`, now()).run();
+      await env.DB.prepare('DELETE FROM invites WHERE id = ?').bind(v.id).run();
+    }
+  }
   const ttl = admins(env).includes(user.email) ? ADMIN_SESSION : VENDOR_SESSION;
   const token = randomToken();
   await env.DB.prepare('INSERT INTO sessions (token_hash, user_id, created_at, expires_at) VALUES (?,?,?,?)').bind(await hmac(env, 's:' + token), user.id, now(), now() + ttl).run();
@@ -59,6 +73,10 @@ export async function currentUser(env, request) {
   // Checked on every request, so removing someone from ADMIN_EMAILS takes effect at once.
   u.isAdmin = admins(env).includes(u.email) && now() - u.session_at < ADMIN_SESSION;
   return u;
+}
+export async function signOutEverywhere(env, user) {
+  await env.DB.prepare('DELETE FROM sessions WHERE user_id = ?').bind(user.id).run();
+  return json({ ok: true }, 200, { 'Set-Cookie': `${COOKIE}=; Path=/; Secure; HttpOnly; SameSite=Lax; Max-Age=0` });
 }
 export async function signOut(env, request) {
   const token = tokenOf(request);
