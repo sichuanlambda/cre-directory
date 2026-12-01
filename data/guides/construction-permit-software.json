@@ -1,0 +1,525 @@
+{
+ "kind": "buyers",
+ "short": "Construction Permits",
+ "category": "construction-development",
+ "photo": "construction-development",
+ "seo_title": "Best Construction Permit Software and Private Plan Review",
+ "seo_description": "Compare permit management, private plan review, municipal portals and permit data APIs, plus which state laws allow third-party review or set shot clocks.",
+ "h1": "Best Construction Permit Software for Developers, GCs and Retailers",
+ "published": "2026-12-01",
+ "tldr": "If you build many similar sites and want someone to carry each permit to issuance, start with Pulley or GreenLite. Both pair licensed staff with software and run private plan review where state law allows it. If your team wants to run permits itself in software, look at PermitFlow. Private plan review exists only in some places: Florida and Tennessee let you opt in, Georgia allows private provider inspections, and Texas lets a third party step in only after a city misses its deadline. Buildability covers pre-application diligence, BatchData and ATTOM sell permit data, and Archistar and OpenCounter are bought by cities, not applicants. None of these vendors publishes a price for permitting.",
+ "intro": [
+  "Permits are a schedule problem before they are a software problem. A retailer with 40 openings, a developer with a pad site in an unfamiliar county and a GC stuck in a plan-review queue lose weeks to the same things: unclear requirements, incomplete submittals, unanswered comment letters and a building department that sets its own pace.",
+  "Many readers arrive after searching for Pulley or PermitFlow, so both get full entries. The right tool depends on two earlier questions: does your state let you route around the city's review queue, and do you want to buy software or a service? This guide splits the market into four jobs, lists the state laws that matter, and covers eight listed products."
+ ],
+ "before": [
+  {
+   "h2": "Four Different Jobs Called Permit Software",
+   "blocks": [
+    {
+     "ul": [
+      "**Applicant-side permit management.** Research requirements, file, answer comments, track status and inspections. Pulley, GreenLite and PermitFlow sit here. Pulley and GreenLite lean on licensed staff. PermitFlow sells software and AI agents.",
+      "**Private plan review.** A licensed architect or engineer reviews your plans for code compliance instead of, or before, the city. It works only where a statute or local program allows it. Pulley and GreenLite offer it.",
+      "**Municipal permitting portals.** The systems cities use to take applications and issue permits. Accela is one and now owns OpenCounter. Applicants do not buy these. Archistar's AI PreCheck is a plan-checking layer sold to cities.",
+      "**Permit data APIs.** Historical permits by property, for research, underwriting and lead lists. BatchData and ATTOM sell them. They show what was permitted, not where your application stands."
+     ]
+    },
+    {
+     "p": "A fifth, smaller category is pre-application diligence: checking zoning and flood constraints before you spend on drawings. Buildability fits there."
+    }
+   ]
+  },
+  {
+   "h2": "State Laws on Third-Party Review and Shot Clocks",
+   "blocks": [
+    {
+     "p": "Two kinds of law matter. An opt-in private provider law lets the owner or contractor hire a licensed reviewer from day one. A shot clock law sets a deadline for the city and gives you a remedy when it is missed, such as a fee cut, a deemed approval or the right to hire a third party. The table lists what we could confirm from official text. It is not legal advice, and statutes change often, so confirm with counsel before relying on a row."
+    },
+    {
+     "table": {
+      "columns": [
+       "State",
+       "Law",
+       "What it does",
+       "Status on December 1, 2026"
+      ],
+      "rows": [
+       [
+        "Florida",
+        "Fla. Stat. 553.791 and 553.792",
+        "Owner or contractor may opt in to a private provider for plan review, inspections or both. With a sealed affidavit, the building official has 10 business days to issue the permit or give specific written deficiencies, or the application is deemed approved.[^20] Separate shot clocks give cities 5, 30 or 60 business days depending on project type, with fee reductions if missed.[^21]",
+        "In force. The statute pages showed 2026 amendments (ch. 2026-63) as of November 30, 2026, so check the current text."
+       ],
+       [
+        "Texas",
+        "Local Gov't Code ch. 247 (HB 14, 2023; SB 1202, 2025)",
+        "If the city misses a deadline by 15 days, a qualified third party, such as a licensed engineer, may review a development document. The city cannot add a fee or ask you to waive the deadline.[^18] SB 1202 added a faster path for home backup power installations and bars a city's notice format from stopping a reviewer from using review-automation software.[^19]",
+        "In force. HB 14 took effect September 1, 2023 and SB 1202 on September 1, 2025."
+       ],
+       [
+        "Tennessee",
+        "T.C.A. 68-120-101(k)(2)",
+        "A person may use a state-registered third-party plans examiner. The local jurisdiction has 10 business days to approve, list deficiencies or ask for more information. If it does not respond, fees are refunded and the applicant may refile with the state fire marshal.[^22]",
+        "In force since October 1, 2024, per a University of Tennessee advisory summary. Scope limits may apply, so confirm for your jurisdiction."
+       ],
+       [
+        "Tennessee",
+        "Public Chapter 1044 (development review)",
+        "Local staff must comment within 30 business days and approve or advance an application within 60 business days. Missing the deadlines results in automatic approval as submitted, per a University of Tennessee guide.[^23]",
+        "Not yet in force. Effective January 1, 2027."
+       ],
+       [
+        "Georgia",
+        "SB 447 (Act 513), 2026",
+        "Private provider inspections are deemed approved if the local authority does not give timely written notice of deficiencies. Land-disturbance permits keep a 45-day initial review, with firmer resubmission deadlines and fee refunds.[^24][^25]",
+        "Those changes began July 1, 2026. A public permit-status website requirement starts January 1, 2028."
+       ],
+       [
+        "California",
+        "AB 253",
+        "Lets builders hire a licensed third-party reviewer for certain housing permits if the local government does not finish review in 30 days.[^26]",
+        "Signed October 10, 2025 per the sponsor. Effective date not confirmed; the legislature's site blocked automated checks."
+       ]
+      ],
+      "note": "Other states and cities have their own programs. Pulley says it does private plan review in five states and GreenLite lists seven states plus DC, so vendors cover more than this table. Ask for the statute behind each jurisdiction claimed."
+     }
+    },
+    {
+     "p": "Two points follow. Texas is a shot-clock state, so the benefit starts only after the city is late. And a private reviewer rarely replaces the city: GreenLite describes provider review, a compliance affidavit, then the jurisdiction issuing the permit.[^9]"
+    }
+   ]
+  },
+  {
+   "h2": "What to Look For",
+   "blocks": [
+    {
+     "ul": [
+      "**Coverage where you build.** Ask for the jurisdictions where the vendor has filed permits, not a state count. Check private plan review separately, because it depends on local law.",
+      "**Who holds the license.** In private review a licensed architect or engineer certifies compliance. Ask who signs, who carries the insurance, and whether the reviewer has a conflict with your design team.",
+      "**Service or software.** A managed service takes submissions and follow-up off your team. Software keeps them with you but gives control and a record.",
+      "**Status and reporting.** For many sites you want one view of every permit, who owns the next step, and exports to your project system.",
+      "**Pricing structure.** No permitting vendor here publishes a price. Ask for per-permit, per-project and retainer quotes in writing, and what counts as a resubmittal.",
+      "**Speed claims.** The figures are self-reported with different baselines. Ask for median days by jurisdiction and project type."
+     ]
+    }
+   ]
+  }
+ ],
+ "table": {
+  "columns": [
+   "Tool",
+   "Side",
+   "Best for",
+   "How it works",
+   "Published pricing"
+  ],
+  "rows": [
+   [
+    "[Pulley](/products/pulley/)",
+    "Applicant",
+    "Multi-site owners, developers and architects",
+    "Managed permitting service plus private plan review in five states",
+    "Not published"
+   ],
+   [
+    "[GreenLite](/products/greenlite/)",
+    "Applicant",
+    "Enterprise developers and retail or restaurant programs",
+    "Licensed architects and engineers plus AI agents; private plan review where allowed",
+    "Not published"
+   ],
+   [
+    "[PermitFlow](/products/permitflow/)",
+    "Applicant",
+    "Contractors, home builders and developers who want software",
+    "AI agents for research, filing, tracking and closeout",
+    "Not published"
+   ],
+   [
+    "[Buildability](/products/buildability/)",
+    "Diligence",
+    "Checking a parcel before drawings",
+    "Scored parcel reports from public data",
+    "Free score; $99 per report; Pro $289 per month"
+   ],
+   [
+    "[Archistar](/products/archistar/)",
+    "City",
+    "Cities checking plans against code and zoning",
+    "AI PreCheck plan review sold to governments",
+    "Demo request"
+   ],
+   [
+    "[OpenCounter](/products/opencounter/)",
+    "City",
+    "Cities helping applicants find the right permits",
+    "Permit discovery and zoning check portal, now part of Accela",
+    "Not published"
+   ],
+   [
+    "[BatchData](/products/batchdata/)",
+    "Data",
+    "Permit history by property via API or bulk",
+    "Permit summary add-on on its data plans",
+    "Permit Summary add-on $1,250 per month"
+   ],
+   [
+    "[ATTOM](/products/attom/)",
+    "Data",
+    "Large-scale permit history for analytics",
+    "Permit records via API, bulk and cloud",
+    "Quote on request"
+   ]
+  ],
+  "note": "Prices are those shown on each vendor's site in December 2026. Not published means the site does not show a price."
+ },
+ "picks_h2": "The 8 Best Construction Permit Tools by Job",
+ "picks_intro": "Ranked by fit for applicants who need permits faster, then the tools for the plan-review side and for data. Entries 5 and 6 are bought by cities, which is why they rank lower for most readers here.",
+ "picks": [
+  {
+   "slug": "pulley",
+   "best_for": "Multi-site retailers, restaurants and developers that want a managed permitting service",
+   "paras": [
+    "Pulley calls itself an end-to-end managed permitting service that combines in-house experts with AI software. It says your team does not have to manage submissions and building department follow-up, unlike software-only platforms.[^4] It says more than 75 licensed architects, former plan reviewers and city planners do the work, and that it suits organizations running 20 or more projects a year.[^4]",
+    "Its private plan review product is the notable piece. Pulley says it is live in Florida, Tennessee, Arkansas, New Hampshire and Georgia, with a stated maximum plan review turnaround of 3 days.[^5] A separate product, Pathfinder, delivers permit diligence for a site in one business day.[^6]",
+    "News dated November 19, 2026 reports that Pulley raised $64 million, a $41 million Series B led by Jump Capital and a $23 million Series A, and plans to add site selection and zoning work.[^7] The reports describe an independent venture-backed company and mention no acquirer."
+   ],
+   "good": [
+    "Named experts handle applications, submissions and comment responses, which suits teams without permit staff.",
+    "Private plan review in five states, run by Pulley's own examiners.",
+    "Built for repeat programs across many jurisdictions, with one tracking view."
+   ],
+   "bad": [
+    "No published pricing. The site sends you to a contact form.",
+    "The stated sweet spot is 20 or more projects a year, so a one-off owner may not fit.",
+    "Private plan review is listed in five states, and Texas is not among them.",
+    "Speed figures such as 70 percent faster approvals are the company's own claims."
+   ],
+   "pricing": "Not published. Contact the company."
+  },
+  {
+   "slug": "greenlite",
+   "best_for": "Enterprise developers and national retail or restaurant programs that want licensed reviewers and a tracker",
+   "paras": [
+    "GreenLite pairs registered architects and professional engineers with former city plan reviewers and AI agents, and says a licensed person validates every permit.[^8] It says it has delivered permits in 998 AHJs, with a 45-day average from submittal to issuance and fewer review rounds than the industry average.[^8] Those are its own figures.",
+    "Its Private Plan Review page separates opt-in programs such as Florida's from shot-clock programs such as Texas HB 14.[^9] It lists statewide eligibility in Arkansas, Florida, Georgia, New Hampshire, Tennessee, Texas and Washington, D.C., plus California for qualifying restaurant projects, and local programs in Tulsa and Fairfax County.[^9] The site does not state who owns GreenLite, so ask in diligence."
+   ],
+   "good": [
+    "Licensed architects and engineers are in house with stamp authority, so findings come with a signature.[^8]",
+    "The widest private plan review coverage listed among the applicant vendors here, including Texas.",
+    "A live tracker with map and table views across all projects."
+   ],
+   "bad": [
+    "No published pricing. The site offers an ROI calculator and a call.",
+    "Positioned for national enterprise developers, so occasional applicants may be a poor fit.",
+    "Speed and first-pass figures are self-reported with no stated baseline.",
+    "Even with private review, the city still approves and issues the permit."
+   ],
+   "pricing": "Not published. The site offers an ROI calculator and a call with an expert."
+  },
+  {
+   "slug": "permitflow",
+   "best_for": "Contractors, home builders and developers whose own team will run permits in software",
+   "paras": [
+    "PermitFlow is built around five AI agents: intake, research, submission, coordination and issuance. It says they search its permit database and AHJ portals, file with the AHJ, capture comments and track inspections and closeout.[^1] It lists developers, commercial contractors, home builders, home services contractors and architects as customers.[^1]",
+    "It announced a $54 million Series B on March 13, 2026, led by Accel, and says it has helped permit more than $20 billion of construction value.[^2] Named customers include Amazon, Lennar and Toll Brothers.[^2] Its developer page covers mixed-use, master-planned and commercial work such as retail and medical sites.[^3]",
+    "We found no private plan review offering on its site. It speeds the application side but does not say it can route review around a city queue."
+   ],
+   "good": [
+    "Software-first, so your own coordinators keep control and see every step.",
+    "Claims coverage of 7,000 or more AHJs, backed by a 12 million data point permit dataset.[^1]",
+    "SOC 2 certified, which matters for enterprise security reviews.[^1]"
+   ],
+   "bad": [
+    "No published pricing or plan tiers.",
+    "No private plan review offering found, so it cannot use the opt-in statutes that Pulley and GreenLite use.",
+    "The site does not say how much work is automated and how much staff do.",
+    "A multi-site retailer should ask for references in its own jurisdictions."
+   ],
+   "pricing": "Not published. Book a demo."
+  },
+  {
+   "slug": "buildability",
+   "best_for": "Checking zoning, flood and soil constraints on a parcel before you pay for drawings",
+   "paras": [
+    "Buildability is not permit software. It scores a parcel from 0 to 100 on nine cited factors such as zoning, flood and soil, and sells a lender-ready report.[^13] That makes it a pre-application check for ruling out a site before you start a permit file.",
+    "Its pricing page shows a free score for any U.S. address, a $99 Property Report ($89 each at 3 and $79 each at 10 or more), and a Pro plan at $289 per month for up to 25 people with 3 new reports a month. Cities and counties are priced per jurisdiction.[^14]"
+   ],
+   "good": [
+    "Published prices and a free score, so you can test a real site first.",
+    "Every finding names its source dataset, which makes the output checkable.",
+    "Reports never expire and re-runs are free, per its pricing page.[^14]"
+   ],
+   "bad": [
+    "Does not file, track or manage permits.",
+    "Coverage varies by address, and the buildable envelope is drawn only where the district's code has been read.[^14]",
+    "The sample report on its site is an invented parcel, so there is no real output to inspect before buying."
+   ],
+   "pricing": "Free score. Property Report $99 each, $89 each at 3 and $79 each at 10 or more. Pro $289 per month."
+  },
+  {
+   "slug": "archistar",
+   "best_for": "Cities and counties that want automated code and zoning checks on submitted plans",
+   "paras": [
+    "Archistar's AI PreCheck (formerly eCheck) is plan review software for local governments. Applicants upload PDF, CAD or BIM files and the system checks them against building code and zoning rules.[^12] It says it is used by more than 30 cities and local governments worldwide, and that municipalities report up to a 55 percent reduction in permit review cycles.[^12]",
+    "You cannot buy it as an applicant, but it matters if your city adopts it, because an automated first pass changes what a clean submittal looks like. Its pricing page lists site-research plans with prices stated including GST, and sends government buyers to a demo request.[^12]"
+   ],
+   "good": [
+    "A named plan-review-side product with analytics on pass and fail patterns.",
+    "Gives applicants a report before submitting, in cities that adopt it.",
+    "Says it integrates with existing permit workflow systems.[^12]"
+   ],
+   "bad": [
+    "Bought by municipalities, not applicants, so you cannot choose it.",
+    "Customers are worldwide, so a given U.S. city may not use it.",
+    "Government pricing is by demo request only."
+   ],
+   "pricing": "Government pricing by demo request. The plan prices on its site include GST and do not cover AI PreCheck."
+  },
+  {
+   "slug": "opencounter",
+   "best_for": "Cities that want applicants to find the right permits before they reach the counter",
+   "paras": [
+    "OpenCounter is a municipal product. It walks residents and business owners through which permits and licenses they need, and offers zoning checks and special events portals.[^11] Accela announced on July 22, 2024 that it had acquired OpenCounter, and the OpenCounter site now carries an Accela notice.[^10][^11]",
+    "For an applicant the value is indirect. If your city runs it, you get a guided question flow before you file. If not, you cannot buy it."
+   ],
+   "good": [
+    "Targets the earliest step: knowing which permits apply.",
+    "Lists customer stories from Cincinnati, Orlando and Fort Worth.[^11]",
+    "Backed by Accela, a large government software vendor, since 2024.[^10]"
+   ],
+   "bad": [
+    "Not purchasable by developers or contractors.",
+    "No pricing is published for municipal licenses.",
+    "Ownership changed in 2024, so ask a city how the roadmap has changed under Accela."
+   ],
+   "pricing": "Not published. Sold to municipalities."
+  },
+  {
+   "slug": "batchdata",
+   "best_for": "Pulling permit history for many properties into your own systems",
+   "paras": [
+    "BatchData lists more than 355 million building permits among its datasets.[^16] Its published Permit Summary add-on is $1,250 per month and returns 30 or more data points per property, including permit count, earliest and latest dates, total job value and tags such as roof, solar or HVAC.[^17]",
+    "Base plans are priced by records per month, from $1,000 per month for 100,000 records to $10,000 per month for 3,000,000.[^17] The site does not say whether the permit add-on can be bought alone."
+   ],
+   "good": [
+    "Prices are published, which is rare for data vendors.",
+    "Permit data is joined with ownership, mortgage and assessor data on one property record.",
+    "Offers API and bulk delivery."
+   ],
+   "bad": [
+    "The published add-on is a per-property summary. The site does not say it returns plan documents, comments or live application status.",
+    "A $1,000 per month starting point is high for a one-time lookup.",
+    "Permit coverage by jurisdiction is not listed on the pages we read."
+   ],
+   "pricing": "Permit Summary add-on $1,250 per month. Property Data plans $1,000 to $10,000 per month."
+  },
+  {
+   "slug": "attom",
+   "best_for": "Large-scale permit history for analytics, insurance and market research",
+   "paras": [
+    "ATTOM says its permit dataset holds over 300 million records, updated monthly, covers residential and commercial properties, and reaches 94 percent of the nation's top cities.[^15] Records include permit type, status, job cost, a description of the job and contractor information, and delivery runs through APIs, bulk licensing, cloud delivery and an MCP server.[^15] The page states no price."
+   ],
+   "good": [
+    "Large national dataset with permit classification such as roofing or solar.",
+    "Includes contractor information and job cost for each record.",
+    "Multiple delivery options, including cloud and bulk."
+   ],
+   "bad": [
+    "Quote-based, with no published price.",
+    "Updated monthly, so it lags a live application.",
+    "Coverage of 94 percent of top cities leaves gaps in smaller jurisdictions."
+   ],
+   "pricing": "Quote on request."
+  }
+ ],
+ "after": [
+  {
+   "h2": "How to Choose",
+   "blocks": [
+    {
+     "ul": [
+      "**Run a national program of similar sites.** Shortlist Pulley and GreenLite, and ask each for a jurisdiction list and the statute behind every private review claim.",
+      "**Keep permit work in house but want a tool.** Demo PermitFlow and ask for references in your jurisdictions.",
+      "**Build in Florida or Tennessee.** Ask about private provider review at the start, because it is opt-in and can change the plan-review sequence.",
+      "**Build in Texas.** Plan for the shot clock as a fallback, not a first step, and have counsel confirm that your document type qualifies.",
+      "**Screen sites before committing.** Use Buildability or a zoning tool first, then bring the surviving sites to a permit vendor.",
+      "**Work for a city.** Evaluate Archistar and OpenCounter, and ask your portal vendor whether either integrates.",
+      "**Need permit history for lists or underwriting.** Compare BatchData and ATTOM on jurisdiction coverage for your markets."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Also Worth Knowing",
+   "blocks": [
+    {
+     "p": "**Accela.** A municipal permitting vendor and the owner of OpenCounter since 2024.[^10] It is not listed in this directory."
+    },
+    {
+     "p": "**[Plotzy](/products/Plotzy/).** Listed here for parcel search and zoning data, not permits. It shows the zoning district on each parcel, which helps at the site-screening step before an application.[^27] It does not file or track permits."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is private plan review and which states allow it?",
+   "a": "Private plan review lets a licensed architect or engineer review your plans for code compliance instead of the local building department. It exists only where a law or local program allows it. In our checks, Florida (Fla. Stat. 553.791) and Tennessee (T.C.A. 68-120-101) let you opt in, Georgia changed its private provider inspection rules in July 2026, and Texas lets a third party step in after the city misses a deadline. Vendors list more places, so confirm each in the statute."
+  },
+  {
+   "q": "What is Texas HB 14 and does it apply to building permits?",
+   "a": "HB 14 added Chapter 247 to the Texas Local Government Code, effective September 1, 2023. If a regulatory authority misses a deadline for a development document by 15 days, a qualified third party may do the review, and the city may not charge a fee for it or ask you to waive the deadline. It covers plats, plans and development permits, so ask counsel whether your approval is a development document."
+  },
+  {
+   "q": "How long does a Florida building department have to act on a private provider application?",
+   "a": "Under Fla. Stat. 553.791(12), if the private provider is a licensed engineer or architect and seals the affidavit, the building official must issue the permit or give specific written deficiencies within 10 business days. If not, the application is deemed approved and the permit must issue the next business day. Separate rules in 553.792 set other city deadlines and fee reductions."
+  },
+  {
+   "q": "Pulley or PermitFlow: which is better?",
+   "a": "They have different shapes. Pulley describes a managed service with licensed staff and private plan review in five states, aimed at organizations with many projects. PermitFlow is software with AI agents, aimed at contractors, builders and developers who run permits themselves. Neither publishes prices, so compare written quotes and jurisdiction lists."
+  },
+  {
+   "q": "How much does construction permit software cost?",
+   "a": "Pulley, GreenLite and PermitFlow do not publish prices. Buildability publishes $99 per parcel report, and BatchData publishes a $1,250 per month permit summary add-on. Expect to request quotes, and ask what counts as a resubmittal."
+  }
+ ],
+ "method": "This is desk research done in December 2026. We read each vendor's own site and pricing pages, official statute and bill text where available, and press releases, and we did not test any product. Statute rows come from the Texas Legislature, the Florida Legislature's online statutes, Georgia's SB 447 text and Tennessee guidance from the University of Tennessee. California's AB 253 effective date could not be confirmed because the legislature's site blocked automated checks, so we cite the bill sponsor's page for the signing date. Tennessee's state fire marshal page also blocked automated checks. Where a vendor does not state a price, we say so. Vendor speed and savings figures are the vendors' own claims. This guide is not legal advice.",
+ "sources": [
+  {
+   "title": "PermitFlow home page",
+   "url": "https://www.permitflow.com",
+   "detail": "PermitFlow, accessed December 2026"
+  },
+  {
+   "title": "PermitFlow Raises $54 Million Series B",
+   "url": "https://www.permitflow.com/blog/permitflow-series-b",
+   "detail": "PermitFlow, March 13, 2026"
+  },
+  {
+   "title": "PermitFlow for developers",
+   "url": "https://www.permitflow.com/solutions/developers",
+   "detail": "PermitFlow, accessed December 2026"
+  },
+  {
+   "title": "Pulley home page",
+   "url": "https://www.withpulley.com",
+   "detail": "Pulley, accessed December 2026"
+  },
+  {
+   "title": "Pulley Private Plan Review",
+   "url": "https://www.withpulley.com/product/private-plan-review",
+   "detail": "Pulley, accessed December 2026"
+  },
+  {
+   "title": "Pulley Pathfinder",
+   "url": "https://www.withpulley.com/product/pathfinder",
+   "detail": "Pulley, accessed December 2026"
+  },
+  {
+   "title": "Pulley Raises $64 Million To Accelerate Real Estate Development",
+   "url": "https://pulse2.com/pulley-raises-64-million-to-accelerate-real-estate-development/",
+   "detail": "Pulse 2.0, November 19, 2026"
+  },
+  {
+   "title": "GreenLite home page",
+   "url": "https://greenlite.com",
+   "detail": "GreenLite, accessed December 2026"
+  },
+  {
+   "title": "GreenLite Private Plan Review",
+   "url": "https://greenlite.com/the-real-reason-construction-is-slow-and-how-private-permitting-fixes-it",
+   "detail": "GreenLite, accessed December 2026"
+  },
+  {
+   "title": "Accela Acquires OpenCounter to Transform Permitting and Licensing Experience",
+   "url": "https://prnewswire.com/news-releases/accela-acquires-opencounter-to-transform-permitting-and-licensing-experience-302203179.html",
+   "detail": "Accela via PR Newswire, July 22, 2024"
+  },
+  {
+   "title": "OpenCounter home page",
+   "url": "https://www.opencounter.com",
+   "detail": "OpenCounter, accessed December 2026"
+  },
+  {
+   "title": "Archistar AI PreCheck",
+   "url": "https://www.archistar.ai",
+   "detail": "Archistar, accessed December 2026"
+  },
+  {
+   "title": "Buildability home page",
+   "url": "https://buildability.us",
+   "detail": "Buildability, accessed December 2026"
+  },
+  {
+   "title": "Buildability pricing",
+   "url": "https://buildability.us/pricing",
+   "detail": "Buildability, accessed December 2026"
+  },
+  {
+   "title": "ATTOM nationwide building permit data",
+   "url": "https://www.attomdata.com/data/property-data/nationwide-building-permit-data/",
+   "detail": "ATTOM, accessed December 2026"
+  },
+  {
+   "title": "BatchData home page",
+   "url": "https://batchdata.io",
+   "detail": "BatchData, accessed December 2026"
+  },
+  {
+   "title": "BatchData pricing",
+   "url": "https://batchdata.io/pricing",
+   "detail": "BatchData, accessed December 2026"
+  },
+  {
+   "title": "Texas H.B. 14, 88th Legislature, enrolled",
+   "url": "https://capitol.texas.gov/tlodocs/88R/billtext/html/HB00014F.htm",
+   "detail": "Texas Legislature Online"
+  },
+  {
+   "title": "Texas S.B. 1202, 89th Legislature, enrolled",
+   "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01202F.htm",
+   "detail": "Texas Legislature Online"
+  },
+  {
+   "title": "Florida Statutes 553.791, Alternative plans review and inspection",
+   "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0553/Sections/0553.791.html",
+   "detail": "Florida Legislature, page dated November 30, 2026"
+  },
+  {
+   "title": "Florida Statutes 553.792, Building permit application to local government",
+   "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0553/Sections/0553.792.html",
+   "detail": "Florida Legislature, page dated November 30, 2026"
+  },
+  {
+   "title": "Third Party Inspectors, MTAS-3010",
+   "url": "https://www.mtas.tennessee.edu/reference/third-party-inspectors",
+   "detail": "University of Tennessee Municipal Technical Advisory Service, reviewed December 10, 2024"
+  },
+  {
+   "title": "Compliance with Public Chapter 1044 policy guide",
+   "url": "https://clp.ips.tennessee.edu/sites/default/files/2026-08/Policy-Guide-Public-Chapter-1044-Development-Review-accessible.pdf",
+   "detail": "University of Tennessee Institute for Public Service, June 2026"
+  },
+  {
+   "title": "Georgia S.B. 447, as passed",
+   "url": "https://www.legis.ga.gov/api/legislation/document/20252026/249199",
+   "detail": "Georgia General Assembly"
+  },
+  {
+   "title": "2026 Georgia Construction Legislation: Contractor Licensing, Permit Review and Public Access",
+   "url": "https://natlawreview.com/article/2026-georgia-construction-legislation-contractor-licensing-permit-review-and-public",
+   "detail": "National Law Review, 2026"
+  },
+  {
+   "title": "AB 253: Third Party Permit Review",
+   "url": "https://cayimby.org/legislation/ab-253/",
+   "detail": "California YIMBY, bill sponsor"
+  },
+  {
+   "title": "Plotzy home page",
+   "url": "https://plotzy.ai",
+   "detail": "Plotzy, accessed December 2026"
+  }
+ ]
+}

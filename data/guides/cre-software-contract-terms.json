@@ -1,0 +1,580 @@
+{
+ "kind": "explainer",
+ "short": "Contract Terms Compared",
+ "category": "legal-compliance",
+ "photo": "legal-compliance",
+ "seo_title": "CRE Software Contract Terms Compared: Renewal and Notice",
+ "seo_description": "We read the public terms of 18 CRE software vendors: auto-renewal, notice days, price increases, data after termination, liability caps and AI limits.",
+ "h1": "CRE Software Contract Terms Compared: Renewal, Notice, Price and Data",
+ "published": "2026-12-01",
+ "tldr": "We read the public terms of 18 vendors. Sixteen renew on their own for a new term unless you act. Thirty days is the usual notice window, used by 12 of them, but it ranges from 10 days at Procore to 60 at SiteZeus, and DoorLoop counts 15 business days. Only four put a ceiling on renewal price increases: Covercy, RealNex, SiteZeus and Buildertrend. Data after the end varies most: six months of export at Covercy, 60 days at Re-Leased, 30 at Juniper Square and Procore, and none promised at AppFolio, Matterport or TestFit if you leave. A signed order form can override any of this.",
+ "intro": [
+  "Most buyers see these clauses twice: on signing day, when nobody reads them, and the month after the notice date, when it is too late. This page puts the public versions side by side so you can ask for changes while you still have something to trade.",
+  "Three limits. These are the terms each vendor posts online, read in December 2026. A signed order form, master agreement or amendment can replace any line, and vendors can change the pages. And this is a reading aid, not legal advice: check your own contract, and have counsel read anything you plan to rely on."
+ ],
+ "before": [
+  {
+   "h2": "Renewal, Notice and Data After the End",
+   "blocks": [
+    {
+     "table": {
+      "columns": [
+       "Vendor",
+       "Document",
+       "Last updated",
+       "Auto-renews",
+       "Notice to stop it",
+       "Your data after it ends"
+      ],
+      "rows": [
+       [
+        "[AppFolio](/products/appfolio/)",
+        "[Terms of Service](https://www.appfolio.com/terms/core)",
+        "January 30, 2026",
+        "Yes, same length as the first term",
+        "30 days, in writing (6.1)",
+        "Retrieve it before the term ends. 30 days of access only if AppFolio ends the contract (6.3)[^1]"
+       ],
+       [
+        "[DoorLoop](/products/doorloop/)",
+        "[Terms of Service](https://www.doorloop.com/legal/terms)",
+        "September 30, 2026",
+        "Yes, same length",
+        "15 business days (Customer-Initiated Subscription Termination)",
+        "Up to 30 days, at DoorLoop's discretion (Customer Data)[^2]"
+       ],
+       [
+        "[Re-Leased](/products/re-leased/)",
+        "[Master Services Agreement](https://www.re-leased.com/resources/terms-conditions)",
+        "April 1, 2026",
+        "Yes, same length",
+        "30 days (14.1)",
+        "60 days to export, then it may be deleted (14.3.2)[^3]"
+       ],
+       [
+        "[HappyCo](/products/happyco/)",
+        "[Terms of Use](https://happy.co/terms-of-use)",
+        "September 29, 2026",
+        "Yes, the shorter of the last term or one year",
+        "30 days (Renewals)",
+        "Deleted on cancellation unless agreed otherwise. No backup kept past 30 days[^4]"
+       ],
+       [
+        "[Covercy](/products/covercy/)",
+        "[GP Terms and Conditions](https://www.covercy.com/covercy-gp-terms-and-conditions/)",
+        "February 27, 2025",
+        "Yes, 12 months",
+        "30 days (2.5)",
+        "Export on request for 6 months: contacts, contributions, distributions (6.1)[^5]"
+       ],
+       [
+        "[Juniper Square](/products/juniper-square/)",
+        "[Terms and Conditions](https://www.junipersquare.com/terms-and-policies/terms-and-conditions)",
+        "February 15, 2023",
+        "Yes, 1 year",
+        "30 days (9.a)",
+        "30 days of access to export (9.c)[^6]"
+       ],
+       [
+        "[SyndicationPro](/products/syndicationpro/)",
+        "[Terms of Services](https://syndicationpro.com/terms-of-services)",
+        "Not shown",
+        "Yes, 1 year or 1 month",
+        "Cancellation request within 30 days before renewal (D)",
+        "Not stated[^7]"
+       ],
+       [
+        "[RealNex](/products/realnex/)",
+        "[Terms and Conditions](https://www.realnex.com/Terms)",
+        "August 19, 2026",
+        "Yes, 12 months, or monthly",
+        "30 days, or 5 business days on monthly plans",
+        "Not stated[^8]"
+       ],
+       [
+        "[Valcre](/products/valcre/)",
+        "[Core Terms of Service](https://www.valcre.com/terms-of-service/)",
+        "July 2025",
+        "Yes, same length",
+        "30 days (6.1)",
+        "Ask within 5 days of termination (15.5). May be deleted after 30 days (7.3)[^9]"
+       ],
+       [
+        "[TestFit](/products/testfit/)",
+        "[Terms of Service](https://www.testfit.io/legal/terms-of-service)",
+        "October 29, 2026",
+        "Yes, same length",
+        "30 days (13.3)",
+        "No duty to keep it (5). Access may be turned off at the end (13.5)[^10]"
+       ],
+       [
+        "[SiteZeus](/products/sitezeus/)",
+        "[Terms of Service](https://sitezeus.com/terms-of-service)",
+        "November 15, 2026",
+        "Only if the purchase order says so",
+        "60 days (11.1)",
+        "Export on written request within 30 days (6.3)[^11]"
+       ],
+       [
+        "[PropStream](/products/propstream/)",
+        "[Terms of Use](https://www.propstream.com/terms-of-use)",
+        "February 10, 2026",
+        "Month to month until canceled",
+        "None. Cancel any time by contacting support",
+        "Not stated[^12]"
+       ],
+       [
+        "[Matterport](/products/matterport/)",
+        "[Master Services Agreement](https://matterport.com/legal/msa)",
+        "October 8, 2026",
+        "Yes, the lesser of the first term or 12 months",
+        "30 days, in writing (3(b))",
+        "No access after the end, including hosted 3D Spaces (5(a))[^13]"
+       ],
+       [
+        "[OpenSpace](/products/openspace/)",
+        "[Terms and Conditions](https://www.openspace.ai/tandc/)",
+        "Not shown",
+        "Yes, 1 year",
+        "30 days, in writing (9.1)",
+        "Copy of platform output on request, no period given (7.2)[^14]"
+       ],
+       [
+        "[Procore](/products/procore/)",
+        "[Online Subscription Agreement](https://www.procore.com/legal/subscription-agreements/online)",
+        "March 13, 2023",
+        "Yes, same length",
+        "10 days, by email (Subscription Term)",
+        "30 days of read-only access on request (Effect of Termination)[^15]"
+       ],
+       [
+        "[Buildertrend](/products/buildertrend/)",
+        "[Terms and Conditions](https://buildertrend.com/terms-and-conditions/)",
+        "June 24, 2026",
+        "Yes, same length. Multi-year plans renew for 1 year",
+        "Any time before the renewal date (4.3, 4.4)",
+        "May stay available for 1 year, format and fees at its discretion (14.2)[^16]"
+       ],
+       [
+        "[ConstructConnect](/products/constructconnect/)",
+        "[Master Subscription Agreement](https://www.constructconnect.com/master-subscription-agreement)",
+        "September 26, 2026",
+        "Yes, same length",
+        "Before the term ends, no number given (5.2)",
+        "Not stated[^17]"
+       ],
+       [
+        "[Dodge](/products/dodge-construction-network/)",
+        "[Terms and Conditions](https://www.construction.com/terms-conditions/)",
+        "November 16, 2026",
+        "Yes, same length, unless you elect manual renewal",
+        "30 days, by email or in the account (Term)",
+        "Your data: not stated. You must delete Dodge's data within 30 days[^18]"
+       ]
+      ],
+      "note": "Section numbers are in parentheses where the document numbers its sections. Not stated means we found no clause in that document."
+     }
+    },
+    {
+     "p": "Four patterns stand out."
+    },
+    {
+     "ul": [
+      "**The notice clock can be shorter than the price clock.** TestFit must announce a price change 45 days ahead and wants notice 30 days ahead, which leaves 15 days to decide.[^10] Re-Leased can post an increase 30 days before renewal, the same day its notice window closes.[^3] AppFolio sends a new order form at least 60 days ahead, which leaves 30.[^1]",
+      "**How you give notice matters.** AppFolio, Dodge and Procore each name an address or method.[^1,18,15] A cancellation told to your account manager may not count, though Buildertrend asks for exactly that.[^16]",
+      "**Notice wording can be unclear.** SyndicationPro renews unless you request cancellation within 30 days prior to the renewal, which can be read as a deadline or as a window.[^7] ConstructConnect gives no number of days.[^17] Ask for both in writing.",
+      "**Who ends the contract changes your rights.** AppFolio gives 30 days to retrieve data if it ends the contract, but expects you to take it out first if you do.[^1] Dodge's clause runs the other way: you must delete its data from your systems within 30 days.[^18]"
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Price Changes, Liability Caps and Disputes",
+   "blocks": [
+    {
+     "table": {
+      "columns": [
+       "Vendor",
+       "Price at renewal",
+       "Liability cap",
+       "Law and disputes"
+      ],
+      "rows": [
+       [
+        "[AppFolio](/products/appfolio/)",
+        "Fixed during the term, can rise at renewal. New order form sent 60 days before",
+        "12 months of fees",
+        "California courts[^1]"
+       ],
+       [
+        "[DoorLoop](/products/doorloop/)",
+        "Fees then in effect. 30 days' notice of changes DoorLoop starts",
+        "Greater of 6 months of fees or $1,000",
+        "Florida law, JAMS arbitration, opt-out offered[^2]"
+       ],
+       [
+        "[Re-Leased](/products/re-leased/)",
+        "Can rise at renewal, posted at least 30 days before",
+        "12 months of fees",
+        "Delaware, for US customers[^3]"
+       ],
+       [
+        "[HappyCo](/products/happyco/)",
+        "CPI rise each year on fixed fees. Promotional prices renew at list",
+        "Greater of $100 or 6 months of fees",
+        "California courts[^4]"
+       ],
+       [
+        "[Covercy](/products/covercy/)",
+        "Up to 5% before each new term without approval",
+        "12 months of fees",
+        "AAA arbitration in Delaware[^5]"
+       ],
+       [
+        "[Juniper Square](/products/juniper-square/)",
+        "Moves to the then-current rate at each renewal",
+        "12 months of fees",
+        "California law, arbitration[^6]"
+       ],
+       [
+        "[SyndicationPro](/products/syndicationpro/)",
+        "Can change any time on 30 days' email notice",
+        "12 months of fees",
+        "Binding arbitration[^7]"
+       ],
+       [
+        "[RealNex](/products/realnex/)",
+        "Once at standard pricing, capped at the greater of CPI or 5% a year",
+        "12 months of fees",
+        "Texas courts[^8]"
+       ],
+       [
+        "[Valcre](/products/valcre/)",
+        "Then-current rates at renewal",
+        "12 months of fees",
+        "California law, arbitration[^9]"
+       ],
+       [
+        "[TestFit](/products/testfit/)",
+        "45 days' notice of a change, or the old price holds",
+        "Greater of $5,000 or 12 months of fees",
+        "Texas law, arbitration[^10]"
+       ],
+       [
+        "[SiteZeus](/products/sitezeus/)",
+        "One rise per renewal, up to 10%, with notice before the term ends",
+        "12 months of fees",
+        "Florida courts[^11]"
+       ],
+       [
+        "[PropStream](/products/propstream/)",
+        "Can change on 30 days' email notice",
+        "$100 for negligence claims",
+        "California courts[^12]"
+       ],
+       [
+        "[Matterport](/products/matterport/)",
+        "Can rise at the start of any renewal",
+        "12 months of fees",
+        "Delaware law, Virginia courts[^13]"
+       ],
+       [
+        "[OpenSpace](/products/openspace/)",
+        "Then-current rates at renewal",
+        "12 months of fees",
+        "Delaware law[^14]"
+       ],
+       [
+        "[Procore](/products/procore/)",
+        "Can change for a later term. Promotional prices renew at current rates",
+        "12 months of fees",
+        "Depends on location, ICDR arbitration[^15]"
+       ],
+       [
+        "[Buildertrend](/products/buildertrend/)",
+        "Then-current fees, including a CPI rise of up to 10%",
+        "Greater of 6 months of fees or $100",
+        "Nebraska law[^16]"
+       ],
+       [
+        "[ConstructConnect](/products/constructconnect/)",
+        "Prevailing commercial rate",
+        "Greater of 6 months of fees or $1,000",
+        "Ohio law[^17]"
+       ],
+       [
+        "[Dodge](/products/dodge-construction-network/)",
+        "Revised fees apply only from the next renewal",
+        "3 months of fees",
+        "New York law[^18]"
+       ]
+      ],
+      "note": "Caps are simplified. Most documents have exceptions, for example for payment, indemnity or misconduct."
+     }
+    },
+    {
+     "p": "The four with a stated ceiling are worth copying into other contracts. RealNex limits increases to the greater of CPI or 5 percent once you pay standard pricing.[^8] Covercy allows itself 5 percent before each term.[^5] SiteZeus allows one increase of up to 10 percent per renewal.[^11] Buildertrend's renewal fees include a CPI increase of up to 10 percent unless it quotes otherwise.[^16] HappyCo ties fixed fees to CPI each year with no ceiling.[^4] The others say the price can change or point to a rate that is not in the document."
+    }
+   ]
+  },
+  {
+   "h2": "Leaving Early",
+   "blocks": [
+    {
+     "p": "Almost none of these contracts lets you walk away in the middle of a term and get money back."
+    },
+    {
+     "ul": [
+      "**A priced exit.** AppFolio allows termination for convenience on 30 days' notice, for a fee of 50 percent of what is left (6.4).[^1]",
+      "**Pay the rest.** Covercy requires payment for the remainder of the term if you leave early (2.3), after an opt-out in the first 30 days on some tiers (3.2).[^5] SyndicationPro says the same where you signed a fixed term, and allows 30 days' notice where you did not.[^7]",
+      "**No exit for convenience.** ConstructConnect and Dodge say so plainly.[^17,18] Procore's fees are non-cancelable and non-refundable except for its own breach.[^15]",
+      "**A one-sided exit.** DoorLoop can end a subscription for convenience on five business days' notice, and TestFit can end an order for convenience.[^2,10] Buildertrend can terminate at any time for any reason.[^16]",
+      "**Liquidated damages.** Entrata's public product terms set them for its utility billing service: ending it in the first 12 months costs 24 times the highest monthly fee of the prior six billing periods (6.2).[^20] Entrata's core renewal terms are not in that document."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "AI and Data-Use Limits",
+   "blocks": [
+    {
+     "p": "These clauses are new, and they differ more than any other. If your team pastes reports into a chatbot or connects an AI agent, read them first."
+    },
+    {
+     "table": {
+      "columns": [
+       "Vendor",
+       "What you may do with its data in AI tools"
+      ],
+      "rows": [
+       [
+        "[Dodge](/products/dodge-construction-network/)",
+        "Allowed for internal business use. Not to train a system offered to third parties, not to extract in bulk, and nothing kept in a vector database after the contract ends (2(c))[^18]"
+       ],
+       [
+        "[SiteZeus](/products/sitezeus/)",
+        "An AI tool may connect by MCP or API with one user's own login, not a shared one (1.1). No training, no building a replacement dataset (1.2)[^11]"
+       ],
+       [
+        "[Trepp](/products/trepp/)",
+        "Internal use through an authorized MCP service. Otherwise no putting Trepp data into an AI system unless permitted, and no storing it in a database, data lake or CRM[^19]"
+       ],
+       [
+        "[Matterport](/products/matterport/)",
+        "No AI tools outside its platform, and no use to train models or as input to generative AI or retrieval (8)[^13]"
+       ],
+       [
+        "[PropStream](/products/propstream/)",
+        "No use by or in any form of AI, including large language models[^12]"
+       ],
+       [
+        "[RealNex](/products/realnex/) data services",
+        "No use in connection with developing machine learning or similar automated processes[^8]"
+       ],
+       [
+        "[TestFit](/products/testfit/)",
+        "No automated tools, including AI agents, to extract or train without written consent[^10]"
+       ],
+       [
+        "[Entrata](/products/entrata/) Data Direct",
+        "Exported data may not be combined with Entrata confidential information to train or run a model or agent (2.5)[^20]"
+       ]
+      ],
+      "note": "Most of the others ban scraping or automated access in general terms and do not mention AI by name."
+     }
+    },
+    {
+     "p": "The other direction matters as much: what the vendor may do with your data."
+    },
+    {
+     "ul": [
+      "**Says it may train on it.** HappyCo says it and its AI providers may use data you provide to develop and train AI models.[^4] OpenSpace may use derived data from your uploads for business activities that include training AI models (7.3).[^14]",
+      "**Keeps what comes out.** DoorLoop owns AI outputs and derived data, leaving you your data in identifiable form.[^2]",
+      "**Says it will not.** Re-Leased does not train its AI features' models on customer data unless it is aggregated and de-identified (6.1.2).[^3] Trepp says it does not train on customer data, prompts or outputs.[^19]",
+      "**Treats it as not confidential.** ConstructConnect's terms say content and project data you provide is on a non-confidential basis (7.2).[^17]"
+     ]
+    }
+   ]
+  }
+ ],
+ "after": [
+  {
+   "h2": "What to Ask For Before You Sign",
+   "blocks": [
+    {
+     "ul": [
+      "**No silent renewal.** Ask for renewal only by a signed order, or manual renewal. Dodge offers that election in its own terms.[^18]",
+      "**A renewal notice from them.** For example, the new price in writing 90 days before the end, and no increase if they miss it. TestFit already accepts a version of this at 45 days.[^10]",
+      "**A cap on increases.** Name a number or CPI, whichever is lower, and say that expired discounts count as an increase.",
+      "**Data back in a usable form.** A named format, at least 60 days after the end whoever ended it, and no fee. Covercy's six months is the longest firm promise in this set.[^5]",
+      "**A way out.** Termination for convenience with a pro rata refund, or at least on a change of ownership, a product shutdown or a material price change.",
+      "**A higher cap for data loss.** Most caps equal 12 months of fees or less. Dodge's is three months and PropStream's is $100 for negligence claims.[^18,12] Ask for a separate, larger cap for security breaches.",
+      "**Written AI permission.** List the tools you use, say that internal use is allowed, and bar the vendor from training on your data.",
+      "**The order form wins.** A line saying the signed order controls over online terms, and that later edits to the web page do not apply until renewal."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Notice-Date Checklist",
+   "blocks": [
+    {
+     "ol": [
+      "Find the end date on the signed order form, not the invoice.",
+      "Find the notice clause in the document you signed. Note the days, whether they are business days, and whether notice must be received or only sent.",
+      "Count back. A term ending June 30, 2027 with 30 days' notice means notice by May 31. With 60 days it is May 1, and with 10 days it is June 20.",
+      "Set your own deadline 30 days before that, and a second reminder a week before.",
+      "Add a date to ask for the renewal price, at least 90 days before the end.",
+      "Export everything before you give notice, and test that the files open.",
+      "Send notice by the method named in the contract, keep proof, and ask for written confirmation.",
+      "Check add-ons. They can have different dates, though AppFolio and Buildertrend line them up with the main term.[^1,16]"
+     ]
+    },
+    {
+     "p": "For more on reviewing software contracts, see the [legal and compliance guide](/guides/legal-compliance.html), and for AI access to CRE data, the [agent-ready data guide](/guides/agent-ready-cre-data.html)."
+    }
+   ]
+  }
+ ],
+ "tools": [
+  {
+   "href": "/free-tools/contract-renewal-calculator/",
+   "label": "Contract renewal calculator",
+   "text": "Enter the end date and notice window to get the last day to give notice, with reminder dates."
+  },
+  {
+   "href": "/free-tools/software-rfp-builder/",
+   "label": "Software RFP builder",
+   "text": "Build a vendor questionnaire that covers renewal, price, data export and AI terms."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How much notice do CRE software vendors require to stop auto-renewal?",
+   "a": "Most public terms we read ask for 30 days before the term ends. Procore's online agreement asks for 10 days, DoorLoop 15 business days and SiteZeus 60 days. PropStream is month to month. Your signed order form can set a different number."
+  },
+  {
+   "q": "Does Procore auto-renew?",
+   "a": "Yes, under its online subscription agreement dated March 13, 2023. It renews for the same length as the first term unless either side gives notice, by email to the address in the agreement, at least 10 days before the end. A negotiated agreement may differ.[^15]"
+  },
+  {
+   "q": "What happens to my data when I cancel AppFolio?",
+   "a": "AppFolio's terms dated January 30, 2026 expect you to retrieve your data before the subscription ends. If AppFolio ends the contract, it allows up to 30 days of limited access to retrieve data, provided undisputed amounts are paid.[^1]"
+  },
+  {
+   "q": "Can I cancel DoorLoop in the middle of the year and get a refund?",
+   "a": "DoorLoop's terms dated September 30, 2026 say fees are non-refundable and termination takes effect at the end of the billing period. Notice is due at least 15 business days before the end of the current term.[^2]"
+  },
+  {
+   "q": "Which CRE software contracts cap price increases?",
+   "a": "Of the 18 public documents we read, four state a ceiling: RealNex (greater of CPI or 5 percent, once at standard pricing), Covercy (5 percent), SiteZeus (10 percent per renewal) and Buildertrend (a CPI increase of up to 10 percent)."
+  },
+  {
+   "q": "Can I use my CRE data vendor's reports in ChatGPT or Claude?",
+   "a": "It depends on the contract. Dodge's terms allow internal use with limits. Trepp allows use through an authorized MCP service. PropStream bars use in any form of AI, and Matterport bars AI tools outside its platform. Ask for written permission if the terms are silent."
+  }
+ ],
+ "method": "In December 2026 we read the public terms of vendors listed in this directory and kept the 18 documents that contain actual subscription terms. We paraphrased each clause and cited the section where the document has numbers. We did not see signed order forms, and some vendors use a separate negotiated agreement, so treat each row as that vendor's public starting point. Liability and dispute columns are short summaries. Pages for Yardi, MRI, CoStar, LoopNet, Crexi, VTS, Dealpath, CompStak, ResMan and InvestNext blocked automated checks, so they are left out. Buildium's and TenantCloud's clauses on renewal and data return are in the guide to switching property management software. RealPage, Reonomy, Placer.ai, Regrid, Land id and others post website terms that do not cover renewal, and RentRedi's terms dated June 12, 2026 allow cancellation at any time but do not describe renewal, so they are not in the main table. Nothing here is legal advice.",
+ "sources": [
+  {
+   "title": "AppFolio Property Manager Core: Terms of Service",
+   "url": "https://www.appfolio.com/terms/core",
+   "detail": "January 30, 2026"
+  },
+  {
+   "title": "DoorLoop: Terms of Service",
+   "url": "https://www.doorloop.com/legal/terms",
+   "detail": "September 30, 2026"
+  },
+  {
+   "title": "Re-Leased: Master Services Agreement",
+   "url": "https://www.re-leased.com/resources/terms-conditions",
+   "detail": "April 1, 2026"
+  },
+  {
+   "title": "HappyCo: Terms of Use",
+   "url": "https://happy.co/terms-of-use",
+   "detail": "September 29, 2026"
+  },
+  {
+   "title": "Covercy: GP Terms and Conditions",
+   "url": "https://www.covercy.com/covercy-gp-terms-and-conditions/",
+   "detail": "February 27, 2025"
+  },
+  {
+   "title": "Juniper Square: Terms and Conditions",
+   "url": "https://www.junipersquare.com/terms-and-policies/terms-and-conditions",
+   "detail": "February 15, 2023"
+  },
+  {
+   "title": "SyndicationPro: Terms of Services",
+   "url": "https://syndicationpro.com/terms-of-services",
+   "detail": "no date shown, read December 2026"
+  },
+  {
+   "title": "RealNex: Terms and Conditions",
+   "url": "https://www.realnex.com/Terms",
+   "detail": "August 19, 2026"
+  },
+  {
+   "title": "Valcre: Core Terms of Service",
+   "url": "https://www.valcre.com/terms-of-service/",
+   "detail": "July 2025"
+  },
+  {
+   "title": "TestFit: Terms of Service",
+   "url": "https://www.testfit.io/legal/terms-of-service",
+   "detail": "October 29, 2026"
+  },
+  {
+   "title": "SiteZeus: Terms of Service",
+   "url": "https://sitezeus.com/terms-of-service",
+   "detail": "November 15, 2026"
+  },
+  {
+   "title": "PropStream: Terms of Use",
+   "url": "https://www.propstream.com/terms-of-use",
+   "detail": "February 10, 2026"
+  },
+  {
+   "title": "Matterport: Master Services Agreement",
+   "url": "https://matterport.com/legal/msa",
+   "detail": "October 8, 2026"
+  },
+  {
+   "title": "OpenSpace: Terms and Conditions",
+   "url": "https://www.openspace.ai/tandc/",
+   "detail": "no date shown, read December 2026"
+  },
+  {
+   "title": "Procore: Online Subscription Agreement",
+   "url": "https://www.procore.com/legal/subscription-agreements/online",
+   "detail": "March 13, 2023"
+  },
+  {
+   "title": "Buildertrend: Terms and Conditions",
+   "url": "https://buildertrend.com/terms-and-conditions/",
+   "detail": "June 24, 2026"
+  },
+  {
+   "title": "ConstructConnect: Master Subscription Agreement",
+   "url": "https://www.constructconnect.com/master-subscription-agreement",
+   "detail": "September 26, 2026"
+  },
+  {
+   "title": "Dodge Construction Network: Terms and Conditions",
+   "url": "https://www.construction.com/terms-conditions/",
+   "detail": "November 16, 2026"
+  },
+  {
+   "title": "Trepp: Terms of Use",
+   "url": "https://www.trepp.com/terms-of-use",
+   "detail": "effective June 26, 2026"
+  },
+  {
+   "title": "Entrata: Product Specific Terms and Conditions (US)",
+   "url": "https://legal.entrata.com/product-terms-and-conditions/usa-2023",
+   "detail": "product sections dated individually"
+  }
+ ]
+}
