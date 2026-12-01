@@ -8161,10 +8161,10 @@
   {
     "title": "Plotzy",
     "slug": "Plotzy",
-    "url": "https://plotzy.ai",
+    "url": "https://www.plotzy.ai",
     "logo_url": "/img/logos/Plotzy.png",
     "headline": "Find & Research Parcels with AI",
-    "description": "Plotzy is an AI-powered parcel and zoning research platform for commercial real estate brokers, land acquisition teams, developers and investors. It covers 150M+ parcels across 3,200+ US counties, updated bi-weekly, and attaches a two-level zoning designation to every parcel so you can search by permitted use, lot size, land use, assessed value, owner type and sale date instead of decoding municipal code parcel by parcel. A Zoning AI chat answers code questions in plain language, FEMA flood layers and satellite basemaps sit on the same map, and owner contact lookup, folders, deal notes and CSV export turn a search into a prospect list. Pricing is published and month to month: Scout at $85/month ($935 a year), Starter at $180/month, Production at $300/month with sub-level zoning filters and 50 owner contacts a month, and a custom Scale plan with API access and integrations. A one-time free trial (50 parcel lookups and 5 owner contact lookups) needs no credit card. The product is still labeled beta, and sub-level zoning depth varies by municipality.",
+    "description": "Plotzy is an AI-powered parcel and zoning research platform for commercial real estate brokers, land acquisition teams, developers and investors. It covers 150M+ parcels across 3,200+ US counties, updated bi-weekly, and attaches a two-level zoning designation to every parcel so you can search by zoning, lot size, land use, assessed value, owner type and sale date instead of decoding municipal code parcel by parcel. Owner contact lookup, folders, deal notes and CSV export turn a search into a prospect list on every plan. Production adds detailed zoning filters (permitted uses and designations such as R-1, C-2 or PD), zoning and FEMA flood map layers, and a Zoning AI chat that answers code questions with citations. Pricing is published and month to month: Scout at $85/month ($935 a year), Starter at $180/month, Production at $300/month, and a custom Scale plan with API access, custom data layers and team seats. A one-time free trial (50 parcel lookups and 5 owner contact lookups) needs no credit card. The product is still labeled beta, and Zoning AI covers a growing list of municipalities rather than all of them.",
     "short_description": "AI parcel search with two-level zoning, owner contacts and exports across 150M+ US parcels.",
     "target_audience": {
       "roles": [
@@ -8196,11 +8196,11 @@
           },
           {
             "name": "Filters",
-            "description": "Filter by lot size, land use, zoning category, assessed value, owner type and sale date."
+            "description": "Filter by lot size, land use, zoning category, assessed value, owner type and sale date on every plan."
           },
           {
             "name": "Saved Searches",
-            "description": "Revisit saved searches at no credit cost."
+            "description": "Save searches on every plan. From Production, results are cached, so re-running a search costs no lookups."
           },
           {
             "name": "Opportunity Zone Filter",
@@ -8213,15 +8213,15 @@
         "features": [
           {
             "name": "Two-Level Zoning",
-            "description": "Every parcel carries a two-level zoning designation."
+            "description": "Every parcel carries a zoning category and a sub-level designation."
           },
           {
             "name": "Sub-Level Zoning Filters",
-            "description": "Find parcels by permitted use on Production and Scale plans."
+            "description": "Filter by permitted use, or by designation such as R-1, C-2 or PD, on Production and Scale plans."
           },
           {
             "name": "Zoning AI Chat",
-            "description": "Ask zoning questions in plain language and get answers that cite the section and subsection of the ordinance."
+            "description": "Ask zoning questions in plain language and get answers that cite the section and subsection of the ordinance. Included with Production and Scale while in beta."
           },
           {
             "name": "AI Workflows",
@@ -8234,7 +8234,7 @@
         "features": [
           {
             "name": "Owner Contact Lookup",
-            "description": "Owner contact intelligence for outreach; 100 contacts a month on Production."
+            "description": "Owner phone, email and mailing address: 15 lookups a month on Scout, 30 on Starter, 50 on Production, custom on Scale."
           },
           {
             "name": "Folders and Notes",
@@ -8273,7 +8273,7 @@
           "price": "$180",
           "period": "monthly",
           "features": [
-            "Nationwide parcel search and filters",
+            "Nationwide parcel search with owner type and sale date filters",
             "Two-level zoning on every parcel",
             "750 parcel lookups a month",
             "30 owner contact lookups a month",
@@ -8287,11 +8287,12 @@
           "period": "monthly",
           "features": [
             "Everything in Starter",
-            "Sub-level zoning filters",
+            "Permitted-use and sub-level zoning filters",
             "1,250 parcel lookups a month",
             "50 owner contact lookups a month",
             "Zoning AI chat (included in beta)",
-            "FEMA flood and map layers"
+            "Zoning and FEMA flood map layers",
+            "Cached search results and priority support"
           ]
         },
         {
@@ -8299,47 +8300,57 @@
           "price": "Custom",
           "period": "",
           "features": [
+            "Everything in Production",
             "Unlimited parcel lookups",
-            "Annual pricing available",
-            "API access",
-            "Custom workflows and integrations"
+            "Custom data layer uploads",
+            "Multi-seat team access with permissions",
+            "API access, custom workflows and integrations",
+            "Annual pricing available"
           ]
         }
-      ]
+      ],
+      "trial_note": "50 parcel lookups and 5 owner contact lookups, no card"
     },
     "screenshots": [
       {
         "src": "/img/screenshots/Plotzy/1.webp",
         "caption": "Plotzy homepage: parcel search, zoning research and owner contacts",
         "source_url": "https://www.plotzy.ai/",
-        "captured": "2026-10-04"
+        "captured": "2026-12-01"
       },
       {
         "src": "/img/screenshots/Plotzy/2.webp",
         "caption": "Zoning AI answering a permitted-use question for Tampa's CG zone",
         "source_url": "https://www.plotzy.ai/products/zoning-ai",
-        "captured": "2026-10-04"
+        "captured": "2026-12-01"
+      },
+      {
+        "src": "/img/screenshots/Plotzy/3.webp",
+        "caption": "Site Selection page: parcel search by location, zoning, lot size and ownership",
+        "source_url": "https://www.plotzy.ai/site-selection",
+        "captured": "2026-12-01"
       }
     ],
     "video_url": null,
     "pros": [
       "Nationwide coverage: 150M+ parcels across 3,200+ counties, updated bi-weekly",
-      "Two-level zoning on every parcel, with sub-level filters for finding sites by permitted use",
+      "Two-level zoning on every parcel, with sub-level filters on Production",
       "Owner contact lookup, folders, notes and CSV export in the same workflow as search",
       "Published month-to-month pricing and a free trial with no credit card",
-      "Zoning AI chat answers code questions without reading the ordinance"
+      "Zoning AI chat answers code questions and cites the ordinance section"
     ],
     "cons": [
-      "Still labeled beta; sub-level zoning depth varies by municipality",
+      "Still labeled beta; Zoning AI covers a growing list of municipalities, not all of them",
       "Owner contacts are metered (15 a month on Scout, 30 on Starter, 50 on Production)",
+      "Permitted-use and sub-level zoning filters start at Production ($300/month)",
       "No debt, mortgage, lease or sales comp data",
-      "API access and custom integrations only on the Scale plan",
+      "API access, custom data layers and team seats only on the Scale plan",
       "Scout, Starter and Production are marked pre-launch pricing"
     ],
     "integrations": [],
     "company": {
       "name": "Plotzy",
-      "founded": 2022,
+      "founded": 2023,
       "headquarters": "",
       "employees": "5-15",
       "funding": ""
@@ -8363,7 +8374,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "is_verified": true,
     "is_featured": true,
     "domain": "plotzy.ai",
@@ -8371,20 +8382,24 @@
     "is_free": false,
     "tagline": "AI parcel search with two-level zoning, owner contacts and exports across 150M+ US parcels.",
     "property_types": [
-      "Commercial"
+      "Land",
+      "Commercial",
+      "Residential",
+      "Mixed-Use"
     ],
     "features": [
       "AI-powered parcel search across 150M+ parcels",
       "Two-level zoning on every parcel",
-      "Sub-level zoning filters (Production and above)",
-      "Zoning AI chat",
+      "Permitted-use and sub-level zoning filters (Production and above)",
+      "Zoning AI chat with cited answers (Production and above)",
       "Owner contact lookup",
-      "FEMA flood zone and map layers",
+      "Zoning and FEMA flood map layers (Production and above)",
       "Folders, deal notes and saved searches",
       "CSV export of parcels, folders or full results",
-      "Filters: lot size, land use, zoning, assessed value, owner type, sale date",
+      "Filters: lot size, land use, zoning, assessed value, owner type and sale date",
       "Search by city, county, ZIP, address, polygon or radius",
-      "API access and custom integrations (Scale plan)"
+      "API access and custom integrations (Scale plan)",
+      "Custom data layer uploads and team seats (Scale plan)"
     ],
     "enriched": true,
     "enrichedAt": "2026-02-17T22:35:03.365212Z",
