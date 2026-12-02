@@ -1,0 +1,15 @@
+{
+  "tool_name": "jsonl.co",
+  "website": "https://jsonl.co",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "Data & Analytics, AI & Automation",
+  "description": "Free browser-based JSONL / NDJSON viewer, validator, and converter.",
+  "pricing": "Free",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "jsonl.co is a fast, privacy-first online toolkit for working with JSON Lines (JSONL / NDJSON) datasets used in LLM fine-tuning, log analysis, and data pipelines. Format, validate, convert to CSV/JSON, and inspect large line-delimited files locally in your browser.",
+  "screenshot_urls": "",
+  "submitted_at": "2026-12-02T09:21:16.299Z",
+  "source": "web-form",
+  "status": "pending"
+}
