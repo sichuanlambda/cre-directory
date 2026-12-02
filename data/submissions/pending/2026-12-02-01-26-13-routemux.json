@@ -1,0 +1,15 @@
+{
+  "tool_name": "RouteMux",
+  "website": "https://routemux.com",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "AI & Automation",
+  "description": "Fast multi-model AI router for coding agents, apps, and multimodal generation.",
+  "pricing": "Pay-as-you-go",
+  "submitter_name": "",
+  "relationship": "",
+  "notes": "RouteMux connects your coding agents and applications to top LLMs, image, and video models through one reliable API with smart upstream failover, prompt caching, and transparent token pricing.",
+  "screenshot_urls": "",
+  "submitted_at": "2026-12-02T01:26:13.241Z",
+  "source": "web-form",
+  "status": "pending"
+}
