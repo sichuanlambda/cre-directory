@@ -1,0 +1,15 @@
+{
+  "tool_name": "West Kite",
+  "website": "https://westkite.com",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "Investment & Valuation, Data & Analytics, Site Selection, AI & Automation",
+  "description": "Real estate and geospatial data API and MCP server: 141M US parcels, 29M+ permits, 50M businesses and 13,000+ sources, each fact with its source.",
+  "pricing": "Free to start with $15 of credit, no card. Plans: Starter $49/mo, Growth $199/mo, Pro $349/mo, each with that much usage included. Pay per result; search, counts and aerial images are free. Full pricing: https://westkite.com/pricing",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "West Kite is data for the physical world: one API and MCP server with 141M US parcels in all 50 states and DC, 29M+ building permits, 50M businesses and 13,429 data sources, plus sales, loans, zoning, owners, infrastructure, hazards and demographics. Every fact cites its source, and new datasets can usually be added within 24 hours.\r\n\r\nWorks in Claude, ChatGPT, Cursor and any MCP client: https://app.westkite.com/mcp (docs: https://westkite.com/mcp)\r\nAPI docs: https://westkite.com/docs/api\r\nllms.txt: https://westkite.com/llms.txt\r\n\r\nGood fits for your Data & Analytics, Site Selection, Agent-Ready CRE Data and CRE software APIs and MCP servers pages.",
+  "screenshot_urls": "",
+  "submitted_at": "2026-12-03T23:17:52.860Z",
+  "source": "web-form",
+  "status": "pending"
+}
