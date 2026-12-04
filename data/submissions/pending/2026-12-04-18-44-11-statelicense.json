@@ -1,0 +1,15 @@
+{
+  "tool_name": "StateLicense",
+  "website": "https://statelicense.io",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "Data & Analytics, Legal & Compliance",
+  "description": "Contractor license verification API for platforms",
+  "pricing": "Freemium: free tier 10 lookups/day; Pro $49/mo",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "Verify contractor licenses against live state data in 16 jurisdictions (CA, TX, FL, NY & more) via dashboard or API. Submitted by Robert C, Founder. Coverage: AK, AR, AZ, CA (CSLB), CT, DE, FL, IA, MN, NYC, NY State public-work registry, OR, TN, TX, VA, WA. Search by business name or verify a license number against live public records; match identity, license class, specialties and dates.",
+  "screenshot_urls": "",
+  "submitted_at": "2026-12-04T18:44:11.642Z",
+  "source": "web-form",
+  "status": "pending"
+}
