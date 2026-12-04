@@ -46,6 +46,8 @@ export async function forListing(env, slug, weeks) {
     env.DB.prepare('SELECT day, views, clicks, badge FROM stats_daily WHERE slug = ? AND day >= ?').bind(slug, from).all(),
     env.DB.prepare('SELECT MIN(d) AS d FROM (SELECT MIN(day) AS d FROM stats_daily UNION ALL SELECT MIN(day) FROM stats_pages)').first(),
   ]);
+  // How many readers keep this tool in their workspace. Hidden below five, so it never points at a person.
+  const kept = (await env.DB.prepare('SELECT COUNT(DISTINCT user_id) AS n FROM reader_tools WHERE slug = ?').bind(slug).first()).n;
   const shown = [];
   for (let i = 0; i < paths.length; i += 80) {
     const part = paths.slice(i, i + 80);
@@ -57,7 +59,7 @@ export async function forListing(env, slug, weeks) {
   const places = {}, half = list[n].from;
   for (const d of shown) { const w = week(d.day); if (w) w.impressions += d.views; if (d.day >= half) places[d.path] = (places[d.path] || 0) + d.views; }
   const sum = a => a.reduce((t, w) => ({ impressions: t.impressions + w.impressions, views: t.views + w.views, clicks: t.clicks + w.clicks, badge: t.badge + w.badge }), { impressions: 0, views: 0, clicks: 0, badge: 0 });
-  return { weeks: list.slice(n), total: sum(list.slice(n)), previous: start?.d && start.d <= list[0].from ? sum(list.slice(0, n)) : null, since: start?.d || null, pages: paths.length, places: Object.entries(places).sort((a, b) => b[1] - a[1]).slice(0, 5).map(([path, views]) => ({ path, views })) };
+  return { weeks: list.slice(n), total: sum(list.slice(n)), previous: start?.d && start.d <= list[0].from ? sum(list.slice(0, n)) : null, since: start?.d || null, pages: paths.length, places: Object.entries(places).sort((a, b) => b[1] - a[1]).slice(0, 5).map(([path, views]) => ({ path, views })), saves: kept >= 5 ? kept : null };
 }
 
 // Looks for our badge or a link to the listing on the vendor's own homepage. The address comes from our

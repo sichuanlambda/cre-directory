@@ -15,3 +15,4 @@ jobs:
           node-version: 22
       - run: npm install --global wrangler@4
       - run: node workers/portal/test/e2e.mjs
+      - run: node workers/portal/test/readers.mjs

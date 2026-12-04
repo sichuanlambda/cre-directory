@@ -163,6 +163,7 @@ export async function block(env, admin, uid) {
   await env.DB.batch([
     env.DB.prepare("UPDATE users SET status = 'blocked' WHERE id = ?").bind(u.id),
     env.DB.prepare('DELETE FROM sessions WHERE user_id = ?').bind(u.id),
+    env.DB.prepare('DELETE FROM reader_sessions WHERE user_id = ?').bind(u.id),
     env.DB.prepare("UPDATE change_requests SET status = 'rejected', reviewer_note = 'Account closed.', decided_at = ?, decided_by = ? WHERE user_id = ? AND status IN ('draft','submitted','changes_requested')").bind(now(), admin.email, u.id),
     env.DB.prepare("UPDATE listing_access SET status = 'denied' WHERE user_id = ?").bind(u.id),
   ]);
