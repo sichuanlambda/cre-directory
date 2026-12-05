@@ -6,7 +6,7 @@
  "seo_title": "CRE Software That Works With Claude (December 2026)",
  "seo_description": "CRE tools with Claude connectors in December 2026, from AppFolio, Yardi and Trepp to Cotality and Docusign. Plans, owner setup, permissions and data training.",
  "h1": "CRE Software That Works With Claude",
- "tldr": "Claude's public connector directory lists AppFolio, three Yardi products, Trepp, Cotality, Docusign and Robin, several of which can take actions rather than only answer questions. Placer.ai and Dealpath add vendor-documented MCP servers. Custom connectors work on Free (one), Pro, Max, Ultra, Team and Enterprise, but on Team and Enterprise only owners add them for the organization. Turn off write tools before using Research, which calls connector tools without asking [^1].",
+ "tldr": "Claude's public connector directory lists AppFolio, three Yardi products, Trepp, Cotality, Docusign and Robin, several of which can take actions rather than only answer questions. Placer.ai and Dealpath add vendor-documented MCP servers. Plotzy has no connector, but it lets Claude in Chrome work in its parcel and zoning app on your account. Custom connectors work on Free (one), Pro, Max, Ultra, Team and Enterprise, but on Team and Enterprise only owners add them for the organization. Turn off write tools before using Research, which calls connector tools without asking [^1].",
  "published": "2026-12-05",
  "intro": [
   "Claude connects to outside software through connectors, which are MCP servers. Some are listed in Anthropic's Connectors Directory, which works across claude.ai, Claude Desktop, Claude Mobile, Claude Code and Cowork [^2]. Others are custom connectors that you add by URL [^1]. Commercial real estate has an unusual number of directory listings, including property management and leasing systems that can create records, not only data feeds.",
@@ -190,12 +190,19 @@
     "Reads; writes if enabled",
     "Deals, comps, documents, models",
     "Full team members"
+   ],
+   [
+    "[Plotzy](/products/Plotzy/)",
+    "Claude in Chrome; agent skill",
+    "Whatever your Plotzy plan allows",
+    "Parcels, zoning, owner contacts",
+    "Free trial; from $85/month"
    ]
   ],
-  "note": "Directory connectors come first because Anthropic lists them; vendor-documented servers you add by URL come next. Listing dates are from Claude's directory pages, read December 2026."
+  "note": "Directory connectors come first because Anthropic lists them; vendor-documented servers you add by URL come next, then browser access. Listing dates are from Claude's directory pages, read December 2026."
  },
  "picks_h2": "CRE Tools With a Documented Claude Connector",
- "picks_intro": "Ranked by strength of the connection first, then by how much CRE work it covers. The first seven are in Claude's directory. The last two are vendor MCP servers you add as custom connectors, or, for Placer, from a listing its docs describe.",
+ "picks_intro": "Ranked by strength of the connection first, then by how much CRE work it covers. The first seven are in Claude's directory. The next two are vendor MCP servers you add as custom connectors, or, for Placer, from a listing its docs describe. Plotzy, last, has no connector but allows assistants to work in its app for you.",
  "picks": [
   {
    "slug": "appfolio",
@@ -394,6 +401,26 @@
     "No access for outside collaborators"
    ],
    "pricing": "Quote on request. Dealpath publishes no price."
+  },
+  {
+   "slug": "Plotzy",
+   "name": "Plotzy",
+   "best_for": "Land and site teams who want Claude to work from parcel, zoning and owner data",
+   "paras": [
+    "Plotzy has no listing in Claude's directory and no public MCP server, so it ranks last here on connection strength. What it has is a written open door. Its access guide says agents acting for a Plotzy user, including browser agents, assistants and MCP clients, may use the platform directly on that user's account,[^46] and its robots file welcomes AI agents and allows real-time AI input.[^47] Claude in Chrome, on every paid Claude plan, clicks, types and fills forms on pages you are signed in to,[^49] so Claude can work in the Plotzy app for you: run a parcel search, read a parcel's zoning and owner, and save results to a folder. For contrast, see the AI-use terms in our [agent-ready CRE data guide](/guides/agent-ready-cre-data.html).",
+    "Plotzy also publishes an agent skill, a SKILL.md file that tells an assistant how to search parcels, research zoning and find owner contacts with Plotzy.[^48] API access, for a custom connection, is part of the Scale plan and is set up with Plotzy's support team over OAuth; there is no self-service client registration.[^46]"
+   ],
+   "good": [
+    "Written permission for assistants to act for a user",
+    "Published agent skill",
+    "Published prices and a free trial with no card"
+   ],
+   "bad": [
+    "No directory listing or public MCP server",
+    "API only on the custom Scale plan",
+    "Browser work is slower than a connector"
+   ],
+   "pricing": "Scout $85, Starter $180, Production $300 a month; Scale by quote. Free trial: 50 parcel and 5 owner contact lookups, no card.[^50]"
   }
  ],
  "after": [
@@ -477,7 +504,7 @@
    "a": "Custom connectors connect from Anthropic's cloud, so the server must be public on port 443 or allowlist Anthropic's IP addresses [^1]."
   }
  ],
- "method": "Researched in December 2026 from public pages only. We read Anthropic's help articles on custom connectors, the Connectors Directory and model training, about 30 connector listings on claude.com, and the pages of AppFolio, Yardi Matrix, Trepp, Cotality, Docusign, Robin, Placer.ai, Dealpath, Prophia, Regrid, CARTO, OfficeSpace, Verkada, Precisely, Foursquare and Atrius. No connector was installed and no account was created; this is desk research, not a hands-on review. Our web search allowance ran out partway, so we relied on Claude's public site map and known vendor pages. Prices are as published in December 2026.",
+ "method": "Researched in December 2026 from public pages only. We read Anthropic's help articles on custom connectors, the Connectors Directory and model training, about 30 connector listings on claude.com, and the pages of AppFolio, Yardi Matrix, Trepp, Cotality, Docusign, Robin, Placer.ai, Dealpath, Prophia, Regrid, CARTO, OfficeSpace, Verkada, Precisely, Foursquare and Atrius, plus Plotzy's access guide, robots file, agent skills index and pricing page on December 5, 2026. No connector was installed and no account was created; this is desk research, not a hands-on review. Our web search allowance ran out partway, so we relied on Claude's public site map and known vendor pages. Prices are as published in December 2026.",
  "sources": [
   {
    "title": "Get started with custom connectors using remote MCP",
@@ -703,6 +730,31 @@
    "title": "Atrius MCP Getting Started",
    "url": "https://docs.atrius.com/docs/mcp-getting-started.md",
    "detail": "Atrius documentation, updated September 14, 2026"
+  },
+  {
+   "title": "Plotzy auth.md: agent access and authentication",
+   "url": "https://www.plotzy.ai/auth.md",
+   "detail": "Vendor access guide for AI agents, read December 5, 2026"
+  },
+  {
+   "title": "Plotzy robots.txt",
+   "url": "https://www.plotzy.ai/robots.txt",
+   "detail": "Welcomes AI agents; Content-Signal allows AI input, read December 5, 2026"
+  },
+  {
+   "title": "Plotzy agent skills index",
+   "url": "https://www.plotzy.ai/.well-known/agent-skills/index.json",
+   "detail": "Vendor SKILL.md index for AI assistants, read December 5, 2026"
+  },
+  {
+   "title": "Claude in Chrome",
+   "url": "https://claude.com/claude-in-chrome",
+   "detail": "Anthropic product page, read December 5, 2026"
+  },
+  {
+   "title": "Plotzy pricing",
+   "url": "https://www.plotzy.ai/pricing",
+   "detail": "Vendor pricing page, read December 5, 2026"
   }
  ]
 }

@@ -7,10 +7,10 @@
  "seo_description": "AI tools for commercial real estate brokers, by task: owner research, OMs and BOVs, comps, CRM follow-up and deal work. Vendor-stated features and prices.",
  "h1": "Best AI Tools for Commercial Real Estate Brokers, by Task",
  "published": "2026-12-05",
- "tldr": "Buildout covers the most of a broker's day with one AI layer: its Otto AI ranks call lists, summarizes calls, drafts OMs and reads T-12s and rent rolls. IntellCRE is the strongest pick for OMs, BOVs and listing sites, and it documents what Claude, ChatGPT or your own agent can do inside it. Henry suits teams that want decks, underwriting and buyer lists, with its own team curating each deck. For comps, CompStak's Exchange is free for contributors and includes plain-English comp search. For owner research, Reonomy and Prospect by Buildout both score likely sellers; Prospect publishes full plan prices. Lev is the pick for debt brokers. Most of these tools quote rather than publish a price.",
+ "tldr": "Buildout covers the most of a broker's day with one AI layer: its Otto AI ranks call lists, summarizes calls, drafts OMs and reads T-12s and rent rolls. IntellCRE is the strongest pick for OMs, BOVs and listing sites, and it documents what Claude, ChatGPT or your own agent can do inside it. Henry suits teams that want decks, underwriting and buyer lists, with its own team curating each deck. For comps, CompStak's Exchange is free for contributors and includes plain-English comp search. For land and off-market sites, Plotzy pairs zoning filters with owner contacts at published prices from $85 a month. For owner research, Reonomy and Prospect by Buildout both score likely sellers; Prospect publishes full plan prices. Lev is the pick for debt brokers. Most of these tools quote rather than publish a price.",
  "intro": [
   "A broker's week runs the same loop: find the owner, win the assignment, build the marketing, price it with comps, chase every lead and keep the deal moving to close. AI now shows up at each step, but rarely in one product. A few platforms try to cover the whole loop. Others do one step well.",
-  "This guide is organized by task, then ranks seven tools by how much of that loop their documented AI covers. Every feature listed is what the vendor's own page says, read in December 2026. Where a page says nothing, the guide says so, and it links to the deeper guides on OMs, owner research and underwriting instead of repeating them."
+  "This guide is organized by task, then ranks eight tools by how much of that loop their documented AI covers. Every feature listed is what the vendor's own page says, read in December 2026. Where a page says nothing, the guide says so."
  ],
  "before": [
   {
@@ -26,7 +26,7 @@
      "h3": "OMs, BOVs and Marketing"
     },
     {
-     "p": "This is where AI saves the most hours and carries the most risk, because an OM goes to buyers with your name on it. IntellCRE turns deal documents into BOVs, OMs, proposals, flyers and listing websites [^4]. Buildout's Otto drafts the OM, flyer, website and email from the deal [^1]. Henry drafts branded pitch decks and says its team curates every deck before it reaches your client [^7]. The [AI offering memorandum guide](/guides/ai-offering-memorandum-software.html) compares these in more depth and sets out a review routine for AI-drafted OMs."
+     "p": "This is where AI saves the most hours and carries the most risk, because an OM goes to buyers with your name on it. IntellCRE turns deal documents into BOVs, OMs, proposals, flyers and listing websites [^4]. Buildout's Otto drafts the OM, flyer, website and email from the deal [^1]. Henry drafts branded pitch decks and says its team curates every deck before it reaches your client [^7]. The [AI offering memorandum guide](/guides/ai-offering-memorandum-software.html) compares them and sets out a review routine."
     },
     {
      "h3": "Comps and Valuation"
@@ -38,7 +38,7 @@
      "h3": "CRM Follow-Up"
     },
     {
-     "p": "Follow-up is where AI earns its keep day to day. Buildout's Otto transcribes and summarizes calls, logs the activity and sets the follow-up [^1,2]. Many broker CRMs say little about AI. ClientLook's page does not mention AI at all, though it publishes a price [^16]. RealNex describes an Intelligence module with AI market trend analysis, lead scoring and marketing drafted in your voice, with little detail on how it works [^15]. For CRM-first comparisons, see the [broker tools guide](/guides/broker-tools.html)."
+     "p": "Follow-up is where AI earns its keep day to day. Buildout's Otto transcribes and summarizes calls, logs the activity and sets the follow-up [^1,2]. Many broker CRMs say little about AI; two are covered under Also Worth Knowing. For CRM-first comparisons, see the [broker tools guide](/guides/broker-tools.html)."
     },
     {
      "h3": "Deal, Pipeline and Commission Work"
@@ -56,7 +56,7 @@
       "**Where your data goes.** Buildout says firm data is never shared with other Buildout clients and is not used to train public AI models [^2]. Ask every vendor for the same statement in writing, especially for OMs and rent rolls received under a confidentiality agreement.",
       "**A review step.** Buildout says drafts, documents and valuations wait for your sign-off before anything is sent [^2]. Henry says its team curates decks [^7]. A tool that sends to a client without review is a liability.",
       "**A source on every number.** Henry says every figure in its research cites its source [^7]. A comp or rent with no source cannot be defended to a client.",
-      "**Price form.** Prospect by Buildout publishes full plan prices [^13], Reonomy states a starting price [^11] and CompStak's Exchange is free [^9]. Buildout bills per user per month on a quote [^3]. Ask for the AI line item separately."
+      "**Price form.** Plotzy and Prospect by Buildout publish full plan prices [^24,13], Reonomy states a starting price [^11] and CompStak's Exchange is free [^9]. Buildout bills per user per month on a quote [^3]. Ask for the AI line item separately."
      ]
     }
    ]
@@ -93,6 +93,12 @@
     "Lease and sale comps, market reads, rent estimates",
     "CompScout, AI Market Summary, Rent Predictor, MCP server",
     "Exchange free for contributors; Enterprise quote"
+   ],
+   [
+    "[Plotzy](/products/Plotzy/)",
+    "Land and site prospecting, owner research, zoning answers",
+    "Parcel search by zoning, Zoning AI with code citations, agent access",
+    "$85 to $300/mo; free trial, no card"
    ],
    [
     "[Reonomy](/products/reonomy/)",
@@ -211,6 +217,26 @@
    "pricing": "Exchange is free with no subscription; access runs on credits earned by submitting comps. Enterprise and One Connect are quote only.[^9,10]"
   },
   {
+   "slug": "Plotzy",
+   "name": "Plotzy",
+   "best_for": "Brokers sourcing land and off-market sites by zoning, then reaching the owner",
+   "paras": [
+    "Plotzy searches 150M+ parcels, including off-market ones, and filters by lot size, zoning, land use and owner type; a click shows the owner of record, assessed value and last sale.[^23] Owner contact lookup sits in the same tool, 15 to 50 lookups a month by plan.[^24] Zoning AI, from the Production plan, answers plain-English zoning questions and cites the code section.[^25] That covers three steps: the target list, the zoning check and the owner.",
+    "It does not write OMs, track a pipeline or pull comps. Prices are published and month to month, and its access guide lets assistants such as Claude work in the platform on a user's account.[^24,26] See [Plotzy vs Reonomy](/compare/Plotzy-vs-reonomy/)."
+   ],
+   "good": [
+    "Zoning filters on nationwide parcel search",
+    "Owner contacts in the same tool",
+    "Published prices and a free trial with no card"
+   ],
+   "bad": [
+    "No OMs, CRM or comps",
+    "Owner contact lookups capped by plan",
+    "Zoning AI only from the Production plan"
+   ],
+   "pricing": "Scout $85, Starter $180, Production $300 a month; Scale by quote. Free trial: 50 parcel and 5 owner contact lookups, no card.[^24]"
+  },
+  {
    "slug": "reonomy",
    "name": "Reonomy",
    "best_for": "Brokers prospecting existing commercial buildings who need the person behind the LLC",
@@ -304,13 +330,13 @@
     },
     {
      "ul": [
-      "**Made-up comps.** OpenAI's help center lists fabricated quotes, studies, citations and references among the hallucinations its models produce, and tells users to always verify data [^17]. Microsoft says generative AI responses are not guaranteed to be 100% factual [^20]. Never ask a general assistant for comps, sale prices or cap rates without a data source you can check.",
-      "**Stale data.** OpenAI says a model's training data stops at a point in time, and answers do not include later events unless search or other tools are used [^17]. A vacancy rate or rent from memory may be years old.",
-      "**Confidentiality.** OMs and rent rolls usually arrive under an NDA. OpenAI says it does not train on business data by default for ChatGPT Business, Enterprise and the API [^18], Anthropic says the same of its commercial products [^19], and Microsoft says Copilot prompts, responses and Microsoft Graph data are not used to train foundation models [^20]. Consumer accounts have their own settings, so use a business plan for client documents and read your NDA before you upload anything."
+      "**Made-up comps.** OpenAI and Microsoft both warn that answers can be wrong or invented, and tell users to verify data [^17,20]. Never take comps, sale prices or cap rates from a general assistant without a source you can check.",
+      "**Stale data.** A model's training data stops at a point in time unless search is used [^17], so a vacancy rate or rent from memory may be years old.",
+      "**Confidentiality.** OpenAI, Anthropic and Microsoft say their business plans do not train on your data by default [^18,19,20]. Consumer accounts differ, so use a business plan for client documents and read your NDA first."
      ]
     },
     {
-     "p": "Some broker tools now connect to these assistants directly. IntellCRE says Claude, ChatGPT or your own agent can edit decks and update listings [^4], and CompStak's Agent Connect is an MCP server it says works in Claude, ChatGPT and Copilot [^8]. Separate guides list which CRE tools connect to each assistant: [ChatGPT](/guides/cre-software-that-works-with-chatgpt.html), [Claude](/guides/cre-software-that-works-with-claude.html) and [Microsoft Copilot](/guides/cre-software-that-works-with-microsoft-copilot.html). For data sources an agent can query, see [agent-ready CRE data](/guides/agent-ready-cre-data.html)."
+     "p": "IntellCRE and CompStak connect to these assistants directly [^4,8]. Separate guides list the CRE tools that work with [ChatGPT](/guides/cre-software-that-works-with-chatgpt.html), [Claude](/guides/cre-software-that-works-with-claude.html) and [Microsoft Copilot](/guides/cre-software-that-works-with-microsoft-copilot.html); for data an agent can query, see [agent-ready CRE data](/guides/agent-ready-cre-data.html)."
     }
    ]
   },
@@ -318,7 +344,7 @@
    "h2": "Also Worth Knowing",
    "blocks": [
     {
-     "p": "RealNex says its Intelligence module is AI grounded in your property and transaction data, with market trend analysis, valuation help, lead scoring and marketing drafted in your voice [^15]. The homepage gives little detail, so ask for a demo of each claim. ClientLook, LightBox's broker CRM, publishes $129 per user per month or $1,068 per user per year, but its page does not mention AI [^16]. The brokerage back-office platforms Dealius and CRE OneSource either do not mention AI or mention it without naming a feature [^21,22]. Browse every tool in [broker tools](/categories/broker-tools/)."
+     "p": "RealNex says its Intelligence module adds AI market analysis, valuation help, lead scoring and drafting grounded in your own data [^15]; ask for a demo of each claim. ClientLook, LightBox's broker CRM, publishes $129 per user per month but does not mention AI [^16]. Dealius and CRE OneSource do not name an AI feature [^21,22]. Browse every tool in [broker tools](/categories/broker-tools/)."
     }
    ]
   },
@@ -330,6 +356,7 @@
       "**One platform for the whole loop:** Buildout, if you are willing to run CRM, marketing and commissions there.",
       "**Heavy OM and BOV volume:** IntellCRE, or Henry if you want a team to curate the decks.",
       "**Comps:** start with CompStak's free Exchange, then decide whether Enterprise is worth a quote.",
+      "**Land and off-market sites:** Plotzy.",
       "**Owner research on buildings:** Reonomy, or Prospect by Buildout for a published price.",
       "**Debt placement:** Lev.",
       "**On a budget:** a business plan for a general assistant plus one published-price data tool, with a firm rule that every number comes from a source you can check."
@@ -364,11 +391,11 @@
  "faq": [
   {
    "q": "What is the best AI tool for commercial real estate brokers?",
-   "a": "It depends on the task. Buildout covers the most of a broker's job with one AI layer: prospecting lists, call summaries, OM drafts and T-12 review. IntellCRE and Henry are stronger on OMs, BOVs and decks. CompStak is the comps pick, Reonomy and Prospect by Buildout the owner research picks, and Lev the pick for debt brokers."
+   "a": "It depends on the task. Buildout covers the most of a broker's job with one AI layer: prospecting lists, call summaries, OM drafts and T-12 review. IntellCRE and Henry are stronger on OMs, BOVs and decks. CompStak is the comps pick, Plotzy the land and zoning pick, Reonomy and Prospect by Buildout the owner research picks, and Lev the pick for debt brokers."
   },
   {
    "q": "Can ChatGPT find comps for a commercial property?",
-   "a": "Not reliably on its own. OpenAI says its models can fabricate citations and data, and may not know recent events unless search is used. Use a comps source such as CompStak or your own database, and treat any figure without a source as unverified."
+   "a": "Not reliably on its own: OpenAI says its models can invent data and may miss recent events. Use a comps source such as CompStak or your own database, and treat any figure without a source as unverified."
   },
   {
    "q": "Is it safe to upload an OM or rent roll to an AI assistant?",
@@ -376,7 +403,7 @@
   },
   {
    "q": "Which AI broker tools publish prices?",
-   "a": "Prospect by Buildout publishes plans from $199 to $499 a month. Reonomy's homepage states a starting price of $400 a month on an annual plan. CompStak's Exchange is free for contributors. Buildout, IntellCRE, Henry and Lev quote."
+   "a": "Plotzy publishes plans from $85 to $300 a month with a free trial and no card. Prospect by Buildout publishes plans from $199 to $499 a month. Reonomy's homepage states a starting price of $400 a month on an annual plan. CompStak's Exchange is free for contributors. Buildout, IntellCRE, Henry and Lev quote."
   },
   {
    "q": "Will AI write my offering memorandum?",
@@ -494,6 +521,26 @@
    "title": "CRE OneSource",
    "url": "https://creonesource.com",
    "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "Plotzy: find parcels, research zoning, reach the owner",
+   "url": "https://www.plotzy.ai",
+   "detail": "Vendor homepage, read December 5, 2026"
+  },
+  {
+   "title": "Plotzy pricing",
+   "url": "https://www.plotzy.ai/pricing",
+   "detail": "Vendor pricing page, read December 5, 2026"
+  },
+  {
+   "title": "Zoning AI: ask any zoning code, get cited answers",
+   "url": "https://www.plotzy.ai/products/zoning-ai",
+   "detail": "Vendor product page, read December 5, 2026"
+  },
+  {
+   "title": "Plotzy auth.md: agent access and authentication",
+   "url": "https://www.plotzy.ai/auth.md",
+   "detail": "Vendor access guide for AI agents, read December 5, 2026"
   }
  ]
 }

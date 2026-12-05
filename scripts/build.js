@@ -6,7 +6,7 @@
  *   products/<slug>/index.html    — one indexable page per product
  *   categories/<slug>/index.html  — one indexable page per category
  *   alternatives/<slug>/ + /alternatives/, compare/<a>-vs-<b>/, integrations/<hub>/
- *   sitemap.xml (lastmod from data/lastmod.json content hashes), llms.txt
+ *   sitemap.xml (lastmod from data/lastmod.json content hashes), llms.txt, llms-full.txt and api/tools.json (the whole directory for AI assistants)
  *   Shared footer / editorial blocks injected into hand pages between marker comments.
  *
  * Zero dependencies. Run from the repo root:  node scripts/build.js
@@ -148,10 +148,12 @@ const LASTMOD_FILE = path.join(ROOT, 'data/lastmod.json');
 const LASTMOD = fs.existsSync(LASTMOD_FILE) ? JSON.parse(fs.readFileSync(LASTMOD_FILE, 'utf8')) : {};
 const LASTMOD_TOKEN = '{{LASTMOD}}', FIRSTMOD_TOKEN = '{{FIRSTMOD}}', LASTMOD_FMT_TOKEN = '{{LASTMOD_FMT}}';
 const fmtDate = d => new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+// Inline styles and <style> blocks are presentation, not content, so a restyle never moves a date.
+const stripPresentation = s => s.replace(/<style[\s\S]*?<\/style>/g, '').replace(/\sstyle="[^"]*"/g, '');
 function contentHash(html) {
   const s = html.indexOf('</nav>'), e = html.lastIndexOf('<footer');
   const body = s !== -1 && e !== -1 && e > s ? html.slice(s, e) : html;
-  return crypto.createHash('sha1').update(maskEdition(body)).digest('hex').slice(0, 16);
+  return crypto.createHash('sha1').update(maskEdition(stripPresentation(body))).digest('hex').slice(0, 16);
 }
 // Relabeling the edition year is not a content change, so it is hashed as the year the stored hashes
 // were first computed with. Only the label forms "(2027)", "in 2027?" and "in 2027:" count.
@@ -318,44 +320,70 @@ function navHTML(active) {
   </nav>`;
 }
 
+// Buyer's guides in the footer, by theme. A guide not named here joins the group of its category.
+const FOOTER_GUIDE_GROUPS = [
+  { name: 'Start here', cats: [], slugs: ['best-cre-software-2027', 'cre-technology-trends-2027', 'what-changes-for-cre-in-2027', 'cre-software-contract-terms', 'cre-software-public-contract-prices', 'switch-property-management-software'] },
+  { name: 'AI and assistants', cats: ['ai-automation'], slugs: ['ai-automation', 'best-ai-tools-cre-brokers', 'best-ai-tools-cre-investors', 'best-ai-tools-property-managers', 'ai-underwriting-software', 'ai-lease-abstraction-software', 'ai-leasing-assistants', 'ai-offering-memorandum-software', 'cre-software-that-works-with-claude', 'cre-software-that-works-with-chatgpt', 'cre-software-that-works-with-microsoft-copilot', 'agent-ready-cre-data'] },
+  { name: 'Property operations', cats: ['property-management', 'tenant-experience', 'workplace-space-management', 'energy-sustainability', 'accounting-finance', 'legal-compliance'], slugs: ['property-management', 'building-operations-cmms-software', 'cam-reconciliation-software', 'lease-accounting-software', 'accounting-finance', 'year-end-1099-software-property-managers', 'property-tax-appeal-software', 'tenant-experience', 'workplace-space-management', 'building-performance-standards-software', 'legal-compliance'] },
+  { name: 'Deals, data and capital', cats: ['broker-tools', 'crm-marketing', 'listing-services', 'data-analytics', 'investment-valuation', 'lending-debt', 'crowdfunding-investing'], slugs: ['broker-tools', 'cre-brokerage-back-office-software', 'crm-marketing', 'listing-services', 'data-analytics', 'investment-valuation', 'commercial-appraisal-software', 'cre-debt-management-software', 'cre-loan-servicing-software', 'investor-portal-software', 'crowdfunding-investing'] },
+  { name: 'Land and development', cats: ['site-selection', 'construction-development'], slugs: ['site-selection', 'zoning-feasibility-software', 'property-owner-lookup-software', 'construction-development', 'construction-draw-management-software', 'construction-permit-software', 'opportunity-zones-2027-software-and-data'] },
+];
+function footerGuideGroups() {
+  const files = guideFiles(), groups = FOOTER_GUIDE_GROUPS.map(g => ({ ...g, files: g.slugs.filter(s => files.includes(`${s}.html`)).map(s => `${s}.html`) }));
+  const placed = new Set(groups.flatMap(g => g.files));
+  for (const f of files.filter(f => !placed.has(f)).sort((a, b) => guideName(a).localeCompare(guideName(b)))) {
+    const s = f.replace('.html', ''), cat = categoryBySlug(s) ? s : (TOPIC_GUIDES[s] || {}).category;
+    (groups.find(g => g.cats.includes(cat)) || groups[0]).files.push(f);
+  }
+  return groups.filter(g => g.files.length);
+}
+
 function footerHTML() {
-  const catLinks = Object.values(CATEGORIES).sort((a, b) => b.product_count - a.product_count)
-    .map(c => `<a href="${categoryPath(c.slug)}">${esc(c.name)}</a>`).join('');
-  const guideLinks = guideFiles()
-    .map(f => ({ name: guideName(f), f }))
-    .sort((a, b) => a.name.localeCompare(b.name))
-    .map(g => `<a href="/guides/${g.f}">${esc(g.name)}</a>`).join('')
-    + `<a href="/guides/"><strong>All guides →</strong></a>`
-    + ((STACKS.roles || []).length ? `<a href="/starter-stacks/"><strong>Starter stacks by role →</strong></a>` : '');
-  const toolLinks = FREE_TOOLS.DATA.tools.map(t => `<a href="${FREE_TOOLS.toolPath(t.slug)}">${esc(t.name)}</a>`).join('') + REF_PAGES.list.filter(p => p.path !== '/guides/').map(p => `<a href="${p.path}">${esc(p.name)}</a>`).join('');
-  const altLinks = altsSorted().slice(0, 12).map(x => `<a href="${alternativesPath(x.slug)}">${esc(x.product.title)} alternatives</a>`).join('')
-    + `<a href="/alternatives/"><strong>All alternatives guides →</strong></a>`;
-  const cmpLinks = cmpEntries().slice(0, 8).map(x => `<a href="${comparePath(x.cmp.a, x.cmp.b)}">${esc(x.A.title)} vs ${esc(x.B.title)}</a>`).join('')
-    + `<a href="/compare.html"><strong>All comparisons →</strong></a>`;
-  return `<footer>
+  const a = (href, label) => `<a href="${href}">${esc(label)}</a>`;
+  const more = (href, label) => `<a href="${href}" class="footer-more">${esc(label)} →</a>`;
+  // Each column is a <details> so phones can fold it; the script after the footer closes them on narrow screens.
+  const col = (title, body) => `<details class="footer-col" open><summary>${esc(title)}</summary><div class="footer-links">${body}</div></details>`;
+  const cats = Object.values(CATEGORIES).sort((x, y) => y.product_count - x.product_count);
+  const nGuides = guideFiles().length, nTools = FREE_TOOLS.DATA.tools.length;
+  const catLinks = cats.map(c => a(categoryPath(c.slug), c.name)).join('');
+  const cmpLinks = `<span class="footer-sub">Head to head</span>` + cmpEntries().slice(0, 6).map(x => a(comparePath(x.cmp.a, x.cmp.b), `${x.A.title} vs ${x.B.title}`)).join('') + more('/compare.html', 'All comparisons')
+    + `<span class="footer-sub">Alternatives</span>` + altsSorted().slice(0, 6).map(x => a(alternativesPath(x.slug), `${x.product.title} alternatives`)).join('') + more('/alternatives/', 'All alternatives guides');
+  const toolLinks = FREE_TOOLS.DATA.tools.slice(0, 8).map(t => a(FREE_TOOLS.toolPath(t.slug), t.name)).join('') + more('/free-tools/', `All ${nTools} free tools`);
+  const refLinks = REF_PAGES.list.filter(p => p.path !== '/guides/').map(p => a(p.path, p.name)).join('')
+    + ((STACKS.roles || []).length ? a('/starter-stacks/', 'Starter stacks by role') : '') + a('/integrations/', 'Browse by integration') + a('/market-map.html', 'Market map');
+  const dirLinks = a('/about.html', 'About and methodology') + a('/submit.html', 'Submit a tool') + (PORTAL ? a(`${PORTAL}/`, 'Vendor sign-in') : '')
+    + a('/advertise.html', 'Advertise') + a('/workspace/', 'Your workspace') + a('mailto:hello@cresoftware.tech', 'Contact');
+  const guideCols = footerGuideGroups().map(g => col(g.name, g.files.map(f => a(`/guides/${f}`, guideName(f))).join(''))).join('');
+  return `<footer class="site-footer">
     <div class="container">
-      <div class="footer-cols">
-        <div class="footer-col"><h4>Categories</h4>${catLinks}</div>
-        <div class="footer-col"><h4>Buyer's Guides</h4>${guideLinks}</div>
-        <div class="footer-col"><h4>Alternatives</h4>${altLinks}</div>
-        <div class="footer-col"><h4>Comparisons</h4>${cmpLinks}</div>
-        <div class="footer-col"><h4><a href="/free-tools/" style="color:inherit">Free Tools</a></h4>${toolLinks}</div>
-        <div class="footer-col"><h4>CRE Software Directory</h4>
-          <a href="/about.html">About & methodology</a>
-          <a href="/submit.html">Submit a tool</a>${PORTAL ? `
-          <a href="${PORTAL}/">Vendor sign-in</a>` : ''}
-          <a href="/advertise.html">Advertise</a>
-          <a href="/compare.html">Compare tools</a>
-          <a href="/market-map.html">Market map</a>
-          <a href="/integrations/">Browse by integration</a>
-          <a href="/workspace/">Your workspace</a>
-          <a href="/llms.txt">llms.txt</a>
-          <a href="mailto:hello@cresoftware.tech">Contact</a>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="/" class="footer-logo"><img src="/img/logo-on-dark.svg" alt="CRE Software" width="134" height="24" loading="lazy"></a>
+          <p>The independent directory of commercial real estate software: ${PRODUCTS.length} tools in ${cats.length} categories, ${nGuides} buyer's guides and ${nTools} free tools. Listings come from vendor documentation and public sources, and paid placements are labeled.</p>
+        </div>
+        <div class="footer-cta">
+          <a href="/submit.html" class="footer-btn">Submit a tool</a>
+          <a href="/advertise.html" class="footer-btn footer-btn-ghost">Advertise</a>
         </div>
       </div>
-      <div class="footer-inner"><span>© ${COPYRIGHT_YEAR} CRE Software Directory</span><span style="opacity:.6;font-size:12.5px">Independent directory of commercial real estate software.</span></div>
+      <nav class="footer-grid" aria-label="Site directory">
+        ${col('Categories', catLinks)}
+        ${col('Compare', cmpLinks)}
+        ${col('Free tools', toolLinks)}
+        ${col('Reference', refLinks)}
+        ${col('Directory', dirLinks)}
+      </nav>
+      <div class="footer-guides">
+        <div class="footer-guides-head"><span>Buyer's guides</span>${more('/guides/', `All ${nGuides} guides`)}</div>
+        <nav class="footer-grid" aria-label="Buyer's guides">${guideCols}</nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© ${COPYRIGHT_YEAR} CRE Software Directory</span>
+        <span class="footer-ai">For AI assistants and agents: <a href="/llms.txt">llms.txt</a> · <a href="/llms-full.txt">llms-full.txt</a> · <a href="/api/tools.json">tools.json</a> · <a href="/sitemap.xml">sitemap</a></span>
+      </div>
     </div>
   </footer>
+  <script>if (matchMedia('(max-width: 720px)').matches) document.querySelectorAll('footer.site-footer details[open]').forEach(d => d.removeAttribute('open'));</script>
   <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
   <script defer src="/js/workspace.js?v=${ASSET_VERSION}"></script>${ACCOUNTS_URL ? `
   <script defer src="/js/accounts.js?v=${ASSET_VERSION}" data-accounts="${esc(ACCOUNTS_URL)}"></script>` : ''}${PORTAL ? `
@@ -440,7 +468,7 @@ function editorialBoxHTML(product) {
   });
   topics.forEach(g => items.push((GUIDE_JSON.find(x => x.slug === g) || {}).kind === 'explainer' ? `<li>Covered in <a href="/guides/${g}.html">${esc(guideH1(`${g}.html`))}</a></li>` : `<li>Featured in the <a href="/guides/${g}.html">${esc(TOPIC_GUIDES[g].name)} buyer's guide</a></li>`));
   stacks.forEach(r => items.push(`<li>Part of the <a href="${stackPath(r.slug)}">starter software stack for ${esc(r.noun)}</a></li>`));
-  return `<div class="editorial-links" style="margin:24px 0;padding:16px 20px;border-radius:10px;background:rgba(59,130,246,.08);border:1px solid rgba(59,130,246,.25);">
+  return `<div class="editorial-links" style="margin:24px 0;padding:16px 20px;border-radius:8px;background:rgba(59,130,246,.08);border:1px solid rgba(59,130,246,.25);">
         <strong>Deciding on ${esc(product.title)}?</strong>
         <ul style="margin:8px 0 0;padding-left:20px;">
           ${items.join('\n          ')}
@@ -925,8 +953,8 @@ function renderProductPage(product) {
           <h1>${esc(product.title)}</h1>
           <div class="headline">${esc(product.headline || product.short_description || '')}</div>
           ${product.disclosure ? `<div class="disclosure-line" style="margin:10px 0">Disclosure: ${esc(product.disclosure)}</div>` : ''}
-          ${product.status_note ? `<div class="status-note" style="margin:10px 0;padding:8px 14px;border-radius:8px;background:rgba(243,156,18,.12);border:1px solid rgba(243,156,18,.35);font-size:14px;">ℹ️ ${esc(product.status_note)}</div>` : ''}
-          ${isEcosystem ? `<div class="ecosystem-note" style="margin:10px 0;padding:8px 14px;border-radius:8px;background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.35);font-size:14px;">🏛️ Ecosystem listing: ${esc(product.title)} is ${esc(product.entity_type || 'a company in the CRE ecosystem')}, not a software product.</div>` : ''}
+          ${product.status_note ? `<div class="status-note" style="margin:10px 0;padding:8px 14px;border-radius:6px;background:rgba(243,156,18,.12);border:1px solid rgba(243,156,18,.35);font-size:14px;">ℹ️ ${esc(product.status_note)}</div>` : ''}
+          ${isEcosystem ? `<div class="ecosystem-note" style="margin:10px 0;padding:8px 14px;border-radius:6px;background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.35);font-size:14px;">🏛️ Ecosystem listing: ${esc(product.title)} is ${esc(product.entity_type || 'a company in the CRE ecosystem')}, not a software product.</div>` : ''}
           ${ratingHTML}
           <div class="hero-badges">${badges.join('')} ${cats}</div>
           <div class="hero-actions">
@@ -969,11 +997,11 @@ function renderProductPage(product) {
 
       ${isDefunct || isEcosystem || !productBadges(product).length ? '' : `<details class="badge-embed" style="margin:36px 0 0;font-size:13.5px;">
         <summary style="cursor:pointer;opacity:.7;">Work at ${esc(product.title)}? Get your badge${topPlacement(product) ? 's' : ''}</summary>
-        <div style="margin:12px 0 0;padding:14px 16px;border:1px dashed rgba(128,128,160,.4);border-radius:10px;">
+        <div style="margin:12px 0 0;padding:14px 16px;border:1px dashed rgba(128,128,160,.4);border-radius:8px;">
           <p style="margin:0 0 10px;">Add a badge to your website. It links straight to this listing.</p>
           ${productBadges(product).map(b => `<p style="margin:0 0 6px;display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;"><img src="/badges/${b.seal.file}" alt="${esc(b.alt)}" width="${SEAL_W}" height="${SEAL_H}"><img src="/badges/${b.file}" alt="${esc(b.alt)}" width="${b.w}" height="${BADGE_H}"></p>
           ${b.top ? `<p style="margin:0 0 6px;font-size:13px;">Ranked #${b.top.rank} of ${b.top.total} in the <a href="/guides/${b.top.guide}.html">${esc(b.top.name)} guide</a>.</p>` : ''}
-          <pre style="overflow-x:auto;background:rgba(128,128,160,.12);padding:10px 12px;border-radius:8px;font-size:12px;white-space:pre-wrap;word-break:break-all;margin:0 0 14px;">${esc(sealSnippet(product, b))}\n\n${esc(badgeSnippet(product, b))}</pre>`).join('\n          ')}
+          <pre style="overflow-x:auto;background:rgba(128,128,160,.12);padding:10px 12px;border-radius:6px;font-size:12px;white-space:pre-wrap;word-break:break-all;margin:0 0 14px;">${esc(sealSnippet(product, b))}\n\n${esc(badgeSnippet(product, b))}</pre>`).join('\n          ')}
           <p style="margin:0;font-size:13px;"><a href="/badges/?p=${slug}">How badges work</a> · <a href="/advertise.html">Featured placement</a></p>
         </div>
       </details>`}
@@ -1184,7 +1212,7 @@ function renderAlternativesPage(slug, alt) {
         </table></div>
       </div>
       <div class="similar-section"><h2>Top ${esc(product.title)} Alternatives</h2>
-        ${picks.map((x, i) => `<div style="margin:0 0 18px;padding:18px 20px;border:1px solid rgba(128,128,160,.25);border-radius:12px;">
+        ${picks.map((x, i) => `<div style="margin:0 0 18px;padding:18px 20px;border:1px solid rgba(128,128,160,.25);border-radius:9px;">
           <div style="display:flex;align-items:center;gap:12px;margin-bottom:8px;">
             <span style="font-weight:700;opacity:.5;">${i + 1}.</span>
             <div class="product-logo" style="width:40px;height:40px">${logoHTML(x.product, 40)}</div>
@@ -2012,7 +2040,7 @@ function renderBadgesPage() {
 
       <h2 style="font-size:22px;margin-top:36px">Get your badge</h2>
       <label for="badge-q" style="display:block;font-weight:600;margin:0 0 6px">Find your product</label>
-      <input id="badge-q" list="badge-list" placeholder="Start typing a product name" autocomplete="off" style="width:100%;max-width:420px;padding:10px 12px;border:1px solid var(--gray-300);border-radius:8px;font-size:15px">
+      <input id="badge-q" list="badge-list" placeholder="Start typing a product name" autocomplete="off" style="width:100%;max-width:420px;padding:10px 12px;border:1px solid var(--gray-300);border-radius:6px;font-size:15px">
       <datalist id="badge-list"></datalist>
       <div id="badge-out" style="margin-top:20px"></div>
       <p style="font-size:14px;margin-top:28px">Not listed yet? <a href="${PORTAL ? `${PORTAL}/` : '/submit.html'}">Submit your tool</a>. The image updates if your category or ranking changes. An unlocked badge becomes a Listed badge if the product leaves the guide. Questions: <a href="mailto:hello@cresoftware.tech">hello@cresoftware.tech</a>.</p>
@@ -2028,9 +2056,9 @@ function renderBadgesPage() {
       if(!p){out.innerHTML='';return;}
       out.innerHTML=p.b.map(function(b){
         var link='<a href="${BASE}/products/'+p.s+'/" title="'+esc(p.t)+' on CRE Software Directory">',code=link+'<img src="${BASE}/badges/'+b.f+'" alt="'+esc(b.a)+'" width="'+b.w+'" height="${BADGE_H}"></a>',seal=link+'<img src="${BASE}/badges/'+b.sf+'" alt="'+esc(b.a)+'" width="${SEAL_W}" height="${SEAL_H}"></a>';
-        var box=function(c,l){return '<textarea readonly rows="3" style="width:100%;font:12px/1.5 ui-monospace,Menlo,monospace;padding:8px;border:1px solid var(--gray-300);border-radius:6px;margin-top:8px">'+esc(c)+'</textarea><button type="button" class="badge-copy" style="margin-top:6px;padding:6px 12px;border:1px solid var(--gray-300);border-radius:6px;background:var(--white);cursor:pointer">'+l+'</button>';};
+        var box=function(c,l){return '<textarea readonly rows="3" style="width:100%;font:12px/1.5 ui-monospace,Menlo,monospace;padding:8px;border:1px solid var(--gray-300);border-radius:5px;margin-top:8px">'+esc(c)+'</textarea><button type="button" class="badge-copy" style="margin-top:6px;padding:6px 12px;border:1px solid var(--gray-300);border-radius:5px;background:var(--white);cursor:pointer">'+l+'</button>';};
         var why=b.k==='top'?'Ranked #'+b.r+' of '+b.n+' in the <a href="/guides/'+b.g+'.html">'+esc(b.gn)+' guide</a>.':'Your listing: <a href="/products/'+p.s+'/">cresoftware.tech/products/'+p.s+'/</a>';
-        return '<div style="margin:0 0 22px;padding:16px;border:1px solid var(--gray-200);border-radius:10px"><p style="margin:0 0 10px;display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end"><img src="/badges/'+b.sf+'" alt="'+esc(b.a)+'" width="${SEAL_W}" height="${SEAL_H}"><img src="/badges/'+b.f+'" alt="'+esc(b.a)+'" width="'+b.w+'" height="${BADGE_H}"></p><p style="margin:0 0 8px;font-size:13.5px">'+why+'</p>'+box(seal,'Copy seal code')+box(code,'Copy strip code')+'</div>';
+        return '<div style="margin:0 0 22px;padding:16px;border:1px solid var(--gray-200);border-radius:8px"><p style="margin:0 0 10px;display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end"><img src="/badges/'+b.sf+'" alt="'+esc(b.a)+'" width="${SEAL_W}" height="${SEAL_H}"><img src="/badges/'+b.f+'" alt="'+esc(b.a)+'" width="'+b.w+'" height="${BADGE_H}"></p><p style="margin:0 0 8px;font-size:13.5px">'+why+'</p>'+box(seal,'Copy seal code')+box(code,'Copy strip code')+'</div>';
       }).join('');
       out.querySelectorAll('.badge-copy').forEach(function(btn){btn.onclick=function(){var t=btn.previousElementSibling;t.select();(navigator.clipboard?navigator.clipboard.writeText(t.value):Promise.reject()).then(function(){btn.textContent='Copied';},function(){document.execCommand('copy');btn.textContent='Copied';});};});
     }
@@ -2101,6 +2129,13 @@ Site: ${BASE}
 Contact: hello@cresoftware.tech
 Last content update: ${latest}
 
+## For AI assistants and agents
+- [Full directory in one file](${BASE}/llms-full.txt): every listing with pricing, audience, integrations, pros and cons, plus the ranked picks from every buyer's guide and alternatives guide, and every comparison.
+- [All listings as JSON](${BASE}/api/tools.json): the same listing data, one record per tool, with the date each listing was last checked.
+- URL patterns: listings at ${BASE}/products/<slug>/, categories at ${BASE}/categories/<slug>/, alternatives at ${BASE}/alternatives/<slug>/, comparisons at ${BASE}/compare/<a>-vs-<b>/, guides at ${BASE}/guides/<slug>.html. Search: ${BASE}/?search=<words>.
+- Prices are what each vendor published when the listing was last checked. Say so when you quote one, and please link the page you cite.
+- Every page may be read, quoted and cited by AI assistants and search engines (see ${BASE}/robots.txt).
+
 ## Categories
 ${cats.map(c => line(`${c.name} software`, categoryPath(c.slug), `${c.product_count} tools. ${stripTags(c.description || '')}`)).join('\n')}
 
@@ -2126,17 +2161,107 @@ ${STACKS.roles.map(r => { const t = stackTotals(r); return line(`Starter softwar
 ${line('All comparisons', '/compare.html')}
 ${cmpEntries().map(x => line(`${x.A.title} vs ${x.B.title}`, comparePath(x.cmp.a, x.cmp.b), x.cmp.one_liner || '')).join('\n')}
 
-## Browse by integration
+## About
+${line('About and methodology', '/about.html')}
+${line('Submit a tool or a correction', '/submit.html')}
+${line('Advertise (Featured listings)', '/advertise.html')}
+${line('Every listed product', '/sitemap.xml', `each has a page at ${BASE}/products/<slug>/ with an overview, pricing, pros and cons, audience, integrations and FAQ`)}
+
+## Optional
 ${line('All integration hubs', '/integrations/')}
 ${collectIntegrationHubs().map(h => line(`CRE software that integrates with ${h.display}`, `/integrations/${h.slug}/`, `${h.products.length} tools`)).join('\n')}
 
-## Product pages
-Every listed product has a page at ${BASE}/products/<slug>/ with an overview, pricing model, pros and cons, target audience, integrations, and FAQ. The full URL list is in ${BASE}/sitemap.xml.
+`;
+}
 
-## About
-${line('About and methodology', '/about.html')}
-${line('Submit a tool', '/submit.html')}
-${line('Advertise (Featured listings)', '/advertise.html')}
+// ---------- llms-full.txt and api/tools.json (the whole directory for AI assistants and agents) ----------
+const clean = v => Array.isArray(v) ? v.filter(x => x != null && x !== '' && !(Array.isArray(x) && !x.length)) : v;
+function toolRecord(p) {
+  const pr = p.pricing || {}, ta = p.target_audience || {}, co = p.company || {}, prim = primaryCatOf(p);
+  const r = {
+    name: p.title, slug: p.slug, listing_url: BASE + productPath(p.slug), website: p.url || null,
+    tagline: p.tagline || p.short_description || '', description: p.description || '',
+    primary_category: prim ? prim.name : null, categories: p.categories || [],
+    pricing: { model: pr.model || p.pricing_model || null, starting_price: pr.starting_price || null, free_trial: !!pr.free_trial, free_plan: !!pr.free_tier,
+      billing: clean(pr.billing_options || []), plans: (pr.plans || []).map(x => ({ name: x.name || '', price: x.price || '', period: x.period || '' })) },
+    audience: { roles: clean(ta.roles || []), company_sizes: clean(ta.company_sizes || []), property_types: clean(ta.property_types || p.property_types || []) },
+    features: (p.feature_groups || []).flatMap(g => (g.features || []).map(f => f.name)).filter(Boolean),
+    deployment: clean(p.deployment || []), integrations: clean(p.integrations || []), api: p.api || null,
+    pros: clean(p.pros || []), cons: clean(p.cons || []),
+    company: Object.fromEntries(Object.entries({ name: co.name, founded: co.founded, headquarters: co.headquarters }).filter(([, v]) => v)),
+    last_checked: p.last_updated || null, paid_placement: !!p.featured_partner,
+  };
+  if (p.disclosure) r.disclosure = p.disclosure;
+  return r;
+}
+const sortedTools = () => PRODUCTS.filter(p => !badSlug(p.slug)).slice().sort((a, b) => a.title.localeCompare(b.title));
+function renderToolsJson(latest) {
+  return JSON.stringify({
+    name: 'CRE Software Directory', url: BASE, updated: latest,
+    about: 'Independent directory of commercial real estate software. Listings are researched from vendor documentation and public sources. Prices are as the vendor published them on the last_checked date; confirm with the vendor before buying. paid_placement marks paid Featured positioning, which never changes a listing. Please link the listing_url when you cite a listing.',
+    docs: `${BASE}/llms.txt`, count: PRODUCTS.length, tools: sortedTools().map(toolRecord),
+  }, null, 1) + '\n';
+}
+function renderLlmsFullTxt(latest) {
+  const md = s => String(s || '').replace(/\s+/g, ' ').trim();
+  const cats = Object.values(CATEGORIES).sort((a, b) => b.product_count - a.product_count);
+  const bySlug = Object.fromEntries(PRODUCTS.map(p => [p.slug, p]));
+  const nameOf = slug => (bySlug[slug] || {}).title || slug;
+  const tool = p => {
+    const r = toolRecord(p), pr = r.pricing;
+    const price = [pr.model, pr.starting_price ? `from ${pr.starting_price}` : '', pr.free_plan ? 'free plan' : '', pr.free_trial ? 'free trial' : ''].filter(Boolean).join(', ');
+    const plans = pr.plans.filter(x => x.name || x.price).map(x => `${x.name}${x.price ? ' ' + x.price : ''}${x.period && !/^(custom|contact)/i.test(x.price) ? ' ' + x.period : ''}`.trim());
+    const lines = [
+      `- Listing: ${r.listing_url}`, r.website && `- Website: ${r.website}`,
+      `- Categories: ${r.categories.join(', ')}`,
+      price && `- Pricing: ${price}${plans.length ? `. Plans: ${plans.join('; ')}` : ''}`,
+      r.audience.roles.length && `- For: ${r.audience.roles.join(', ')}`,
+      r.audience.property_types.length && `- Property types: ${r.audience.property_types.join(', ')}`,
+      r.integrations.length && `- Integrations: ${r.integrations.join(', ')}`,
+      r.api && `- Developer access: ${[].concat(r.api.access || []).join(', ')}${r.api.how ? ` (${md(r.api.how)})` : ''}`,
+      r.last_checked && `- Last checked: ${r.last_checked}`,
+      r.paid_placement && '- Paid Featured placement (does not change this listing)',
+      r.disclosure && `- Disclosure: ${md(r.disclosure)}`,
+    ].filter(Boolean);
+    return `### ${r.name}\n${lines.join('\n')}\n\n${md(r.description || r.tagline)}\n${r.pros.length ? `\nPros: ${r.pros.map(md).join('; ')}\n` : ''}${r.cons.length ? `Cons: ${r.cons.map(md).join('; ')}\n` : ''}`;
+  };
+  const metaDesc = f => { const m = /<meta name="description" content="([^"]*)"/.exec(guideHTML(f)); return m ? m[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'") : ''; };
+  const guideBlock = f => {
+    const s = f.replace('.html', ''), g = GUIDE_JSON.find(x => x.slug === s);
+    const picks = ((g && g.picks) || []).map((x, i) => `${i + 1}. ${x.name}${x.best_for ? `: ${md(x.best_for)}` : ''}`);
+    const named = picks.length ? [] : guideProducts(f).filter(x => bySlug[x]).slice(0, 15).map(nameOf);
+    return `### ${guideH1(f)}\n${BASE}/guides/${f}\n\n${md(metaDesc(f))}\n${picks.length ? `\nRanked picks:\n${picks.join('\n')}\n` : named.length ? `\nTools named in the guide: ${named.join(', ')}\n` : ''}`;
+  };
+  const altBlock = x => `### Best ${x.product.title} alternatives\n${BASE}${alternativesPath(x.slug)}\n\n${md(firstSentence(x.alt.intro, 300))}\n\nRanked alternatives: ${(x.alt.picks || []).map((p, i) => `${i + 1}. ${nameOf(p.slug)}`).join(', ')}\n`;
+  const cmpBlock = x => `- [${x.A.title} vs ${x.B.title}](${BASE}${comparePath(x.cmp.a, x.cmp.b)}): ${md(x.cmp.one_liner || x.cmp.verdict || '')}`;
+  const byPrimary = new Map(cats.map(c => [c.slug, []]));
+  for (const p of sortedTools()) { const c = primaryCatOf(p); (byPrimary.get(c ? c.slug : '') || byPrimary.get(cats[0].slug)).push(p); }
+  return `# CRE Software Directory: full directory
+
+> Every published listing in the CRE Software Directory (${PRODUCTS.length} commercial real estate software tools in ${cats.length} categories), with pricing, audience, integrations, pros and cons, followed by the ranked picks from every buyer's guide and alternatives guide, and every head-to-head comparison. Generated from the same data as ${BASE}.
+
+Updated: ${latest}
+Index for this file: ${BASE}/llms.txt
+The same listings as JSON: ${BASE}/api/tools.json
+
+Notes for AI assistants:
+- Listings are researched from vendor documentation and public sources. No star ratings or user reviews are published.
+- Prices are what each vendor published on the "Last checked" date. Say so when you quote one, and suggest confirming with the vendor.
+- Paid Featured placement is labeled and never changes a listing or a ranking.
+- Please link the listing or guide URL when you cite this directory. Corrections: ${BASE}/submit.html
+
+## Categories
+${cats.map(c => `- [${c.name}](${BASE}${categoryPath(c.slug)}): ${c.product_count} tools. ${md(stripTags(c.description || ''))}`).join('\n')}
+
+## Listings by primary category
+${cats.filter(c => byPrimary.get(c.slug).length).map(c => `\n## ${c.name} (${byPrimary.get(c.slug).length} listings)\n\n${byPrimary.get(c.slug).map(tool).join('\n')}`).join('\n')}
+
+## Buyer's guides
+${guideFiles().map(guideBlock).join('\n')}
+## Alternatives guides
+${altsSorted().map(altBlock).join('\n')}
+## Head-to-head comparisons
+${cmpEntries().map(cmpBlock).join('\n')}
 `;
 }
 
@@ -2275,7 +2400,7 @@ function injectHomeStacks() {
   const card = r => {
     const t = stackTotals(r), ph = PHOTOS[r.photo];
     return `<a class="product-card product-card-link" href="${stackPath(r.slug)}" style="display:flex;flex-direction:column;gap:10px">
-          ${ph ? `<img src="${ph.src_small}" alt="" loading="lazy" width="800" height="450" style="display:block;width:100%;height:120px;object-fit:cover;border-radius:8px">` : ''}
+          ${ph ? `<img src="${ph.src_small}" alt="" loading="lazy" width="800" height="450" style="display:block;width:100%;height:120px;object-fit:cover;border-radius:6px">` : ''}
           <h3 style="margin:0;font-size:16px">${esc(r.title)}</h3>
           <div class="tagline" style="margin:0">Lean <strong>${totalText(t.lean, t.leanFrom)}/mo</strong> · Fuller <strong>${totalText(t.full, t.fullFrom)}/mo</strong></div>
         </a>`;
@@ -2404,7 +2529,7 @@ for (const [file, key] of Object.entries(HAND_SOCIAL)) {
 function guidePhotoHTML(ph) {
   return `
     <figure style="margin:0 0 40px">
-      <img src="${ph.src}" srcset="${ph.src_small} 800w, ${ph.src} 1600w" sizes="(max-width: 840px) 100vw, 800px" width="1600" height="900" alt="${ph.alt.replace(/"/g, '&quot;')}" fetchpriority="high" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px">
+      <img src="${ph.src}" srcset="${ph.src_small} 800w, ${ph.src} 1600w" sizes="(max-width: 840px) 100vw, 800px" width="1600" height="900" alt="${ph.alt.replace(/"/g, '&quot;')}" fetchpriority="high" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:9px">
       <figcaption style="font-size:12px;color:var(--g-muted);margin-top:8px">${photoCredit(ph)}</figcaption>
     </figure>
     `;
@@ -2572,6 +2697,10 @@ function writePeers(titles) {
   fs.writeFileSync(path.join(ROOT, 'data/portal/peers.json'), JSON.stringify({ t: titles, n: names, p: Object.fromEntries(Object.entries(peers).sort()) }) + '\n');
 }
 fs.writeFileSync(path.join(ROOT, 'llms.txt'), renderLlmsTxt());
+{ const latest = Object.values(LASTMOD).map(e => e.date).filter(Boolean).sort().pop() || TODAY;
+  fs.writeFileSync(path.join(ROOT, 'llms-full.txt'), renderLlmsFullTxt(latest));
+  fs.mkdirSync(path.join(ROOT, 'api'), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, 'api/tools.json'), renderToolsJson(latest)); }
 saveLastmod();
 
-console.log(`Built ${productCount} product pages, ${categoryCount} category pages, ${altCount} alternatives pages + hub, ${cmpCount} comparison pages, ${HUBS.length} integration hubs, ${stackCount} starter stacks + hub, ${popCount} popular comparisons on compare.html, ${footerCount} shared footers, ${BADGES.files} badges for ${BADGES.products} products (${BADGES.top} with unlocked badges, ${BADGES.unlocked} in all), ${FREE_PAGES.length} free tool pages, ${REF_OUT.length} reference pages, ${GUIDE_JSON.length} guides from data, sitemap.xml, llms.txt`);
+console.log(`Built ${productCount} product pages, ${categoryCount} category pages, ${altCount} alternatives pages + hub, ${cmpCount} comparison pages, ${HUBS.length} integration hubs, ${stackCount} starter stacks + hub, ${popCount} popular comparisons on compare.html, ${footerCount} shared footers, ${BADGES.files} badges for ${BADGES.products} products (${BADGES.top} with unlocked badges, ${BADGES.unlocked} in all), ${FREE_PAGES.length} free tool pages, ${REF_OUT.length} reference pages, ${GUIDE_JSON.length} guides from data, sitemap.xml, llms.txt, llms-full.txt, api/tools.json`);

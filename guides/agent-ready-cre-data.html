@@ -113,12 +113,12 @@
     </header>
     <!-- GUIDE-PHOTO:START -->
     <figure style="margin:0 0 40px">
-      <img src="/img/photos/agent-ready-cre-data.webp" srcset="/img/photos/agent-ready-cre-data-800.webp 800w, /img/photos/agent-ready-cre-data.webp 1600w" sizes="(max-width: 840px) 100vw, 800px" width="1600" height="900" alt="Network of connected lines and nodes" fetchpriority="high" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px">
+      <img src="/img/photos/agent-ready-cre-data.webp" srcset="/img/photos/agent-ready-cre-data-800.webp 800w, /img/photos/agent-ready-cre-data.webp 1600w" sizes="(max-width: 840px) 100vw, 800px" width="1600" height="900" alt="Network of connected lines and nodes" fetchpriority="high" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:9px">
       <figcaption style="font-size:12px;color:var(--g-muted);margin-top:8px">Photo: <a href="https://unsplash.com/photos/low-angle-photography-of-metal-structure-ZiQkhI7417A?utm_source=cresoftware&utm_medium=referral" rel="noopener" target="_blank">Alina Grubnyak</a> on <a href="https://unsplash.com/?utm_source=cresoftware&utm_medium=referral" rel="noopener" target="_blank">Unsplash</a></figcaption>
     </figure>
     <!-- GUIDE-PHOTO:END -->
 
-    <div style="background:var(--g-card);border-radius:12px;padding:24px;margin-bottom:40px;border-left:3px solid var(--g-accent);">
+    <div style="background:var(--g-card);border-radius:9px;padding:24px;margin-bottom:40px;">
       <p style="font-weight:600;color:var(--g-heading);margin:0 0 12px;">TL;DR</p>
       <p style="margin:0;color:var(--g-soft);">For parcel and ownership data an assistant can call today, Regrid is the most agent-ready source: a public, documented MCP server on top of a self-serve API. ATTOM is the easiest institutional property dataset to try, with a 30-day API key. Cotality, Placer.ai, Prophia and Yardi Matrix offer official MCP access to customers, and Yardi Matrix and CRED iQ publish prices for it. RentCast, Parcl Labs and Realie publish self-serve prices with free tiers and MCP servers, though their data leans residential. CoStar and LoopNet offer no public API, and several vendors restrict sending data to third-party AI tools, so read the terms first.</p>
     </div>
@@ -184,37 +184,31 @@
     </div>
     <h2 style="color:var(--g-heading);font-size:24px;">The 13 Best Agent-Ready CRE Data Sources</h2>
     <!-- REGRID -->
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">1. Regrid</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: Parcel, ownership and zoning lookups that any agent can call today</p>
         </div>
-        <a href="/products/regrid/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/regrid/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
 
       <p>Regrid sells standardized parcel data across the US, Canada and parts of Europe, with building footprints, zoning and ownership updates as add-ons. It is the most agent-ready source in this guide: its MCP server is public and documented, with setup steps for Claude Code and Claude Desktop, and without a token it will answer questions about Regrid's schema, coverage and endpoints. With a token it queries parcel records, ownership, address and coordinate searches and county metadata through the same REST API that developers use.</p>
 
       <p>Self-serve API plans include 2,000 records and 200,000 tiles a month, with overage published at $0.10 per record (Standard), $0.15 (Premium) and $0.001 per tile; the trial token covers seven counties, and larger volumes need an enterprise licence. Every parcel an agent returns counts against your quota, so Regrid suggests limiting results while you build. Its terms also require you to turn off model training and data sharing in your AI tool before using the data.</p>
 
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list">
             <li>Public MCP server with setup docs</li>
             <li>Same data by API, tiles and bulk files</li>
             <li>Published overage rates</li>
             <li>Works without a token for schema questions</li>
-          </ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+          </ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list">
             <li>Base plan prices not on public pages</li>
             <li>Agents can burn quota fast</li>
             <li>Must disable AI training and data sharing</li>
-          </ul>
-        </div>
+          </ul></div>
       </div>
 
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
@@ -224,37 +218,31 @@
     </div>
 
     <!-- ATTOM -->
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">2. ATTOM</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: Property, deed, mortgage and valuation data for custom agents and data teams</p>
         </div>
-        <a href="/products/attom/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/attom/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
 
       <p>ATTOM covers more than 160 million US properties (vendor claim) with characteristics, ownership, deeds and mortgages, foreclosures, permits, AVMs and risk data. Its REST API is documented publicly and anyone can get a 30-day evaluation key, which makes it the easiest institutional-grade property dataset to try with a custom agent. Bulk files and Snowflake and Databricks delivery suit teams that run agents over their own warehouse.</p>
 
       <p>ATTOM has announced an official MCP server, but access is provisioned through the ATTOM Intelligence Platform via sales, with no public endpoint. API terms limit responses to 100 records, bar caching content for more than 24 hours and forbid using the data to build a database, so check the licence before letting an agent store results.</p>
 
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list">
             <li>Public API docs and a 30-day trial key</li>
             <li>Broad property, deed and mortgage coverage</li>
             <li>Snowflake and Databricks delivery</li>
             <li>Official MCP server announced</li>
-          </ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+          </ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list">
             <li>No published API pricing</li>
             <li>MCP only through sales</li>
             <li>Strict caching and database-building limits</li>
-          </ul>
-        </div>
+          </ul></div>
       </div>
 
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
@@ -264,37 +252,31 @@
     </div>
 
     <!-- COTALITY -->
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">3. Cotality</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: Teams that already license Cotality (formerly CoreLogic) property data</p>
         </div>
-        <a href="/products/corelogic/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/corelogic/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
 
       <p>Cotality runs an MCP server that gives AI agents access to its property data, market analytics and climate risk tools, with developer documentation and setup steps for VS Code, Claude Code, Cursor and Windsurf. The server only exposes the tools your token's scopes allow, so what an agent can do follows your licence. Data is also available through APIs and the Snowflake and Databricks marketplaces.</p>
 
       <p>Access is for licensed customers, with credentials from your account team, and pricing is not published. If you already pay for Cotality data, this is one of the cleanest ways to put it in front of an assistant.</p>
 
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list">
             <li>Documented MCP server</li>
             <li>Tools scoped to your licence</li>
             <li>Snowflake and Databricks delivery</li>
             <li>Property, market and climate risk data</li>
-          </ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+          </ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list">
             <li>Licensed customers only</li>
             <li>No published pricing</li>
             <li>Most tools need Cotality's property ID first</li>
-          </ul>
-        </div>
+          </ul></div>
       </div>
 
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
@@ -304,37 +286,31 @@
     </div>
 
     <!-- CRED IQ -->
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">4. CRED iQ</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: CRE debt data for agents at a published price</p>
         </div>
-        <a href="/products/cred-iq/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/cred-iq/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
 
       <p>CRED iQ covers CMBS, SASB, CRE CLO and agency loans joined to public records, sales, ownership and comps, with a maturity pipeline, distress signals and valuation models. It is the clearest example of institutional CRE data with published prices for agent access: documented API access starts on the Professional plan at $3,850 a month, and the Enterprise plan adds an MCP server for Claude, ChatGPT and Cursor plus bulk feeds to Snowflake, Databricks and SFTP.</p>
 
       <p>The catch is that the API and MCP documentation are not public, so you see them after you buy, and the Enterprise price is custom. The lower Solo and Starter plans include CSV and Excel exports only.</p>
 
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list">
             <li>Published prices for API access</li>
             <li>Loan-level debt data agents rarely get</li>
             <li>MCP server and bulk feeds on Enterprise</li>
             <li>Maturity pipeline and distress signals</li>
-          </ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+          </ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list">
             <li>API docs not public</li>
             <li>MCP only on the custom-priced Enterprise plan</li>
             <li>Securitized and agency loans only for loan performance</li>
-          </ul>
-        </div>
+          </ul></div>
       </div>
 
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
@@ -344,37 +320,31 @@
     </div>
 
     <!-- PLOTZY -->
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">5. Plotzy</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: Teams that want zoning-tagged parcel search in their own systems</p>
         </div>
-        <a href="/products/Plotzy/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/Plotzy/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
 
       <p>Plotzy is a parcel and zoning research platform that tags every parcel with a two-level zoning designation and adds owner contacts, folders and notes. API access is part of its Scale plan, and the site publishes machine-readable files for AI agents (an llms.txt, an API catalogue and an agent skill file) that describe the product and how to authenticate.</p>
 
       <p>There is no MCP server and no public API reference, API credentials are set up through Plotzy support rather than self-registration, and the Scale plan is custom-priced. It is the strongest fit when an agent needs zoning-aware parcel search and owner contacts from one source, and for teams already using the app who want the same searches inside their own tools.</p>
 
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list">
             <li>Zoning designation on every parcel</li>
             <li>Machine-readable files describe the product for agents</li>
             <li>Owner contacts alongside parcels</li>
             <li>7-day free trial of the app</li>
-          </ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+          </ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list">
             <li>API only on the custom Scale plan</li>
             <li>No MCP server or public API reference</li>
             <li>Still labeled beta</li>
-          </ul>
-        </div>
+          </ul></div>
       </div>
 
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
@@ -384,37 +354,31 @@
     </div>
 
     <!-- PLACER.AI -->
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">6. Placer.ai</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: Retail, office and site teams that want foot traffic answers inside their assistant</p>
         </div>
-        <a href="/products/placer/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/placer/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
 
       <p>Placer.ai's MCP server lets Claude, ChatGPT (developer mode), Copilot Studio agents, VS Code and Cursor run Placer analyses on foot traffic, trade areas, visitor demographics, cross-shopping and spend, returning an answer with a link to the full analysis. Sign-in uses your Placer account, and the email on your AI account must match. Separately, the PAPI REST API and data feeds to Azure, S3, GCS or Snowflake serve data teams.</p>
 
       <p>MCP access is an enterprise entitlement granted per account and needs Placer's Pi assistant; it allows three concurrent analyses of up to ten minutes each and consumes Pi credits. The API is a paid add-on with weekly quotas. Plan prices are not published.</p>
 
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list">
             <li>Documented MCP setup for many clients</li>
             <li>Answers link back to the full analysis</li>
             <li>API and data feeds for data teams</li>
             <li>Free edition to explore the data</li>
-          </ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+          </ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list">
             <li>MCP is an enterprise add-on</li>
             <li>No published pricing</li>
             <li>Concurrency and credit limits</li>
-          </ul>
-        </div>
+          </ul></div>
       </div>
 
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
@@ -424,37 +388,31 @@
     </div>
 
     <!-- YARDI MATRIX -->
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">7. Yardi Matrix</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: Market rents, supply, ownership and loan data in Claude at a published price</p>
         </div>
-        <a href="/products/yardi-matrix/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/yardi-matrix/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
 
       <p>Yardi Matrix covers multifamily, affordable, student housing, single-family rental, office, industrial, self storage and land across US markets. Its Matrix Connector for Claude, built on MCP, lets the assistant query Matrix data, and the buy-now page says the connector is included on every plan. APIs and data feeds are available through sales.</p>
 
       <p>Self-serve prices are published per user and per asset class: Starter $199, Professional $699, Expert $999 and Nationwide $1,999 a month. Multi-sector teams pay for each asset class, the connector currently targets Claude only, and the portal terms limit use to internal purposes with no bulk downloads.</p>
 
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list">
             <li>Claude connector included on every plan</li>
             <li>Published self-serve pricing</li>
             <li>Eight asset classes including office and industrial</li>
             <li>Ownership and loan intelligence</li>
-          </ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+          </ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list">
             <li>Priced per user and per asset class</li>
             <li>Connector is Claude-only for now</li>
             <li>No bulk downloads under portal terms</li>
-          </ul>
-        </div>
+          </ul></div>
       </div>
 
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
@@ -464,37 +422,31 @@
     </div>
 
     <!-- PROPHIA -->
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">8. Prophia</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: Owners who want an assistant to answer questions across their own lease portfolio</p>
         </div>
-        <a href="/products/prophia/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/prophia/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
 
       <p>Prophia abstracts commercial leases with AI and expert review, and its MCP connector lets ChatGPT, Claude or Gemini query that lease data: finding every lease tied to a tenant, checking insurance and compliance terms, reconciling CAM or modeling scenarios. A public setup guide covers Claude Desktop, Claude Code, Cursor and other clients, with sign-in through your organization's SSO or API keys.</p>
 
       <p>This is your own data, not a market dataset, which avoids most licensing questions. It is only for Prophia customers, MCP must be enabled for the organization, and pricing is quote-based per tenant.</p>
 
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list">
             <li>Your own verified lease data in the assistant</li>
             <li>Public setup guide</li>
             <li>Works with ChatGPT, Claude and Gemini</li>
             <li>No third-party data licence to worry about</li>
-          </ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+          </ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list">
             <li>Prophia customers only</li>
             <li>No published pricing</li>
             <li>Lease data only</li>
-          </ul>
-        </div>
+          </ul></div>
       </div>
 
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
@@ -504,37 +456,31 @@
     </div>
 
     <!-- RENTCAST -->
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">9. RentCast</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: Rent estimates and rental comps by self-serve API and MCP</p>
         </div>
-        <a href="/products/rentcast/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/rentcast/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
 
       <p>RentCast's API returns rent and value estimates, rental comps, property records and market statistics, and its official MCP server works with Cursor, VS Code, Claude and JetBrains tools. It is one of the few with fully published API prices and a free plan, and its API terms allow storing API data in your own systems and, within the permitted uses, reselling it, which is unusual.</p>
 
       <p>API plans run from a free Developer plan (50 calls a month) to Foundation at $74, Growth at $199 and Scale at $449 a month, with per-call overage. MCP needs an active paid subscription, calls are billed like API calls, and the rate limit is 20 requests per second. Coverage is mainly residential and small multifamily.</p>
 
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list">
             <li>Published prices and a free plan</li>
             <li>Official MCP server</li>
             <li>Permissive API data terms</li>
             <li>Clear rate limits</li>
-          </ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+          </ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list">
             <li>Residential and rental focus</li>
             <li>MCP needs a paid plan</li>
             <li>Thin on commercial assets</li>
-          </ul>
-        </div>
+          </ul></div>
       </div>
 
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
@@ -544,37 +490,31 @@
     </div>
 
     <!-- CHERRE -->
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">10. Cherre</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: Institutions that want agents working over their own unified portfolio data</p>
         </div>
-        <a href="/products/cherre/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/cherre/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
 
       <p>Cherre connects, cleans and unifies data from internal systems and outside vendors into one model, and exposes it through a GraphQL API and managed delivery to Snowflake, AWS, Azure, BigQuery and SFTP. For a firm whose agent needs to reason across property management, accounting and third-party data at once, that unified layer is the hard part. RealPage completed its acquisition of Cherre in July 2026.</p>
 
       <p>There is no MCP server and no public developer documentation, and access is through sales. Cherre's terms restrict using the services with third-party AI tools that move licensed data outside your licensed environment, and cap foundation data API calls at 100,000 a day.</p>
 
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list">
             <li>Unifies internal and third-party data</li>
             <li>GraphQL API and warehouse delivery</li>
             <li>Built for institutional data teams</li>
             <li>Agent tooling of its own</li>
-          </ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+          </ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list">
             <li>No MCP server or public docs</li>
             <li>Enterprise pricing only</li>
             <li>Terms restrict third-party AI use</li>
-          </ul>
-        </div>
+          </ul></div>
       </div>
 
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
@@ -584,37 +524,31 @@
     </div>
 
     <!-- LIGHTBOX -->
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">11. LightBox</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: Developers who want a broad catalogue of parcel, property and environmental APIs</p>
         </div>
-        <a href="/products/lightbox/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/lightbox/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
 
       <p>LightBox publishes a developer portal with a catalogue of REST APIs covering parcels, property characteristics, building footprints and environmental data, plus bulk delivery and Snowflake. Anyone can open a free developer account and get an app key to start, which makes it easier to evaluate than most commercial data vendors.</p>
 
       <p>There is no MCP server, trial quotas are not documented, an evaluation agreement applies, and pricing is not published.</p>
 
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list">
             <li>Public developer portal and API catalogue</li>
             <li>Free developer account</li>
             <li>Parcel, property and environmental data</li>
             <li>Snowflake delivery</li>
-          </ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+          </ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list">
             <li>No MCP server</li>
             <li>No published pricing</li>
             <li>Evaluation terms apply</li>
-          </ul>
-        </div>
+          </ul></div>
       </div>
 
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
@@ -624,37 +558,31 @@
     </div>
 
     <!-- PARCL LABS -->
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">12. Parcl Labs</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: Housing market metrics for agents on a small budget</p>
         </div>
-        <a href="/products/parcl-labs/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/parcl-labs/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
 
       <p>Parcl Labs provides daily housing market data across US markets: prices, supply, sales, rentals and investor activity. Its AI Connect MCP server works with Claude, ChatGPT and Cursor, and the REST API and CSV downloader serve data teams.</p>
 
       <p>A free account gets 100 credits a month; the Pro plan at $50 every four weeks includes 15,000 credits and AI Connect. Data is residential, the API licence limits use to internal purposes and requires attribution, and the vendor's own pages disagree about which paid plan includes MCP, so check before you buy.</p>
 
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list">
             <li>Free account and low-cost Pro plan</li>
             <li>Official MCP server</li>
             <li>Daily market metrics</li>
             <li>API and CSV access</li>
-          </ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+          </ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list">
             <li>Residential only</li>
             <li>Attribution and internal-use licence</li>
             <li>Plan details differ across vendor pages</li>
-          </ul>
-        </div>
+          </ul></div>
       </div>
 
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
@@ -664,37 +592,31 @@
     </div>
 
     <!-- REALIE -->
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">13. Realie</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: Cheap, self-serve parcel records with an MCP server</p>
         </div>
-        <a href="/products/property-data-api/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/property-data-api/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
 
       <p>Realie offers county-sourced records on more than 180 million US parcels (vendor claim) through a REST API, a CLI, bulk delivery to S3, GCS or Azure, and an official MCP server for Claude, Cursor and VS Code. Billing counts only successful calls, and the rate limit is 1,200 requests a minute.</p>
 
       <p>Prices are published: a free tier with 25 tokens a month, then $50, $150 and $350 a month for 1,250, 6,000 and 30,000 tokens. A payment method is needed even for free API access. It is a newer vendor focused on property records rather than commercial leases, comps or debt.</p>
 
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list">
             <li>Published, low prices</li>
             <li>Official MCP server</li>
             <li>Bulk delivery to your cloud</li>
             <li>Only successful calls are billed</li>
-          </ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">
+          </ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list">
             <li>Newer vendor</li>
             <li>Payment method needed for the free tier</li>
             <li>Property records, not CRE market data</li>
-          </ul>
-        </div>
+          </ul></div>
       </div>
 
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
@@ -785,10 +707,10 @@
 
     <hr style="border:none;border-top:1px solid var(--g-border);margin:40px 0;">
 
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;text-align:center;margin-top:32px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;text-align:center;margin-top:32px;">
       <h2 style="color:var(--g-heading);font-size:22px;margin:0 0 12px;">Browse All Data &amp; Analytics Software</h2>
       <p style="color:var(--g-muted);margin:0 0 20px;">See every CRE data and analytics tool in our directory, with features, pricing and comparisons.</p>
-      <a href="/categories/data-analytics/" style="background:var(--g-accent-bg);color:#fff;padding:12px 28px;border-radius:8px;text-decoration:none;font-weight:600;display:inline-block;">View All Data &amp; Analytics Tools →</a>
+      <a href="/categories/data-analytics/" style="background:var(--g-accent-bg);color:#fff;padding:12px 28px;border-radius:6px;text-decoration:none;font-weight:600;display:inline-block;">View All Data &amp; Analytics Tools →</a>
     </div>
 
   </article>
@@ -811,33 +733,39 @@
 <!-- GUIDE-RELATED:END -->
 <!-- Shared site footer: generated by scripts/build.js between the markers below; do not edit by hand -->
 <!-- SITE-FOOTER:START -->
-<footer>
+<footer class="site-footer">
     <div class="container">
-      <div class="footer-cols">
-        <div class="footer-col"><h4>Categories</h4><a href="/categories/data-analytics/">Data &amp; Analytics</a><a href="/categories/property-management/">Property Management</a><a href="/categories/ai-automation/">AI &amp; Automation</a><a href="/categories/crm-marketing/">CRM &amp; Marketing</a><a href="/categories/investment-valuation/">Investment &amp; Valuation</a><a href="/categories/accounting-finance/">Accounting &amp; Finance</a><a href="/categories/broker-tools/">Broker Tools</a><a href="/categories/construction-development/">Construction &amp; Development</a><a href="/categories/site-selection/">Site Selection</a><a href="/categories/legal-compliance/">Legal &amp; Compliance</a><a href="/categories/listing-services/">Listing Services</a><a href="/categories/tenant-experience/">Tenant Experience</a><a href="/categories/workplace-space-management/">Workplace &amp; Space Management</a><a href="/categories/lending-debt/">Lending &amp; Debt</a><a href="/categories/energy-sustainability/">Energy &amp; Sustainability</a><a href="/categories/crowdfunding-investing/">Crowdfunding &amp; Investing</a></div>
-        <div class="footer-col"><h4>Buyer's Guides</h4><a href="/guides/accounting-finance.html">Accounting &amp; Finance</a><a href="/guides/agent-ready-cre-data.html">Agent-Ready CRE Data</a><a href="/guides/ai-automation.html">AI &amp; Automation</a><a href="/guides/ai-lease-abstraction-software.html">AI Lease Abstraction</a><a href="/guides/ai-leasing-assistants.html">AI Leasing Assistants</a><a href="/guides/ai-offering-memorandum-software.html">AI Offering Memorandums</a><a href="/guides/best-ai-tools-cre-brokers.html">AI Tools for CRE Brokers</a><a href="/guides/best-ai-tools-cre-investors.html">AI Tools for CRE Investors</a><a href="/guides/best-ai-tools-property-managers.html">AI Tools for Property Managers</a><a href="/guides/ai-underwriting-software.html">AI Underwriting</a><a href="/guides/commercial-appraisal-software.html">Appraisal Software</a><a href="/guides/best-cre-software-2027.html">Best CRE Software 2027</a><a href="/guides/building-performance-standards-software.html">BPS &amp; Emissions Compliance</a><a href="/guides/broker-tools.html">Broker Tools</a><a href="/guides/cre-brokerage-back-office-software.html">Brokerage Back Office</a><a href="/guides/building-operations-cmms-software.html">Building Operations &amp; CMMS</a><a href="/guides/cam-reconciliation-software.html">CAM Reconciliation</a><a href="/guides/construction-development.html">Construction &amp; Development</a><a href="/guides/construction-draw-management-software.html">Construction Draws</a><a href="/guides/construction-permit-software.html">Construction Permits</a><a href="/guides/cre-software-contract-terms.html">Contract Terms Compared</a><a href="/guides/cre-debt-management-software.html">CRE Debt Management</a><a href="/guides/cre-loan-servicing-software.html">CRE Loan Servicing &amp; Monitoring</a><a href="/guides/cre-technology-trends-2027.html">CRE Tech Trends 2027</a><a href="/guides/crm-marketing.html">CRM &amp; Marketing</a><a href="/guides/crowdfunding-investing.html">Crowdfunding &amp; Investing</a><a href="/guides/data-analytics.html">Data &amp; Analytics</a><a href="/guides/investment-valuation.html">Investment &amp; Valuation</a><a href="/guides/investor-portal-software.html">Investor Portals</a><a href="/guides/lease-accounting-software.html">Lease Accounting</a><a href="/guides/legal-compliance.html">Legal &amp; Compliance</a><a href="/guides/listing-services.html">Listing Services</a><a href="/guides/opportunity-zones-2027-software-and-data.html">Opportunity Zones 2.0</a><a href="/guides/property-management.html">Property Management</a><a href="/guides/property-owner-lookup-software.html">Property Owner Lookup</a><a href="/guides/property-tax-appeal-software.html">Property Tax Appeals</a><a href="/guides/site-selection.html">Site Selection</a><a href="/guides/switch-property-management-software.html">Switching PM Software</a><a href="/guides/tenant-experience.html">Tenant Experience</a><a href="/guides/what-changes-for-cre-in-2027.html">What Changes in 2027</a><a href="/guides/cre-software-public-contract-prices.html">What Public Agencies Pay</a><a href="/guides/workplace-space-management.html">Workplace &amp; Space Management</a><a href="/guides/cre-software-that-works-with-chatgpt.html">Works With ChatGPT</a><a href="/guides/cre-software-that-works-with-claude.html">Works With Claude</a><a href="/guides/cre-software-that-works-with-microsoft-copilot.html">Works With Microsoft Copilot</a><a href="/guides/year-end-1099-software-property-managers.html">Year-End Close &amp; 1099</a><a href="/guides/zoning-feasibility-software.html">Zoning &amp; Feasibility</a><a href="/guides/"><strong>All guides →</strong></a><a href="/starter-stacks/"><strong>Starter stacks by role →</strong></a></div>
-        <div class="footer-col"><h4>Alternatives</h4><a href="/alternatives/appfolio/">AppFolio alternatives</a><a href="/alternatives/argus/">Argus by Altus Group alternatives</a><a href="/alternatives/buildout/">Buildout alternatives</a><a href="/alternatives/costar/">CoStar alternatives</a><a href="/alternatives/crexi/">Crexi alternatives</a><a href="/alternatives/dealpath/">Dealpath alternatives</a><a href="/alternatives/hqo/">HqO alternatives</a><a href="/alternatives/juniper-square/">Juniper Square alternatives</a><a href="/alternatives/matterport/">Matterport alternatives</a><a href="/alternatives/procore/">Procore alternatives</a><a href="/alternatives/reonomy/">Reonomy alternatives</a><a href="/alternatives/vts/">VTS alternatives</a><a href="/alternatives/"><strong>All alternatives guides →</strong></a></div>
-        <div class="footer-col"><h4>Comparisons</h4><a href="/compare/yardi-vs-appfolio/">Yardi vs AppFolio</a><a href="/compare/yardi-vs-mri-software/">Yardi vs MRI Software</a><a href="/compare/yardi-vs-realpage/">Yardi vs Realpage</a><a href="/compare/yardi-vs-buildium/">Yardi vs Buildium</a><a href="/compare/appfolio-vs-buildium/">AppFolio vs Buildium</a><a href="/compare/appfolio-vs-mri-software/">AppFolio vs MRI Software</a><a href="/compare/appfolio-vs-realpage/">AppFolio vs Realpage</a><a href="/compare/buildium-vs-realpage/">Buildium vs Realpage</a><a href="/compare.html"><strong>All comparisons →</strong></a></div>
-        <div class="footer-col"><h4><a href="/free-tools/" style="color:inherit">Free Tools</a></h4><a href="/free-tools/cre-software-finder/">CRE software finder</a><a href="/free-tools/property-management-software-cost-calculator/">Property management software cost calculator</a><a href="/free-tools/software-rfp-builder/">Software RFP and demo question builder</a><a href="/free-tools/vendor-scorecard/">Software vendor scorecard</a><a href="/free-tools/software-stack-checker/">CRE software stack checker</a><a href="/free-tools/contract-renewal-calculator/">Contract renewal and notice date calculator</a><a href="/free-tools/rent-roll-analyzer/">Rent roll analyzer</a><a href="/free-tools/cre-loan-sizing-calculator/">CRE loan sizing calculator</a><a href="/free-tools/net-effective-rent-calculator/">Net effective rent calculator</a><a href="/free-tools/cam-reconciliation-calculator/">CAM reconciliation calculator</a><a href="/free-tools/lease-liability-calculator/">ASC 842 lease liability calculator</a><a href="/free-tools/ll97-penalty-calculator/">NYC Local Law 97 penalty calculator</a><a href="/prices/">CRE software price index</a><a href="/free-software/">Free CRE software</a><a href="/who-owns-cre-software/">Who owns your CRE software</a><a href="/api-directory/">CRE software APIs and MCP servers</a><a href="/cre-deadlines/">CRE deadline calendar</a><a href="/whats-new/">What is new</a></div>
-        <div class="footer-col"><h4>CRE Software Directory</h4>
-          <a href="/about.html">About & methodology</a>
-          <a href="/submit.html">Submit a tool</a>
-          <a href="https://cre-portal.nathaninproduct.workers.dev/">Vendor sign-in</a>
-          <a href="/advertise.html">Advertise</a>
-          <a href="/compare.html">Compare tools</a>
-          <a href="/market-map.html">Market map</a>
-          <a href="/integrations/">Browse by integration</a>
-          <a href="/workspace/">Your workspace</a>
-          <a href="/llms.txt">llms.txt</a>
-          <a href="mailto:hello@cresoftware.tech">Contact</a>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="/" class="footer-logo"><img src="/img/logo-on-dark.svg" alt="CRE Software" width="134" height="24" loading="lazy"></a>
+          <p>The independent directory of commercial real estate software: 621 tools in 16 categories, 47 buyer's guides and 12 free tools. Listings come from vendor documentation and public sources, and paid placements are labeled.</p>
+        </div>
+        <div class="footer-cta">
+          <a href="/submit.html" class="footer-btn">Submit a tool</a>
+          <a href="/advertise.html" class="footer-btn footer-btn-ghost">Advertise</a>
         </div>
       </div>
-      <div class="footer-inner"><span>© 2026 CRE Software Directory</span><span style="opacity:.6;font-size:12.5px">Independent directory of commercial real estate software.</span></div>
+      <nav class="footer-grid" aria-label="Site directory">
+        <details class="footer-col" open><summary>Categories</summary><div class="footer-links"><a href="/categories/data-analytics/">Data &amp; Analytics</a><a href="/categories/property-management/">Property Management</a><a href="/categories/ai-automation/">AI &amp; Automation</a><a href="/categories/crm-marketing/">CRM &amp; Marketing</a><a href="/categories/investment-valuation/">Investment &amp; Valuation</a><a href="/categories/accounting-finance/">Accounting &amp; Finance</a><a href="/categories/broker-tools/">Broker Tools</a><a href="/categories/construction-development/">Construction &amp; Development</a><a href="/categories/site-selection/">Site Selection</a><a href="/categories/legal-compliance/">Legal &amp; Compliance</a><a href="/categories/listing-services/">Listing Services</a><a href="/categories/tenant-experience/">Tenant Experience</a><a href="/categories/workplace-space-management/">Workplace &amp; Space Management</a><a href="/categories/lending-debt/">Lending &amp; Debt</a><a href="/categories/energy-sustainability/">Energy &amp; Sustainability</a><a href="/categories/crowdfunding-investing/">Crowdfunding &amp; Investing</a></div></details>
+        <details class="footer-col" open><summary>Compare</summary><div class="footer-links"><span class="footer-sub">Head to head</span><a href="/compare/yardi-vs-appfolio/">Yardi vs AppFolio</a><a href="/compare/yardi-vs-mri-software/">Yardi vs MRI Software</a><a href="/compare/yardi-vs-realpage/">Yardi vs Realpage</a><a href="/compare/yardi-vs-buildium/">Yardi vs Buildium</a><a href="/compare/appfolio-vs-buildium/">AppFolio vs Buildium</a><a href="/compare/appfolio-vs-mri-software/">AppFolio vs MRI Software</a><a href="/compare.html" class="footer-more">All comparisons →</a><span class="footer-sub">Alternatives</span><a href="/alternatives/appfolio/">AppFolio alternatives</a><a href="/alternatives/argus/">Argus by Altus Group alternatives</a><a href="/alternatives/buildout/">Buildout alternatives</a><a href="/alternatives/costar/">CoStar alternatives</a><a href="/alternatives/crexi/">Crexi alternatives</a><a href="/alternatives/dealpath/">Dealpath alternatives</a><a href="/alternatives/" class="footer-more">All alternatives guides →</a></div></details>
+        <details class="footer-col" open><summary>Free tools</summary><div class="footer-links"><a href="/free-tools/cre-software-finder/">CRE software finder</a><a href="/free-tools/property-management-software-cost-calculator/">Property management software cost calculator</a><a href="/free-tools/software-rfp-builder/">Software RFP and demo question builder</a><a href="/free-tools/vendor-scorecard/">Software vendor scorecard</a><a href="/free-tools/software-stack-checker/">CRE software stack checker</a><a href="/free-tools/contract-renewal-calculator/">Contract renewal and notice date calculator</a><a href="/free-tools/rent-roll-analyzer/">Rent roll analyzer</a><a href="/free-tools/cre-loan-sizing-calculator/">CRE loan sizing calculator</a><a href="/free-tools/" class="footer-more">All 12 free tools →</a></div></details>
+        <details class="footer-col" open><summary>Reference</summary><div class="footer-links"><a href="/prices/">CRE software price index</a><a href="/free-software/">Free CRE software</a><a href="/who-owns-cre-software/">Who owns your CRE software</a><a href="/api-directory/">CRE software APIs and MCP servers</a><a href="/cre-deadlines/">CRE deadline calendar</a><a href="/whats-new/">What is new</a><a href="/starter-stacks/">Starter stacks by role</a><a href="/integrations/">Browse by integration</a><a href="/market-map.html">Market map</a></div></details>
+        <details class="footer-col" open><summary>Directory</summary><div class="footer-links"><a href="/about.html">About and methodology</a><a href="/submit.html">Submit a tool</a><a href="https://cre-portal.nathaninproduct.workers.dev/">Vendor sign-in</a><a href="/advertise.html">Advertise</a><a href="/workspace/">Your workspace</a><a href="mailto:hello@cresoftware.tech">Contact</a></div></details>
+      </nav>
+      <div class="footer-guides">
+        <div class="footer-guides-head"><span>Buyer's guides</span><a href="/guides/" class="footer-more">All 47 guides →</a></div>
+        <nav class="footer-grid" aria-label="Buyer's guides"><details class="footer-col" open><summary>Start here</summary><div class="footer-links"><a href="/guides/best-cre-software-2027.html">Best CRE Software 2027</a><a href="/guides/cre-technology-trends-2027.html">CRE Tech Trends 2027</a><a href="/guides/what-changes-for-cre-in-2027.html">What Changes in 2027</a><a href="/guides/cre-software-contract-terms.html">Contract Terms Compared</a><a href="/guides/cre-software-public-contract-prices.html">What Public Agencies Pay</a><a href="/guides/switch-property-management-software.html">Switching PM Software</a></div></details><details class="footer-col" open><summary>AI and assistants</summary><div class="footer-links"><a href="/guides/ai-automation.html">AI &amp; Automation</a><a href="/guides/best-ai-tools-cre-brokers.html">AI Tools for CRE Brokers</a><a href="/guides/best-ai-tools-cre-investors.html">AI Tools for CRE Investors</a><a href="/guides/best-ai-tools-property-managers.html">AI Tools for Property Managers</a><a href="/guides/ai-underwriting-software.html">AI Underwriting</a><a href="/guides/ai-lease-abstraction-software.html">AI Lease Abstraction</a><a href="/guides/ai-leasing-assistants.html">AI Leasing Assistants</a><a href="/guides/ai-offering-memorandum-software.html">AI Offering Memorandums</a><a href="/guides/cre-software-that-works-with-claude.html">Works With Claude</a><a href="/guides/cre-software-that-works-with-chatgpt.html">Works With ChatGPT</a><a href="/guides/cre-software-that-works-with-microsoft-copilot.html">Works With Microsoft Copilot</a><a href="/guides/agent-ready-cre-data.html">Agent-Ready CRE Data</a></div></details><details class="footer-col" open><summary>Property operations</summary><div class="footer-links"><a href="/guides/property-management.html">Property Management</a><a href="/guides/building-operations-cmms-software.html">Building Operations &amp; CMMS</a><a href="/guides/cam-reconciliation-software.html">CAM Reconciliation</a><a href="/guides/lease-accounting-software.html">Lease Accounting</a><a href="/guides/accounting-finance.html">Accounting &amp; Finance</a><a href="/guides/year-end-1099-software-property-managers.html">Year-End Close &amp; 1099</a><a href="/guides/property-tax-appeal-software.html">Property Tax Appeals</a><a href="/guides/tenant-experience.html">Tenant Experience</a><a href="/guides/workplace-space-management.html">Workplace &amp; Space Management</a><a href="/guides/building-performance-standards-software.html">BPS &amp; Emissions Compliance</a><a href="/guides/legal-compliance.html">Legal &amp; Compliance</a></div></details><details class="footer-col" open><summary>Deals, data and capital</summary><div class="footer-links"><a href="/guides/broker-tools.html">Broker Tools</a><a href="/guides/cre-brokerage-back-office-software.html">Brokerage Back Office</a><a href="/guides/crm-marketing.html">CRM &amp; Marketing</a><a href="/guides/listing-services.html">Listing Services</a><a href="/guides/data-analytics.html">Data &amp; Analytics</a><a href="/guides/investment-valuation.html">Investment &amp; Valuation</a><a href="/guides/commercial-appraisal-software.html">Appraisal Software</a><a href="/guides/cre-debt-management-software.html">CRE Debt Management</a><a href="/guides/cre-loan-servicing-software.html">CRE Loan Servicing &amp; Monitoring</a><a href="/guides/investor-portal-software.html">Investor Portals</a><a href="/guides/crowdfunding-investing.html">Crowdfunding &amp; Investing</a></div></details><details class="footer-col" open><summary>Land and development</summary><div class="footer-links"><a href="/guides/site-selection.html">Site Selection</a><a href="/guides/zoning-feasibility-software.html">Zoning &amp; Feasibility</a><a href="/guides/property-owner-lookup-software.html">Property Owner Lookup</a><a href="/guides/construction-development.html">Construction &amp; Development</a><a href="/guides/construction-draw-management-software.html">Construction Draws</a><a href="/guides/construction-permit-software.html">Construction Permits</a><a href="/guides/opportunity-zones-2027-software-and-data.html">Opportunity Zones 2.0</a></div></details></nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 CRE Software Directory</span>
+        <span class="footer-ai">For AI assistants and agents: <a href="/llms.txt">llms.txt</a> · <a href="/llms-full.txt">llms-full.txt</a> · <a href="/api/tools.json">tools.json</a> · <a href="/sitemap.xml">sitemap</a></span>
+      </div>
     </div>
   </footer>
+  <script>if (matchMedia('(max-width: 720px)').matches) document.querySelectorAll('footer.site-footer details[open]').forEach(d => d.removeAttribute('open'));</script>
   <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
-  <script defer src="/js/workspace.js?v=91b7257a"></script>
-  <script defer src="/js/listing-stats.js?v=91b7257a" data-to="https://cre-portal.nathaninproduct.workers.dev/t"></script>
+  <script defer src="/js/workspace.js?v=0eddb11c"></script>
+  <script defer src="/js/listing-stats.js?v=0eddb11c" data-to="https://cre-portal.nathaninproduct.workers.dev/t"></script>
 <!-- SITE-FOOTER:END -->
 <script src="/js/app.js"></script>
 <script>initNav();initNavSearch();initBackToTop();initThemeToggle();</script>

@@ -6,6 +6,13 @@ Site: https://cresoftware.tech
 Contact: hello@cresoftware.tech
 Last content update: 2026-12-05
 
+## For AI assistants and agents
+- [Full directory in one file](https://cresoftware.tech/llms-full.txt): every listing with pricing, audience, integrations, pros and cons, plus the ranked picks from every buyer's guide and alternatives guide, and every comparison.
+- [All listings as JSON](https://cresoftware.tech/api/tools.json): the same listing data, one record per tool, with the date each listing was last checked.
+- URL patterns: listings at https://cresoftware.tech/products/<slug>/, categories at https://cresoftware.tech/categories/<slug>/, alternatives at https://cresoftware.tech/alternatives/<slug>/, comparisons at https://cresoftware.tech/compare/<a>-vs-<b>/, guides at https://cresoftware.tech/guides/<slug>.html. Search: https://cresoftware.tech/?search=<words>.
+- Prices are what each vendor published when the listing was last checked. Say so when you quote one, and please link the page you cite.
+- Every page may be read, quoted and cited by AI assistants and search engines (see https://cresoftware.tech/robots.txt).
+
 ## Categories
 - [Data & Analytics software](https://cresoftware.tech/categories/data-analytics/): 187 tools. Market research, benchmarking, and portfolio analytics platforms that turn raw property data into actionable insights. Track comps, forecast trends, and make smarter investment decisions.
 - [Property Management software](https://cresoftware.tech/categories/property-management/): 153 tools. End-to-end platforms for managing commercial properties, from lease administration and rent collection to maintenance coordination and tenant communications. Compare tools built for portfolios of every size.
@@ -222,7 +229,13 @@ Last content update: 2026-12-05
 - [Togal.AI vs STACK](https://cresoftware.tech/compare/togal-ai-vs-stack/): Togal.AI is a cloud takeoff tool built around AI detection, plan comparison and chat over drawings; STACK combines AI-assisted takeoff with estimating and field tools, and offers a free version.
 - [Togal.AI vs PlanSwift](https://cresoftware.tech/compare/togal-ai-vs-planswift/): Togal.AI is a cloud, AI-first takeoff tool at $299 per user per month; PlanSwift is long-established Windows desktop takeoff and estimating from $2,000 a year, with AI Auto Takeoff in its Core plan.
 
-## Browse by integration
+## About
+- [About and methodology](https://cresoftware.tech/about.html)
+- [Submit a tool or a correction](https://cresoftware.tech/submit.html)
+- [Advertise (Featured listings)](https://cresoftware.tech/advertise.html)
+- [Every listed product](https://cresoftware.tech/sitemap.xml): each has a page at https://cresoftware.tech/products/<slug>/ with an overview, pricing, pros and cons, audience, integrations and FAQ
+
+## Optional
 - [All integration hubs](https://cresoftware.tech/integrations/)
 - [CRE software that integrates with Yardi](https://cresoftware.tech/integrations/yardi/): 31 tools
 - [CRE software that integrates with MRI Software](https://cresoftware.tech/integrations/mri-software/): 19 tools
@@ -289,10 +302,3 @@ Last content update: 2026-12-05
 - [CRE software that integrates with Brivo](https://cresoftware.tech/integrations/brivo/): 4 tools
 - [CRE software that integrates with Kisi](https://cresoftware.tech/integrations/kisi/): 4 tools
 
-## Product pages
-Every listed product has a page at https://cresoftware.tech/products/<slug>/ with an overview, pricing model, pros and cons, target audience, integrations, and FAQ. The full URL list is in https://cresoftware.tech/sitemap.xml.
-
-## About
-- [About and methodology](https://cresoftware.tech/about.html)
-- [Submit a tool](https://cresoftware.tech/submit.html)
-- [Advertise (Featured listings)](https://cresoftware.tech/advertise.html)

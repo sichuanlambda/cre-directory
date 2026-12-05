@@ -28,6 +28,8 @@ This regenerates:
 - `integrations/<hub>/index.html` + `integrations/index.html` — integration hubs
 - `sitemap.xml` — real URLs with lastmod
 - `llms.txt` — site map for AI assistants and answer engines
+- `llms-full.txt` — every listing, guide pick, alternatives ranking and comparison in one Markdown file for AI assistants
+- `api/tools.json` — every published listing as JSON (pricing, audience, features, integrations, pros and cons, last checked date)
 - Blocks inside hand-maintained pages between marker comments (`SITE-FOOTER`, `HOME-COMPARISONS`, `HOME-ALTERNATIVES`, `POPULAR-COMPARISONS`, `GUIDE-RELATED`). Never edit between markers; the build overwrites them.
 
 `data/lastmod.json` stores a content hash per URL. A page's sitemap `lastmod` (and the visible "Updated" date on editorial pages) only moves when the content between the nav and the footer changes, so leave that file alone and commit it with the rest of the build output.
@@ -40,7 +42,7 @@ Commit the regenerated output along with the data change.
 
 ## Guides written as data
 
-`data/guides/<slug>.json` becomes `guides/<slug>.html` (`scripts/pages/json-guides.js`). The file holds the TL;DR, sections, ranked picks, FAQ, method and numbered sources. Text uses `**bold**`, `[label](url)` and `[^3]` for a citation. `photo` names an existing key in `data/photos.json`. The guide is registered, linked in the footer, sitemap and llms.txt, and ranked picks feed the Top badges. Check one with `node scripts/check-guides.js <slug>`. Rank only tools whose own pages could be read, cite every fact, and publish no price the vendor does not publish.
+`data/guides/<slug>.json` becomes `guides/<slug>.html` (`scripts/pages/json-guides.js`). The file holds the TL;DR, sections, ranked picks, FAQ, method and numbered sources. Text uses `**bold**`, `[label](url)` and `[^3]` for a citation. `photo` names an existing key in `data/photos.json`. The guide is registered, linked in the footer (in its `FOOTER_GUIDE_GROUPS` group in `scripts/build.js`, or its category's group if it is not listed), sitemap and llms.txt, and ranked picks feed the Top badges. Check one with `node scripts/check-guides.js <slug>`. Rank only tools whose own pages could be read, cite every fact, and publish no price the vendor does not publish.
 
 ## Free tools
 

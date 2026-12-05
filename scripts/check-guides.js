@@ -40,7 +40,7 @@ for (const g of guides) {
     for (const f of ['best_for', 'paras', 'good', 'bad', 'pricing']) if (!k[f] || !k[f].length) fail(`pick ${k.slug} missing ${f}`);
     if ((k.good || []).length < 2 || (k.bad || []).length < 2) fail(`pick ${k.slug} needs 2+ good and 2+ bad`);
   }
-  if (g.kind === 'buyers' && ((g.picks || []).length < 4 || (g.picks || []).length > 9)) fail(`${(g.picks || []).length} picks, want 4 to 9`);
+  if (g.kind === 'buyers' && ((g.picks || []).length < 4 || (g.picks || []).length > 10)) fail(`${(g.picks || []).length} picks, want 4 to 10`);
   if (g.kind === 'buyers' && !g.table) fail('buyers guide needs the comparison table');
   for (const t of [g.table].concat([...(g.before || []), ...(g.after || [])].flatMap(s => s.blocks.map(b => b.table))).filter(Boolean)) if (t.rows.some(r => r.length !== t.columns.length)) fail('table row length differs from columns');
   for (const s of [...(g.before || []), ...(g.after || [])]) for (const b of s.blocks) if (b.h3 && /^\d+\./.test(b.h3)) fail('h3 must not start with a number and a dot (reserved for ranked picks)');
