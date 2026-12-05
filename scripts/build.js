@@ -20,6 +20,9 @@ const BASE = 'https://cresoftware.tech';
 // bump ships together with a real refresh; also update the hand-written guides and seo_titles.
 const YEAR = 2027;
 const COPYRIGHT_YEAR = new Date().getFullYear();
+// Badges carry the calendar year they are handed out in, never the edition year ahead of it. The images
+// are rebuilt with every build, so a vendor's badge moves to the new year on its own in January.
+const BADGE_YEAR = new Date().getUTCFullYear();
 const TODAY = new Date().toISOString().slice(0, 10);
 
 // Listings marked unverifiable (dead/parked domains, unconfirmable products)
@@ -548,10 +551,10 @@ function renderProductPage(product) {
   const outRel = product.affiliate_url ? 'sponsored noopener' : 'noopener';
 
   const badges = [];
-  if (pricing.free_trial) badges.push('<span class="badge-hero badge-hero-free">Free Trial</span>');
-  if (pricing.free_tier) badges.push('<span class="badge-hero badge-hero-free">Free Tier</span>');
-  if (product.is_verified) badges.push('<span class="badge-hero badge-hero-verified">✓ Verified</span>');
-  if (product.is_featured) badges.push('<span class="badge-hero badge-hero-top">⭐ Featured</span>');
+  if (pricing.free_trial) badges.push('<span class="badge-hero badge-hero-free">Free trial</span>');
+  if (pricing.free_tier) badges.push('<span class="badge-hero badge-hero-free">Free tier</span>');
+  if (product.is_verified) badges.push('<span class="badge-hero badge-hero-verified"><svg class="pi" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.2l1.6 1.2 2-.1.6 1.9 1.6 1.2-.6 1.9.6 1.9-1.6 1.2-.6 1.9-2-.1L8 14.8l-1.6-1.2-2 .1-.6-1.9-1.6-1.2.6-1.9-.6-1.9 1.6-1.2.6-1.9 2 .1z"/><path fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5.4 8.2l1.8 1.8 3.4-3.6"/></svg>Verified</span>');
+  if (product.is_featured) badges.push('<span class="badge-hero badge-hero-top"><i class="pd" aria-hidden="true"></i>Featured</span>');
 
   // Ratings from the old enrichment runs have no verifiable source; until the
   // directory has a real review source, neither stars nor aggregateRating ship.
@@ -775,6 +778,7 @@ function renderProductPage(product) {
       </div>
 
       <div class="product-hero">
+       <div class="ph-main">
         <div class="logo-large">${logoHTML(product, 64, false)}</div>
         <div class="hero-content">
           <h1>${esc(product.title)}</h1>
@@ -791,10 +795,11 @@ function renderProductPage(product) {
             <a href="/compare.html" class="cta-btn cta-btn-outline">Compare</a>`}
           </div>
         </div>
-      </div>
-
-      <div class="stats-bar">
-        ${statsItems.map(s => `<div class="stat-item"><div class="stat-label">${esc(s.label)}</div><div class="stat-value">${esc(s.value)}</div></div>`).join('')}
+        ${heroAwards(product)}
+       </div>
+       <div class="stats-bar">
+        ${statsItems.map(s => `<div class="stat-item"><div class="stat-label">${esc(s.label)}</div><div class="stat-value" title="${esc(s.value)}">${esc(s.value)}</div></div>`).join('')}
+       </div>
       </div>
 
       <div class="description-section" id="sec-overview">
@@ -825,9 +830,9 @@ function renderProductPage(product) {
         <summary style="cursor:pointer;opacity:.7;">Work at ${esc(product.title)}? Get your badge${topPlacement(product) ? 's' : ''}</summary>
         <div style="margin:12px 0 0;padding:14px 16px;border:1px dashed rgba(128,128,160,.4);border-radius:10px;">
           <p style="margin:0 0 10px;">Add a badge to your website. It links straight to this listing.</p>
-          ${productBadges(product).map(b => `<p style="margin:0 0 6px;"><img src="/badges/${b.file}" alt="${esc(b.alt)}" width="${b.w}" height="${BADGE_H}"></p>
+          ${productBadges(product).map(b => `<p style="margin:0 0 6px;display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;"><img src="/badges/${b.seal.file}" alt="${esc(b.alt)}" width="${SEAL_W}" height="${SEAL_H}"><img src="/badges/${b.file}" alt="${esc(b.alt)}" width="${b.w}" height="${BADGE_H}"></p>
           ${b.top ? `<p style="margin:0 0 6px;font-size:13px;">Ranked #${b.top.rank} of ${b.top.total} in the <a href="/guides/${b.top.guide}.html">${esc(b.top.name)} guide</a>.</p>` : ''}
-          <pre style="overflow-x:auto;background:rgba(128,128,160,.12);padding:10px 12px;border-radius:8px;font-size:12px;white-space:pre-wrap;word-break:break-all;margin:0 0 14px;">${esc(badgeSnippet(product, b))}</pre>`).join('\n          ')}
+          <pre style="overflow-x:auto;background:rgba(128,128,160,.12);padding:10px 12px;border-radius:8px;font-size:12px;white-space:pre-wrap;word-break:break-all;margin:0 0 14px;">${esc(sealSnippet(product, b))}\n\n${esc(badgeSnippet(product, b))}</pre>`).join('\n          ')}
           <p style="margin:0;font-size:13px;"><a href="/badges/?p=${slug}">How badges work</a> · <a href="/advertise.html">Featured placement</a></p>
         </div>
       </details>`}
@@ -1630,7 +1635,7 @@ function renderIntegrationsIndex(hubs) {
 }
 
 // ---------- listing badges ----------
-// Every listed product gets /badges/<slug>.svg ("Listed in <category>"). A product also unlocks one badge
+// Every listed product gets /badges/<slug>.svg (its category and the CRE Software name). A product also unlocks one badge
 // for each buyer's guide that ranks it: /badges/<slug>-top-<guide>.svg, saying No. 1, Top 3, Top 5 or
 // Top 10. /badges/<slug>-top.svg is always its strongest one. Ranks are read from the guides' numbered
 // picks, so a badge never claims more than a page does.
@@ -1682,25 +1687,97 @@ const HELV = (() => {
 })();
 const textWidth = (s, size, bold, spacing = 0) => [...s].reduce((w, c) => w + (HELV[bold ? 'bold' : 'regular'][c] || 600), 0) / 1000 * size + spacing * Math.max(0, s.length - 1);
 
-function badgeSVG({ kicker, top }) {
-  const kFs = 9.5, kSp = 0.6, font = 'font-family="Helvetica,Arial,sans-serif"';
+// Medal colours per tier: gold for No. 1, silver for Top 3, bronze for Top 5, blue for the rest.
+const TIER = {
+  1: { hi: '#fff1b8', mid: '#f7b733', lo: '#c27c06', ink: '#3b2500', text: '#ffd98a' },
+  3: { hi: '#ffffff', mid: '#cfd6e2', lo: '#8f9ab0', ink: '#1b2134', text: '#dfe5f0' },
+  5: { hi: '#ffd9bb', mid: '#d68b55', lo: '#94532a', ink: '#2c1406', text: '#f3c3a0' },
+  10: { hi: '#c3ceff', mid: '#6684ff', lo: '#3450d6', ink: '#ffffff', text: '#b3c1ff' },
+  listed: { hi: '#8fa5ff', mid: '#4f6ef7', lo: '#2f47b8', ink: '#ffffff', text: '#a9b4d6' },
+};
+const tierOf = top => (top ? TIER[top.tier] || TIER[10] : TIER.listed);
+const gradient = (id, c, x2 = 1, y2 = 1) => `<linearGradient id="${id}" x1="0" y1="0" x2="${x2}" y2="${y2}"><stop offset="0" stop-color="${c.hi}"/><stop offset=".55" stop-color="${c.mid}"/><stop offset="1" stop-color="${c.lo}"/></linearGradient>`;
+
+// The strip: 44px tall, sized to its text. A medal tab with a notch on the left, the guide and the
+// CRE Software name on the right, over a faint blueprint grid.
+function badgeSVG({ kicker, top, label }) {
+  const kFs = 9.5, kSp = 0.6, font = 'font-family="Helvetica,Arial,sans-serif"', c = tierOf(top);
   const scale = 11.4 / BRAND.cap, wW = BRAND.wordmark.w * scale, kW = Math.ceil(textWidth(kicker, kFs, true, kSp));
-  // Listed: the mark stands on its own at the left. Unlocked: the rank does, and the mark sits with the name.
-  const leftW = top ? 52 : 44, textX = leftW + (top ? 12 : 6), nameX = textX + (top ? 19 : 0), W = Math.ceil(textX + Math.max(kW, nameX - textX + wW) + 14);
-  const label = top ? `${tierText(top)}, ${kicker.toLowerCase()}, CRE Software` : `${kicker.toLowerCase()}, CRE Software`;
-  const gold = top && top.tier === 1, ink = gold ? '#1a1a2e' : '#ffffff';
+  // Both lines are centred in the dark panel: the guide or category on top, the CRE Software name under it.
+  const leftW = top ? 50 : 42, notch = 9, pad = 12, markW = top ? 19 : 0, nameW = markW + wW, inner = Math.max(kW, Math.ceil(nameW));
+  const x0 = leftW + notch + pad, W = Math.ceil(x0 + inner + pad), cx = x0 + inner / 2, nameX = cx - nameW / 2;
+  label = label || (top ? `${tierText(top)}, ${kicker.toLowerCase()}, CRE Software` : `${kicker.toLowerCase()}, CRE Software`);
+  const tab = `M0 0H${leftW}L${leftW + notch} ${BADGE_H / 2}L${leftW} ${BADGE_H}H0Z`;
   const left = top
-    ? `<path d="M8 0H${leftW}V${BADGE_H}H8A8 8 0 0 1 0 ${BADGE_H - 8}V8A8 8 0 0 1 8 0Z" fill="${gold ? '#f7b733' : '#4361ee'}"/>
-  <text x="${leftW / 2}" y="16" text-anchor="middle" ${font} font-size="9" font-weight="bold" letter-spacing="1" fill="${ink}">${gold ? 'NO.' : 'TOP'}</text>
-  <text x="${leftW / 2}" y="36" text-anchor="middle" ${font} font-size="21" font-weight="bold" fill="${ink}">${top.tier}</text>`
-    : `<g transform="translate(9,8) scale(0.4375)">${logoMark('#ffffff', '#6384ff')}</g>`;
+    ? `<text x="${leftW / 2 + 2}" y="16" text-anchor="middle" ${font} font-size="8.5" font-weight="bold" letter-spacing="1.2" fill="${c.ink}" fill-opacity=".8">${top.tier === 1 ? 'NO.' : 'TOP'}</text>
+  <text x="${leftW / 2 + 2}" y="36" text-anchor="middle" ${font} font-size="${top.tier >= 10 ? 19 : 21}" font-weight="bold" fill="${c.ink}">${top.tier}</text>`
+    : `<g transform="translate(9,8) scale(0.4375)">${logoMark('#ffffff', '#d6deff')}</g>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${BADGE_H}" viewBox="0 0 ${W} ${BADGE_H}" role="img" aria-label="${esc(label)}">
   <title>${esc(label)}</title>
-  <rect width="${W}" height="${BADGE_H}" rx="8" fill="#1a1a2e"/>
+  <defs>
+    <linearGradient id="cb-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232a52"/><stop offset="1" stop-color="#11142a"/></linearGradient>
+    ${gradient('cb-m', c)}
+    <pattern id="cb-g" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#ffffff" fill-opacity=".08"/></pattern>
+    <clipPath id="cb-c"><rect width="${W}" height="${BADGE_H}" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#cb-c)">
+    <rect width="${W}" height="${BADGE_H}" fill="url(#cb-bg)"/>
+    <rect x="${leftW}" width="${W - leftW}" height="${BADGE_H}" fill="url(#cb-g)"/>
+    <path d="${tab}" fill="url(#cb-m)"/>
+    <path d="M0 0H${Math.round(leftW * 0.62)}L${Math.round(leftW * 0.18)} ${BADGE_H}H0Z" fill="#ffffff" fill-opacity=".16"/>
+    <rect width="${W}" height="1" fill="#ffffff" fill-opacity=".14"/>
+  </g>
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${BADGE_H - 1}" rx="9.5" fill="none" stroke="${c.mid}" stroke-opacity=".55"/>
   ${left}
-  <rect x="0.5" y="0.5" width="${W - 1}" height="${BADGE_H - 1}" rx="7.5" fill="none" stroke="${gold ? '#f7b733' : '#4361ee'}" stroke-opacity="0.6"/>
-  <text x="${textX}" y="17" ${font} font-size="${kFs}" font-weight="bold" letter-spacing="${kSp}" fill="${gold ? '#ffd98a' : top ? '#a9b7ff' : '#a7adbf'}" textLength="${kW}" lengthAdjust="spacingAndGlyphs">${esc(kicker)}</text>
-  ${top ? `<g transform="translate(${textX - 1},23) scale(0.234)">${logoMark('#ffffff', '#6384ff')}</g>` : ''}<path transform="translate(${nameX},36) scale(${scale.toFixed(4)})" fill="#ffffff" d="${BRAND.wordmark.d}"/>
+  <text x="${cx.toFixed(1)}" y="17" text-anchor="middle" ${font} font-size="${kFs}" font-weight="bold" letter-spacing="${kSp}" fill="${c.text}" textLength="${kW}" lengthAdjust="spacingAndGlyphs">${esc(kicker)}</text>
+  ${top ? `<g transform="translate(${(nameX - 1).toFixed(1)},23) scale(0.234)">${logoMark('#ffffff', '#6384ff')}</g>` : ''}<path transform="translate(${(nameX + markW).toFixed(1)},36) scale(${scale.toFixed(4)})" fill="#ffffff" d="${BRAND.wordmark.d}"/>
+</svg>
+`;
+}
+
+// The seal: a 120 by 136 shield for a homepage or a pricing page. The rank (or "Listed") in the middle,
+// the guide or category under it, and the year on a ribbon in the medal colour (Listed has no ribbon).
+const SEAL_W = 120, SEAL_H = 136;
+function wrapCaps(text, max, size) {
+  for (let fs = size; fs >= 7.5; fs -= 0.5) {
+    const lines = [];
+    for (const w of text.toUpperCase().split(/\s+/)) {
+      const cur = lines.length ? `${lines[lines.length - 1]} ${w}` : w;
+      if (lines.length && textWidth(cur, fs, true, 0.5) <= max) lines[lines.length - 1] = cur; else lines.push(w);
+    }
+    if (lines.length <= 2 && lines.every(l => textWidth(l, fs, true, 0.5) <= max)) return { lines, fs };
+  }
+  return { lines: [text.toUpperCase().slice(0, 18)], fs: 7.5 };
+}
+function sealSVG({ top, name, label }) {
+  const c = tierOf(top), font = 'font-family="Helvetica,Arial,sans-serif"', cx = SEAL_W / 2, scale = 9 / BRAND.cap, wW = BRAND.wordmark.w * scale, mW = 15;
+  const shape = `M14 3H106A11 11 0 0 1 117 14V93Q117 103 108 108L64.5 131.6Q60 134 55.5 131.6L12 108Q3 103 3 93V14A11 11 0 0 1 14 3Z`;
+  const big = top ? `${top.tier === 1 ? 'No.' : 'Top'} ${top.tier}` : 'Listed', bigFs = top ? (top.tier >= 10 ? 26 : 28) : 24;
+  const sub = wrapCaps(name, 96, 9);
+  const lx = cx - (mW + 4 + wW) / 2, dy = top ? 0 : 10; // Listed has no year ribbon, so its text sits lower
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${SEAL_W}" height="${SEAL_H}" viewBox="0 0 ${SEAL_W} ${SEAL_H}" role="img" aria-label="${esc(label)}">
+  <title>${esc(label)}</title>
+  <defs>
+    <linearGradient id="cs-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef1f8"/></linearGradient>
+    ${gradient('cs-m', c, 1, 0)}
+    <linearGradient id="cs-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#262d59"/><stop offset="1" stop-color="#11142a"/></linearGradient>
+    <pattern id="cs-g" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#ffffff" fill-opacity=".1"/></pattern>
+    <clipPath id="cs-c"><path d="${shape}"/></clipPath>
+  </defs>
+  <path d="${shape}" transform="translate(0 2)" fill="#11142a" fill-opacity=".12"/>
+  <g clip-path="url(#cs-c)">
+    <rect width="${SEAL_W}" height="${SEAL_H}" fill="url(#cs-bg)"/>
+    <rect width="${SEAL_W}" height="31" fill="url(#cs-top)"/><rect width="${SEAL_W}" height="31" fill="url(#cs-g)"/>
+    <rect y="31" width="${SEAL_W}" height="2.5" fill="url(#cs-m)"/>
+    ${top ? `<path d="M0 91H${SEAL_W}V111H0Z" fill="url(#cs-m)"/>
+    <path d="M0 91H${SEAL_W * 0.45}L${SEAL_W * 0.3} 111H0Z" fill="#ffffff" fill-opacity=".18"/>` : ''}
+  </g>
+  <path d="${shape}" fill="none" stroke="${c.mid}" stroke-width="2"/>
+  <g transform="translate(${lx.toFixed(1)},10) scale(${(mW / 64).toFixed(4)})">${logoMark('#ffffff', '#6384ff')}</g>
+  <path transform="translate(${(lx + mW + 4).toFixed(1)},22.5) scale(${scale.toFixed(4)})" fill="#ffffff" d="${BRAND.wordmark.d}"/>
+  <text x="${cx}" y="${(sub.lines.length === 1 ? 61 : 57) + dy}" text-anchor="middle" ${font} font-size="${bigFs}" font-weight="bold" letter-spacing="-.4" fill="#151935">${big}</text>
+  ${sub.lines.map((l, i) => `<text x="${cx}" y="${(sub.lines.length === 1 ? 78 : 73) + dy + i * (sub.fs + 2)}" text-anchor="middle" ${font} font-size="${sub.fs}" font-weight="bold" letter-spacing=".5" fill="#4b5370">${esc(l)}</text>`).join('\n  ')}
+  ${top ? `<text x="${cx}" y="105" text-anchor="middle" ${font} font-size="11" font-weight="bold" letter-spacing="2.5" fill="${c.ink}">${BADGE_YEAR}</text>` : ''}
 </svg>
 `;
 }
@@ -1710,15 +1787,21 @@ const svgWidth = svg => Number(/width="(\d+)"/.exec(svg)[1]);
 function productBadges(p) {
   if (!badgeEligible(p)) return [];
   const out = placements(p).map(top => {
-    const svg = badgeSVG({ kicker: `${top.name.toUpperCase()} · ${YEAR}`, top });
-    return { kind: 'top', file: `${p.slug}-top-${top.guide}.svg`, svg, w: svgWidth(svg), alt: `${p.title}: ${tierText(top)} in ${top.name} on CRE Software, ${YEAR}`, top };
+    const svg = badgeSVG({ kicker: `${top.name.toUpperCase()} · ${BADGE_YEAR}`, top }), alt = `${p.title}: ${tierText(top)} in ${top.name} on CRE Software, ${BADGE_YEAR}`;
+    return { kind: 'top', file: `${p.slug}-top-${top.guide}.svg`, svg, w: svgWidth(svg), alt, top, seal: { file: `${p.slug}-seal-top-${top.guide}.svg`, svg: sealSVG({ top, name: top.name, label: alt }) } };
   });
-  const cat = primaryCatOf(p);
-  const svg = badgeSVG({ kicker: cat ? `LISTED IN ${cat.name.toUpperCase()}` : 'LISTED ON' });
-  out.push({ kind: 'listed', file: `${p.slug}.svg`, svg, w: svgWidth(svg), alt: `${p.title} is listed${cat ? ` in ${cat.name}` : ''} on CRE Software` });
+  const cat = primaryCatOf(p), alt = `${p.title} is listed${cat ? ` in ${cat.name}` : ''} on CRE Software`;
+  const svg = badgeSVG({ kicker: cat ? cat.name.toUpperCase() : 'LISTED ON', label: alt });
+  out.push({ kind: 'listed', file: `${p.slug}.svg`, svg, w: svgWidth(svg), alt, seal: { file: `${p.slug}-seal.svg`, svg: sealSVG({ name: cat ? cat.name : 'CRE Software', label: alt }) } });
   return out;
 }
 const badgeSnippet = (p, b) => `<a href="${BASE}${productPath(p.slug)}" title="${esc(p.title)} on CRE Software Directory"><img src="${BASE}/badges/${b.file}" alt="${esc(b.alt)}" width="${b.w}" height="${BADGE_H}"></a>`;
+// Up to three seals at the top of a product page, each linking to the guide that ranks it.
+const heroAwards = p => {
+  const tops = productBadges(p).filter(b => b.kind === 'top').slice(0, 3);
+  return tops.length ? `<div class="ph-awards" aria-label="Rankings">${tops.map(b => `<a href="/guides/${b.top.guide}.html" title="${esc(tierText(b.top))} in the ${esc(b.top.name)} guide"><img src="/badges/${b.seal.file}" alt="${esc(b.alt)}" width="${SEAL_W}" height="${SEAL_H}" loading="lazy"></a>`).join('')}</div>` : '';
+};
+const sealSnippet = (p, b) => `<a href="${BASE}${productPath(p.slug)}" title="${esc(p.title)} on CRE Software Directory"><img src="${BASE}/badges/${b.seal.file}" alt="${esc(b.alt)}" width="${SEAL_W}" height="${SEAL_H}"></a>`;
 
 function writeBadges() {
   fs.mkdirSync(BADGE_DIR, { recursive: true });
@@ -1730,20 +1813,25 @@ function writeBadges() {
   for (const p of PRODUCTS) {
     const set = productBadges(p);
     if (!set.length) continue;
-    const out = Object.fromEntries(set.map(b => [b.file, b.svg])), tops = set.filter(b => b.kind === 'top');
-    if (tops.length) out[`${p.slug}-top.svg`] = tops[0].svg;
-    for (const f of Object.keys(out)) if (f !== `${p.slug}.svg`) issued.add(f);
+    const out = Object.fromEntries(set.flatMap(b => [[b.file, b.svg], [b.seal.file, b.seal.svg]])), tops = set.filter(b => b.kind === 'top'), listed = set[set.length - 1];
+    if (tops.length) { out[`${p.slug}-top.svg`] = tops[0].svg; out[`${p.slug}-seal-top.svg`] = tops[0].seal.svg; }
+    for (const f of Object.keys(out)) if (f !== `${p.slug}.svg` && f !== `${p.slug}-seal.svg`) issued.add(f);
     // A badge that is no longer earned keeps a working image on the vendor's site: the plain listed badge.
-    for (const f of issued) if (!out[f] && (f === `${p.slug}-top.svg` || f.startsWith(`${p.slug}-top-`))) out[f] = set[set.length - 1].svg;
+    for (const f of issued) {
+      if (out[f]) continue;
+      if (f === `${p.slug}-top.svg` || f.startsWith(`${p.slug}-top-`)) out[f] = listed.svg;
+      else if (f === `${p.slug}-seal-top.svg` || f.startsWith(`${p.slug}-seal-top-`)) out[f] = listed.seal.svg;
+    }
     for (const [f, svg] of Object.entries(out)) { fs.writeFileSync(path.join(BADGE_DIR, f), svg); n++; }
     unlocked += tops.length;
-    index.push({ s: p.slug, t: p.title, b: set.map(b => ({ k: b.kind, f: b.file, w: b.w, a: b.alt, ...(b.top ? { g: b.top.guide, r: b.top.rank, n: b.top.total, gn: b.top.name, t: b.top.tier } : {}) })) });
+    index.push({ s: p.slug, t: p.title, b: set.map(b => ({ k: b.kind, f: b.file, w: b.w, a: b.alt, sf: b.seal.file, ...(b.top ? { g: b.top.guide, r: b.top.rank, n: b.top.total, gn: b.top.name, t: b.top.tier } : {}) })) });
   }
   index.sort((a, b) => a.t.localeCompare(b.t));
   fs.writeFileSync(issuedFile, JSON.stringify([...issued].sort(), null, 0) + '\n');
   fs.writeFileSync(path.join(BADGE_DIR, 'badges.json'), JSON.stringify(index));
   // The generic badge, for places that show one before a product has its own.
   fs.writeFileSync(path.join(ROOT, 'img/badge.svg'), badgeSVG({ kicker: 'LISTED ON' }));
+  fs.writeFileSync(path.join(ROOT, 'img/badge-seal.svg'), sealSVG({ name: 'CRE Software Directory', label: 'Listed on CRE Software Directory' }));
   return { files: n, products: index.length, top: index.filter(x => x.b.some(b => b.k === 'top')).length, unlocked };
 }
 
@@ -1771,8 +1859,10 @@ function renderBadgesPage() {
     <div class="container" style="max-width:820px">
       <h2 style="font-size:22px">Two badges, and how each is earned</h2>
       <p><strong>Listed in a category.</strong> Every product with a live listing gets one. It says the product is in the directory. It is not an award or an endorsement.</p>
+      <p>Each badge comes in two shapes: a seal for a homepage or pricing page, and a slim strip for a footer.</p>
       <p><strong>Unlocked badges.</strong> Only products ranked in one of our buyer's guides (listed below) get one. First place earns a No. 1 badge, then Top 3, Top 5 and Top 10. A product earns one badge for each guide that ranks it. Rankings are editorial. No vendor pays for a ranking, and <a href="/advertise.html">Featured placement</a> never changes one.</p>
-      ${exBadges.length ? `<p style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:20px 0">${exBadges.map(b => `<img src="/badges/${b.file}" alt="${esc(b.alt)}" width="${b.w}" height="${BADGE_H}">`).join('')}</p>
+      ${exBadges.length ? `<p style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:20px 0">${exBadges.map(b => `<img src="/badges/${b.seal.file}" alt="${esc(b.alt)}" width="${SEAL_W}" height="${SEAL_H}">`).join('')}</p>
+      <p style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 20px">${exBadges.map(b => `<img src="/badges/${b.file}" alt="${esc(b.alt)}" width="${b.w}" height="${BADGE_H}">`).join('')}</p>
       <p style="font-size:13.5px;opacity:.75;margin-top:-8px">Example: ${esc(example.title)}'s badges.</p>` : ''}
 
       <details style="margin:8px 0 0"><summary style="cursor:pointer">The ${rankedGuides().length} guides that unlock badges</summary>
@@ -1796,9 +1886,10 @@ function renderBadgesPage() {
     function show(p){
       if(!p){out.innerHTML='';return;}
       out.innerHTML=p.b.map(function(b){
-        var code='<a href="${BASE}/products/'+p.s+'/" title="'+esc(p.t)+' on CRE Software Directory"><img src="${BASE}/badges/'+b.f+'" alt="'+esc(b.a)+'" width="'+b.w+'" height="${BADGE_H}"></a>';
+        var link='<a href="${BASE}/products/'+p.s+'/" title="'+esc(p.t)+' on CRE Software Directory">',code=link+'<img src="${BASE}/badges/'+b.f+'" alt="'+esc(b.a)+'" width="'+b.w+'" height="${BADGE_H}"></a>',seal=link+'<img src="${BASE}/badges/'+b.sf+'" alt="'+esc(b.a)+'" width="${SEAL_W}" height="${SEAL_H}"></a>';
+        var box=function(c,l){return '<textarea readonly rows="3" style="width:100%;font:12px/1.5 ui-monospace,Menlo,monospace;padding:8px;border:1px solid var(--gray-300);border-radius:6px;margin-top:8px">'+esc(c)+'</textarea><button type="button" class="badge-copy" style="margin-top:6px;padding:6px 12px;border:1px solid var(--gray-300);border-radius:6px;background:var(--white);cursor:pointer">'+l+'</button>';};
         var why=b.k==='top'?'Ranked #'+b.r+' of '+b.n+' in the <a href="/guides/'+b.g+'.html">'+esc(b.gn)+' guide</a>.':'Your listing: <a href="/products/'+p.s+'/">cresoftware.tech/products/'+p.s+'/</a>';
-        return '<div style="margin:0 0 22px;padding:16px;border:1px solid var(--gray-200);border-radius:10px"><p style="margin:0 0 10px"><img src="/badges/'+b.f+'" alt="'+esc(b.a)+'" width="'+b.w+'" height="${BADGE_H}"></p><p style="margin:0 0 8px;font-size:13.5px">'+why+'</p><textarea readonly rows="3" style="width:100%;font:12px/1.5 ui-monospace,Menlo,monospace;padding:8px;border:1px solid var(--gray-300);border-radius:6px">'+esc(code)+'</textarea><button type="button" class="badge-copy" style="margin-top:6px;padding:6px 12px;border:1px solid var(--gray-300);border-radius:6px;background:var(--white);cursor:pointer">Copy code</button></div>';
+        return '<div style="margin:0 0 22px;padding:16px;border:1px solid var(--gray-200);border-radius:10px"><p style="margin:0 0 10px;display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end"><img src="/badges/'+b.sf+'" alt="'+esc(b.a)+'" width="${SEAL_W}" height="${SEAL_H}"><img src="/badges/'+b.f+'" alt="'+esc(b.a)+'" width="'+b.w+'" height="${BADGE_H}"></p><p style="margin:0 0 8px;font-size:13.5px">'+why+'</p>'+box(seal,'Copy seal code')+box(code,'Copy strip code')+'</div>';
       }).join('');
       out.querySelectorAll('.badge-copy').forEach(function(btn){btn.onclick=function(){var t=btn.previousElementSibling;t.select();(navigator.clipboard?navigator.clipboard.writeText(t.value):Promise.reject()).then(function(){btn.textContent='Copied';},function(){document.execCommand('copy');btn.textContent='Copied';});};});
     }
@@ -2281,7 +2372,7 @@ fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), renderSitemap());
 // For every page in the sitemap: the products its main content links to, leaving out the page's own
 // listing. The portal counts a view of the page as an impression for each of them.
 (function writeReferences() {
-  const pages = [], by = {};
+  const pages = [], by = {}, titles = {};
   for (const m of fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)) {
     const url = m[1].slice(BASE.length) || '/', abs = path.join(ROOT, url.endsWith('/') ? `${url}index.html` : url);
     if (!fs.existsSync(abs)) continue;
@@ -2290,10 +2381,55 @@ fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), renderSitemap());
     if (!slugs.size) continue;
     const i = pages.push(url) - 1;
     for (const x of slugs) (by[x] = by[x] || []).push(i);
+    const h1 = /<h1[^>]*>([\s\S]*?)<\/h1>/.exec(html);
+    titles[url] = h1 ? stripTags(h1[1]).replace(/&amp;/g, '&').replace(/&#39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, ' ').replace(/\s*\((?:19|20)\d\d\)$/, '').trim().slice(0, 120) : '';
   }
   fs.mkdirSync(path.join(ROOT, 'data/portal'), { recursive: true });
   fs.writeFileSync(path.join(ROOT, 'data/portal/refs.json'), JSON.stringify({ pages, by: Object.fromEntries(Object.entries(by).sort()) }) + '\n');
+  writePeers(titles);
 })();
+
+// ---------- competitors for the vendor portal ----------
+// Per product: its categories, when its page first went up, the products on its alternatives page and
+// the pages that list it as an alternative, its head-to-head comparisons, and the most similar products
+// by category, property type and buyer role. The portal adds what visitors looked at on top.
+function writePeers(titles) {
+  const live = PRODUCTS.filter(p => !badSlug(p.slug) && !['unverifiable', 'defunct'].includes(p.status) && !p.not_software);
+  const ok = new Set(live.map(p => p.slug)), cats = {}, peers = {};
+  for (const [c, v] of Object.entries(CATEGORIES)) for (const s of v.products || []) if (ok.has(s)) (cats[s] = cats[s] || []).push(c);
+  const one = s => (peers[s] = peers[s] || {});
+  for (const p of live) {
+    const x = one(p.slug), first = (LASTMOD[productPath(p.slug)] || {}).first;
+    x.c = cats[p.slug] || [];
+    if (first) x.a = first;
+    if (/^\/img\//.test(p.logo_url || '')) x.l = p.logo_url;
+  }
+  for (const [s, alt] of Object.entries(EDITORIAL.alternatives || {})) {
+    if (!ok.has(s)) continue;
+    for (const o of (alt.picks || []).map(x => x.slug).filter(o => ok.has(o) && o !== s)) { (one(s).alt = one(s).alt || []).push(o); (one(o).of = one(o).of || []).push(s); }
+  }
+  for (const c of EDITORIAL.comparisons || []) {
+    if (!ok.has(c.a) || !ok.has(c.b)) continue;
+    (one(c.a).vs = one(c.a).vs || []).push([c.b, comparePath(c.a, c.b)]); (one(c.b).vs = one(c.b).vs || []).push([c.a, comparePath(c.a, c.b)]);
+  }
+  const roles = p => new Set(((p.target_audience || {}).roles || []).map(r => r.toLowerCase()));
+  const types = p => new Set((p.property_types || []).map(r => r.toLowerCase()));
+  const shared = (a, b) => { let n = 0; for (const v of a) if (b.has(v)) n++; return n; };
+  const facts = Object.fromEntries(live.map(p => [p.slug, { p, c: new Set(cats[p.slug] || []), r: roles(p), t: types(p) }]));
+  for (const p of live) {
+    const me = facts[p.slug], scored = [];
+    for (const o of live) {
+      if (o.slug === p.slug) continue;
+      const f = facts[o.slug], c = shared(me.c, f.c);
+      if (!c) continue;
+      scored.push([o.slug, 2 * (p.primary_category && p.primary_category === o.primary_category) + c + 0.5 * Math.min(shared(me.t, f.t), 3) + 0.5 * Math.min(shared(me.r, f.r), 3)]);
+    }
+    const sim = scored.sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 10).map(x => x[0]);
+    if (sim.length) one(p.slug).sim = sim;
+  }
+  const names = Object.fromEntries(Object.entries(CATEGORIES).map(([c, v]) => [c, v.name]));
+  fs.writeFileSync(path.join(ROOT, 'data/portal/peers.json'), JSON.stringify({ t: titles, n: names, p: Object.fromEntries(Object.entries(peers).sort()) }) + '\n');
+}
 fs.writeFileSync(path.join(ROOT, 'llms.txt'), renderLlmsTxt());
 saveLastmod();
 

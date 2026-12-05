@@ -508,10 +508,10 @@ async function initProduct() {
 
   // Badges
   const badges = [];
-  if (pricing.free_trial) badges.push('<span class="badge-hero badge-hero-free">Free Trial</span>');
-  if (pricing.free_tier) badges.push('<span class="badge-hero badge-hero-free">Free Tier</span>');
-  if (product.is_verified) badges.push('<span class="badge-hero badge-hero-verified">✓ Verified</span>');
-  if (product.is_featured) badges.push('<span class="badge-hero badge-hero-top">⭐ Featured</span>');
+  if (pricing.free_trial) badges.push('<span class="badge-hero badge-hero-free">Free trial</span>');
+  if (pricing.free_tier) badges.push('<span class="badge-hero badge-hero-free">Free tier</span>');
+  if (product.is_verified) badges.push('<span class="badge-hero badge-hero-verified"><svg class="pi" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.2l1.6 1.2 2-.1.6 1.9 1.6 1.2-.6 1.9.6 1.9-1.6 1.2-.6 1.9-2-.1L8 14.8l-1.6-1.2-2 .1-.6-1.9-1.6-1.2.6-1.9-.6-1.9 1.6-1.2.6-1.9 2 .1z"/><path fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5.4 8.2l1.8 1.8 3.4-3.6"/></svg>Verified</span>');
+  if (product.is_featured) badges.push('<span class="badge-hero badge-hero-top"><i class="pd" aria-hidden="true"></i>Featured</span>');
 
   // Rating
   const ratingHTML = product.rating ? `<div class="rating-display">
@@ -659,6 +659,7 @@ async function initProduct() {
     </div>
     
     <div class="product-hero">
+     <div class="ph-main">
       <div class="logo-large">${logoHTML(product, 64)}</div>
       <div class="hero-content">
         <h1>${product.title}</h1>
@@ -670,10 +671,10 @@ async function initProduct() {
           <a href="compare.html" class="cta-btn cta-btn-outline">Compare</a>
         </div>
       </div>
-    </div>
-    
-    <div class="stats-bar">
+     </div>
+     <div class="stats-bar">
       ${statsItems.map(s => `<div class="stat-item"><div class="stat-label">${s.label}</div><div class="stat-value">${s.value}</div></div>`).join('')}
+     </div>
     </div>
     
     <div class="product-tabs">
