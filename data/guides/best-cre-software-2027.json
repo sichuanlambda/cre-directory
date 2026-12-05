@@ -1,0 +1,612 @@
+{
+  "kind": "buyers",
+  "short": "Best CRE Software 2027",
+  "category": "data-analytics",
+  "photo": "home",
+  "seo_title": "Best Commercial Real Estate Software for 2027, by Job",
+  "seo_description": "One pick for each major CRE job in 2027, taken from the top-ranked tool in each of our guides and rechecked on the vendor's own site in December 2026.",
+  "h1": "Best Commercial Real Estate Software for 2027: One Pick per Job",
+  "published": "2026-12-05",
+  "tldr": "No single product runs a CRE business, so this page gives one pick per job, each the top-ranked tool in our own guide for that job: Yardi for property management, Visual Lease for lease administration, Buildout for brokerage CRM and marketing, Dealpath for deal management, ARGUS for valuation, CompStak for market data, Placer.ai for site selection, Procore for construction, Covercy for investor management, Archibus for workplace, Measurabl for building performance compliance and EliseAI for AI leasing. Only Yardi Breeze and Covercy publish full prices. The biggest change in 2026: five of the twelve now state a connection to outside AI assistants such as Claude or ChatGPT, or support for MCP, the standard behind those connections.",
+  "intro": [
+    "Lists of the best CRE software usually rank a property management system against a market data feed, which tells you nothing. This page does it by job instead. For each job we took the tool our own guide for that job ranks first, then reread the vendor's site in December 2026 to see what changed: prices, AI features, ownership and hard dates.",
+    "Two limits. Some of the source guides were written earlier in 2026, and we did not re-rank them here; where the recheck found a change, the pick says so. And these are desk findings from public pages, not product tests. Prices are only those vendors publish, as read in December 2026."
+  ],
+  "before": [
+    {
+      "h2": "How the Picks Were Chosen",
+      "blocks": [
+        {
+          "ul": [
+            "**One job, one guide.** For each job we used the guide that covers it most directly and took its first-ranked tool. Where two guides overlap, the pick names both.",
+            "**Rechecked at the source.** We read each vendor's own pages again in December 2026 for pricing, AI features, assistant connectors and anything that changed.",
+            "**Not ranked against each other.** The numbers below follow the order of jobs, from operating a building to financing and building one.",
+            "**AI connections only when stated.** A pick shows a connection to Claude, ChatGPT or Copilot only if the vendor's own page or the assistant maker's directory says so."
+          ]
+        }
+      ]
+    }
+  ],
+  "table": {
+    "columns": [
+      "Job",
+      "Pick",
+      "From our guide",
+      "Published price, December 2026",
+      "AI assistant connection stated"
+    ],
+    "rows": [
+      [
+        "Property management",
+        "[Yardi](/products/yardi/)",
+        "[Property management](/guides/property-management.html)",
+        "Breeze from $2 per unit per month for commercial",
+        "Virtuoso connector in Claude's directory"
+      ],
+      [
+        "Lease administration",
+        "[Visual Lease](/products/visuallease/)",
+        "[Legal and compliance](/guides/legal-compliance.html)",
+        "Quote",
+        "None stated"
+      ],
+      [
+        "Brokerage CRM and marketing",
+        "[Buildout](/products/buildout/)",
+        "[CRM and marketing](/guides/crm-marketing.html)",
+        "Quote, per user per month",
+        "MCP supported, no assistant named"
+      ],
+      [
+        "Deal management",
+        "[Dealpath](/products/dealpath/)",
+        "[AI and automation](/guides/ai-automation.html)",
+        "Quote, typically five users minimum",
+        "Claude, ChatGPT, Copilot (Enterprise plan)"
+      ],
+      [
+        "Underwriting and valuation",
+        "[ARGUS](/products/argus/)",
+        "[Investment and valuation](/guides/investment-valuation.html)",
+        "Quote, asset-based tiers",
+        "None stated"
+      ],
+      [
+        "Market data",
+        "[CompStak](/products/compstak/)",
+        "[Data and analytics](/guides/data-analytics.html)",
+        "Exchange free; paid by demo",
+        "ChatGPT, Claude, Gemini, Copilot"
+      ],
+      [
+        "Site selection",
+        "[Placer.ai](/products/placer/)",
+        "[Site selection](/guides/site-selection.html)",
+        "Quote; free public tools",
+        "Claude, ChatGPT, Copilot, Gemini Enterprise"
+      ],
+      [
+        "Construction and development",
+        "[Procore](/products/procore/)",
+        "[Construction and development](/guides/construction-development.html)",
+        "Quote, by construction volume",
+        "None stated"
+      ],
+      [
+        "Investor management",
+        "[Covercy](/products/covercy/)",
+        "[Investor portals](/guides/investor-portal-software.html)",
+        "From $249 per entity per month",
+        "None stated"
+      ],
+      [
+        "Workplace",
+        "[Archibus](/products/archibus/)",
+        "[Workplace and space](/guides/workplace-space-management.html)",
+        "Quote",
+        "None stated"
+      ],
+      [
+        "Energy and BPS compliance",
+        "[Measurabl](/products/measurabl/)",
+        "[Building performance standards](/guides/building-performance-standards-software.html)",
+        "Free solution; paid by quote",
+        "None stated"
+      ],
+      [
+        "AI leasing assistant",
+        "[EliseAI](/products/eliseai/)",
+        "[AI leasing assistants](/guides/ai-leasing-assistants.html)",
+        "Quote",
+        "None stated"
+      ]
+    ],
+    "note": "Read on vendor sites in December 2026. Sources are in each pick below. The last three jobs are covered after the numbered picks."
+  },
+  "picks_h2": "The Picks, One per Job",
+  "picks_intro": "Numbered by job, not ranked against each other. Workplace, energy compliance and AI leasing follow the nine numbered picks.",
+  "picks": [
+    {
+      "slug": "yardi",
+      "name": "Yardi",
+      "best_for": "Owners and managers of commercial or mixed portfolios who want accounting, leasing and maintenance in one system",
+      "paras": [
+        "Our [property management guide](/guides/property-management.html) ranks Yardi first. For small and mid-size portfolios the entry point is Yardi Breeze. Breeze and Breeze Premier run residential and commercial properties in one system, and moving up to Premier does not need a new implementation.[^1] Yardi Virtuoso Assistant, an AI chat assistant, is built into both, and Premier includes Smart AP for invoice entry at no extra cost.[^1]",
+        "What changed in 2026: Yardi Virtuoso is listed in Claude's connector directory, made by Yardi and added in February 2026, with tools for work orders and portfolio data.[^3] The Breeze price page now shows residential Breeze Premier at $1 per unit per month with a $400 monthly minimum.[^2] Yardi's main site, which covers Voyager for larger portfolios, could not be read, so Voyager is not described here."
+      ],
+      "good": [
+        "One system for residential and commercial",
+        "Published Breeze prices with no onboarding fees",
+        "AI assistant built in, plus a Claude connector"
+      ],
+      "bad": [
+        "Voyager pricing is not published",
+        "Commercial Breeze Premier is priced by form",
+        "yardi.com could not be read for this update"
+      ],
+      "pricing": "Commercial Breeze $2 per unit per month with a $200 monthly minimum; commercial Breeze Premier by form. Residential Breeze $1 ($100 minimum) and Breeze Premier $1 ($400 minimum). Annual agreement, no onboarding fees.[^2]"
+    },
+    {
+      "slug": "visuallease",
+      "name": "Visual Lease",
+      "best_for": "Occupiers and landlords that need lease administration and lease accounting in one system",
+      "paras": [
+        "Our [legal and compliance guide](/guides/legal-compliance.html) ranks Visual Lease first for lease lifecycle management. It joined CoStar Group in late 2024, and in May 2025 it said both CoStar lease products would be supported in parallel.[^6] Visual Lease says more than 1,500 companies use it to manage 2 million leases, over 1 million of them real estate,[^5] and it has compliance pages for ASC 842, IFRS 16, GASB 87 and GASB 96.[^4]",
+        "What changed: AI lease abstraction powered by CoStar's Lease LLM, and Ask AI, an agent inside the product.[^4,5] The vendor says it reaches models through Amazon Bedrock and that CoStar is not training an LLM on customer data.[^5] If your need is mainly ASC 842 accounting, our [lease accounting guide](/guides/lease-accounting-software.html) ranks FinQuery first; for landlord lease abstraction, our [AI lease abstraction guide](/guides/ai-lease-abstraction-software.html) ranks Prophia first."
+      ],
+      "good": [
+        "Lease administration and accounting together",
+        "Large installed base",
+        "AI abstraction and Q&A in the product"
+      ],
+      "bad": [
+        "No published price",
+        "Two CoStar lease products run in parallel, so ask about the roadmap",
+        "Sized for larger portfolios"
+      ],
+      "pricing": "Not published; pricing on request.[^35]"
+    },
+    {
+      "slug": "buildout",
+      "name": "Buildout",
+      "best_for": "Commercial brokerages that want CRM, marketing and back office on one platform",
+      "paras": [
+        "Buildout ranks first in our [CRM and marketing](/guides/crm-marketing.html), [broker tools](/guides/broker-tools.html) and [brokerage back office](/guides/cre-brokerage-back-office-software.html) guides. It says more than 50,000 brokers use it. It builds OMs, flyers and property websites from the deal record, syndicates listings to 18 or more platforms, and calculates splits and payouts that sync to QuickBooks.[^7]",
+        "What changed in 2026: Buildout launched its own CRM in March 2026, so the deal runs on one platform from prospecting to close.[^8] Its AI assistant, Otto, briefs brokers and recommends next steps inside Buildout, by text or by email. Buildout also says it supports MCP connectivity for compatible external assistants, without naming one.[^9]"
+      ],
+      "good": [
+        "Marketing, CRM and commissions on one record",
+        "Syndication to 18+ listing platforms",
+        "Otto works by text and email"
+      ],
+      "bad": [
+        "No published price",
+        "MCP support names no assistant",
+        "Built for brokerages, not owners"
+      ],
+      "pricing": "Essentials, Core and Signature plans, billed per user per month, by quote. Email Marketing Delivery and AI Underwriting are add-ons.[^10]"
+    },
+    {
+      "slug": "dealpath",
+      "name": "Dealpath",
+      "best_for": "Investment and development teams running an acquisitions pipeline with approvals",
+      "paras": [
+        "Our [AI and automation guide](/guides/ai-automation.html) ranks Dealpath first, and our [investment and valuation guide](/guides/investment-valuation.html) names it the leader for deal pipelines. Dealpath says more than 300 firms use it for over $10 trillion in transactions, with modules for market tracking, sourcing, pipeline, execution, reporting, relationships and portfolio insights.[^11]",
+        "What changed in 2026: Dealpath MCP connects your pipeline, past deals and comps to Claude, ChatGPT and Microsoft Copilot, following each user's existing permissions. It is included at no extra cost on the Enterprise plan.[^13]"
+      ],
+      "good": [
+        "Pipeline, approvals and comps in one place",
+        "Connector for three major assistants",
+        "Connector follows user permissions"
+      ],
+      "bad": [
+        "No published price",
+        "Typically a five-user minimum",
+        "Implementation takes 6 to 8 weeks"
+      ],
+      "pricing": "Professional and Enterprise plans, by quote. Plans typically include at least five users; implementation typically takes 6 to 8 weeks.[^12]"
+    },
+    {
+      "slug": "argus",
+      "name": "ARGUS by Altus Group",
+      "best_for": "Owners, lenders and appraisers whose counterparties expect ARGUS cash flow models",
+      "paras": [
+        "ARGUS ranks first in our [investment and valuation guide](/guides/investment-valuation.html). It is now sold as ARGUS Intelligence: every subscription includes ARGUS Enterprise for discounted cash flow and traditional valuation, plus Asset Manager, Portfolio Manager and ARGUS Assist, an AI chat that queries and updates models in plain language. Benchmark Manager is an add-on.[^14] For faster first-pass underwriting, see our [AI underwriting guide](/guides/ai-underwriting-software.html).",
+        "What changed: two hard dates. From January 1, 2027, ARGUS Enterprise version 13 on ARGUS Cloud is permanently discontinued, and Citrix access ends in early January 2027 in favor of browser access.[^15] Altus Group decided in November 2025 to stay independent after reviewing offers.[^16]"
+      ],
+      "good": [
+        "The model format counterparties expect",
+        "Unlimited seats on asset-based tiers",
+        "AI chat on your own models"
+      ],
+      "bad": [
+        "No dollar prices published",
+        "Version 13 cloud users must upgrade before January 1, 2027",
+        "Steep learning curve"
+      ],
+      "pricing": "Tiered asset-based pricing with unlimited seats; brokers and service providers can keep seat-based pricing with ARGUS Assist credits. No dollar figures published.[^14]"
+    },
+    {
+      "slug": "compstak",
+      "name": "CompStak",
+      "best_for": "Brokers, appraisers and investors who need verified lease comps in major markets",
+      "paras": [
+        "CompStak ranks first in our [data and analytics guide](/guides/data-analytics.html). It says its comps come from more than 40,000 CRE professionals across 105 markets, and lease comps include net effective rent, free rent, tenant improvements and escalations.[^17] Contributors trade comps for free: submit the comps you have to get the ones you need.[^17]",
+        "What changed in 2026: Agent Connect, an MCP server that returns market analysis, rent estimates and deal-level detail inside ChatGPT, Claude, Gemini and Copilot. It comes with the CompStak One Connect tier, and pulling underlying records counts toward a weekly per-market comp limit.[^18]"
+      ],
+      "good": [
+        "Free comp exchange for contributors",
+        "Lease economics beyond face rent",
+        "Connector for four major assistants"
+      ],
+      "bad": [
+        "Paid pricing not published",
+        "Agent Connect needs a higher tier",
+        "Coverage is 105 markets"
+      ],
+      "pricing": "Exchange free for contributors. Paid tiers, including One Connect, by demo; no prices published.[^17,18]"
+    },
+    {
+      "slug": "placer",
+      "name": "Placer.ai",
+      "best_for": "Retail landlords, brokers and tenants choosing sites by foot traffic and trade area",
+      "paras": [
+        "Placer.ai ranks first in our [site selection guide](/guides/site-selection.html). It says more than 4,000 customers use it, its data comes from a panel of tens of millions of mobile devices, and it refreshes daily.[^19] Free public tools cover chain analysis, industry trends, return to office and migration trends.[^20]",
+        "What changed: Placer.ai documents an MCP server for its Placer Intelligence product that works with Claude, ChatGPT, Microsoft Copilot and Gemini Enterprise. Analyses run through it use Pi credits, and the assistant account's email must match the Placer login.[^21]"
+      ],
+      "good": [
+        "Free public tools",
+        "Daily data refresh",
+        "Documented MCP server"
+      ],
+      "bad": [
+        "No free trial",
+        "Subscription only, no one-time reports",
+        "No published price"
+      ],
+      "pricing": "Customized subscriptions by quote; no free trial; free public tools.[^20]"
+    },
+    {
+      "slug": "procore",
+      "name": "Procore",
+      "best_for": "Developers and owners running construction projects with many outside parties",
+      "paras": [
+        "Procore ranks first in our [construction and development guide](/guides/construction-development.html). It charges an annual fee by product based on your annual construction volume, and says it will never charge for adding users.[^22] Revenue was $402 million in the third quarter of 2026, up 19 percent.[^24]",
+        "What changed in 2026: Procore agreed to buy DroneDeploy, which captures aerial and ground imagery of job sites, for about $845 million, and reported it acquired in the third quarter.[^25,24] Its AI digital coworkers became generally available, sold as a six-month flat-fee starter pack or 12-month plans priced on credit usage.[^23,24]"
+      ],
+      "good": [
+        "Unlimited users",
+        "Site imagery now in house",
+        "AI agents generally available"
+      ],
+      "bad": [
+        "No dollar prices published",
+        "AI usage is metered by credits",
+        "Cost rises with construction volume"
+      ],
+      "pricing": "Annual fee by product, based on annual construction volume; AI plans flat fee or credit-based. No dollar figures published.[^22,23]"
+    },
+    {
+      "slug": "covercy",
+      "name": "Covercy",
+      "best_for": "Syndicators and fund managers who want an investor portal, distributions and banking at a published price",
+      "paras": [
+        "Covercy ranks first in our [investor portal guide](/guides/investor-portal-software.html). Pricing is per legal entity per month: Fundraising Starter $249, Standard $283 and Professional $406, shown as $498, $566 and $812 a month for two entities. The first two include five team members and Professional includes unlimited. A 14-day trial is offered, and fund administration is an add-on priced by sales.[^26]",
+        "What changed in 2026: Neo, an AI assistant across Covercy One plans that can create investor contacts, attach them to raises and set follow-ups, and that shows planned actions for approval before running them.[^27]"
+      ],
+      "good": [
+        "Published per-entity prices",
+        "14-day trial",
+        "AI assistant asks before it acts"
+      ],
+      "bad": [
+        "Cost rises with each entity",
+        "Fund administration priced by sales",
+        "No connector to outside assistants stated"
+      ],
+      "pricing": "$249, $283 or $406 per entity per month; fund administration add-on by quote.[^26]"
+    }
+  ],
+  "after": [
+    {
+      "h2": "Three More Jobs",
+      "blocks": [
+        {
+          "h3": "Workplace: Archibus by Eptura"
+        },
+        {
+          "p": "Archibus ranks first in our [workplace and space management guide](/guides/workplace-space-management.html). Eptura says it is trusted by 50 percent of the Fortune 500 and covers space planning, lease and contract management, maintenance, BIM-based asset management and capital projects. It is sold only through partners, Archibus for Government is FedRAMP authorized, and a Workplace Experience Agent handles waitlists and seat upgrades.[^28] No price is published, and Eptura's agreements run at least one year.[^29]"
+        },
+        {
+          "h3": "Energy and building performance compliance: Measurabl"
+        },
+        {
+          "p": "Measurabl ranks first in our [building performance standards guide](/guides/building-performance-standards-software.html). It says over 1,000 companies use it, and it offers a free solution.[^30] It files benchmarking ordinances on your behalf across North America,[^32] and its Compliance Monitoring, part of the Premium tier, identifies buildings subject to New York's Local Law 97 and estimates each one's likelihood of exceeding its limit.[^31] Paid prices are not published. Spring 2027 is a heavy filing season; see [What Changes in 2027](/guides/what-changes-for-cre-in-2027.html)."
+        },
+        {
+          "h3": "AI leasing assistant: EliseAI"
+        },
+        {
+          "p": "EliseAI ranks first in our [AI leasing assistants guide](/guides/ai-leasing-assistants.html). It says it covers 6.5 million units, about 1 in 5 U.S. multifamily apartments, passed $200 million in annual recurring revenue and raised $350 million at a $4 billion valuation in September 2026.[^33] It engages leads around the clock on every channel and says it automates over 90 percent of conversations and tour bookings.[^34] No price is published. It is built for apartments; commercial landlords should read the commercial section of that guide."
+        }
+      ]
+    },
+    {
+      "h2": "Other Jobs: Our Guides' First Picks",
+      "blocks": [
+        {
+          "table": {
+            "columns": [
+              "Job",
+              "First pick in our guide"
+            ],
+            "rows": [
+              [
+                "[Lease accounting (ASC 842)](/guides/lease-accounting-software.html)",
+                "[FinQuery](/products/leasequery/)"
+              ],
+              [
+                "[AI lease abstraction](/guides/ai-lease-abstraction-software.html)",
+                "[Prophia](/products/prophia/)"
+              ],
+              [
+                "[AI underwriting](/guides/ai-underwriting-software.html)",
+                "[Radix Underwriting](/products/radix-underwriting/)"
+              ],
+              [
+                "[CRE debt management](/guides/cre-debt-management-software.html)",
+                "[LoanBoss](/products/loanboss/)"
+              ],
+              [
+                "[Loan origination and servicing](/guides/cre-loan-servicing-software.html)",
+                "[nCino](/products/ncino/)"
+              ],
+              [
+                "[Property tax management and appeals](/guides/property-tax-appeal-software.html)",
+                "[itamlink](/products/itamlink/)"
+              ],
+              [
+                "[Building operations and maintenance](/guides/building-operations-cmms-software.html)",
+                "[Building Engines](/products/building-engines/)"
+              ],
+              [
+                "[Tenant experience](/guides/tenant-experience.html)",
+                "[HqO](/products/hqo/)"
+              ],
+              [
+                "[CAM reconciliation](/guides/cam-reconciliation-software.html)",
+                "[Rent Manager](/products/rent-manager/)"
+              ],
+              [
+                "[Property owner lookup](/guides/property-owner-lookup-software.html)",
+                "[Reonomy](/products/reonomy/)"
+              ],
+              [
+                "[Zoning and feasibility](/guides/zoning-feasibility-software.html)",
+                "[Deepblocks](/products/deepblocks/)"
+              ],
+              [
+                "[Commercial appraisal](/guides/commercial-appraisal-software.html)",
+                "[Valcre](/products/valcre/)"
+              ]
+            ],
+            "note": "These follow each guide's own ranking and were not rechecked for this page. Read the guide for prices and sources."
+          }
+        }
+      ]
+    },
+    {
+      "h2": "What Changed Across the Picks in 2026",
+      "blocks": [
+        {
+          "ul": [
+            "**Connectors to outside assistants.** Five of the twelve vendors now state a connection to Claude, ChatGPT, Copilot or Gemini, or MCP support: Yardi, Buildout, Dealpath, CompStak and Placer.ai.[^3,9,13,18,21] Covercy's Neo and Visual Lease's Ask AI work inside their own products.[^5,27] Ask which plan includes a connector before you count on it.",
+            "**AI on credits.** Procore and ARGUS meter AI with credits, and Placer.ai analyses through its connector use credits too.[^14,21,23]",
+            "**Hard dates.** ARGUS Enterprise version 13 on ARGUS Cloud ends January 1, 2027.[^15]",
+            "**Ownership.** Visual Lease sits inside CoStar, Procore now owns DroneDeploy, and Altus Group stayed independent.[^6,16,24]"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the best commercial real estate software for 2027?",
+      "a": "It depends on the job. For property management our pick is Yardi, for lease administration Visual Lease, for brokerage CRM Buildout, for deal management Dealpath, for valuation ARGUS, for market data CompStak, for site selection Placer.ai, for construction Procore and for investor management Covercy. Each is the top-ranked tool in our guide for that job."
+    },
+    {
+      "q": "Which CRE software publishes its prices?",
+      "a": "Of the twelve picks, Yardi Breeze and Covercy publish prices: Breeze from $2 per unit per month for commercial with a $200 monthly minimum, and Covercy from $249 per entity per month. Measurabl and CompStak offer free options. The rest quote on request."
+    },
+    {
+      "q": "Which CRE software works with Claude or ChatGPT?",
+      "a": "By their own pages or the assistant maker's directory: Yardi Virtuoso is in Claude's connector directory; Dealpath's MCP works with Claude, ChatGPT and Copilot on its Enterprise plan; CompStak's Agent Connect works with ChatGPT, Claude, Gemini and Copilot; and Placer.ai documents an MCP server for Claude, ChatGPT, Copilot and Gemini Enterprise. Buildout says it supports MCP without naming an assistant."
+    },
+    {
+      "q": "Why is CoStar not the market data pick?",
+      "a": "Our data and analytics guide ranks CompStak first for verified lease comps, and its FAQ explains when you would still want CoStar instead of a stack of specialist tools. Our listing platforms guide also covers CoStar."
+    },
+    {
+      "q": "Do I need all of these tools?",
+      "a": "No. Most firms need two or three: a system of record for their main job, a data source and a reporting or investor tool. Start with the job that costs you the most time or money, and add others when a real gap shows up."
+    }
+  ],
+  "method": "Researched in December 2026. For each job we took the first-ranked tool in the guide that covers it on this site, then read the vendor's own pages again: home, product, pricing, AI and connector pages, and press releases for 2026 changes. Connector claims come only from vendor pages or Claude's connector directory. Yardi's main site could not be read, so only Yardi Breeze is described. The quick-answer table for other jobs repeats each guide's ranking and was not rechecked. These are desk findings, not product tests, and prices are only those vendors publish.",
+  "sources": [
+    {
+      "title": "Residential property management software (Breeze and Breeze Premier)",
+      "url": "https://www.yardibreeze.com/blog/2026/11/residential-property-management-software/",
+      "detail": "Yardi Breeze, November 30, 2026"
+    },
+    {
+      "title": "Yardi Breeze pricing",
+      "url": "https://www.yardibreeze.com/pricing/",
+      "detail": "Read December 2026"
+    },
+    {
+      "title": "Yardi Virtuoso connector",
+      "url": "https://claude.com/connectors/yardi-virtuoso",
+      "detail": "Claude connector directory, added February 2026"
+    },
+    {
+      "title": "Visual Lease",
+      "url": "https://www.visuallease.com",
+      "detail": "Vendor homepage, read December 2026"
+    },
+    {
+      "title": "Visual Lease AI",
+      "url": "https://visuallease.com/ai/",
+      "detail": "Vendor AI page, read December 2026"
+    },
+    {
+      "title": "Six months post acquisition: an exciting path forward",
+      "url": "https://visuallease.com/six-months-post-acquisition-an-exciting-path-forward/",
+      "detail": "Visual Lease, May 22, 2025"
+    },
+    {
+      "title": "Buildout",
+      "url": "https://www.buildout.com",
+      "detail": "Vendor homepage, read December 2026"
+    },
+    {
+      "title": "Buildout launches CRM",
+      "url": "https://www.buildout.com/press/buildout-launches-crm-completing-the-industrys-first-ai-powered-end-to-end-deal-engine-for-cre",
+      "detail": "Buildout, March 10, 2026"
+    },
+    {
+      "title": "Otto AI",
+      "url": "https://www.buildout.com/platform/otto-ai",
+      "detail": "Buildout, read December 2026"
+    },
+    {
+      "title": "Buildout pricing",
+      "url": "https://www.buildout.com/pricing",
+      "detail": "Read December 2026"
+    },
+    {
+      "title": "Dealpath",
+      "url": "https://www.dealpath.com/",
+      "detail": "Vendor homepage, read December 2026"
+    },
+    {
+      "title": "Dealpath plans",
+      "url": "https://www.dealpath.com/plans/",
+      "detail": "Read December 2026"
+    },
+    {
+      "title": "Dealpath MCP",
+      "url": "https://www.dealpath.com/ai/mcp/",
+      "detail": "Read December 2026"
+    },
+    {
+      "title": "ARGUS Intelligence",
+      "url": "https://www.altusgroup.com/solutions/argus-intelligence/",
+      "detail": "Altus Group, read December 2026"
+    },
+    {
+      "title": "ARGUS Enterprise platform updates",
+      "url": "https://www.altusgroup.com/support/argus-enterprise-platform-updates/",
+      "detail": "Altus Group, read December 2026"
+    },
+    {
+      "title": "Altus Group announces leadership transition",
+      "url": "https://www.altusgroup.com/press-releases/altus-group-announces-leadership-transition/",
+      "detail": "Altus Group, November 6, 2025"
+    },
+    {
+      "title": "CompStak",
+      "url": "https://www.compstak.com",
+      "detail": "Vendor homepage, read December 2026"
+    },
+    {
+      "title": "Agent Connect MCP",
+      "url": "https://www.compstak.com/agent-connect-mcp",
+      "detail": "CompStak, read December 2026"
+    },
+    {
+      "title": "Placer.ai",
+      "url": "https://www.placer.ai",
+      "detail": "Vendor homepage, read December 2026"
+    },
+    {
+      "title": "Placer.ai pricing",
+      "url": "https://www.placer.ai/pricing",
+      "detail": "Read December 2026"
+    },
+    {
+      "title": "Placer Intelligence MCP server",
+      "url": "https://docs.placer.ai/page/placer-mcp",
+      "detail": "Placer.ai documentation, read December 2026"
+    },
+    {
+      "title": "Procore pricing",
+      "url": "https://www.procore.com/pricing",
+      "detail": "Read December 2026"
+    },
+    {
+      "title": "Procore AI plans",
+      "url": "https://www.procore.com/ai/plans",
+      "detail": "Read December 2026"
+    },
+    {
+      "title": "Procore third quarter 2026 results, Exhibit 99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001611052/000161105226000002/pcor-q326x8xkxexx991.htm",
+      "detail": "SEC filing, November 3, 2026"
+    },
+    {
+      "title": "Procore to acquire DroneDeploy",
+      "url": "https://www.procore.com/press/procore-to-acquire-dronedeploy-creating-next-generation-platform-that-sees-understands-and-acts-on-the-jobsite",
+      "detail": "Procore, July 29, 2026"
+    },
+    {
+      "title": "Covercy investment management pricing",
+      "url": "https://www.covercy.com/pricing/investment-management/",
+      "detail": "Read December 2026"
+    },
+    {
+      "title": "Neo, AI-powered Co-GP",
+      "url": "https://www.covercy.com/product/neo/",
+      "detail": "Covercy, read December 2026"
+    },
+    {
+      "title": "Archibus",
+      "url": "https://eptura.com/our-platform/archibus/",
+      "detail": "Eptura, read December 2026"
+    },
+    {
+      "title": "Eptura pricing",
+      "url": "https://eptura.com/pricing/",
+      "detail": "Read December 2026"
+    },
+    {
+      "title": "Measurabl",
+      "url": "https://www.measurabl.com/",
+      "detail": "Vendor homepage, read December 2026"
+    },
+    {
+      "title": "Local Law 97 compliance",
+      "url": "https://www.measurabl.com/local-law-97-compliance/",
+      "detail": "Measurabl, read December 2026"
+    },
+    {
+      "title": "Ordinance filing",
+      "url": "https://www.measurabl.com/ordinance-filing/",
+      "detail": "Measurabl, read December 2026"
+    },
+    {
+      "title": "Intelligence is getting cheaper. Life should too.",
+      "url": "https://eliseai.com/blog/intelligence-is-getting-cheaper-life-should-too",
+      "detail": "EliseAI, September 29, 2026"
+    },
+    {
+      "title": "Prospect management",
+      "url": "https://eliseai.com/prospect-management",
+      "detail": "EliseAI, read December 2026"
+    },
+    {
+      "title": "Visual Lease pricing",
+      "url": "https://www.visuallease.com/pricing/",
+      "detail": "Read December 2026"
+    }
+  ]
+}

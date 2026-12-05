@@ -2258,7 +2258,7 @@
       "faq": [
         {
           "question": "Is Yardi cheaper than AppFolio?",
-          "answer": "It depends on your size. Yardi Breeze publishes pricing from $1/unit/month ($2 for Breeze Premier), which is a genuinely affordable entry point, while AppFolio lists Core from $1.49 per unit per month with a 50 unit minimum and a minimum spend. Yardi Voyager is quote-based, so you will need sales conversations to compare enterprise costs."
+          "answer": "It depends on your size. Yardi Breeze publishes pricing from $1/unit/month ($2 for commercial units; Breeze Premier from $1 with a $400 monthly minimum), which is a genuinely affordable entry point, while AppFolio lists Core from $1.49 per unit per month with a 50 unit minimum and a minimum spend. Yardi Voyager is quote-based, so you will need sales conversations to compare enterprise costs."
         },
         {
           "question": "Can AppFolio handle commercial properties like Yardi does?",
@@ -2466,7 +2466,7 @@
         },
         {
           "question": "How do VTS and Yardi pricing compare?",
-          "answer": "Yardi publishes entry pricing for Breeze ($1/unit/month, $2 for Premier) while its enterprise Voyager platform is quote-based. VTS does not publish pricing at all; expect a sales conversation and enterprise-level contracts for either flagship product."
+          "answer": "Yardi publishes entry pricing for Breeze ($1/unit/month residential, $2 commercial; Premier from $1 with a $400 minimum) while its enterprise Voyager platform is quote-based. VTS does not publish pricing at all; expect a sales conversation and enterprise-level contracts for either flagship product."
         }
       ]
     },
@@ -2749,7 +2749,7 @@
     {
       "a": "entrata",
       "b": "yardi",
-      "verdict": "Entrata and Yardi both aim to run an entire property operation from one system, but Yardi spans far more of the real estate industry. Yardi's Voyager platform covers multifamily, commercial, affordable, senior living, coworking, and investment management, with clients in over 80 countries and a choice of cloud or on-premise deployment. Yardi Breeze serves smaller operators at a published price from $1 per unit per month, or $2 for Breeze Premier. Entrata is a multifamily-first operating system serving student, affordable, military, commercial, and manufactured housing as well, with one login across accounting, leasing, marketing, resident services, and maintenance, and its ELI AI layer throughout.\n\nYardi wins on breadth and flexibility. If the portfolio includes office, retail, or industrial assets, or needs fund accounting and an investor portal in the same stack, Entrata's commercial features are not as mature. Yardi's own ecosystem, including RentCafe, COMMERCIALCafe, and Yardi Matrix market data, extends the core, and Breeze gives small operators a genuine entry point. The costs are well documented: Voyager has a steep learning curve, implementations take months, some modules look dated, and migrating away later is hard.\n\nEntrata wins on cohesion for multifamily operators. Everything is native to one platform with no third-party dependencies, the AI capabilities are integrated rather than added on, and it is proven at scale with over 32,000 properties. The trade-offs mirror Yardi's in places: quote-based pricing with no public tiers, a steep learning curve, and a closed ecosystem with fewer third-party integrations than some competitors.\n\nPick Yardi if the portfolio is mixed, international, or commercial-heavy, if on-premise deployment matters, or if you are small enough for Breeze. Pick Entrata if you run residential rental housing at scale and want a single modern platform without assembling modules. For multifamily-only operators the decision usually comes down to implementation experience and total cost from the sales process.",
+      "verdict": "Entrata and Yardi both aim to run an entire property operation from one system, but Yardi spans far more of the real estate industry. Yardi's Voyager platform covers multifamily, commercial, affordable, senior living, coworking, and investment management, with clients in over 80 countries and a choice of cloud or on-premise deployment. Yardi Breeze serves smaller operators at a published price from $1 per unit per month, with Breeze Premier from $1 per unit and a $400 monthly minimum. Entrata is a multifamily-first operating system serving student, affordable, military, commercial, and manufactured housing as well, with one login across accounting, leasing, marketing, resident services, and maintenance, and its ELI AI layer throughout.\n\nYardi wins on breadth and flexibility. If the portfolio includes office, retail, or industrial assets, or needs fund accounting and an investor portal in the same stack, Entrata's commercial features are not as mature. Yardi's own ecosystem, including RentCafe, COMMERCIALCafe, and Yardi Matrix market data, extends the core, and Breeze gives small operators a genuine entry point. The costs are well documented: Voyager has a steep learning curve, implementations take months, some modules look dated, and migrating away later is hard.\n\nEntrata wins on cohesion for multifamily operators. Everything is native to one platform with no third-party dependencies, the AI capabilities are integrated rather than added on, and it is proven at scale with over 32,000 properties. The trade-offs mirror Yardi's in places: quote-based pricing with no public tiers, a steep learning curve, and a closed ecosystem with fewer third-party integrations than some competitors.\n\nPick Yardi if the portfolio is mixed, international, or commercial-heavy, if on-premise deployment matters, or if you are small enough for Breeze. Pick Entrata if you run residential rental housing at scale and want a single modern platform without assembling modules. For multifamily-only operators the decision usually comes down to implementation experience and total cost from the sales process.",
       "one_liner": "Yardi wins on property-type breadth, deployment options, and an affordable entry tier; Entrata wins for multifamily operators who want one modern, unified platform.",
       "faq": [
         {
@@ -2758,7 +2758,7 @@
         },
         {
           "question": "Does Yardi publish pricing?",
-          "answer": "Only for its small-operator products. Yardi Breeze starts at $1 per unit per month and Breeze Premier at $2 per unit per month. Yardi Voyager and Entrata are both quote-based."
+          "answer": "Only for its small-operator products. Yardi Breeze starts at $1 per unit per month ($2 for commercial units), and residential Breeze Premier at $1 per unit with a $400 monthly minimum. Yardi Voyager and Entrata are both quote-based."
         },
         {
           "question": "Can Yardi be installed on-premise?",

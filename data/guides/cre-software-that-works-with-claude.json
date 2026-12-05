@@ -1,0 +1,708 @@
+{
+ "kind": "buyers",
+ "short": "Works With Claude",
+ "category": "ai-automation",
+ "photo": "ai-automation",
+ "seo_title": "CRE Software That Works With Claude (December 2026)",
+ "seo_description": "CRE tools with Claude connectors in December 2026, from AppFolio, Yardi and Trepp to Cotality and Docusign. Plans, owner setup, permissions and data training.",
+ "h1": "CRE Software That Works With Claude",
+ "tldr": "Claude's public connector directory lists AppFolio, three Yardi products, Trepp, Cotality, Docusign and Robin, several of which can take actions rather than only answer questions. Placer.ai and Dealpath add vendor-documented MCP servers. Custom connectors work on Free (one), Pro, Max, Ultra, Team and Enterprise, but on Team and Enterprise only owners add them for the organization. Turn off write tools before using Research, which calls connector tools without asking [^1].",
+ "published": "2026-12-05",
+ "intro": [
+  "Claude connects to outside software through connectors, which are MCP servers. Some are listed in Anthropic's Connectors Directory, which works across claude.ai, Claude Desktop, Claude Mobile, Claude Code and Cowork [^2]. Others are custom connectors that you add by URL [^1]. Commercial real estate has an unusual number of directory listings, including property management and leasing systems that can create records, not only data feeds.",
+  "This guide ranks the CRE tools with a documented Claude path, then covers plans, owner setup, what Claude can see, and the checks to run before you connect tenant or deal data. For the data vendors and their AI-use terms, see the [agent-ready CRE data guide](/guides/agent-ready-cre-data.html). For every vendor with a documented API or MCP server, see the [API directory](/api-directory/). Companion guides cover [ChatGPT](/guides/cre-software-that-works-with-chatgpt.html) and [Microsoft Copilot](/guides/cre-software-that-works-with-microsoft-copilot.html)."
+ ],
+ "before": [
+  {
+   "h2": "Directory Connector, Custom Connector or Upload",
+   "blocks": [
+    {
+     "p": "Claude offers these routes, from strongest to weakest:"
+    },
+    {
+     "ol": [
+      "**A directory connector.** Listed in Claude's directory and labeled verified or community. Anthropic says verification is not a security audit. It also says Claude does not take payment to recommend a connected app, with no sponsored rankings or paid placement [^2].",
+      "**A custom connector.** You paste a vendor's remote MCP server address. Claude connects from Anthropic's cloud, even when you add the connector in Claude Desktop, so the server must be public and reachable on port 443. A server on a private network must allowlist Anthropic's IP addresses [^1].",
+      "**A public API with no MCP server.** Someone has to build the connection. It is the weakest route.",
+      "**No integration.** Export and upload, covered below."
+     ]
+    },
+    {
+     "p": "The network rule matters for firms that host software on their own servers. Opening a firewall to Anthropic's ranges is a change for IT to approve, not something a user should work around."
+    },
+    {
+     "h3": "When a directory listing shows as custom"
+    },
+    {
+     "p": "If a vendor moves its server to a new address, connectors added before the change keep working but are labeled custom instead of matching the directory listing [^2]. If a CRE connector suddenly shows as custom in your settings, that is the likely reason. Confirm the address with the vendor before you reconnect."
+    }
+   ]
+  },
+  {
+   "h2": "Plans and Who Turns Connectors On",
+   "blocks": [
+    {
+     "table": {
+      "columns": [
+       "Plan",
+       "Custom connectors",
+       "Who adds connectors",
+       "Chats used for training"
+      ],
+      "rows": [
+       [
+        "Free",
+        "One [^1]",
+        "The user",
+        "If the user allows it, among other cases [^3]"
+       ],
+       [
+        "Pro and Max",
+        "Yes [^1]",
+        "The user",
+        "If the user allows it, among other cases [^3]"
+       ],
+       [
+        "Ultra",
+        "Yes [^1]",
+        "The user",
+        "Not covered in the article we read"
+       ],
+       [
+        "Team",
+        "Yes [^1]",
+        "Owners and Primary Owners; members can request directory connectors [^1,2]",
+        "Not by default [^4]"
+       ],
+       [
+        "Enterprise",
+        "Yes [^1]",
+        "Owners, Primary Owners, and custom roles with Manage access to Libraries [^1]",
+        "Not by default [^4]"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "On Team and Enterprise, an owner adds the connector once under Organization settings > Connectors, and then each member connects and signs in with their own account [^1]. That keeps Claude inside what each person can see in the vendor's system. The exception is a connector that uses a shared credential such as an API key, which gives everyone who uses it that credential's access [^1]. For a rent roll or a pipeline, avoid shared keys."
+    },
+    {
+     "p": "On Team plans, members who cannot add connectors see a Request button on directory listings. The request goes to the owners, who can enable the connector or dismiss it [^2]."
+    }
+   ]
+  },
+  {
+   "h2": "What Claude Can See and Do",
+   "blocks": [
+    {
+     "p": "Each vendor decides what its connector exposes. AppFolio says your AppFolio user permissions govern all activity, and its connector can build reports, trigger workflows and take actions across leasing, maintenance, accounting and communications [^5]. Yardi Deal Manager runs within the security and governance controls of your Yardi setup [^6]. Robin says people see and book only what they could in Robin itself [^7]."
+    },
+    {
+     "p": "In Claude, you can turn connectors on or off per conversation and disable tools you do not need [^1]. Use that for write tools. Yardi Virtuoso's listing, for example, includes tools to create a work order and mark one complete [^8], and Docusign's includes tools to create and update envelopes [^9]."
+    },
+    {
+     "p": "Research is the exception to asking first. During research, Claude can call connector tools automatically without further approval. Anthropic's advice for Research with custom connectors is to disable tools that write to outside systems and to watch the volume of requests sent [^1]."
+    }
+   ]
+  },
+  {
+   "h2": "Tenant and Deal Data: What to Check First",
+   "blocks": [
+    {
+     "ul": [
+      "**Commercial or consumer plan.** By default, Anthropic does not train on inputs or outputs from commercial products such as Claude for Work and the API, with an exception for feedback you send [^4]. On Free, Pro and Max, chats may be used for training if you allow it [^3]. Keep deal and tenant work in Team or Enterprise.",
+      "**Data license terms.** Regrid requires you to disable model training, data sharing or similar settings in your AI account before using its data with any AI tool [^10]. Our [contract terms guide](/guides/cre-software-contract-terms.html) covers AI clauses in CRE contracts.",
+      "**Trust and tool changes.** Anthropic tells users to connect only to servers they trust, review the permissions requested, and watch for prompt injection and changes to a server's tools [^1]. A lease PDF or an email in a connected system can carry text written to steer an assistant.",
+      "**Owner controls.** Team and Enterprise owners decide which connectors the organization adds, and can disable tool calls that render interactive connectors [^1]."
+     ]
+    }
+   ]
+  }
+ ],
+ "table": {
+  "columns": [
+   "Tool",
+   "Path into Claude",
+   "Reads or writes",
+   "What it covers",
+   "Access"
+  ],
+  "rows": [
+   [
+    "[AppFolio](/products/appfolio/)",
+    "Directory (Realm-X)",
+    "Read on Core; read and write on Plus and Max",
+    "Leasing, maintenance, accounting, communications",
+    "AppFolio customers"
+   ],
+   [
+    "[Yardi](/products/yardi/)",
+    "Directory (Virtuoso, Deal Manager)",
+    "Work orders can be written; deal data read-only",
+    "Maintenance and commercial leasing deals",
+    "Yardi clients"
+   ],
+   [
+    "[Yardi Matrix](/products/yardi-matrix/)",
+    "Directory",
+    "Reads",
+    "Property, owner, loan and market research",
+    "Every Matrix plan"
+   ],
+   [
+    "[Trepp](/products/trepp/)",
+    "Directory (TreppMCP)",
+    "Reads",
+    "CRE loans, CMBS, property financials",
+    "Trepp clients"
+   ],
+   [
+    "[Cotality](/products/corelogic/)",
+    "Directory",
+    "Reads",
+    "Property, hazard, price and rent data",
+    "Through sales"
+   ],
+   [
+    "[Docusign](/products/docusign/)",
+    "Directory",
+    "Reads and sends agreements",
+    "Envelopes, agreements, CLM workflows",
+    "Tools vary by plan"
+   ],
+   [
+    "[Robin](/products/robin/)",
+    "Directory",
+    "Books desks; drafts and publishes plans",
+    "Desks, rooms, stack plans",
+    "Included in Robin"
+   ],
+   [
+    "[Placer.ai](/products/placer/)",
+    "Listing per Placer, or by URL",
+    "Reads only",
+    "Foot traffic, trade areas",
+    "Pi enabled"
+   ],
+   [
+    "[Dealpath](/products/dealpath/)",
+    "Custom connector",
+    "Reads; writes if enabled",
+    "Deals, comps, documents, models",
+    "Full team members"
+   ]
+  ],
+  "note": "Directory connectors come first because Anthropic lists them; vendor-documented servers you add by URL come next. Listing dates are from Claude's directory pages, read December 2026."
+ },
+ "picks_h2": "CRE Tools With a Documented Claude Connector",
+ "picks_intro": "Ranked by strength of the connection first, then by how much CRE work it covers. The first seven are in Claude's directory. The last two are vendor MCP servers you add as custom connectors, or, for Placer, from a listing its docs describe.",
+ "picks": [
+  {
+   "slug": "appfolio",
+   "name": "AppFolio",
+   "best_for": "Portfolios on AppFolio that want Claude to run reports and workflows, not just answer questions",
+   "paras": [
+    "AppFolio's Realm-X connector joined Claude's directory in June 2026. Claude talks agent to agent with Realm-X, builds reports and presentations, and triggers workflows across leasing, maintenance, accounting and communications, all under your AppFolio user permissions [^5]. AppFolio announced it on June 9, 2026 [^11].",
+    "Core customers get read access; Plus and Max customers get read and write [^12]. Published prices in December 2026 start at $1.49 per unit per month for Core, $3.20 for Plus and $5.00 for Max, with minimum spend, including a 50-unit minimum on Core. The pricing page is written for residential portfolios [^13]."
+   ],
+   "good": [
+    "Directory listing, Anthropic verified",
+    "Acts as well as reads on Plus and Max",
+    "Governed by each user's AppFolio permissions",
+    "Published per-unit pricing"
+   ],
+   "bad": [
+    "Read-only on Core",
+    "Exposes one chat tool, so Claude's tool switches cannot separate reads from writes",
+    "Pricing page aimed at residential",
+    "Setup article sits behind AppFolio's login"
+   ],
+   "pricing": "From $1.49 (Core), $3.20 (Plus) or $5.00 (Max) per unit per month, minimum spend applies (December 2026)."
+  },
+  {
+   "slug": "yardi",
+   "name": "Yardi (Virtuoso and Deal Manager)",
+   "best_for": "Yardi clients who want Claude on work orders and commercial leasing deals",
+   "paras": [
+    "Yardi has two connectors in Claude's directory. Yardi Virtuoso, added in February 2026, gives real-time access to Yardi data and lists tools to create, search and complete work orders [^8]. Yardi Deal Manager, added in August 2026, exposes 14 read tools covering active deals, deal economics, stage history, proposals, tenants, and leasing activity and expiry reports [^6].",
+    "Deal Manager is aimed at leasing teams, brokers, asset managers and owners [^6]. Yardi's press pages and the Virtuoso help center blocked our reader, so we could not confirm eligibility or price for either connector."
+   ],
+   "good": [
+    "Two directory listings",
+    "Deal Manager is read-only",
+    "Lease expiry and proposal data for commercial teams",
+    "Work orders from chat"
+   ],
+   "bad": [
+    "Eligibility and price not confirmed",
+    "Virtuoso can write, so disable those tools for Research",
+    "Two connectors to manage",
+    "Help docs behind a login"
+   ],
+   "pricing": "Not confirmed. Yardi's pages could not be read."
+  },
+  {
+   "slug": "yardi-matrix",
+   "name": "Yardi Matrix",
+   "best_for": "Researchers who want Matrix property, owner and loan data in Claude",
+   "paras": [
+    "The Yardi Matrix connector joined Claude's directory in June 2026 with 33 tools, including property search, search by owner, a distressed asset finder, loan maturity analysis and market analysis [^14]. Yardi Matrix says its AI connectors are available for Claude today, with Microsoft Copilot planned [^15].",
+    "Every Yardi Matrix plan includes the Matrix Connector for Claude. Published prices in December 2026: Starter $199, Professional $699 for up to 5 metros, Expert $999 for 10 metros and Nationwide $1,999, each per asset class per user per month; Enterprise is custom [^16]."
+   ],
+   "good": [
+    "Included on every plan",
+    "Published prices",
+    "Owner and loan maturity tools",
+    "Large tool set"
+   ],
+   "bad": [
+    "Priced per asset class per user",
+    "No ChatGPT connector; Copilot only planned",
+    "Market research, not your own books",
+    "Many tools to review before rollout"
+   ],
+   "pricing": "Starter $199, Professional $699, Expert $999, Nationwide $1,999 per asset class per user per month; Enterprise custom (December 2026)."
+  },
+  {
+   "slug": "trepp",
+   "name": "Trepp",
+   "best_for": "Lenders, CMBS investors and servicers",
+   "paras": [
+    "TreppMCP joined Claude's directory in August 2026. It covers commercial properties, loans, CMBS deals and bonds: resolve a property by address, screen by geography, property type and performance, and drill into financials, occupancy, leases, loan terms, servicing and watchlist status. It also brings Trepp's research and methodology [^17].",
+    "Trepp invites a demo request on its MCP page and publishes no price [^18]."
+   ],
+   "good": [
+    "Directory listing",
+    "Loan-level CMBS and watchlist data",
+    "Property lookup by address",
+    "Research context with the numbers"
+   ],
+   "bad": [
+    "No published price",
+    "Clients only, by demo",
+    "Debt focus; little on operations",
+    "Data only, no actions in your systems"
+   ],
+   "pricing": "Quote on request. None published."
+  },
+  {
+   "slug": "corelogic",
+   "name": "Cotality",
+   "best_for": "Teams that need property characteristics, hazard risk and price trends by address",
+   "paras": [
+    "Cotality's connector, added in July 2026, lists 21 tools covering property analytics, climate and hazard risk, roof age, property characteristics, home price index and forecast, rental and market trends, and property value. The listing says to contact support or sales for access [^19].",
+    "The tools you can call follow the scopes on your access token, and the developer docs cover setup for VS Code, Cursor, Claude Code and Windsurf [^20]. Several tools, such as the home price index, are residential; hazard scores apply to any building."
+   ],
+   "good": [
+    "Directory listing",
+    "Hazard and climate risk by address",
+    "Scoped tokens limit each user",
+    "Wide tool set"
+   ],
+   "bad": [
+    "Access through sales",
+    "No published price",
+    "Several tools are residential",
+    "Setup docs aimed at developers"
+   ],
+   "pricing": "Quote on request. None published."
+  },
+  {
+   "slug": "docusign",
+   "name": "Docusign",
+   "best_for": "Leasing and transaction teams that send LOIs, leases and amendments for signature",
+   "paras": [
+    "Docusign's connector joined Claude's directory in February 2026 and lists 31 tools, from reading envelopes and agreements to creating envelopes and triggering workflows [^9]. Its MCP server became generally available in October 2026. In Claude, an upload widget lets users send up to 10 local documents for signature [^21].",
+    "Tools depend on each user's Docusign plan, and admins can turn MCP access on or off per account [^21]. Turn off send and update tools before using Research."
+   ],
+   "good": [
+    "Directory listing",
+    "Generally available",
+    "Send local files for signature from chat",
+    "Admin switch per account"
+   ],
+   "bad": [
+    "Send tools can act without review in Research",
+    "Tools vary by plan",
+    "Agreements only, not property data",
+    "31 tools to review"
+   ],
+   "pricing": "No separate price for the connector. Tools depend on your Docusign plan."
+  },
+  {
+   "slug": "robin",
+   "name": "Robin",
+   "best_for": "Corporate occupiers and workplace teams planning desks and floors",
+   "paras": [
+    "Robin's connector joined Claude's directory in October 2026. It finds and books desks, for yourself or for a colleague with delegate permission, and gives workplace teams stack planning and scenario planning on floor plans [^22].",
+    "Robin says every action follows each person's Robin permissions and SSO, and that the connector is included in the platform at no extra cost, with tools depending on your plan [^7]."
+   ],
+   "good": [
+    "Directory listing",
+    "No extra cost",
+    "Stack and scenario planning",
+    "Delegate booking respects permissions"
+   ],
+   "bad": [
+    "Workplace tool, not leases or deals",
+    "Tools vary by plan",
+    "Can publish plans to Robin",
+    "No published platform price"
+   ],
+   "pricing": "Included in the Robin platform. Platform price not published on the page we read."
+  },
+  {
+   "slug": "placer",
+   "name": "Placer.ai",
+   "best_for": "Retail and site selection teams that want Placer analysis in Claude or Claude Code",
+   "paras": [
+    "Placer's docs say to install Pi from Claude's own listing, and also give the server address and a Claude Code command [^23]. We could not open the Claude listing page; it is not on Claude's public site map. Pi analyzes foot traffic, trade areas, demographics, cross shopping and spend, and links to the full analysis [^23].",
+    "It is read-only. Analyses usually take 1 to 5 minutes, spend Pi credits, and run three at a time per account [^23]. Because it cannot write, it is a lower-risk connector for Research, though each call still spends credits."
+   ],
+   "good": [
+    "Read-only",
+    "Limits and credit use documented",
+    "Works in Claude Code too",
+    "Answers link back to Placer"
+   ],
+   "bad": [
+    "Credits spent on every analysis",
+    "Slow by chat standards",
+    "Listing page not publicly readable",
+    "Claude account email must match your Placer login"
+   ],
+   "pricing": "Not published on the MCP page. Uses your Pi credits."
+  },
+  {
+   "slug": "dealpath",
+   "name": "Dealpath",
+   "best_for": "Investment teams that want Claude to work from Dealpath deals, comps and models",
+   "paras": [
+    "Dealpath MCP connects Claude to your firm's Dealpath record. If Dealpath is not in your assistant's directory, an admin adds it as a custom connector once and each person signs in [^24]. In Claude that means an owner adds it under Organization settings [^1].",
+    "It reads deals, comps, documents and models. With write access on, it updates fields, moves deals between stages and creates tasks and notes, and your assistant should ask before it changes anything. Dealpath's guide also suggests pulling deal assumptions into an open model with Claude for Excel [^24]."
+   ],
+   "good": [
+    "Each user's Dealpath permissions apply",
+    "Write access off by default",
+    "Works with Claude for Excel",
+    "Full team members only"
+   ],
+   "bad": [
+    "Custom connector, so an owner must add it",
+    "No published pricing",
+    "Write access needs a request",
+    "No access for outside collaborators"
+   ],
+   "pricing": "Quote on request. Dealpath publishes no price."
+  }
+ ],
+ "after": [
+  {
+   "h2": "Also Worth Knowing",
+   "blocks": [
+    {
+     "p": "**More directory listings.** [Zillow](/products/zillow/) has a connector for home and rental search, Zestimates and rent Zestimates, with no Zillow account required [^25]. [Qualia](/products/qualia/) Connect works with title and closing files and sends messages and orders only after you confirm [^26]. [BoldTrail](/products/boldtrail/), a residential brokerage CRM, also has a listing [^27]. MSCI's connector covers index, portfolio risk, sustainability, climate and private assets research, but its listing does not say whether [MSCI Real Capital Analytics](/products/msci-rca/) data is included [^28]. CREparser, which abstracts leases, and Datasite, the M&A data room, have listings but are not in our directory [^29,30]. Maryland Community Compass is a state connector for parcel and address data that needs no sign-in and works from US networks only [^31]."
+    },
+    {
+     "p": "**Vendor MCP servers that name Claude.** [Prophia](/products/prophia/) has a Claude Desktop and Claude Code setup guide; sign-in is through company SSO, and Claude Desktop does not support its API key route [^32]. [Regrid](/products/regrid/) counts every parcel returned against your quota, recommends passing tokens in a header rather than in chat, and limits trial tokens to 7 counties [^10]. [CARTO](/products/carto/) renders maps inline in Claude.ai and Claude Desktop [^33]. [Green Street](/products/green-street/) [^34], [Parcl Labs](/products/parcl-labs/) [^35], [INGENIOUS.BUILD](/products/ingenious-build/) [^36], [DealNav](/products/deal-nav/) [^37], [PropertyRadar](/products/propertyradar/) [^38], [DealRoom](/products/dealroom/) [^39] and [Tactic](/products/tactic/) [^40] also name Claude."
+    },
+    {
+     "p": "**Betas and developer servers.** [OfficeSpace](/products/officespace-software/) says its AI agent, in beta for Plus clients, connects to Claude through the OfficeSpace MCP [^41]. [Verkada's](/products/verkada/) Catalyst MCP is a private beta [^42]. [Precisely](/products/precisely-location-intelligence/) introduced an MCP server for its location, property and consumer data in July 2025, naming Claude Desktop [^43]. [Foursquare](/products/foursquare-places/) publishes an open-source places server set up through Claude Desktop with a Foursquare API key [^44]. [Atrius's](/products/atrius/) Wayfinder MCP for indoor venue data is a private preview aimed at developers and names no assistant [^45]."
+    }
+   ]
+  },
+  {
+   "h2": "Before You Turn On a Connector",
+   "blocks": [
+    {
+     "ul": [
+      "Use a Team or Enterprise account for client and tenant data, not a personal Free, Pro or Max account.",
+      "Have an owner add the connector so each person signs in with their own vendor account.",
+      "Avoid shared API keys; they give everyone the key's access [^1].",
+      "Read the tool list on the directory page and switch off write tools you do not need [^1].",
+      "Turn off write tools before using Research [^1].",
+      "Read the vendor's data terms, especially for licensed parcel and comp data.",
+      "Run first questions against a test property or a closed deal."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "No Connector? Upload Instead",
+   "blocks": [
+    {
+     "p": "Most lease administration, accounting and construction systems have no Claude connector. A CSV or Excel export is not an integration, but for a single question it works."
+    },
+    {
+     "ol": [
+      "Export the smallest file that answers the question, and strip personal data you do not need.",
+      "Check that the vendor's terms allow AI use; the [agent-ready data guide](/guides/agent-ready-cre-data.html) notes vendors that restrict it.",
+      "Upload in a Team or Enterprise workspace, where chats are not used for training by default [^4].",
+      "Keep each deal's files together and delete them when the work ends."
+     ]
+    },
+    {
+     "p": "If the same export repeats every week, ask the vendor for an MCP server, or check the [API directory](/api-directory/) for one that already exists."
+    }
+   ]
+  },
+  {
+   "h2": "What We Could Not Check",
+   "blocks": [
+    {
+     "p": "We read listings on Claude's public directory pages. We did not find listings for Procore, Autodesk Construction Cloud, Entrata, RealPage, MRI, VTS, ATTOM, Juniper Square, CoStar or Cherre on Claude's public site map, but listings are added often. Placer's listing was not on the public site map. AppFolio's and Virtuoso's help articles sit behind logins, and Yardi's press pages and Robin's help center blocked our reader."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can I add a custom connector on the free Claude plan?",
+   "a": "Yes, one. Free users are limited to one custom connector [^1]."
+  },
+  {
+   "q": "Who can add a connector for our firm?",
+   "a": "On Team, Owners and Primary Owners. On Enterprise, also people with a custom role that includes Manage access to Libraries. Members then connect individually [^1]."
+  },
+  {
+   "q": "Does Anthropic train on our deal data?",
+   "a": "Not by default on commercial products such as Claude for Work and the API, apart from feedback you choose to send [^4]. On Free, Pro and Max it depends on your setting [^3]."
+  },
+  {
+   "q": "Is an Anthropic verified connector safe to use?",
+   "a": "Verification is not a security audit [^2]. Review the tool list, the vendor's terms and the permissions requested yourself."
+  },
+  {
+   "q": "Why can't Claude reach our on-premises server?",
+   "a": "Custom connectors connect from Anthropic's cloud, so the server must be public on port 443 or allowlist Anthropic's IP addresses [^1]."
+  }
+ ],
+ "method": "Researched in December 2026 from public pages only. We read Anthropic's help articles on custom connectors, the Connectors Directory and model training, about 30 connector listings on claude.com, and the pages of AppFolio, Yardi Matrix, Trepp, Cotality, Docusign, Robin, Placer.ai, Dealpath, Prophia, Regrid, CARTO, OfficeSpace, Verkada, Precisely, Foursquare and Atrius. No connector was installed and no account was created; this is desk research, not a hands-on review. Our web search allowance ran out partway, so we relied on Claude's public site map and known vendor pages. Prices are as published in December 2026.",
+ "sources": [
+  {
+   "title": "Get started with custom connectors using remote MCP",
+   "url": "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp",
+   "detail": "Claude Help Center, read December 2026"
+  },
+  {
+   "title": "Connectors directory",
+   "url": "https://claude.com/docs/connectors/directory",
+   "detail": "Claude documentation, read December 2026"
+  },
+  {
+   "title": "Is my data used for model training? (consumer products article)",
+   "url": "https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training",
+   "detail": "Anthropic Privacy Center, dated March 16, 2026"
+  },
+  {
+   "title": "Is my data used for model training? (commercial products article)",
+   "url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
+   "detail": "Anthropic Privacy Center, dated August 18, 2026"
+  },
+  {
+   "title": "AppFolio Realm-X connector",
+   "url": "https://claude.com/marketplace/connectors/appfolio-realm-x",
+   "detail": "Claude connector directory listing, added June 2026"
+  },
+  {
+   "title": "Yardi Deal Manager connector",
+   "url": "https://claude.com/marketplace/connectors/yardi-deal-manager",
+   "detail": "Claude connector directory listing, added August 2026"
+  },
+  {
+   "title": "Workplace MCP Connector for AI Assistants",
+   "url": "https://robinpowered.com/platform/mcp",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Yardi Virtuoso connector",
+   "url": "https://claude.com/marketplace/connectors/yardi-virtuoso",
+   "detail": "Claude connector directory listing, added February 2026"
+  },
+  {
+   "title": "Docusign connector",
+   "url": "https://claude.com/marketplace/connectors/docusign",
+   "detail": "Claude connector directory listing, added February 2026"
+  },
+  {
+   "title": "Regrid MCP Server",
+   "url": "https://support.regrid.com/docs/mcp-server",
+   "detail": "Regrid support documentation, read December 2026"
+  },
+  {
+   "title": "AppFolio Connects Realm-X to Anthropic's Claude, Setting a New Standard for Real Estate Performance Management",
+   "url": "https://www.appfolio.com/newsroom/appfolio-connects-realm-x-to-anthropics-claude-2026",
+   "detail": "AppFolio press release, June 9, 2026"
+  },
+  {
+   "title": "AppFolio Connects Realm-X to Anthropic's Claude",
+   "url": "https://www.appfolio.com/blog/appfolio-connects-realm-x-to-anthropic-claude",
+   "detail": "AppFolio blog, read December 2026"
+  },
+  {
+   "title": "AppFolio pricing",
+   "url": "https://www.appfolio.com/pricing",
+   "detail": "Vendor pricing page, read December 2026"
+  },
+  {
+   "title": "Yardi Matrix connector",
+   "url": "https://claude.com/marketplace/connectors/yardi-matrix",
+   "detail": "Claude connector directory listing, added June 2026"
+  },
+  {
+   "title": "Yardi Matrix AI Connectors",
+   "url": "https://www.yardimatrix.com/about-us/yardi-matrix-ai-connectors/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Yardi Matrix: Buy Now",
+   "url": "https://www.yardimatrix.com/buy-now/",
+   "detail": "Vendor pricing page, read December 2026"
+  },
+  {
+   "title": "TreppMCP connector",
+   "url": "https://claude.com/marketplace/connectors/treppmcp",
+   "detail": "Claude connector directory listing, added August 2026"
+  },
+  {
+   "title": "Agent-Optimized MCP Servers, Powered by TreppAI",
+   "url": "https://www.trepp.com/agent-optimized-mcp-servers-treppai",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Cotality connector",
+   "url": "https://claude.com/marketplace/connectors/cotality-mcp-server",
+   "detail": "Claude connector directory listing, added July 2026"
+  },
+  {
+   "title": "Cotality MCP overview",
+   "url": "https://develop.cotality.com/mcp/overview",
+   "detail": "Cotality developer documentation, read December 2026"
+  },
+  {
+   "title": "Bring Agreements into the Agentic Enterprise with the Docusign MCP Server",
+   "url": "https://www.docusign.com/blog/docusign-mcp-server-general-availability",
+   "detail": "Docusign blog, October 31, 2026"
+  },
+  {
+   "title": "Robin (Workplace) connector",
+   "url": "https://claude.com/marketplace/connectors/robin-powered",
+   "detail": "Claude connector directory listing, added October 2026"
+  },
+  {
+   "title": "Placer Intelligence (Pi) MCP",
+   "url": "https://docs.placer.ai/page/placer-mcp",
+   "detail": "Vendor documentation, read December 2026"
+  },
+  {
+   "title": "Dealpath MCP Guide: Setup, Security and Troubleshooting",
+   "url": "https://www.dealpath.com/ai/mcp/guide/",
+   "detail": "Vendor setup guide, read December 2026"
+  },
+  {
+   "title": "Zillow connector",
+   "url": "https://claude.com/marketplace/connectors/zillow",
+   "detail": "Claude connector directory listing, added August 2026"
+  },
+  {
+   "title": "Qualia Connect connector",
+   "url": "https://claude.com/marketplace/connectors/qualia-connect",
+   "detail": "Claude connector directory listing, added November 2026"
+  },
+  {
+   "title": "BoldTrail connector",
+   "url": "https://claude.com/marketplace/connectors/boldtrail",
+   "detail": "Claude connector directory listing, added November 2026"
+  },
+  {
+   "title": "MSCI Connector",
+   "url": "https://claude.com/marketplace/connectors/msci",
+   "detail": "Claude connector directory listing, added February 2026"
+  },
+  {
+   "title": "CREparser Lease Abstraction connector",
+   "url": "https://claude.com/marketplace/connectors/creparser-lease-abstraction",
+   "detail": "Claude connector directory listing, added October 2026"
+  },
+  {
+   "title": "Datasite connector",
+   "url": "https://claude.com/marketplace/connectors/datasite",
+   "detail": "Claude connector directory listing, added April 2026"
+  },
+  {
+   "title": "Maryland Community Compass connector",
+   "url": "https://claude.com/marketplace/connectors/maryland-compass",
+   "detail": "Claude connector directory listing, added August 2026"
+  },
+  {
+   "title": "MCP End User Getting Started Guide",
+   "url": "https://support.prophia.com/kb/guide/en/mcp-end-user-getting-started-guide-IHf6G06L85/Steps/5740004",
+   "detail": "Prophia support guide, read December 2026"
+  },
+  {
+   "title": "CARTO MCP Server",
+   "url": "https://docs.carto.com/carto-for-agents/mcp-server",
+   "detail": "CARTO documentation, read December 2026"
+  },
+  {
+   "title": "Access Is Your New Edge: Green Street's MCP Server Puts Institutional-Grade Commercial Real Estate and Real Assets Intelligence Just a Question Away",
+   "url": "https://eu.greenstreet.com/mcp-server-commercial-real-estate/",
+   "detail": "Green Street, August 11, 2026"
+  },
+  {
+   "title": "Parcl Labs AI Connect",
+   "url": "https://parcllabs.com/data-vault/ai-connect",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "INGENIOUS.BUILD home page",
+   "url": "https://www.ingenious.build/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "DealNav home page",
+   "url": "https://deal-nav.com/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "PropertyRadar API",
+   "url": "https://www.propertyradar.com/features/api",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "DealRoom home page",
+   "url": "https://dealroom.net/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Tactic home page",
+   "url": "https://www.gettactic.com/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "OfficeSpace extends agentic AI leadership, expanding AI Canvas with one agent for the entire workplace",
+   "url": "https://www.officespacesoftware.com/news/officespace-ai-agent/",
+   "detail": "OfficeSpace press release, November 17, 2026"
+  },
+  {
+   "title": "Expanding Our Open Platform with Additional Integrations",
+   "url": "https://www.verkada.com/blog/open-platform-updates-september-2026/",
+   "detail": "Verkada blog, September 16, 2026"
+  },
+  {
+   "title": "Precisely accelerates location-aware AI with Model Context Protocol",
+   "url": "https://www.precisely.com/press-release/precisely-accelerates-location-aware-ai-with-model-context-protocol",
+   "detail": "Precisely press release, July 1, 2025"
+  },
+  {
+   "title": "foursquare-places-mcp",
+   "url": "https://github.com/foursquare/foursquare-places-mcp",
+   "detail": "Foursquare GitHub repository README, read December 2026"
+  },
+  {
+   "title": "Atrius MCP Getting Started",
+   "url": "https://docs.atrius.com/docs/mcp-getting-started.md",
+   "detail": "Atrius documentation, updated September 14, 2026"
+  }
+ ]
+}

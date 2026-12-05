@@ -1,0 +1,627 @@
+{
+ "kind": "buyers",
+ "short": "Works With Microsoft Copilot",
+ "category": "ai-automation",
+ "photo": "ai-automation",
+ "seo_title": "CRE Software That Works With Microsoft Copilot (2026)",
+ "seo_description": "Which CRE tools work with Microsoft Copilot in December 2026, how agents, connectors and Copilot Studio differ by license, and how to keep deal files private.",
+ "h1": "CRE Software That Works With Microsoft Copilot",
+ "published": "2026-12-05",
+ "tldr": "Few commercial real estate vendors document a Microsoft Copilot path yet. Docusign and PassBy have connectors in Microsoft's own gallery, Dealpath has an agent on Microsoft Marketplace, Placer.ai documents a Copilot Studio setup, and CARTO names Copilot Studio in its docs. Robin, OfficeSpace, Tactic and DealRoom say they work with Copilot. Your license decides how far Copilot reaches: Copilot Chat works mainly from the web, while Microsoft 365 Copilot (Premium) grounds answers in your mail and files [^1]. For most CRE firms the bigger risk is their own SharePoint, because Copilot surfaces anything a user can already open [^2].",
+ "intro": [
+  "Microsoft's assistant for work is now called Microsoft Copilot, and the included tier is Copilot Chat [^1]. Most CRE firms on Microsoft 365 already have one or both. Outside software reaches Copilot through agents, Copilot connectors, or MCP tools inside agents your team builds in Copilot Studio [^3,4,5].",
+  "Fewer CRE vendors document Copilot than Claude or ChatGPT (see our [Claude](/guides/cre-software-that-works-with-claude.html) and [ChatGPT](/guides/cre-software-that-works-with-chatgpt.html) guides). This guide ranks the ones that do, explains license tiers and admin steps, and covers the data checks that matter in a Microsoft shop. For data vendors and their AI terms, see the [agent-ready CRE data guide](/guides/agent-ready-cre-data.html). For vendors with APIs and MCP servers, see the [API directory](/api-directory/)."
+ ],
+ "before": [
+  {
+   "h2": "Which Copilot Do You Have?",
+   "blocks": [
+    {
+     "table": {
+      "columns": [
+       "License",
+       "Grounded in",
+       "Agents"
+      ],
+      "rows": [
+       [
+        "Copilot Chat (Basic)",
+        "Web data; your files only when you paste, upload or select them",
+        "Web data agents; work data agents are pay-as-you-go"
+       ],
+       [
+        "Microsoft 365 Copilot (Basic)",
+        "Web data",
+        "Web data agents; work data agents are pay-as-you-go"
+       ],
+       [
+        "Microsoft 365 Copilot (Premium)",
+        "Web and work data through Microsoft Graph and Work IQ",
+        "Agents using web and work data included"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "That table follows Microsoft's license comparison [^1]. Microsoft 365 Copilot comes with Microsoft 365 E7 or as an add-on for eligible commercial, US government and education plans [^6]. The licensing pages we read did not list prices, so get a quote from your Microsoft reseller."
+    },
+    {
+     "p": "For CRE work, the tier decides whether Copilot can answer \"what did we offer in the last LOI on this building?\" from your own mail and SharePoint. On Copilot Chat it cannot, unless someone uploads or selects the file [^1]."
+    }
+   ]
+  },
+  {
+   "h2": "Four Ways Software Reaches Copilot",
+   "blocks": [
+    {
+     "p": "From strongest to weakest:"
+    },
+    {
+     "ol": [
+      "**Federated Copilot connectors in Microsoft's gallery.** Real-time connections built on MCP that use each person's identity and permissions and do not copy data into Microsoft 365. They are published by Microsoft or by partners Microsoft approves. Where a connector has the tools, Copilot can also create, update or delete data with the user's approval [^7].",
+      "**Agents from the Agent Store and Microsoft Marketplace.** Vendor-published agents go through submission and approval, and admins decide who gets them [^3].",
+      "**MCP tools in Copilot Studio.** Your team builds an agent and adds a vendor's MCP server as a tool. Copilot Studio supports only the Streamable HTTP transport, with no SSE after August 2025, and sign-in by none, API key or OAuth 2.0 [^5]. The agent needs generative orchestration turned on [^8].",
+      "**A synced connector or a public API.** A synced Copilot connector indexes outside content into Microsoft Graph and needs an admin to register an app and grant consent [^4]. Without one, someone has to build on the vendor's API, which is the weakest route."
+     ]
+    },
+    {
+     "p": "Plain Copilot chat cannot take an MCP server address directly. Placer says so in its own docs and routes Copilot users through a Copilot Studio agent [^9]."
+    },
+    {
+     "p": "Microsoft tells builders to connect only to MCP servers they trust and says you are responsible for servers Microsoft does not run. Changes to a server's tools show up in the agent automatically [^5,8], so a vendor update can add a write tool nobody reviewed."
+    }
+   ]
+  },
+  {
+   "h2": "Admin Approval",
+   "blocks": [
+    {
+     "p": "Nothing here reaches staff until an admin allows it. In the Microsoft 365 admin center:"
+    },
+    {
+     "ul": [
+      "**Agents > Settings > Agent and plugin access** allows or blocks agents and connectors built by Microsoft, by your organization or by external publishers. Clearing an option also blocks future connectors of that type [^7].",
+      "**Copilot connectors > Your connections** turns individual federated connectors on or off and limits them to chosen users or groups through a staged rollout [^7].",
+      "**Agents > Settings > User access** sets the most people who can use any connector [^7].",
+      "**Agent Registry** lists agents by type and lets admins enable, disable, assign, block or remove them [^3].",
+      "**Integrated apps** shows each agent's permissions, terms and privacy statement [^2]."
+     ]
+    },
+    {
+     "p": "Ask for a staged rollout to the deal or workplace team first, not the whole tenant."
+    }
+   ]
+  },
+  {
+   "h2": "What Copilot Sees, and the SharePoint Problem",
+   "blocks": [
+    {
+     "p": "Copilot only surfaces organizational data that the user can at least view [^2]. That sounds safe, but it means every overshared SharePoint site becomes searchable by asking. If a rent roll, a tenant's financial statements or a draft LOI sits in a folder open to the whole company, a Premium user can surface it with one question."
+    },
+    {
+     "p": "Before turning on Premium, review sharing on deal, leasing and asset management sites. Microsoft points to SharePoint Advanced Management to reduce oversharing and to restricted content discovery to keep chosen sites out of Copilot's reach [^1]."
+    },
+    {
+     "h3": "Enterprise data protection"
+    },
+    {
+     "p": "Copilot and Copilot Chat, as used by organizations, fall under Microsoft's Data Protection Addendum and Product Terms, with Microsoft as processor. Copilot follows your permissions and inherits sensitivity labels. Microsoft says prompts, responses and data accessed through Microsoft Graph are not used to train foundation models [^10]."
+    },
+    {
+     "ul": [
+      "**Web searches are different.** Queries sent to Bing are not covered by the Data Protection Addendum, and Microsoft handles them as an independent controller [^10]. Keep tenant names and deal terms out of prompts that trigger a web search.",
+      "**Third-party agents have their own terms.** Check each agent's privacy statement and terms [^10]. A vendor agent handles your data under the vendor's contract.",
+      "**Model choice.** Claude models in Copilot are currently excluded from the EU Data Boundary [^10]. Firms with EU residency rules should check which models their tenant allows.",
+      "**Audit.** Federated connector activity can be audited in Microsoft Purview [^7]."
+     ]
+    }
+   ]
+  }
+ ],
+ "table": {
+  "columns": [
+   "Tool",
+   "Copilot path",
+   "Listed by Microsoft",
+   "Reads or writes",
+   "Status"
+  ],
+  "rows": [
+   [
+    "[Docusign](/products/docusign/)",
+    "Federated connector; Copilot Studio connector",
+    "Yes, gallery and connector reference",
+    "Reads and sends agreements",
+    "In gallery; Studio connector in preview"
+   ],
+   [
+    "[Dealpath](/products/dealpath/)",
+    "Dealpath Agent",
+    "Yes, Microsoft Marketplace",
+    "Reads; updates with review once enabled",
+    "Available"
+   ],
+   [
+    "[PassBy](/products/passby/)",
+    "Pulse by PassBy federated connector",
+    "Yes, gallery",
+    "Reads market data",
+    "Available"
+   ],
+   [
+    "[Placer.ai](/products/placer/)",
+    "MCP tool in a Copilot Studio agent",
+    "No",
+    "Reads only",
+    "Documented"
+   ],
+   [
+    "[CARTO](/products/carto/)",
+    "CARTO MCP Server in Copilot Studio",
+    "No",
+    "Reads; builds maps and workflows",
+    "Named in CARTO docs"
+   ],
+   [
+    "[Robin](/products/robin/)",
+    "Robin MCP connector",
+    "Not in the gallery list we read",
+    "Books desks; publishes plans",
+    "Available"
+   ],
+   [
+    "[OfficeSpace](/products/officespace-software/)",
+    "OfficeSpace MCP",
+    "Not in the gallery list we read",
+    "Books space, moves teams",
+    "Beta"
+   ],
+   [
+    "[Tactic](/products/tactic/)",
+    "Not stated",
+    "Not in the gallery list we read",
+    "Books desks and rooms",
+    "Vendor claim"
+   ],
+   [
+    "[DealRoom](/products/dealroom/)",
+    "DealRoom MCP",
+    "Not in the gallery list we read",
+    "Not stated",
+    "Vendor claim"
+   ]
+  ],
+  "note": "\"Gallery\" means Microsoft's list of federated connectors, read December 2026. A Microsoft listing is the strongest evidence; a Copilot Studio setup the vendor documents is next; a vendor's statement alone is weakest."
+ },
+ "picks_h2": "CRE Tools With a Documented Copilot Path",
+ "picks_intro": "Ranked by strength of evidence first, then by how much CRE work the tool covers. The first three are listed by Microsoft. The next two name Copilot Studio in their own docs. The last four say they work with Copilot but publish little on how.",
+ "picks": [
+  {
+   "slug": "docusign",
+   "name": "Docusign",
+   "best_for": "Leasing and transaction teams that live in Outlook and Word and sign through Docusign",
+   "paras": [
+    "Docusign is in Microsoft's federated connector gallery under content management [^7], and Microsoft also lists a Docusign MCP connector, marked Preview, for Copilot Studio as a premium connector [^11]. Docusign made its MCP server generally available in October 2026 and says it powers its connectors for Copilot, Claude, ChatGPT and Gemini [^12].",
+    "Agents can send, track, search and analyze agreements. Tools depend on each user's Docusign plan, and Docusign admins can turn MCP access on or off per account [^12]. Its in-chat upload widget works only in Claude and ChatGPT for now [^12]."
+   ],
+   "good": [
+    "In Microsoft's gallery",
+    "Real-time, under each user's identity",
+    "Docusign admins can switch MCP off per account",
+    "Generally available server"
+   ],
+   "bad": [
+    "Copilot Studio connector is still a preview",
+    "Studio connector is a premium connector",
+    "Upload widget not in Copilot yet",
+    "Agreements only, not property data"
+   ],
+   "pricing": "No separate price for the connector. Tools depend on your Docusign plan; Copilot Studio premium connector rules apply."
+  },
+  {
+   "slug": "dealpath",
+   "name": "Dealpath",
+   "best_for": "Investment firms on Microsoft 365 that run deals in Dealpath",
+   "paras": [
+    "Dealpath Agent is on Microsoft Marketplace, described as a way to ask about, work from and update your firm's Dealpath record inside Microsoft 365 Copilot. Updates happen with a person reviewing, and only once your firm turns on write access [^13].",
+    "Dealpath's guide says to open Agents > More agents in Microsoft 365 Copilot, search for Dealpath Agent and select Add; your admin may need to allow it first. Each person signs in with their own Dealpath account and sees only what Dealpath permits, and outside collaborators cannot use it [^14]."
+   ],
+   "good": [
+    "Listed by Microsoft, not just claimed",
+    "Write access off by default, with review",
+    "Per-user Dealpath permissions",
+    "Same server for Claude and ChatGPT"
+   ],
+   "bad": [
+    "Admin must allow the agent",
+    "No published pricing",
+    "Write access needs a request to Dealpath",
+    "Dealpath does not say which Copilot license is needed"
+   ],
+   "pricing": "Quote on request. Dealpath publishes no price."
+  },
+  {
+   "slug": "passby",
+   "name": "PassBy",
+   "best_for": "Retail leasing and site teams that want market and visit data inside Copilot",
+   "paras": [
+    "Pulse by PassBy is in Microsoft's federated connector gallery under data analytics [^7]. Federated connectors pull data in real time under each user's identity and do not copy it into Microsoft 365 [^7].",
+    "PassBy's Agentic offer brings its market intelligence into AI tools like ChatGPT and Copilot, with a free 14-day trial and no credit card [^15]. Its Almanac product covers brands, markets, spend and trips for retail [^16]."
+   ],
+   "good": [
+    "In Microsoft's gallery",
+    "No copy into Microsoft 365",
+    "Admins can stage it to chosen users",
+    "Free trial"
+   ],
+   "bad": [
+    "Retail focus",
+    "No published pricing",
+    "Admin must enable it for the tenant",
+    "Little public detail on what the connector returns"
+   ],
+   "pricing": "Free 14-day trial. Paid pricing not published."
+  },
+  {
+   "slug": "placer",
+   "name": "Placer.ai",
+   "best_for": "Teams with Copilot Studio who want Placer foot-traffic answers in a Copilot agent",
+   "paras": [
+    "Placer documents a Copilot setup through Copilot Studio: open or create an agent, add a Model Context Protocol tool with Placer's server address, and choose OAuth 2.0 with dynamic discovery [^9]. Plain Microsoft 365 Copilot chat has no setting for adding an MCP server directly, Placer notes [^9].",
+    "The connector is read-only, checks permissions on every call, and spends Pi credits on each analysis [^9]. Someone has to build and maintain the agent, so this is a small project rather than a switch."
+   ],
+   "good": [
+    "Step-by-step Copilot Studio instructions",
+    "Read-only",
+    "Sign-in through Placer SSO",
+    "Same server for Claude and ChatGPT"
+   ],
+   "bad": [
+    "Not available in plain Copilot chat",
+    "Someone must build the agent",
+    "Spends Pi credits",
+    "Needs Copilot Studio access"
+   ],
+   "pricing": "Not published on the MCP page. Uses your Pi credits."
+  },
+  {
+   "slug": "carto",
+   "name": "CARTO",
+   "best_for": "Site selection and GIS teams with a cloud data warehouse",
+   "paras": [
+    "CARTO's MCP Server docs name Microsoft Copilot Studio alongside Claude, ChatGPT and Gemini Enterprise. Connected agents can explore warehouse tables, run spatial SQL, geocode, compute isolines and routes, build maps and run workflows [^17]. CARTO says data never leaves your warehouse [^18].",
+    "Inline maps render only in Claude.ai, ChatGPT and Claude Desktop for now, so Copilot users get answers and links rather than a map in the chat [^17]. Sign-in can use OAuth or API access tokens [^17]; Copilot Studio accepts both [^5]."
+   ],
+   "good": [
+    "Copilot Studio named in the docs",
+    "Works on your own warehouse",
+    "Workflows can become new tools",
+    "Free trial"
+   ],
+   "bad": [
+    "No inline maps in Copilot",
+    "Can write maps and workflows",
+    "Needs CARTO and a warehouse",
+    "Pricing not on the pages we read"
+   ],
+   "pricing": "Free trial. Paid pricing not shown on the pages we read."
+  },
+  {
+   "slug": "robin",
+   "name": "Robin",
+   "best_for": "Corporate occupiers planning desks, floors and office use",
+   "paras": [
+    "Robin says its MCP connector brings Robin into assistants like Copilot, Claude and ChatGPT. Staff can book desks, rooms and parking, register visitors and report issues; workplace teams can ask about utilization and cost and draft stack plans, then publish them to Robin [^19].",
+    "Every action follows each person's Robin permissions and SSO. The connector is included in the platform at no extra cost, with tools depending on your plan. Robin notes that in Microsoft 365 Copilot an admin sets up connectors for the organization [^19]."
+   ],
+   "good": [
+    "No extra cost",
+    "Permissions and SSO apply",
+    "Utilization and cost questions",
+    "Also in Claude's directory"
+   ],
+   "bad": [
+    "Copilot setup steps not on the public page",
+    "Help center blocked our reader",
+    "Workplace tool, not leases or deals",
+    "Can publish plans"
+   ],
+   "pricing": "Included in the Robin platform. Platform price not published on the page we read."
+  },
+  {
+   "slug": "officespace-software",
+   "name": "OfficeSpace",
+   "best_for": "Space planners and facilities teams on OfficeSpace Plus",
+   "paras": [
+    "OfficeSpace announced on November 17, 2026 that its AI agent, in beta, can book space, move teams, route requests and answer portfolio questions, inside OfficeSpace and in Claude, ChatGPT and Copilot through the OfficeSpace MCP [^20].",
+    "The beta is available to all Plus clients, and the agent follows the roles and site permissions each company already has [^20]. Because it can schedule moves, keep it to space planners until the beta ends."
+   ],
+   "good": [
+    "Names Copilot directly",
+    "Existing roles and site permissions apply",
+    "Moves and requests, not just answers",
+    "Included for Plus clients"
+   ],
+   "bad": [
+    "Beta",
+    "Plus plan only",
+    "No Copilot setup steps published",
+    "Can make changes to plans"
+   ],
+   "pricing": "Beta included for Plus clients. Plan prices not published in the announcement."
+  },
+  {
+   "slug": "tactic",
+   "name": "Tactic",
+   "best_for": "Workplace teams that want staff to book desks and rooms from Copilot",
+   "paras": [
+    "Tactic says it works inside ChatGPT, Claude and Microsoft Copilot, so staff can book a desk or room, find a colleague, check in or file a request from the chat, with the permissions they already have in Tactic. It states SOC 2 Type II and supports SSO and SCIM [^21].",
+    "Its pricing estimator gives an example of $3,600 to $4,800 a year for desk booking at one location with 150 employees and 100 desks, and says final pricing depends on scope [^22]. The site does not say which Copilot mechanism it uses."
+   ],
+   "good": [
+    "Names Copilot directly",
+    "Same permissions as in Tactic",
+    "Published price example",
+    "SOC 2 Type II stated"
+   ],
+   "bad": [
+    "Copilot mechanism not documented",
+    "Workplace tool only",
+    "Price depends on scope",
+    "Not in the gallery list we read"
+   ],
+   "pricing": "Example: $3,600 to $4,800 a year for 1 location, 150 employees, 100 desks (December 2026). Final price depends on scope."
+  },
+  {
+   "slug": "dealroom",
+   "name": "DealRoom",
+   "best_for": "Deal teams that run diligence in DealRoom",
+   "paras": [
+    "DealRoom, an M&A platform for pipeline, diligence and integration, says its MCP lets you connect your preferred AI, such as ChatGPT, Claude or Copilot, as a context layer for analysis, research and updates [^23].",
+    "That homepage statement is all we found. It does not say whether Copilot uses an agent, a gallery connector or a Copilot Studio tool, so ask before you plan around it."
+   ],
+   "good": [
+    "Names Copilot directly",
+    "Covers diligence documents",
+    "Works with other assistants too",
+    "Built for deal teams"
+   ],
+   "bad": [
+    "No Copilot setup documentation found",
+    "M&A focus, not property operations",
+    "No price on the pages we read",
+    "Write behavior not described"
+   ],
+   "pricing": "No price found on the pages we read."
+  }
+ ],
+ "after": [
+  {
+   "h2": "Also Worth Knowing",
+   "blocks": [
+    {
+     "p": "[Yardi Matrix](/products/yardi-matrix/) lists Microsoft Copilot as planned for its AI connectors; today they work in Claude [^24]. [Archibus](/products/archibus/) is part of Eptura, whose Microsoft partner page lists a Copilot integration with natural language interfaces but gives no setup details [^25]."
+    },
+    {
+     "p": "Several CRE data vendors run MCP servers but document only other assistants. [AppFolio](/products/appfolio/) and [Cotality](/products/corelogic/) have Claude connectors [^26,27], [Prophia](/products/prophia/) names ChatGPT, Claude and Gemini [^28], and [Regrid](/products/regrid/) works with Claude or other MCP clients [^29]. Copilot Studio can add any MCP server that uses Streamable HTTP [^5], but until a vendor documents Copilot, treat that as your own build with no vendor support."
+    },
+    {
+     "p": "The federated gallery also includes general tools CRE teams use, such as Box, Dropbox, Egnyte, Smartsheet and Trimble SketchUp [^7]. They are not CRE-specific and are not in our directory."
+    }
+   ]
+  },
+  {
+   "h2": "No Integration? Use Files You Control",
+   "blocks": [
+    {
+     "p": "For systems with no Copilot path, export a report and work from the file. A CSV or Excel export is not an integration, but it answers one-off questions."
+    },
+    {
+     "ol": [
+      "Export only the fields you need, and drop tenant contacts and bank details.",
+      "Check the vendor's data terms first; our [contract terms guide](/guides/cre-software-contract-terms.html) covers AI clauses.",
+      "Save the file to a SharePoint or OneDrive location with tight sharing and a sensitivity label. Copilot follows permissions and inherits labels [^10].",
+      "On Copilot Chat, upload or select the file in the prompt; Chat only uses organizational content you provide [^1].",
+      "Delete or archive the export when the analysis is done, so stale copies do not turn up in later answers."
+     ]
+    },
+    {
+     "p": "If you repeat this weekly, ask the vendor for an MCP server that supports Streamable HTTP and OAuth, which Copilot Studio can use [^5], and check the [API directory](/api-directory/)."
+    }
+   ]
+  },
+  {
+   "h2": "Questions for Your Admin and the Vendor",
+   "blocks": [
+    {
+     "ul": [
+      "Which Copilot license do our deal and asset teams have: Chat, Basic or Premium?",
+      "Is the vendor's integration a gallery connector, a Marketplace agent or a Copilot Studio tool?",
+      "Can we stage it to one team first?",
+      "Which actions can it write, and does it ask before each one?",
+      "Where is the vendor's privacy statement, and does it cover data sent from Copilot?",
+      "Which AI models does our tenant allow, and does that matter for data residency?"
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What We Could Not Check",
+   "blocks": [
+    {
+     "p": "Microsoft's licensing pages we read did not list prices. We did not search Microsoft Marketplace for every CRE vendor, so other agents may exist; we confirmed Dealpath's listing directly, and Docusign and PassBy through Microsoft's gallery list. Robin's help center blocked our reader. Procore, Autodesk, RealPage, VTS, MRI and CoStar either blocked our reader or had no Copilot page we found."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does free Copilot Chat work with CRE software?",
+   "a": "Only in a limited way. Copilot Chat works mainly from web data and uses your files only when you provide them, and agents that use work data are pay-as-you-go [^1]."
+  },
+  {
+   "q": "Can I add an MCP server to Microsoft 365 Copilot chat?",
+   "a": "Not directly. Federated connectors from the gallery use MCP, and Copilot Studio agents can add MCP tools, but plain chat has no setting for a server address, as Placer's docs note [^7,9]."
+  },
+  {
+   "q": "Will Microsoft train on our deal files?",
+   "a": "Microsoft says prompts, responses and data accessed through Microsoft Graph are not used to train foundation models. Third-party agents follow their own terms [^10]."
+  },
+  {
+   "q": "Who approves a CRE agent or connector?",
+   "a": "An admin in the Microsoft 365 admin center, who can allow, block, assign or stage it [^3,7]."
+  },
+  {
+   "q": "Is Copilot safe for tenant data?",
+   "a": "It only shows users data they can already view [^2]. That makes SharePoint permissions the real control, so fix oversharing before rollout."
+  }
+ ],
+ "method": "Researched in December 2026 from public pages only. We read Microsoft Learn pages on Copilot licensing, enterprise data protection, privacy, Copilot connectors, federated connectors, Copilot Studio MCP tools, agent administration and the Docusign MCP connector, the Dealpath Agent listing on Microsoft Marketplace, and the pages of Docusign, Dealpath, PassBy, Placer.ai, CARTO, Robin, OfficeSpace, Tactic, DealRoom, Yardi Matrix, Eptura, Prophia, Regrid and Cotality. Nothing was installed and no tenant was configured; this is desk research, not a hands-on review. Our web search allowance ran out partway, so some vendors were checked only through pages we already knew. Prices are as published in December 2026.",
+ "sources": [
+  {
+   "title": "Microsoft Copilot overview",
+   "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
+   "detail": "Microsoft Learn, updated November 30, 2026"
+  },
+  {
+   "title": "Data, Privacy, and Security for Microsoft Copilot",
+   "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy",
+   "detail": "Microsoft Learn, updated November 3, 2026"
+  },
+  {
+   "title": "Manage agents in the Microsoft 365 admin center",
+   "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-copilot-agents-integrated-apps",
+   "detail": "Microsoft Learn, updated October 23, 2026"
+  },
+  {
+   "title": "Microsoft 365 Copilot connectors overview",
+   "url": "https://learn.microsoft.com/en-us/plugins/overview-copilot-connector",
+   "detail": "Microsoft Learn, updated November 16, 2026"
+  },
+  {
+   "title": "Connect your agent to an existing Model Context Protocol (MCP) server",
+   "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/mcp-add-existing-server-to-agent",
+   "detail": "Microsoft Learn, Copilot Studio, updated November 18, 2026"
+  },
+  {
+   "title": "What you need to use Microsoft Copilot",
+   "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options",
+   "detail": "Microsoft Learn, updated December 4, 2026"
+  },
+  {
+   "title": "Federated connectors overview",
+   "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview",
+   "detail": "Microsoft Learn, updated December 3, 2026"
+  },
+  {
+   "title": "Extend your agent with Model Context Protocol",
+   "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agent-extend-action-mcp",
+   "detail": "Microsoft Learn, Copilot Studio, updated November 20, 2026"
+  },
+  {
+   "title": "Placer Intelligence (Pi) MCP",
+   "url": "https://docs.placer.ai/page/placer-mcp",
+   "detail": "Vendor documentation, read December 2026"
+  },
+  {
+   "title": "Enterprise data protection in Microsoft Copilot and Microsoft Copilot Chat",
+   "url": "https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection",
+   "detail": "Microsoft Learn, updated November 4, 2026"
+  },
+  {
+   "title": "Docusign MCP (Preview) connector reference",
+   "url": "https://learn.microsoft.com/en-us/connectors/docusignmcp/",
+   "detail": "Microsoft Learn connector reference, read December 2026"
+  },
+  {
+   "title": "Bring Agreements into the Agentic Enterprise with the Docusign MCP Server",
+   "url": "https://www.docusign.com/blog/docusign-mcp-server-general-availability",
+   "detail": "Docusign blog, October 31, 2026"
+  },
+  {
+   "title": "Dealpath Agent",
+   "url": "https://marketplace.microsoft.com/en-us/product/wa200013619",
+   "detail": "Microsoft Marketplace listing, read December 2026"
+  },
+  {
+   "title": "Dealpath MCP Guide: Setup, Security and Troubleshooting",
+   "url": "https://www.dealpath.com/ai/mcp/guide/",
+   "detail": "Vendor setup guide, read December 2026"
+  },
+  {
+   "title": "PassBy Agentic",
+   "url": "https://passby.com/agentic/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "PassBy home page",
+   "url": "https://passby.com/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "CARTO MCP Server",
+   "url": "https://docs.carto.com/carto-for-agents/mcp-server",
+   "detail": "CARTO documentation, read December 2026"
+  },
+  {
+   "title": "CARTO for Agents: All of CARTO, wherever you work",
+   "url": "https://carto.com/carto-for-agents/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Workplace MCP Connector for AI Assistants",
+   "url": "https://robinpowered.com/platform/mcp",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "OfficeSpace extends agentic AI leadership, expanding AI Canvas with one agent for the entire workplace",
+   "url": "https://www.officespacesoftware.com/news/officespace-ai-agent/",
+   "detail": "OfficeSpace press release, November 17, 2026"
+  },
+  {
+   "title": "Tactic home page",
+   "url": "https://www.gettactic.com/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Tactic pricing",
+   "url": "https://gettactic.com/pricing",
+   "detail": "Vendor pricing page, read December 2026"
+  },
+  {
+   "title": "DealRoom home page",
+   "url": "https://dealroom.net/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Yardi Matrix AI Connectors",
+   "url": "https://www.yardimatrix.com/about-us/yardi-matrix-ai-connectors/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Eptura and Microsoft",
+   "url": "https://eptura.com/partner/microsoft/",
+   "detail": "Vendor partner page, read December 2026"
+  },
+  {
+   "title": "AppFolio Realm-X connector",
+   "url": "https://claude.com/marketplace/connectors/appfolio-realm-x",
+   "detail": "Claude connector directory listing, added June 2026"
+  },
+  {
+   "title": "Cotality connector",
+   "url": "https://claude.com/marketplace/connectors/cotality-mcp-server",
+   "detail": "Claude connector directory listing, added July 2026"
+  },
+  {
+   "title": "Prophia MCP integration",
+   "url": "https://www.prophia.com/mcp-integration",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Regrid MCP Server",
+   "url": "https://support.regrid.com/docs/mcp-server",
+   "detail": "Regrid support documentation, read December 2026"
+  }
+ ]
+}
