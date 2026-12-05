@@ -145,7 +145,7 @@ ${years.map(y => `      <h3 id="y${y}">${y}</h3><div class="spec-table-wrap"><ta
   }
 
   // ---------- /cre-deadlines/ ----------
-  const GROUPS = { tax: 'Federal tax and reporting', energy: 'Energy and emissions', 'property-tax': 'Property tax', reporting: 'Climate and other reporting', 'opportunity-zones': 'Opportunity Zones', lending: 'Lending', safety: 'Building safety', insurance: 'Insurance' };
+  const GROUPS = { tax: 'Federal tax and reporting', energy: 'Energy and emissions', 'property-tax': 'Property tax', reporting: 'Climate and other reporting', 'opportunity-zones': 'Opportunity Zones', lending: 'Lending', safety: 'Building safety', insurance: 'Insurance', leasing: 'Leasing and screening' };
   function deadlines() {
     if (!DUE) return null;
     const list = DUE.deadlines.slice().sort((a, b) => a.date.localeCompare(b.date) || a.title.localeCompare(b.title));

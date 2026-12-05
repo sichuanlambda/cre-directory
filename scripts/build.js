@@ -530,6 +530,168 @@ function publicPricesHTML(product) {
       <div class="spec-table-wrap"><table class="spec-table"><thead><tr><th scope="col">Buyer</th><th scope="col">Product</th><th scope="col">Amount</th><th scope="col">Term</th><th scope="col">Covers</th></tr></thead><tbody>${all.slice(0, 6).map(c => `<tr><th scope="row"><a href="${esc(c.url)}" rel="noopener nofollow" target="_blank">${esc(c.buyer)}</a></th><td>${esc(c.product || c.vendor)}</td><td>${usd(c.amount_usd)}</td><td>${esc(c.term_text || 'Not stated')}</td><td>${esc(c.covers || 'Not stated')}</td></tr>`).join('')}</tbody></table></div>${all.length > 6 ? `<p style="font-size:14px;margin:8px 0 0">${all.length - 6} more in the guide.</p>` : ''}</div>`;
 }
 
+// ---------- Pricing section on product pages ----------
+// Key facts, plan cards (price split into amount and unit, plan features listed), how the starting
+// price compares with the category, and for quote-only tools what to ask for plus peers that do publish.
+const priceObj = p => (p.pricing && typeof p.pricing === 'object' ? p.pricing : {});
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const monthYear = d => { const m = /^(\d{4})-(\d{2})/.exec(String(d || '')); return m ? `${MON[+m[2] - 1]} ${m[1]}` : ''; };
+const usdFmt = n => '$' + n.toLocaleString('en-US', { minimumFractionDigits: n % 1 && n < 100 ? 2 : 0, maximumFractionDigits: n < 100 ? 2 : 0 });
+// Same buckets and parsing as the /prices/ index.
+const priceKind = s => /\/\s*(user|seat|agent|broker|licen)/i.test(s) ? 'Per user' : /\/\s*(unit|door|property|lot|site|location)/i.test(s) ? 'Per unit or property' : /\/\s*(mo|month)/i.test(s) ? 'Flat monthly' : /\/\s*(yr|year)/i.test(s) ? 'Yearly' : '';
+const priceAmount = s => { const m = /\$\s?([\d,]+(?:\.\d+)?)/.exec(s); return m ? parseFloat(m[1].replace(/,/g, '')) : null; };
+// 'flat' or 'user' for a US dollar monthly starting price, the two kinds with enough tools to compare.
+const cmpKind = s => { s = String(s || ''); if (!/\$/.test(s) || /CAD|AUD|A\$|C\$/.test(s)) return ''; const k = priceKind(s); return k === 'Flat monthly' ? 'flat' : k === 'Per user' && /\/\s*(mo|month)/i.test(s) ? 'user' : ''; };
+let PRICE_STATS = null;
+function priceStats() {
+  if (PRICE_STATS) return PRICE_STATS;
+  PRICE_STATS = { all: { flat: [], user: [] }, cat: {} };
+  for (const p of PRODUCTS) {
+    if (!linkable(p) || p.not_software) continue;
+    const sp = priceObj(p).starting_price, k = cmpKind(sp), n = k && priceAmount(sp);
+    if (!k || !(n > 0)) continue;
+    const c = primaryCatOf(p);
+    PRICE_STATS.all[k].push(n);
+    if (c) ((PRICE_STATS.cat[c.slug] = PRICE_STATS.cat[c.slug] || { flat: [], user: [] })[k]).push(n);
+  }
+  return PRICE_STATS;
+}
+const medianOf = a => { const s = a.slice().sort((x, y) => x - y), h = s.length >> 1; return s.length % 2 ? s[h] : (s[h - 1] + s[h]) / 2; };
+
+// "Starting at $1.49 per unit per month" -> { pre: 'From', amt: '$1.49', unit: 'per unit per month' }.
+function splitPlanPrice(raw, period) {
+  let s = String(raw == null ? '' : raw).trim(), pre = '';
+  if (!s || /^(contact|quote|custom|call|request|on request|get a quote|pricing on request|by quote)\b/i.test(s) || /^quote-based$/i.test(s)) return { quote: true };
+  const fm = /^(from|starting at|starts at|starting from)\s+/i.exec(s); if (fm) { pre = 'From'; s = s.slice(fm[0].length); }
+  let amt = '', rest = s, free = false;
+  const free0 = /^(free|\$0(?:\.00)?)(?![\d.,])\b\s*[,:-]?\s*/i.exec(s);
+  const money = /^(?:~\s?)?(?:US\$|USD\s?\$?|CA\$|CAD\s?\$?|A\$|AUD\s?\$?|\$|€|£|EUR\s?|GBP\s?)\s?[\d,]+(?:\.\d+)?(?:\s?[kKmM]\b)?/.exec(s);
+  const pct = /^~?\s?\d+(?:\.\d+)?(?:\s?(?:-|to)\s?\d+(?:\.\d+)?)?\s?%/.exec(s);
+  if (free0) { amt = 'Free'; free = true; rest = s.slice(free0[0].length); }
+  else if (money) { amt = money[0].replace(/\s+/g, ' ').trim(); rest = s.slice(money[0].length); }
+  else if (pct) { amt = pct[0].replace(/\s+/g, ''); rest = s.slice(pct[0].length); }
+  else return { text: s };
+  rest = rest.trim().replace(/\/\s*mo\b\.?/gi, '/month').replace(/\/\s*yr\b\.?/gi, '/year');
+  const um = /^((?:\/\s*[a-z][a-z-]*|per [a-z][a-z-]*)(?:\s*(?:\/\s*[a-z][a-z-]*|per [a-z][a-z-]*))*)\s*,?\s*/i.exec(rest);
+  let unit = um ? um[1].replace(/\s*\/\s*/g, '/') : '', note = um ? rest.slice(um[0].length) : rest;
+  if (!unit && !free && period) {
+    const pm = /^(monthly|month|annual|annually|yearly|year)\b\s*(.*)$/i.exec(String(period).trim());
+    if (pm) { unit = /^(annual|annually|yearly|year)$/i.test(pm[1]) ? '/year' : '/month'; if (pm[2] && !/^or\b/i.test(pm[2])) note = [note, pm[2]].filter(Boolean).join(' '); }
+    else if (/^(per |one-time|once)/i.test(period)) unit = String(period).trim();
+  }
+  return { pre, amt, unit, note: note.trim(), free };
+}
+
+const QUOTE_ASKS = {
+  'property-management': ['The price per unit or door, and the minimum monthly spend', 'Which modules, such as screening, payments or maintenance, cost extra'],
+  'accounting-finance': ['Whether the price is per entity, per user or per transaction', 'Payment, ACH and invoice volume fees'],
+  'crm-marketing': ['The price per user, and whether view-only users are free', 'Limits on contacts, emails and data credits'],
+  'data-analytics': ['How many seats, markets and property types are included', 'Export, download and API limits'],
+  'investment-valuation': ['Whether the price is per user or set by assets under management', 'Which models, templates and data feeds are included'],
+  'construction-development': ['Whether the price grows with project count or construction volume', 'Seats for outside partners and subcontractors'],
+  'broker-tools': ['The price per agent, and team or office discounts', 'How many lookups or data credits come each month'],
+  'site-selection': ['Which markets, trade areas and data layers are included', 'Report, export and API limits'],
+  'tenant-experience': ['Whether the price is per building, per square foot or per resident', 'Hardware, installation and support costs'],
+  'ai-automation': ['How usage is counted: documents, pages, credits or seats', 'What happens when you go over the included volume'],
+  'listing-services': ['Listing, placement or lead fees, and how a lead is counted', 'The contract length for paid placements'],
+  'crowdfunding-investing': ['The fees charged to investors and to sponsors, as a percent', 'The minimum investment and how long money is held'],
+  'legal-compliance': ['Whether the price is per property, per document or per user', 'Filing, recording or review fees on top'],
+  'workplace-space-management': ['Whether the price is per square foot, per building or per seat', 'Sensor or hardware costs, if any'],
+  'lending-debt': ['Whether the price is per loan, per user or set by portfolio size', 'Fees to connect your core banking or servicing system'],
+  'energy-sustainability': ['Whether the price is per building, per meter or per square foot', 'Whether data collection and filings are included'],
+};
+const QUOTE_ASKS_COMMON = ['One-time setup, data migration and training fees', 'The contract length, and the cap on price increases at renewal'];
+
+function pricingSectionHTML(product) {
+  const pr = priceObj(product), T = esc(product.title), cat = primaryCatOf(product);
+  const model = !pr.model || /^contact for pricing$/i.test(pr.model) ? 'Quote-based' : pr.model;
+  const plans = (pr.plans || []).filter(x => x && typeof x === 'object' && x.name);
+  const parsed = plans.map(x => ({ plan: x, pp: splitPlanPrice(x.price, x.period) }));
+  const anyPrice = parsed.some(x => !x.pp.quote);
+  const label = pricingLabel(product);
+  const published = !!pr.starting_price || pr.free_tier || anyPrice;
+  const checked = monthYear(product.last_updated);
+  const kind = pr.starting_price ? priceKind(String(pr.starting_price)) : '';
+
+  const facts = [
+    ['Starting price', published ? (pr.starting_price ? String(pr.starting_price).replace(/\s*\([^)]*\)\s*$/, '') || pr.starting_price : (pr.free_tier ? 'Free plan' : 'See plans')) : 'Not published', pr.starting_price],
+    ['Pricing model', model],
+    kind && ['Charged', kind],
+    ['Free trial', pr.free_trial ? 'Yes' : 'No'],
+    ['Free plan', pr.free_tier ? 'Yes' : 'No'],
+    (pr.billing_options || []).length && ['Billing', pr.billing_options.length > 2 ? `${pr.billing_options.slice(0, -1).join(', ')} or ${pr.billing_options.slice(-1)}` : pr.billing_options.join(' or ')],
+  ].filter(Boolean);
+  const factsHTML = `<dl class="pz-facts">${facts.map(([k, v, full]) => `<div class="pz-fact"><dt>${esc(k)}</dt><dd${v === 'Yes' ? ' class="yes"' : ''} title="${esc(full || v)}">${esc(v)}</dd></div>`).join('')}</dl>`;
+
+  const featList = x => { const f = (x.features || x.includes || []).filter(s => typeof s === 'string' && s.trim()); if (!f.length) return ''; const show = f.slice(0, 8);
+    return `<ul class="pz-feat">${show.map(i => `<li>${esc(i)}</li>`).join('')}${f.length > show.length ? `<li class="pz-more">and ${f.length - show.length} more</li>` : ''}</ul>`; };
+  let plansHTML = '';
+  if (plans.length && anyPrice) {
+    plansHTML = `<div class="pz-plans">${parsed.map(({ plan, pp }) => `<div class="pz-plan">
+        <div class="pz-name">${esc(plan.name)}</div>
+        <div class="pz-price">${pp.quote ? '<span class="pz-amt q">Custom quote</span>' : pp.text ? `<span class="pz-amt t">${esc(pp.text)}</span>` : `${pp.pre ? `<span class="pz-pre">${esc(pp.pre)}</span>` : ''}<span class="pz-amt">${esc(pp.amt)}</span>${pp.unit ? `<span class="pz-unit">${esc(pp.unit)}</span>` : ''}`}</div>
+        ${pp.note ? `<div class="pz-note">${esc(pp.note)}</div>` : ''}
+        ${plan.description ? `<p class="pz-desc">${esc(plan.description)}</p>` : ''}
+        ${featList(plan)}
+      </div>`).join('')}</div>`;
+  } else if (plans.length) {
+    // Named plans, none with a price: one list instead of a row of identical "Contact" cards.
+    plansHTML = `<div class="pz-tiers"><div class="pz-tiers-h">${plans.length === 1 ? 'One plan, priced on quote' : `${plans.length} plans, all priced on quote`}</div>${plans.map(x => { const f = (x.features || x.includes || []).filter(s => typeof s === 'string');
+      return `<div class="pz-tier"><div class="pz-tname">${esc(x.name)}</div><div class="pz-tdesc">${esc(x.description || f.join(', ') || '')}</div></div>`; }).join('')}</div>`;
+  } else if (pr.starting_price) {
+    const pp = splitPlanPrice(pr.starting_price);
+    plansHTML = pp.amt ? `<div class="pz-plans pz-one"><div class="pz-plan"><div class="pz-name">Starting price</div><div class="pz-price">${pp.pre ? `<span class="pz-pre">${esc(pp.pre)}</span>` : ''}<span class="pz-amt">${esc(pp.amt)}</span>${pp.unit ? `<span class="pz-unit">${esc(pp.unit)}</span>` : ''}</div>${pp.note ? `<div class="pz-note">${esc(pp.note)}</div>` : ''}</div></div>` : '';
+  }
+
+  // How the starting price sits against others in the category (or the whole directory).
+  let contextHTML = '';
+  const ck = cmpKind(pr.starting_price), n = ck && priceAmount(String(pr.starting_price));
+  if (n > 0) {
+    const st = priceStats(); let pool = cat && st.cat[cat.slug] ? st.cat[cat.slug][ck] : [], where = cat ? `in ${esc(cat.name)}` : '';
+    let scope = cat;
+    if (pool.length < 6) { pool = st.all[ck]; where = 'across the directory'; scope = null; }
+    if (pool.length >= 6) {
+      // Ends of the bar are the 5th and 95th percentiles, so one odd listing does not stretch it.
+      const srt = pool.slice().sort((a, b) => a - b), q = f => srt[Math.min(srt.length - 1, Math.max(0, Math.round(f * (srt.length - 1))))];
+      const med = medianOf(pool), lo = q(0.05), hi = q(0.95);
+      const rel = n < med * 0.9 ? 'below' : n > med * 1.1 ? 'above' : 'close to';
+      const per = ck === 'user' ? ' per user' : '';
+      const pos = v => Math.max(0, Math.min(100, Math.round(100 * (Math.log(v) - Math.log(lo)) / ((Math.log(hi) - Math.log(lo)) || 1))));
+      contextHTML = `<div class="pz-context"><p>${T} starts at <strong>${usdFmt(n)}${per} a month</strong>, ${rel} the middle ${ck === 'user' ? 'per-user' : 'flat monthly'} starting price ${where}: <strong>${usdFmt(med)}</strong> across ${pool.length} tools.</p>
+        <div class="pz-range" aria-hidden="true"><span class="pz-track"></span><i class="pz-med" style="left:${pos(med)}%"></i><b class="pz-dot" style="left:${pos(n)}%"></b></div>
+        <div class="pz-scale" aria-hidden="true"><span>Lower</span><span>Higher</span><em style="left:${Math.max(16, Math.min(84, pos(med)))}%">Middle ${usdFmt(med)}</em></div>
+        <p class="pz-sub"><a href="/prices/${scope ? `#${scope.slug}` : ''}">Every published price${scope ? ` in ${esc(scope.name)}` : ' in the directory'}</a></p></div>`;
+    }
+  }
+
+  // Quote-only: what to ask for, and tools in the same category that publish a price.
+  let quoteHTML = '';
+  if (!published) {
+    const asks = (cat && QUOTE_ASKS[cat.slug] || []).concat(QUOTE_ASKS_COMMON);
+    const mine = new Set(product.categories || []), roles = new Set((product.target_audience || {}).roles || []);
+    const peers = cat ? PRODUCTS.filter(p => p.slug !== product.slug && linkable(p) && !p.not_software && priceObj(p).starting_price && (primaryCatOf(p) || {}).slug === cat.slug)
+      .map(p => ({ p, s: 2 * (p.categories || []).filter(c => mine.has(c)).length + ((p.target_audience || {}).roles || []).filter(r => roles.has(r)).length, h: hashInt(product.slug + p.slug) }))
+      .sort((a, b) => b.s - a.s || a.h - b.h).slice(0, 4).map(x => x.p) : [];
+    const contracts = (CONTRACTS[product.slug] || []).length;
+    quoteHTML = `<div class="pz-quote">
+        <p class="pz-lead"><strong>${T} does not publish prices.</strong> Ask for a written quote.${contracts ? ` Contract amounts paid by public buyers are listed below.` : ' For a sense of real deal sizes, see <a href="/guides/cre-software-public-contract-prices.html">what public agencies pay for CRE software</a>.'}</p>
+        <div class="pz-cols${peers.length ? '' : ' pz-solo'}">
+          <div><h3 class="pz-h">What to ask for in the quote</h3><ul class="pz-ask">${asks.map(a => `<li>${esc(a)}</li>`).join('')}</ul></div>
+          ${peers.length ? `<div><h3 class="pz-h">Published prices in ${esc(cat.name)}</h3><div class="pz-peers">${peers.map(p => `<a class="pz-peer" href="${productPath(p.slug)}"><span class="pz-logo">${logoHTML(p, 26)}</span><b>${esc(p.title)}</b><span class="pp" title="${esc(priceObj(p).starting_price)}">${esc(String(priceObj(p).starting_price).replace(/\s*\([^)]*\)\s*$/, '') || priceObj(p).starting_price)}</span></a>`).join('')}</div><p class="pz-sub"><a href="/prices/#${cat.slug}">All published prices in ${esc(cat.name)}</a></p></div>` : ''}
+        </div>
+      </div>`;
+  }
+
+  return `<section class="pricing-section pz" id="sec-pricing">
+    <div class="pz-head"><h2>${T} Pricing</h2>${checked ? `<span class="pz-checked">Checked ${checked}</span>` : ''}</div>
+    ${factsHTML}
+    ${plansHTML}
+    ${contextHTML}
+    ${quoteHTML}
+    ${published ? `<p class="pz-foot">Prices come from ${T}'s own pages${checked ? ` as of ${checked}` : ''}. Minimums, add-ons and setup fees can apply, and vendors change prices without notice, so confirm with ${T} before you buy.</p>` : ''}
+  </section>`;
+}
+
 function renderProductPage(product) {
   const slug = product.slug;
   const canonical = `${BASE}${productPath(slug)}`;
@@ -543,7 +705,7 @@ function renderProductPage(product) {
       : (seo.custom && seo.title) || productSeoTitle(product, (product.categories || [])[0]);
   const description = seo.custom && seo.description ? stripTags(seo.description).slice(0, 300) : productSeoDescription(product);
 
-  const pricing = product.pricing || {};
+  const pricing = priceObj(product);
   const company = product.company || {};
   const ta = product.target_audience || {};
   const siteUrl = externalUrl(product.url);
@@ -608,28 +770,7 @@ function renderProductPage(product) {
     </div>`).join('')}
   </div>` : '';
 
-  const plans = pricing.plans || [];
-  const hasPricingInfo = plans.length > 0 || pricing.starting_price || pricing.free_trial || pricing.free_tier;
-  const pricingHTML = hasPricingInfo ? `<div class="pricing-section" id="sec-pricing">
-    <h2>${esc(product.title)} Pricing</h2>
-    ${product.last_updated ? `<p style="font-size:12.5px;opacity:.6;margin:-8px 0 12px;">Last verified ${esc(String(product.last_updated).slice(0, 7))}</p>` : ''}
-    <div class="pricing-meta">
-      <span class="pricing-model-badge">${esc(pricing.model || 'Quote-based')}</span>
-      ${pricing.billing_options && pricing.billing_options.length ? `<span class="billing-options">Billing: ${esc(pricing.billing_options.join(', '))}</span>` : ''}
-      ${pricing.free_trial ? '<span class="badge badge-green">Free Trial Available</span>' : ''}
-      ${pricing.free_tier ? '<span class="badge badge-green">Free Tier Available</span>' : ''}
-    </div>
-    ${plans.length ? `<div class="pricing-cards">
-      ${plans.map(plan => `<div class="pricing-card">
-        <div class="plan-name">${esc(plan.name)}</div>
-        <div class="plan-price">${esc(plan.price || 'Contact')}</div>
-        ${plan.description ? `<div class="plan-desc">${esc(plan.description)}</div>` : ''}
-        ${plan.includes && plan.includes.length ? `<ul class="plan-includes">${plan.includes.map(i => `<li>✓ ${esc(i)}</li>`).join('')}</ul>` : ''}
-      </div>`).join('')}
-    </div>` : (pricing.starting_price ? `<div class="pricing-contact">
-      <p>Starting at <strong>${esc(pricing.starting_price)}</strong></p>
-    </div>` : '')}
-  </div>` : '';
+  const pricingHTML = isDefunct || isEcosystem ? '' : pricingSectionHTML(product);
 
   // Developer access: documented API / MCP / feed access from the vendor's own docs (product.api).
   const api = product.api && product.api.docs_url ? product.api : null;
