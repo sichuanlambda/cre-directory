@@ -115,12 +115,12 @@
     </header>
     <!-- GUIDE-PHOTO:START -->
     <figure style="margin:0 0 40px">
-      <img src="/img/photos/ai-automation.webp" srcset="/img/photos/ai-automation-800.webp 800w, /img/photos/ai-automation.webp 1600w" sizes="(max-width: 840px) 100vw, 800px" width="1600" height="900" alt="Abstract blue network of connected points" fetchpriority="high" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px">
+      <img src="/img/photos/ai-automation.webp" srcset="/img/photos/ai-automation-800.webp 800w, /img/photos/ai-automation.webp 1600w" sizes="(max-width: 840px) 100vw, 800px" width="1600" height="900" alt="Abstract blue network of connected points" fetchpriority="high" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:9px">
       <figcaption style="font-size:12px;color:var(--g-muted);margin-top:8px">Photo: <a href="https://unsplash.com/photos/a-blue-background-with-lines-and-dots-xuTJZ7uD7PI?utm_source=cresoftware&utm_medium=referral" rel="noopener" target="_blank">Conny Schneider</a> on <a href="https://unsplash.com/?utm_source=cresoftware&utm_medium=referral" rel="noopener" target="_blank">Unsplash</a></figcaption>
     </figure>
     <!-- GUIDE-PHOTO:END -->
 
-    <div style="background:var(--g-card);border-radius:12px;padding:24px;margin-bottom:40px;border-left:3px solid var(--g-accent);">
+    <div style="background:var(--g-card);border-radius:9px;padding:24px;margin-bottom:40px;">
       <p style="font-weight:600;color:var(--g-heading);margin:0 0 12px;">TL;DR</p>
       <p style="margin:0;color:var(--g-soft);">Few commercial real estate vendors document a Microsoft Copilot path yet. Docusign and PassBy have connectors in Microsoft's own gallery, Dealpath has an agent on Microsoft Marketplace, Placer.ai documents a Copilot Studio setup, and CARTO names Copilot Studio in its docs. Robin, OfficeSpace, Tactic and DealRoom say they work with Copilot. Your license decides how far Copilot reaches: Copilot Chat works mainly from the web, while Microsoft 365 Copilot (Premium) grounds answers in your mail and files  <sup><a href="#sources">[1]</a></sup>. For most CRE firms the bigger risk is their own SharePoint, because Copilot surfaces anything a user can already open  <sup><a href="#sources">[2]</a></sup>.</p>
     </div>
@@ -193,217 +193,163 @@
     <p style="font-size:13.5px;color:var(--g-muted);margin-bottom:32px;">&quot;Gallery&quot; means Microsoft's list of federated connectors, read December 2026. A Microsoft listing is the strongest evidence; a Copilot Studio setup the vendor documents is next; a vendor's statement alone is weakest.</p>
     <h2 style="color:var(--g-heading);font-size:24px;">CRE Tools With a Documented Copilot Path</h2>
     <p>Ranked by strength of evidence first, then by how much CRE work the tool covers. The first three are listed by Microsoft. The next two name Copilot Studio in their own docs. The last four say they work with Copilot but publish little on how.</p>
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">1. Docusign</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: Leasing and transaction teams that live in Outlook and Word and sign through Docusign</p>
         </div>
-        <a href="/products/docusign/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/docusign/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
       <p>Docusign is in Microsoft's federated connector gallery under content management  <sup><a href="#sources">[7]</a></sup>, and Microsoft also lists a Docusign MCP connector, marked Preview, for Copilot Studio as a premium connector  <sup><a href="#sources">[11]</a></sup>. Docusign made its MCP server generally available in October 2026 and says it powers its connectors for Copilot, Claude, ChatGPT and Gemini  <sup><a href="#sources">[12]</a></sup>.</p>
       <p>Agents can send, track, search and analyze agreements. Tools depend on each user's Docusign plan, and Docusign admins can turn MCP access on or off per account  <sup><a href="#sources">[12]</a></sup>. Its in-chat upload widget works only in Claude and ChatGPT for now  <sup><a href="#sources">[12]</a></sup>.</p>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;"><li>In Microsoft's gallery</li><li>Real-time, under each user's identity</li><li>Docusign admins can switch MCP off per account</li><li>Generally available server</li></ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;"><li>Copilot Studio connector is still a preview</li><li>Studio connector is a premium connector</li><li>Upload widget not in Copilot yet</li><li>Agreements only, not property data</li></ul>
-        </div>
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list"><li>In Microsoft's gallery</li><li>Real-time, under each user's identity</li><li>Docusign admins can switch MCP off per account</li><li>Generally available server</li></ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list"><li>Copilot Studio connector is still a preview</li><li>Studio connector is a premium connector</li><li>Upload widget not in Copilot yet</li><li>Agreements only, not property data</li></ul></div>
       </div>
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
         <p style="color:var(--g-muted);font-size:13px;margin:0;"><strong>Pricing:</strong> No separate price for the connector. Tools depend on your Docusign plan; Copilot Studio premium connector rules apply.</p>
       </div>
     </div>
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">2. Dealpath</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: Investment firms on Microsoft 365 that run deals in Dealpath</p>
         </div>
-        <a href="/products/dealpath/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/dealpath/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
       <p>Dealpath Agent is on Microsoft Marketplace, described as a way to ask about, work from and update your firm's Dealpath record inside Microsoft 365 Copilot. Updates happen with a person reviewing, and only once your firm turns on write access  <sup><a href="#sources">[13]</a></sup>.</p>
       <p>Dealpath's guide says to open Agents &gt; More agents in Microsoft 365 Copilot, search for Dealpath Agent and select Add; your admin may need to allow it first. Each person signs in with their own Dealpath account and sees only what Dealpath permits, and outside collaborators cannot use it  <sup><a href="#sources">[14]</a></sup>.</p>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;"><li>Listed by Microsoft, not just claimed</li><li>Write access off by default, with review</li><li>Per-user Dealpath permissions</li><li>Same server for Claude and ChatGPT</li></ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;"><li>Admin must allow the agent</li><li>No published pricing</li><li>Write access needs a request to Dealpath</li><li>Dealpath does not say which Copilot license is needed</li></ul>
-        </div>
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list"><li>Listed by Microsoft, not just claimed</li><li>Write access off by default, with review</li><li>Per-user Dealpath permissions</li><li>Same server for Claude and ChatGPT</li></ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list"><li>Admin must allow the agent</li><li>No published pricing</li><li>Write access needs a request to Dealpath</li><li>Dealpath does not say which Copilot license is needed</li></ul></div>
       </div>
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
         <p style="color:var(--g-muted);font-size:13px;margin:0;"><strong>Pricing:</strong> Quote on request. Dealpath publishes no price.</p>
       </div>
     </div>
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">3. PassBy</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: Retail leasing and site teams that want market and visit data inside Copilot</p>
         </div>
-        <a href="/products/passby/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/passby/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
       <p>Pulse by PassBy is in Microsoft's federated connector gallery under data analytics  <sup><a href="#sources">[7]</a></sup>. Federated connectors pull data in real time under each user's identity and do not copy it into Microsoft 365  <sup><a href="#sources">[7]</a></sup>.</p>
       <p>PassBy's Agentic offer brings its market intelligence into AI tools like ChatGPT and Copilot, with a free 14-day trial and no credit card  <sup><a href="#sources">[15]</a></sup>. Its Almanac product covers brands, markets, spend and trips for retail  <sup><a href="#sources">[16]</a></sup>.</p>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;"><li>In Microsoft's gallery</li><li>No copy into Microsoft 365</li><li>Admins can stage it to chosen users</li><li>Free trial</li></ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;"><li>Retail focus</li><li>No published pricing</li><li>Admin must enable it for the tenant</li><li>Little public detail on what the connector returns</li></ul>
-        </div>
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list"><li>In Microsoft's gallery</li><li>No copy into Microsoft 365</li><li>Admins can stage it to chosen users</li><li>Free trial</li></ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list"><li>Retail focus</li><li>No published pricing</li><li>Admin must enable it for the tenant</li><li>Little public detail on what the connector returns</li></ul></div>
       </div>
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
         <p style="color:var(--g-muted);font-size:13px;margin:0;"><strong>Pricing:</strong> Free 14-day trial. Paid pricing not published.</p>
       </div>
     </div>
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">4. Placer.ai</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: Teams with Copilot Studio who want Placer foot-traffic answers in a Copilot agent</p>
         </div>
-        <a href="/products/placer/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/placer/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
       <p>Placer documents a Copilot setup through Copilot Studio: open or create an agent, add a Model Context Protocol tool with Placer's server address, and choose OAuth 2.0 with dynamic discovery  <sup><a href="#sources">[9]</a></sup>. Plain Microsoft 365 Copilot chat has no setting for adding an MCP server directly, Placer notes  <sup><a href="#sources">[9]</a></sup>.</p>
       <p>The connector is read-only, checks permissions on every call, and spends Pi credits on each analysis  <sup><a href="#sources">[9]</a></sup>. Someone has to build and maintain the agent, so this is a small project rather than a switch.</p>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;"><li>Step-by-step Copilot Studio instructions</li><li>Read-only</li><li>Sign-in through Placer SSO</li><li>Same server for Claude and ChatGPT</li></ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;"><li>Not available in plain Copilot chat</li><li>Someone must build the agent</li><li>Spends Pi credits</li><li>Needs Copilot Studio access</li></ul>
-        </div>
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list"><li>Step-by-step Copilot Studio instructions</li><li>Read-only</li><li>Sign-in through Placer SSO</li><li>Same server for Claude and ChatGPT</li></ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list"><li>Not available in plain Copilot chat</li><li>Someone must build the agent</li><li>Spends Pi credits</li><li>Needs Copilot Studio access</li></ul></div>
       </div>
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
         <p style="color:var(--g-muted);font-size:13px;margin:0;"><strong>Pricing:</strong> Not published on the MCP page. Uses your Pi credits.</p>
       </div>
     </div>
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">5. CARTO</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: Site selection and GIS teams with a cloud data warehouse</p>
         </div>
-        <a href="/products/carto/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/carto/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
       <p>CARTO's MCP Server docs name Microsoft Copilot Studio alongside Claude, ChatGPT and Gemini Enterprise. Connected agents can explore warehouse tables, run spatial SQL, geocode, compute isolines and routes, build maps and run workflows  <sup><a href="#sources">[17]</a></sup>. CARTO says data never leaves your warehouse  <sup><a href="#sources">[18]</a></sup>.</p>
       <p>Inline maps render only in Claude.ai, ChatGPT and Claude Desktop for now, so Copilot users get answers and links rather than a map in the chat  <sup><a href="#sources">[17]</a></sup>. Sign-in can use OAuth or API access tokens  <sup><a href="#sources">[17]</a></sup>; Copilot Studio accepts both  <sup><a href="#sources">[5]</a></sup>.</p>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;"><li>Copilot Studio named in the docs</li><li>Works on your own warehouse</li><li>Workflows can become new tools</li><li>Free trial</li></ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;"><li>No inline maps in Copilot</li><li>Can write maps and workflows</li><li>Needs CARTO and a warehouse</li><li>Pricing not on the pages we read</li></ul>
-        </div>
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list"><li>Copilot Studio named in the docs</li><li>Works on your own warehouse</li><li>Workflows can become new tools</li><li>Free trial</li></ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list"><li>No inline maps in Copilot</li><li>Can write maps and workflows</li><li>Needs CARTO and a warehouse</li><li>Pricing not on the pages we read</li></ul></div>
       </div>
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
         <p style="color:var(--g-muted);font-size:13px;margin:0;"><strong>Pricing:</strong> Free trial. Paid pricing not shown on the pages we read.</p>
       </div>
     </div>
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">6. Robin</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: Corporate occupiers planning desks, floors and office use</p>
         </div>
-        <a href="/products/robin/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/robin/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
       <p>Robin says its MCP connector brings Robin into assistants like Copilot, Claude and ChatGPT. Staff can book desks, rooms and parking, register visitors and report issues; workplace teams can ask about utilization and cost and draft stack plans, then publish them to Robin  <sup><a href="#sources">[19]</a></sup>.</p>
       <p>Every action follows each person's Robin permissions and SSO. The connector is included in the platform at no extra cost, with tools depending on your plan. Robin notes that in Microsoft 365 Copilot an admin sets up connectors for the organization  <sup><a href="#sources">[19]</a></sup>.</p>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;"><li>No extra cost</li><li>Permissions and SSO apply</li><li>Utilization and cost questions</li><li>Also in Claude's directory</li></ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;"><li>Copilot setup steps not on the public page</li><li>Help center blocked our reader</li><li>Workplace tool, not leases or deals</li><li>Can publish plans</li></ul>
-        </div>
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list"><li>No extra cost</li><li>Permissions and SSO apply</li><li>Utilization and cost questions</li><li>Also in Claude's directory</li></ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list"><li>Copilot setup steps not on the public page</li><li>Help center blocked our reader</li><li>Workplace tool, not leases or deals</li><li>Can publish plans</li></ul></div>
       </div>
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
         <p style="color:var(--g-muted);font-size:13px;margin:0;"><strong>Pricing:</strong> Included in the Robin platform. Platform price not published on the page we read.</p>
       </div>
     </div>
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">7. OfficeSpace</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: Space planners and facilities teams on OfficeSpace Plus</p>
         </div>
-        <a href="/products/officespace-software/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/officespace-software/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
       <p>OfficeSpace announced on November 17, 2026 that its AI agent, in beta, can book space, move teams, route requests and answer portfolio questions, inside OfficeSpace and in Claude, ChatGPT and Copilot through the OfficeSpace MCP  <sup><a href="#sources">[20]</a></sup>.</p>
       <p>The beta is available to all Plus clients, and the agent follows the roles and site permissions each company already has  <sup><a href="#sources">[20]</a></sup>. Because it can schedule moves, keep it to space planners until the beta ends.</p>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;"><li>Names Copilot directly</li><li>Existing roles and site permissions apply</li><li>Moves and requests, not just answers</li><li>Included for Plus clients</li></ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;"><li>Beta</li><li>Plus plan only</li><li>No Copilot setup steps published</li><li>Can make changes to plans</li></ul>
-        </div>
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list"><li>Names Copilot directly</li><li>Existing roles and site permissions apply</li><li>Moves and requests, not just answers</li><li>Included for Plus clients</li></ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list"><li>Beta</li><li>Plus plan only</li><li>No Copilot setup steps published</li><li>Can make changes to plans</li></ul></div>
       </div>
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
         <p style="color:var(--g-muted);font-size:13px;margin:0;"><strong>Pricing:</strong> Beta included for Plus clients. Plan prices not published in the announcement.</p>
       </div>
     </div>
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">8. Tactic</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: Workplace teams that want staff to book desks and rooms from Copilot</p>
         </div>
-        <a href="/products/tactic/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/tactic/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
       <p>Tactic says it works inside ChatGPT, Claude and Microsoft Copilot, so staff can book a desk or room, find a colleague, check in or file a request from the chat, with the permissions they already have in Tactic. It states SOC 2 Type II and supports SSO and SCIM  <sup><a href="#sources">[21]</a></sup>.</p>
       <p>Its pricing estimator gives an example of $3,600 to $4,800 a year for desk booking at one location with 150 employees and 100 desks, and says final pricing depends on scope  <sup><a href="#sources">[22]</a></sup>. The site does not say which Copilot mechanism it uses.</p>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;"><li>Names Copilot directly</li><li>Same permissions as in Tactic</li><li>Published price example</li><li>SOC 2 Type II stated</li></ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;"><li>Copilot mechanism not documented</li><li>Workplace tool only</li><li>Price depends on scope</li><li>Not in the gallery list we read</li></ul>
-        </div>
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list"><li>Names Copilot directly</li><li>Same permissions as in Tactic</li><li>Published price example</li><li>SOC 2 Type II stated</li></ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list"><li>Copilot mechanism not documented</li><li>Workplace tool only</li><li>Price depends on scope</li><li>Not in the gallery list we read</li></ul></div>
       </div>
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
         <p style="color:var(--g-muted);font-size:13px;margin:0;"><strong>Pricing:</strong> Example: $3,600 to $4,800 a year for 1 location, 150 employees, 100 desks (December 2026). Final price depends on scope.</p>
       </div>
     </div>
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">9. DealRoom</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: Deal teams that run diligence in DealRoom</p>
         </div>
-        <a href="/products/dealroom/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/dealroom/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
       <p>DealRoom, an M&amp;A platform for pipeline, diligence and integration, says its MCP lets you connect your preferred AI, such as ChatGPT, Claude or Copilot, as a context layer for analysis, research and updates  <sup><a href="#sources">[23]</a></sup>.</p>
       <p>That homepage statement is all we found. It does not say whether Copilot uses an agent, a gallery connector or a Copilot Studio tool, so ask before you plan around it.</p>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;"><li>Names Copilot directly</li><li>Covers diligence documents</li><li>Works with other assistants too</li><li>Built for deal teams</li></ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;"><li>No Copilot setup documentation found</li><li>M&amp;A focus, not property operations</li><li>No price on the pages we read</li><li>Write behavior not described</li></ul>
-        </div>
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list"><li>Names Copilot directly</li><li>Covers diligence documents</li><li>Works with other assistants too</li><li>Built for deal teams</li></ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list"><li>No Copilot setup documentation found</li><li>M&amp;A focus, not property operations</li><li>No price on the pages we read</li><li>Write behavior not described</li></ul></div>
       </div>
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
         <p style="color:var(--g-muted);font-size:13px;margin:0;"><strong>Pricing:</strong> No price found on the pages we read.</p>
@@ -502,10 +448,10 @@
 
     <hr style="border:none;border-top:1px solid var(--g-border);margin:40px 0;">
 
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;text-align:center;margin-top:32px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;text-align:center;margin-top:32px;">
       <h2 style="color:var(--g-heading);font-size:22px;margin:0 0 12px;">Browse All AI &amp; Automation Software</h2>
       <p style="color:var(--g-muted);margin:0 0 20px;">See every tool in this category, with features, pricing and comparisons.</p>
-      <a href="/categories/ai-automation/" style="background:var(--g-accent-bg);color:#fff;padding:12px 28px;border-radius:8px;text-decoration:none;font-weight:600;display:inline-block;">View All AI &amp; Automation Tools →</a>
+      <a href="/categories/ai-automation/" style="background:var(--g-accent-bg);color:#fff;padding:12px 28px;border-radius:6px;text-decoration:none;font-weight:600;display:inline-block;">View All AI &amp; Automation Tools →</a>
     </div>
 
   </article>
@@ -527,33 +473,39 @@
 <!-- GUIDE-RELATED:END -->
 <!-- Shared site footer: generated by scripts/build.js between the markers below; do not edit by hand -->
 <!-- SITE-FOOTER:START -->
-<footer>
+<footer class="site-footer">
     <div class="container">
-      <div class="footer-cols">
-        <div class="footer-col"><h4>Categories</h4><a href="/categories/data-analytics/">Data &amp; Analytics</a><a href="/categories/property-management/">Property Management</a><a href="/categories/ai-automation/">AI &amp; Automation</a><a href="/categories/crm-marketing/">CRM &amp; Marketing</a><a href="/categories/investment-valuation/">Investment &amp; Valuation</a><a href="/categories/accounting-finance/">Accounting &amp; Finance</a><a href="/categories/broker-tools/">Broker Tools</a><a href="/categories/construction-development/">Construction &amp; Development</a><a href="/categories/site-selection/">Site Selection</a><a href="/categories/legal-compliance/">Legal &amp; Compliance</a><a href="/categories/listing-services/">Listing Services</a><a href="/categories/tenant-experience/">Tenant Experience</a><a href="/categories/workplace-space-management/">Workplace &amp; Space Management</a><a href="/categories/lending-debt/">Lending &amp; Debt</a><a href="/categories/energy-sustainability/">Energy &amp; Sustainability</a><a href="/categories/crowdfunding-investing/">Crowdfunding &amp; Investing</a></div>
-        <div class="footer-col"><h4>Buyer's Guides</h4><a href="/guides/accounting-finance.html">Accounting &amp; Finance</a><a href="/guides/agent-ready-cre-data.html">Agent-Ready CRE Data</a><a href="/guides/ai-automation.html">AI &amp; Automation</a><a href="/guides/ai-lease-abstraction-software.html">AI Lease Abstraction</a><a href="/guides/ai-leasing-assistants.html">AI Leasing Assistants</a><a href="/guides/ai-offering-memorandum-software.html">AI Offering Memorandums</a><a href="/guides/best-ai-tools-cre-brokers.html">AI Tools for CRE Brokers</a><a href="/guides/best-ai-tools-cre-investors.html">AI Tools for CRE Investors</a><a href="/guides/best-ai-tools-property-managers.html">AI Tools for Property Managers</a><a href="/guides/ai-underwriting-software.html">AI Underwriting</a><a href="/guides/commercial-appraisal-software.html">Appraisal Software</a><a href="/guides/best-cre-software-2027.html">Best CRE Software 2027</a><a href="/guides/building-performance-standards-software.html">BPS &amp; Emissions Compliance</a><a href="/guides/broker-tools.html">Broker Tools</a><a href="/guides/cre-brokerage-back-office-software.html">Brokerage Back Office</a><a href="/guides/building-operations-cmms-software.html">Building Operations &amp; CMMS</a><a href="/guides/cam-reconciliation-software.html">CAM Reconciliation</a><a href="/guides/construction-development.html">Construction &amp; Development</a><a href="/guides/construction-draw-management-software.html">Construction Draws</a><a href="/guides/construction-permit-software.html">Construction Permits</a><a href="/guides/cre-software-contract-terms.html">Contract Terms Compared</a><a href="/guides/cre-debt-management-software.html">CRE Debt Management</a><a href="/guides/cre-loan-servicing-software.html">CRE Loan Servicing &amp; Monitoring</a><a href="/guides/cre-technology-trends-2027.html">CRE Tech Trends 2027</a><a href="/guides/crm-marketing.html">CRM &amp; Marketing</a><a href="/guides/crowdfunding-investing.html">Crowdfunding &amp; Investing</a><a href="/guides/data-analytics.html">Data &amp; Analytics</a><a href="/guides/investment-valuation.html">Investment &amp; Valuation</a><a href="/guides/investor-portal-software.html">Investor Portals</a><a href="/guides/lease-accounting-software.html">Lease Accounting</a><a href="/guides/legal-compliance.html">Legal &amp; Compliance</a><a href="/guides/listing-services.html">Listing Services</a><a href="/guides/opportunity-zones-2027-software-and-data.html">Opportunity Zones 2.0</a><a href="/guides/property-management.html">Property Management</a><a href="/guides/property-owner-lookup-software.html">Property Owner Lookup</a><a href="/guides/property-tax-appeal-software.html">Property Tax Appeals</a><a href="/guides/site-selection.html">Site Selection</a><a href="/guides/switch-property-management-software.html">Switching PM Software</a><a href="/guides/tenant-experience.html">Tenant Experience</a><a href="/guides/what-changes-for-cre-in-2027.html">What Changes in 2027</a><a href="/guides/cre-software-public-contract-prices.html">What Public Agencies Pay</a><a href="/guides/workplace-space-management.html">Workplace &amp; Space Management</a><a href="/guides/cre-software-that-works-with-chatgpt.html">Works With ChatGPT</a><a href="/guides/cre-software-that-works-with-claude.html">Works With Claude</a><a href="/guides/cre-software-that-works-with-microsoft-copilot.html">Works With Microsoft Copilot</a><a href="/guides/year-end-1099-software-property-managers.html">Year-End Close &amp; 1099</a><a href="/guides/zoning-feasibility-software.html">Zoning &amp; Feasibility</a><a href="/guides/"><strong>All guides →</strong></a><a href="/starter-stacks/"><strong>Starter stacks by role →</strong></a></div>
-        <div class="footer-col"><h4>Alternatives</h4><a href="/alternatives/appfolio/">AppFolio alternatives</a><a href="/alternatives/argus/">Argus by Altus Group alternatives</a><a href="/alternatives/buildout/">Buildout alternatives</a><a href="/alternatives/costar/">CoStar alternatives</a><a href="/alternatives/crexi/">Crexi alternatives</a><a href="/alternatives/dealpath/">Dealpath alternatives</a><a href="/alternatives/hqo/">HqO alternatives</a><a href="/alternatives/juniper-square/">Juniper Square alternatives</a><a href="/alternatives/matterport/">Matterport alternatives</a><a href="/alternatives/procore/">Procore alternatives</a><a href="/alternatives/reonomy/">Reonomy alternatives</a><a href="/alternatives/vts/">VTS alternatives</a><a href="/alternatives/"><strong>All alternatives guides →</strong></a></div>
-        <div class="footer-col"><h4>Comparisons</h4><a href="/compare/yardi-vs-appfolio/">Yardi vs AppFolio</a><a href="/compare/yardi-vs-mri-software/">Yardi vs MRI Software</a><a href="/compare/yardi-vs-realpage/">Yardi vs Realpage</a><a href="/compare/yardi-vs-buildium/">Yardi vs Buildium</a><a href="/compare/appfolio-vs-buildium/">AppFolio vs Buildium</a><a href="/compare/appfolio-vs-mri-software/">AppFolio vs MRI Software</a><a href="/compare/appfolio-vs-realpage/">AppFolio vs Realpage</a><a href="/compare/buildium-vs-realpage/">Buildium vs Realpage</a><a href="/compare.html"><strong>All comparisons →</strong></a></div>
-        <div class="footer-col"><h4><a href="/free-tools/" style="color:inherit">Free Tools</a></h4><a href="/free-tools/cre-software-finder/">CRE software finder</a><a href="/free-tools/property-management-software-cost-calculator/">Property management software cost calculator</a><a href="/free-tools/software-rfp-builder/">Software RFP and demo question builder</a><a href="/free-tools/vendor-scorecard/">Software vendor scorecard</a><a href="/free-tools/software-stack-checker/">CRE software stack checker</a><a href="/free-tools/contract-renewal-calculator/">Contract renewal and notice date calculator</a><a href="/free-tools/rent-roll-analyzer/">Rent roll analyzer</a><a href="/free-tools/cre-loan-sizing-calculator/">CRE loan sizing calculator</a><a href="/free-tools/net-effective-rent-calculator/">Net effective rent calculator</a><a href="/free-tools/cam-reconciliation-calculator/">CAM reconciliation calculator</a><a href="/free-tools/lease-liability-calculator/">ASC 842 lease liability calculator</a><a href="/free-tools/ll97-penalty-calculator/">NYC Local Law 97 penalty calculator</a><a href="/prices/">CRE software price index</a><a href="/free-software/">Free CRE software</a><a href="/who-owns-cre-software/">Who owns your CRE software</a><a href="/api-directory/">CRE software APIs and MCP servers</a><a href="/cre-deadlines/">CRE deadline calendar</a><a href="/whats-new/">What is new</a></div>
-        <div class="footer-col"><h4>CRE Software Directory</h4>
-          <a href="/about.html">About & methodology</a>
-          <a href="/submit.html">Submit a tool</a>
-          <a href="https://cre-portal.nathaninproduct.workers.dev/">Vendor sign-in</a>
-          <a href="/advertise.html">Advertise</a>
-          <a href="/compare.html">Compare tools</a>
-          <a href="/market-map.html">Market map</a>
-          <a href="/integrations/">Browse by integration</a>
-          <a href="/workspace/">Your workspace</a>
-          <a href="/llms.txt">llms.txt</a>
-          <a href="mailto:hello@cresoftware.tech">Contact</a>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="/" class="footer-logo"><img src="/img/logo-on-dark.svg" alt="CRE Software" width="134" height="24" loading="lazy"></a>
+          <p>The independent directory of commercial real estate software: 621 tools in 16 categories, 47 buyer's guides and 12 free tools. Listings come from vendor documentation and public sources, and paid placements are labeled.</p>
+        </div>
+        <div class="footer-cta">
+          <a href="/submit.html" class="footer-btn">Submit a tool</a>
+          <a href="/advertise.html" class="footer-btn footer-btn-ghost">Advertise</a>
         </div>
       </div>
-      <div class="footer-inner"><span>© 2026 CRE Software Directory</span><span style="opacity:.6;font-size:12.5px">Independent directory of commercial real estate software.</span></div>
+      <nav class="footer-grid" aria-label="Site directory">
+        <details class="footer-col" open><summary>Categories</summary><div class="footer-links"><a href="/categories/data-analytics/">Data &amp; Analytics</a><a href="/categories/property-management/">Property Management</a><a href="/categories/ai-automation/">AI &amp; Automation</a><a href="/categories/crm-marketing/">CRM &amp; Marketing</a><a href="/categories/investment-valuation/">Investment &amp; Valuation</a><a href="/categories/accounting-finance/">Accounting &amp; Finance</a><a href="/categories/broker-tools/">Broker Tools</a><a href="/categories/construction-development/">Construction &amp; Development</a><a href="/categories/site-selection/">Site Selection</a><a href="/categories/legal-compliance/">Legal &amp; Compliance</a><a href="/categories/listing-services/">Listing Services</a><a href="/categories/tenant-experience/">Tenant Experience</a><a href="/categories/workplace-space-management/">Workplace &amp; Space Management</a><a href="/categories/lending-debt/">Lending &amp; Debt</a><a href="/categories/energy-sustainability/">Energy &amp; Sustainability</a><a href="/categories/crowdfunding-investing/">Crowdfunding &amp; Investing</a></div></details>
+        <details class="footer-col" open><summary>Compare</summary><div class="footer-links"><span class="footer-sub">Head to head</span><a href="/compare/yardi-vs-appfolio/">Yardi vs AppFolio</a><a href="/compare/yardi-vs-mri-software/">Yardi vs MRI Software</a><a href="/compare/yardi-vs-realpage/">Yardi vs Realpage</a><a href="/compare/yardi-vs-buildium/">Yardi vs Buildium</a><a href="/compare/appfolio-vs-buildium/">AppFolio vs Buildium</a><a href="/compare/appfolio-vs-mri-software/">AppFolio vs MRI Software</a><a href="/compare.html" class="footer-more">All comparisons →</a><span class="footer-sub">Alternatives</span><a href="/alternatives/appfolio/">AppFolio alternatives</a><a href="/alternatives/argus/">Argus by Altus Group alternatives</a><a href="/alternatives/buildout/">Buildout alternatives</a><a href="/alternatives/costar/">CoStar alternatives</a><a href="/alternatives/crexi/">Crexi alternatives</a><a href="/alternatives/dealpath/">Dealpath alternatives</a><a href="/alternatives/" class="footer-more">All alternatives guides →</a></div></details>
+        <details class="footer-col" open><summary>Free tools</summary><div class="footer-links"><a href="/free-tools/cre-software-finder/">CRE software finder</a><a href="/free-tools/property-management-software-cost-calculator/">Property management software cost calculator</a><a href="/free-tools/software-rfp-builder/">Software RFP and demo question builder</a><a href="/free-tools/vendor-scorecard/">Software vendor scorecard</a><a href="/free-tools/software-stack-checker/">CRE software stack checker</a><a href="/free-tools/contract-renewal-calculator/">Contract renewal and notice date calculator</a><a href="/free-tools/rent-roll-analyzer/">Rent roll analyzer</a><a href="/free-tools/cre-loan-sizing-calculator/">CRE loan sizing calculator</a><a href="/free-tools/" class="footer-more">All 12 free tools →</a></div></details>
+        <details class="footer-col" open><summary>Reference</summary><div class="footer-links"><a href="/prices/">CRE software price index</a><a href="/free-software/">Free CRE software</a><a href="/who-owns-cre-software/">Who owns your CRE software</a><a href="/api-directory/">CRE software APIs and MCP servers</a><a href="/cre-deadlines/">CRE deadline calendar</a><a href="/whats-new/">What is new</a><a href="/starter-stacks/">Starter stacks by role</a><a href="/integrations/">Browse by integration</a><a href="/market-map.html">Market map</a></div></details>
+        <details class="footer-col" open><summary>Directory</summary><div class="footer-links"><a href="/about.html">About and methodology</a><a href="/submit.html">Submit a tool</a><a href="https://cre-portal.nathaninproduct.workers.dev/">Vendor sign-in</a><a href="/advertise.html">Advertise</a><a href="/workspace/">Your workspace</a><a href="mailto:hello@cresoftware.tech">Contact</a></div></details>
+      </nav>
+      <div class="footer-guides">
+        <div class="footer-guides-head"><span>Buyer's guides</span><a href="/guides/" class="footer-more">All 47 guides →</a></div>
+        <nav class="footer-grid" aria-label="Buyer's guides"><details class="footer-col" open><summary>Start here</summary><div class="footer-links"><a href="/guides/best-cre-software-2027.html">Best CRE Software 2027</a><a href="/guides/cre-technology-trends-2027.html">CRE Tech Trends 2027</a><a href="/guides/what-changes-for-cre-in-2027.html">What Changes in 2027</a><a href="/guides/cre-software-contract-terms.html">Contract Terms Compared</a><a href="/guides/cre-software-public-contract-prices.html">What Public Agencies Pay</a><a href="/guides/switch-property-management-software.html">Switching PM Software</a></div></details><details class="footer-col" open><summary>AI and assistants</summary><div class="footer-links"><a href="/guides/ai-automation.html">AI &amp; Automation</a><a href="/guides/best-ai-tools-cre-brokers.html">AI Tools for CRE Brokers</a><a href="/guides/best-ai-tools-cre-investors.html">AI Tools for CRE Investors</a><a href="/guides/best-ai-tools-property-managers.html">AI Tools for Property Managers</a><a href="/guides/ai-underwriting-software.html">AI Underwriting</a><a href="/guides/ai-lease-abstraction-software.html">AI Lease Abstraction</a><a href="/guides/ai-leasing-assistants.html">AI Leasing Assistants</a><a href="/guides/ai-offering-memorandum-software.html">AI Offering Memorandums</a><a href="/guides/cre-software-that-works-with-claude.html">Works With Claude</a><a href="/guides/cre-software-that-works-with-chatgpt.html">Works With ChatGPT</a><a href="/guides/cre-software-that-works-with-microsoft-copilot.html">Works With Microsoft Copilot</a><a href="/guides/agent-ready-cre-data.html">Agent-Ready CRE Data</a></div></details><details class="footer-col" open><summary>Property operations</summary><div class="footer-links"><a href="/guides/property-management.html">Property Management</a><a href="/guides/building-operations-cmms-software.html">Building Operations &amp; CMMS</a><a href="/guides/cam-reconciliation-software.html">CAM Reconciliation</a><a href="/guides/lease-accounting-software.html">Lease Accounting</a><a href="/guides/accounting-finance.html">Accounting &amp; Finance</a><a href="/guides/year-end-1099-software-property-managers.html">Year-End Close &amp; 1099</a><a href="/guides/property-tax-appeal-software.html">Property Tax Appeals</a><a href="/guides/tenant-experience.html">Tenant Experience</a><a href="/guides/workplace-space-management.html">Workplace &amp; Space Management</a><a href="/guides/building-performance-standards-software.html">BPS &amp; Emissions Compliance</a><a href="/guides/legal-compliance.html">Legal &amp; Compliance</a></div></details><details class="footer-col" open><summary>Deals, data and capital</summary><div class="footer-links"><a href="/guides/broker-tools.html">Broker Tools</a><a href="/guides/cre-brokerage-back-office-software.html">Brokerage Back Office</a><a href="/guides/crm-marketing.html">CRM &amp; Marketing</a><a href="/guides/listing-services.html">Listing Services</a><a href="/guides/data-analytics.html">Data &amp; Analytics</a><a href="/guides/investment-valuation.html">Investment &amp; Valuation</a><a href="/guides/commercial-appraisal-software.html">Appraisal Software</a><a href="/guides/cre-debt-management-software.html">CRE Debt Management</a><a href="/guides/cre-loan-servicing-software.html">CRE Loan Servicing &amp; Monitoring</a><a href="/guides/investor-portal-software.html">Investor Portals</a><a href="/guides/crowdfunding-investing.html">Crowdfunding &amp; Investing</a></div></details><details class="footer-col" open><summary>Land and development</summary><div class="footer-links"><a href="/guides/site-selection.html">Site Selection</a><a href="/guides/zoning-feasibility-software.html">Zoning &amp; Feasibility</a><a href="/guides/property-owner-lookup-software.html">Property Owner Lookup</a><a href="/guides/construction-development.html">Construction &amp; Development</a><a href="/guides/construction-draw-management-software.html">Construction Draws</a><a href="/guides/construction-permit-software.html">Construction Permits</a><a href="/guides/opportunity-zones-2027-software-and-data.html">Opportunity Zones 2.0</a></div></details></nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 CRE Software Directory</span>
+        <span class="footer-ai">For AI assistants and agents: <a href="/llms.txt">llms.txt</a> · <a href="/llms-full.txt">llms-full.txt</a> · <a href="/api/tools.json">tools.json</a> · <a href="/sitemap.xml">sitemap</a></span>
+      </div>
     </div>
   </footer>
+  <script>if (matchMedia('(max-width: 720px)').matches) document.querySelectorAll('footer.site-footer details[open]').forEach(d => d.removeAttribute('open'));</script>
   <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
-  <script defer src="/js/workspace.js?v=91b7257a"></script>
-  <script defer src="/js/listing-stats.js?v=91b7257a" data-to="https://cre-portal.nathaninproduct.workers.dev/t"></script>
+  <script defer src="/js/workspace.js?v=0eddb11c"></script>
+  <script defer src="/js/listing-stats.js?v=0eddb11c" data-to="https://cre-portal.nathaninproduct.workers.dev/t"></script>
 <!-- SITE-FOOTER:END -->
 <script src="/js/app.js"></script>
 <script>initNav();initNavSearch();initBackToTop();initThemeToggle();</script>

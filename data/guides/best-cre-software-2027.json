@@ -7,7 +7,7 @@
   "seo_description": "One pick for each major CRE job in 2027, taken from the top-ranked tool in each of our guides and rechecked on the vendor's own site in December 2026.",
   "h1": "Best Commercial Real Estate Software for 2027: One Pick per Job",
   "published": "2026-12-05",
-  "tldr": "No single product runs a CRE business, so this page gives one pick per job, each the top-ranked tool in our own guide for that job: Yardi for property management, Visual Lease for lease administration, Buildout for brokerage CRM and marketing, Dealpath for deal management, ARGUS for valuation, CompStak for market data, Placer.ai for site selection, Procore for construction, Covercy for investor management, Archibus for workplace, Measurabl for building performance compliance and EliseAI for AI leasing. Only Yardi Breeze and Covercy publish full prices. The biggest change in 2026: five of the twelve now state a connection to outside AI assistants such as Claude or ChatGPT, or support for MCP, the standard behind those connections.",
+  "tldr": "No single product runs a CRE business, so this page gives one pick per job, each the top-ranked tool in our own guide for that job: Yardi for property management, Visual Lease for lease administration, Buildout for brokerage CRM and marketing, Dealpath for deal management, ARGUS for valuation, CompStak for market data, Placer.ai for site selection, Procore for construction, Covercy for investor management, Archibus for workplace, Measurabl for building performance compliance and EliseAI for AI leasing. For land and parcel sourcing the pick is Plotzy, the only tool in the top two of both our zoning and owner lookup guides. Only Yardi Breeze, Plotzy and Covercy publish full prices. The biggest change in 2026: five of the thirteen now state a connection to outside AI assistants such as Claude or ChatGPT, or support for MCP, the standard behind those connections.",
   "intro": [
     "Lists of the best CRE software usually rank a property management system against a market data feed, which tells you nothing. This page does it by job instead. For each job we took the tool our own guide for that job ranks first, then reread the vendor's site in December 2026 to see what changed: prices, AI features, ownership and hard dates.",
     "Two limits. Some of the source guides were written earlier in 2026, and we did not re-rank them here; where the recheck found a change, the pick says so. And these are desk findings from public pages, not product tests. Prices are only those vendors publish, as read in December 2026."
@@ -86,6 +86,13 @@
         "Claude, ChatGPT, Copilot, Gemini Enterprise"
       ],
       [
+        "Land and parcel sourcing",
+        "[Plotzy](/products/Plotzy/)",
+        "[Zoning feasibility](/guides/zoning-feasibility-software.html) and [owner lookup](/guides/property-owner-lookup-software.html)",
+        "From $85 a month; free trial, no card",
+        "Assistants may use it for a user; agent skill"
+      ],
+      [
         "Construction and development",
         "[Procore](/products/procore/)",
         "[Construction and development](/guides/construction-development.html)",
@@ -124,7 +131,7 @@
     "note": "Read on vendor sites in December 2026. Sources are in each pick below. The last three jobs are covered after the numbered picks."
   },
   "picks_h2": "The Picks, One per Job",
-  "picks_intro": "Numbered by job, not ranked against each other. Workplace, energy compliance and AI leasing follow the nine numbered picks.",
+  "picks_intro": "Numbered by job, not ranked against each other. Workplace, energy compliance and AI leasing follow the ten numbered picks.",
   "picks": [
     {
       "slug": "yardi",
@@ -267,6 +274,26 @@
       "pricing": "Customized subscriptions by quote; no free trial; free public tools.[^20]"
     },
     {
+      "slug": "Plotzy",
+      "name": "Plotzy",
+      "best_for": "Land, development and brokerage teams sourcing sites by zoning, then reaching the owner",
+      "paras": [
+        "No single guide of ours covers land sourcing end to end, so this pick comes from two. Plotzy ranks second in our [zoning feasibility guide](/guides/zoning-feasibility-software.html) and second in our [owner lookup guide](/guides/property-owner-lookup-software.html), and it is the only tool in the top two of both. It searches 150M+ parcels, filters by lot size, zoning, land use and owner type, and shows the owner of record, assessed value and last sale on click.[^36] Owner contact lookup is built in, and Zoning AI answers plain-English zoning questions with the section and subsection of the code cited. Zoning AI is included from the Production plan.[^37,38]",
+        "What changed: plans now start with Scout at $85 a month, so self-serve plans run $85, $180 and $300 a month, month to month, with a free trial of 50 parcel lookups and 5 owner contact lookups and no card.[^37] Plotzy's access guide says assistants and browser agents may use the platform on a user's account, and it publishes an agent skill for AI assistants. It has no listing in Claude's or ChatGPT's connector directory.[^39,40] See [Plotzy vs Zoneomics](/compare/Plotzy-vs-zoneomics/)."
+      ],
+      "good": [
+        "Zoning filters and owner contacts in one tool",
+        "Published prices, month to month",
+        "Free trial with no card"
+      ],
+      "bad": [
+        "Zoning AI only from the Production plan",
+        "Owner contact lookups capped by plan",
+        "No connector in an assistant directory"
+      ],
+      "pricing": "Scout $85, Starter $180, Production $300 a month; Scale by quote. Free trial: 50 parcel and 5 owner contact lookups, no card.[^37]"
+    },
+    {
       "slug": "procore",
       "name": "Procore",
       "best_for": "Developers and owners running construction projects with many outside parties",
@@ -400,7 +427,7 @@
       "blocks": [
         {
           "ul": [
-            "**Connectors to outside assistants.** Five of the twelve vendors now state a connection to Claude, ChatGPT, Copilot or Gemini, or MCP support: Yardi, Buildout, Dealpath, CompStak and Placer.ai.[^3,9,13,18,21] Covercy's Neo and Visual Lease's Ask AI work inside their own products.[^5,27] Ask which plan includes a connector before you count on it.",
+            "**Connectors to outside assistants.** Five of the thirteen vendors now state a connection to Claude, ChatGPT, Copilot or Gemini, or MCP support: Yardi, Buildout, Dealpath, CompStak and Placer.ai.[^3,9,13,18,21] Covercy's Neo and Visual Lease's Ask AI work inside their own products.[^5,27] Plotzy has no connector, but its access guide lets assistants and browser agents work on a user's account.[^39] Ask which plan includes a connector before you count on it.",
             "**AI on credits.** Procore and ARGUS meter AI with credits, and Placer.ai analyses through its connector use credits too.[^14,21,23]",
             "**Hard dates.** ARGUS Enterprise version 13 on ARGUS Cloud ends January 1, 2027.[^15]",
             "**Ownership.** Visual Lease sits inside CoStar, Procore now owns DroneDeploy, and Altus Group stayed independent.[^6,16,24]"
@@ -412,15 +439,15 @@
   "faq": [
     {
       "q": "What is the best commercial real estate software for 2027?",
-      "a": "It depends on the job. For property management our pick is Yardi, for lease administration Visual Lease, for brokerage CRM Buildout, for deal management Dealpath, for valuation ARGUS, for market data CompStak, for site selection Placer.ai, for construction Procore and for investor management Covercy. Each is the top-ranked tool in our guide for that job."
+      "a": "It depends on the job. For property management our pick is Yardi, for lease administration Visual Lease, for brokerage CRM Buildout, for deal management Dealpath, for valuation ARGUS, for market data CompStak, for site selection Placer.ai, for land and parcel sourcing Plotzy, for construction Procore and for investor management Covercy. Each is the top-ranked tool in our guide for that job, except Plotzy, which ranks second in both our zoning feasibility and owner lookup guides and is the only tool in the top two of both."
     },
     {
       "q": "Which CRE software publishes its prices?",
-      "a": "Of the twelve picks, Yardi Breeze and Covercy publish prices: Breeze from $2 per unit per month for commercial with a $200 monthly minimum, and Covercy from $249 per entity per month. Measurabl and CompStak offer free options. The rest quote on request."
+      "a": "Of the thirteen picks, Yardi Breeze, Plotzy and Covercy publish prices: Breeze from $2 per unit per month for commercial with a $200 monthly minimum, Plotzy from $85 a month with a free trial and no card, and Covercy from $249 per entity per month. Measurabl and CompStak offer free options. The rest quote on request."
     },
     {
       "q": "Which CRE software works with Claude or ChatGPT?",
-      "a": "By their own pages or the assistant maker's directory: Yardi Virtuoso is in Claude's connector directory; Dealpath's MCP works with Claude, ChatGPT and Copilot on its Enterprise plan; CompStak's Agent Connect works with ChatGPT, Claude, Gemini and Copilot; and Placer.ai documents an MCP server for Claude, ChatGPT, Copilot and Gemini Enterprise. Buildout says it supports MCP without naming an assistant."
+      "a": "By their own pages or the assistant maker's directory: Yardi Virtuoso is in Claude's connector directory; Dealpath's MCP works with Claude, ChatGPT and Copilot on its Enterprise plan; CompStak's Agent Connect works with ChatGPT, Claude, Gemini and Copilot; and Placer.ai documents an MCP server for Claude, ChatGPT, Copilot and Gemini Enterprise. Buildout says it supports MCP without naming an assistant. Plotzy has no connector, but its access guide says assistants and browser agents may use the platform on a user's account."
     },
     {
       "q": "Why is CoStar not the market data pick?",
@@ -431,7 +458,7 @@
       "a": "No. Most firms need two or three: a system of record for their main job, a data source and a reporting or investor tool. Start with the job that costs you the most time or money, and add others when a real gap shows up."
     }
   ],
-  "method": "Researched in December 2026. For each job we took the first-ranked tool in the guide that covers it on this site, then read the vendor's own pages again: home, product, pricing, AI and connector pages, and press releases for 2026 changes. Connector claims come only from vendor pages or Claude's connector directory. Yardi's main site could not be read, so only Yardi Breeze is described. The quick-answer table for other jobs repeats each guide's ranking and was not rechecked. These are desk findings, not product tests, and prices are only those vendors publish.",
+  "method": "Researched in December 2026. For each job we took the first-ranked tool in the guide that covers it on this site, then read the vendor's own pages again: home, product, pricing, AI and connector pages, and press releases for 2026 changes. Connector claims come only from vendor pages or Claude's connector directory. Yardi's main site could not be read, so only Yardi Breeze is described. The quick-answer table for other jobs repeats each guide's ranking and was not rechecked. These are desk findings, not product tests, and prices are only those vendors publish. Plotzy's homepage, pricing page, Zoning AI page and agent access guide were read on December 5, 2026.",
   "sources": [
     {
       "title": "Residential property management software (Breeze and Breeze Premier)",
@@ -607,6 +634,31 @@
       "title": "Visual Lease pricing",
       "url": "https://www.visuallease.com/pricing/",
       "detail": "Read December 2026"
+    },
+    {
+      "title": "Plotzy: find parcels, research zoning, reach the owner",
+      "url": "https://www.plotzy.ai",
+      "detail": "Vendor homepage, read December 5, 2026"
+    },
+    {
+      "title": "Plotzy pricing",
+      "url": "https://www.plotzy.ai/pricing",
+      "detail": "Vendor pricing page, read December 5, 2026"
+    },
+    {
+      "title": "Zoning AI: ask any zoning code, get cited answers",
+      "url": "https://www.plotzy.ai/products/zoning-ai",
+      "detail": "Vendor product page, read December 5, 2026"
+    },
+    {
+      "title": "Plotzy auth.md: agent access and authentication",
+      "url": "https://www.plotzy.ai/auth.md",
+      "detail": "Vendor access guide for AI agents, read December 5, 2026"
+    },
+    {
+      "title": "Plotzy agent skills index",
+      "url": "https://www.plotzy.ai/.well-known/agent-skills/index.json",
+      "detail": "Vendor SKILL.md index for AI assistants, read December 5, 2026"
     }
   ]
 }

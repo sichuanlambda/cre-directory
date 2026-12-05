@@ -453,6 +453,9 @@ async function initHome() {
 
   if (search) {
     search.addEventListener('input', runHomeSearch);
+    // ?search= (the SearchAction in the homepage's WebSite schema) or ?q= opens the page with results showing.
+    const params = new URLSearchParams(location.search), preset = params.get('search') || params.get('q');
+    if (preset) { search.value = preset; runHomeSearch(); }
   }
 
   // Keyboard shortcut: "/" to focus search
