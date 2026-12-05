@@ -376,7 +376,11 @@ export async function exportMe(env, user) {
 }
 export async function listingStats(env, user, slug, url) {
   await needAccess(env, user, slug);
-  return json(await stats.forListing(env, slug, Number(url.searchParams.get('weeks'))));
+  return json(await stats.forListing(env, slug, Number(url.searchParams.get('weeks')), true));
+}
+export async function listingMarket(env, user, slug) {
+  await needAccess(env, user, slug);
+  return json(await stats.market(env, slug));
 }
 export async function badgeCheck(env, request, user, slug) {
   await needAccess(env, user, slug);

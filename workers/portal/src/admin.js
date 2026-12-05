@@ -268,18 +268,19 @@ export async function health(env) {
 // Runs with the 10-minute schedule: a daily summary for reviewers who chose it, and tidying.
 export async function daily(env, at = new Date()) {
   if (at.getUTCHours() !== 14 || at.getUTCMinutes() >= 10) return;
-  const n = await env.DB.prepare("SELECT (SELECT COUNT(*) FROM change_requests WHERE status = 'submitted') AS r, (SELECT COUNT(*) FROM listing_access WHERE status = 'pending') AS c, (SELECT COUNT(*) FROM editorial_requests WHERE status = 'open') AS e").first();
-  if (n.r + n.c + n.e) {
-    const list = admins(env), { results } = await env.DB.prepare(`SELECT email FROM users WHERE notify = 'daily' AND email IN (${list.map(() => '?').join(',') || "''"})`).bind(...list).all();
-    for (const u of results) await notify(env, false, u.email, `${n.r + n.c + n.e} waiting for review`, `Submissions: ${n.r}\nAccess requests: ${n.c}\nEditorial requests: ${n.e}\n\nOpen the review queue in the vendor portal.`);
-  }
+  // Tidying first, so a failed email never keeps stored data past the times the privacy page gives.
   const old = now() - 365 * DAY;
   await env.DB.batch([
     env.DB.prepare("DELETE FROM uploads WHERE request_id IN (SELECT id FROM change_requests WHERE status = 'draft' AND updated_at < ?)").bind(old),
     env.DB.prepare("DELETE FROM change_requests WHERE status = 'draft' AND updated_at < ?").bind(old),
     env.DB.prepare('DELETE FROM invites WHERE created_at < ?').bind(now() - 60 * DAY),
     env.DB.prepare('DELETE FROM stats_seen WHERE at < ?').bind(now() - 2 * DAY),
+    env.DB.prepare('DELETE FROM stats_trail WHERE at < ?').bind(now() - 2 * DAY),
     // Images live in the repo once published; the private copies are not needed for long.
     env.DB.prepare("DELETE FROM uploads WHERE request_id IN (SELECT id FROM change_requests WHERE status IN ('published','rejected') AND updated_at < ?)").bind(now() - 90 * DAY),
   ]);
+  const n = await env.DB.prepare("SELECT (SELECT COUNT(*) FROM change_requests WHERE status = 'submitted') AS r, (SELECT COUNT(*) FROM listing_access WHERE status = 'pending') AS c, (SELECT COUNT(*) FROM editorial_requests WHERE status = 'open') AS e").first();
+  if (!(n.r + n.c + n.e)) return;
+  const list = admins(env), { results } = await env.DB.prepare(`SELECT email FROM users WHERE notify = 'daily' AND email IN (${list.map(() => '?').join(',') || "''"})`).bind(...list).all();
+  for (const u of results) await notify(env, false, u.email, `${n.r + n.c + n.e} waiting for review`, `Submissions: ${n.r}\nAccess requests: ${n.c}\nEditorial requests: ${n.e}\n\nOpen the review queue in the vendor portal.`).catch(e => console.log('daily', e.message));
 }

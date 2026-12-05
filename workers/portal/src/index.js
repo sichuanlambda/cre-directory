@@ -34,6 +34,7 @@ async function api(request, env, url) {
   if (seg[0] === 'listings' && seg[1]) {
     if (m === 'GET' && seg.length === 2) return vendor.listingPage(env, user, seg[1]);
     if (m === 'GET' && seg[2] === 'stats') return vendor.listingStats(env, user, seg[1], url);
+    if (m === 'GET' && seg[2] === 'market') return vendor.listingMarket(env, user, seg[1]);
     if (m === 'POST' && seg[2] === 'badge-check') { await body(request); return vendor.badgeCheck(env, request, user, seg[1]); }
     if (m === 'POST' && seg[2] === 'invites') return vendor.invite(env, request, user, seg[1], await body(request));
     if (m === 'POST' && seg[2] === 'requests') return vendor.ask(env, request, user, seg[1], await body(request));
@@ -94,5 +95,5 @@ export default {
       return json({ error: 'Something went wrong on our side. Please try again.' }, 500);
     }
   },
-  async scheduled(event, env) { await vendor.syncPublished(env, false); await admin.daily(env, new Date(event.scheduledTime)); },
+  async scheduled(event, env) { await vendor.syncPublished(env, false).catch(e => console.log('sync', e.message)); await admin.daily(env, new Date(event.scheduledTime)); },
 };

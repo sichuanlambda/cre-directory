@@ -40,14 +40,14 @@ async function route() {
   if (location.hash === '#account') { nav('Account'); return account(all); }
   if (location.hash === '#another') { nav('Account'); return another(''); }
   if (!cur) { nav(''); return welcome(find); }
-  const page = { '#edit': ['Edit', edit], '#analytics': ['Analytics', analytics], '#badge': ['Badge', badgePage] }[location.hash] || ['Overview', overview];
+  const page = { '#edit': ['Edit', edit], '#analytics': ['Analytics', analytics], '#market': ['Market', market], '#badge': ['Badge', badgePage] }[location.hash] || ['Overview', overview];
   if (cur.isNew && !['Overview', 'Edit'].includes(page[0])) { page[0] = 'Overview'; page[1] = overview; }
   nav(page[0]);
   page[1]().catch(fail);
 }
 const fail = e => render(h('p', { class: 'note bad' }, e.message), h('a', { href: '#' }, 'Back'));
 function nav(now) {
-  const all = products(), links = cur ? [['Overview', '#'], ['Edit', '#edit'], ...(cur.isNew ? [] : [['Analytics', '#analytics'], ['Badge', '#badge']]), ['Account', '#account']] : [['Account', '#account']];
+  const all = products(), links = cur ? [['Overview', '#'], ['Edit', '#edit'], ...(cur.isNew ? [] : [['Analytics', '#analytics'], ['Market', '#market'], ['Badge', '#badge']]), ['Account', '#account']] : [['Account', '#account']];
   navFor(me.user, [...links, ...(me.user.isAdmin ? [['Review', '/admin']] : [])], now);
   if (all.length > 1) { const s = h('select', { 'aria-label': 'Product' }, all.map(p => h('option', { value: p.key }, p.title))); s.value = cur?.key || ''; s.addEventListener('change', () => { store.set(s.value); location.hash = ''; route(); }); document.getElementById('nav').prepend(s); }
 }
@@ -91,21 +91,23 @@ function another(find) {
 
 /* ---- state of the listing, said plainly ---- */
 function stateBar(r, live) {
-  const bar = (k, t, p, ...a) => h('div', { class: 'state ' + k, role: 'status' }, h('div', { class: 'grow' }, h('b', {}, t), h('p', { class: 'small' }, p)), h('div', { class: 'acts' }, a));
+  // A bar with its own button replaces the page's Edit button, so there is never two of them.
+  const bar = (k, t, p, ...a) => { a = a.filter(Boolean); return h('div', { class: 'state ' + k, role: 'status', 'data-act': a.length ? '1' : null }, h('i', { class: 'ic', 'aria-hidden': 'true' }), h('div', { class: 'grow' }, h('b', {}, t), p && h('p', { class: 'small' }, p)), a.length > 0 && h('div', { class: 'acts' }, a)); };
   const ed = (label, c = 'primary') => h('a', { class: 'btn ' + c, href: '#edit' }, label);
-  if (!r) return bar('ok', 'Your listing is live', 'Edit it any time. We review every change before it goes live, and this version stays up until then.', ed('Edit listing', ''));
+  // Nothing in progress: the page header already says it is live.
+  if (!r) return null;
   const stays = live ? ' Your live listing has not changed.' : '';
   if (r.status === 'draft') return bar('', live ? 'You have changes you have not sent' : 'Your listing is not sent yet', live ? `Send them for review when you are ready.${stays}` : 'Finish it and send it for review.', ed(live ? 'Continue editing' : 'Finish your listing'));
   if (r.status === 'changes_requested') return bar('warn', 'We need a change before this can go live', r.reviewer_note || 'See our note.', ed('Make the change'));
   if (r.status === 'submitted' && (r.unsent || r.editing)) return bar('warn', 'In review, with newer edits you have not sent', `We are reviewing what you last sent.${stays} Send an update so we review your latest edits.`, ed('Review and send update'));
   if (r.status === 'submitted') return bar('', live ? 'Your changes are in review' : 'Your listing is in review', `${live ? 'They go live once we approve them.' : 'We will email you when there is a decision.'}${stays} You can keep editing and send updates meanwhile.`, ed('Keep editing', ''));
   if (['approving', 'approved', 'failed'].includes(r.status)) return bar('ok', 'Approved', 'It is being published, usually within a few minutes.');
-  if (r.status === 'published') return bar('ok', live ? 'Your listing is live' : 'Your product is listed', live ? `Your last update was published ${ago(r.updated_at)}.` : 'We are setting up your access and will email you.', live ? ed('Edit listing', '') : h('a', { class: 'btn', href: `${SITE}/products/${r.slug}/` }, 'View it'));
+  if (r.status === 'published') return bar('ok', live ? 'Your listing is live' : 'Your product is listed', live ? `Your last update was published ${ago(r.updated_at)}.` : 'We are setting up your access and will email you.', live ? null : h('a', { class: 'btn', href: `${SITE}/products/${r.slug}/` }, 'View it'));
   return bar('bad', 'Not accepted this time', r.reviewer_note || '', button('Start again from this', '', async () => { const { id } = await api('POST', '/requests', { kind: 'new', copy: r.id }); store.set(id); go('#edit'); }));
 }
 
 const amp = t => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
-const html = b => `<a href="${SITE}/products/${cur.slug}/" title="${amp(cur.title)} on CRE Software Directory"><img src="${b.src}" alt="${amp(b.alt)}"${b.w ? ` width="${b.w}"` : ''} height="44"></a>`;
+const html = (b, seal) => `<a href="${SITE}/products/${cur.slug}/" title="${amp(cur.title)} on CRE Software Directory"><img src="${seal ? b.seal : b.src}" alt="${amp(b.alt)}"${seal ? ' width="120" height="136"' : `${b.w ? ` width="${b.w}"` : ''} height="44"`}></a>`;
 const copy = async (text, label = 'Code copied') => { try { await navigator.clipboard.writeText(text); } catch { const t = h('textarea', {}); t.value = text; document.body.append(t); t.select(); document.execCommand('copy'); t.remove(); } toast(label); };
 const tierOf = b => (b.tier === 1 ? 'No. 1' : `Top ${b.tier || b.of}`);
 const unlocked = l => l.badge.list.filter(b => b.kind === 'top');
@@ -116,7 +118,7 @@ function badgeBox(l, full) {
   const check = button(on ? 'Check again' : 'I added it, check my site', 'ghost', async () => { const r = await api('POST', `/listings/${cur.slug}/badge-check`, {}); if (r.found) { toast('Found it. Nice!'); route(); } else throw new Error(`Not on ${r.page} yet. We look at your homepage, so put it there, in the footer for example.`); });
   box.append(won.length ? h('span', { class: 'ribbon' }, won.length === 1 ? 'Badge unlocked' : `${won.length} badges unlocked`) : '', h('h2', {}, on ? 'Your badge is on your site' : won.length ? `You are ${best.tier === 1 ? 'No. 1' : `a ${tierOf(best)} pick`} in ${best.guide}` : 'Show buyers you are listed'),
     h('p', {}, on ? `We found it on ${l.badge.check.page} on ${when(l.badge.check.checked_at)}.` : won.length ? 'Our editors rank you in this guide. Put the badge on your homepage and buyers can read why.' : 'Put this badge on your homepage. It links to your profile here.'),
-    h('div', { class: 'show' }, h('img', { src: best.src, alt: best.alt })), h('div', { class: 'acts' }, button('Copy badge code', 'primary', () => copy(html(best))), check, !full && h('a', { class: 'link', href: '#badge' }, won.length > 1 ? `See all ${won.length + 1} badges` : 'All formats')), h('p', { class: 'small' }, 'Paste the code into your site, most often the footer. No scripts and no cookies.'));
+    h('div', { class: 'show' }, best.seal && h('img', { src: best.seal, alt: best.alt, width: 120, height: 136 }), h('img', { src: best.src, alt: best.alt })), h('div', { class: 'acts' }, button('Copy badge code', 'primary', () => copy(html(best, !!best.seal))), check, !full && h('a', { class: 'link', href: '#badge' }, won.length > 1 ? `See all ${won.length + 1} badges` : 'All formats')), h('p', { class: 'small' }, 'Paste the code into your site, most often the footer. No scripts and no cookies.'));
   return box;
 }
 const change = (a, b) => { if (b == null || (!a && !b)) return null; const d = a - b; return h('span', { class: d > 0 ? 'up' : d < 0 ? 'down' : '' }, d === 0 ? 'same as before' : `${d > 0 ? '+' : ''}${d.toLocaleString()} on the period before`); };
@@ -126,8 +128,9 @@ async function overview() {
   if (cur.isNew) return overviewNew();
   const [l, r] = await Promise.all([api('GET', '/listings/' + cur.slug), cur.req ? api('GET', '/requests/' + cur.req.id) : null]);
   const last = cur.last && Date.now() - cur.last.updated_at < 14 * 864e5 ? cur.last : null;
-  render(h('div', { class: 'row' }, h('div', { class: 'row grow' }, logoOf(l.logo, l.title), h('div', { class: 'grow' }, h('h1', {}, l.title), h('span', { class: 'small muted' }, l.updated ? `Live, last updated ${when(l.updated)}` : 'Live'))), h('div', { class: 'acts' }, h('a', { class: 'btn', href: `${SITE}/products/${cur.slug}/`, target: '_blank', rel: 'noopener' }, 'View live page'), h('a', { class: 'btn primary', href: '#edit' }, 'Edit listing'))),
-    stateBar(r || last, true),
+  const state = stateBar(r || last, true);
+  render(h('div', { class: 'row' }, h('div', { class: 'row grow' }, logoOf(l.logo, l.title), h('div', { class: 'grow' }, h('h1', {}, l.title), h('span', { class: 'small muted' }, l.updated ? `Live, last updated ${when(l.updated)}` : 'Live'))), h('div', { class: 'acts' }, h('a', { class: 'btn', href: `${SITE}/products/${cur.slug}/`, target: '_blank', rel: 'noopener' }, 'View live page'), !state?.dataset.act && h('a', { class: 'btn primary', href: '#edit' }, 'Edit listing'))),
+    state,
     h('div', { class: 'duo' }, badgeBox(l), h('div', { class: 'card' }, h('div', { class: 'row head' }, h('h2', { class: 'grow' }, 'Last 4 weeks'), h('a', { class: 'small', href: '#analytics' }, 'Analytics')), tiles(l.stats), h('p', { class: 'hint gap' }, l.stats.since ? (l.stats.total.badge ? `${l.stats.total.badge} ${l.stats.total.badge === 1 ? 'visit' : 'visits'} came from your own site.` : 'A badge on your site brings your visitors here too.') : 'Counting starts with your next visitor.'), h('div', { class: 'gap' }), h('h3', {}, 'What buyers would miss'), meter(l.complete), l.complete.missing.length ? h('ul', { class: 'todo' }, l.complete.missing.slice(0, 5).map(x => h('li', {}, x))) : h('p', { class: 'small gap' }, 'Nothing obvious. Nice.'))),
     h('div', { class: 'gap' }), askBox(l), peopleBox(l));
 }
@@ -153,18 +156,81 @@ async function analytics() {
     const s = await api('GET', `/listings/${cur.slug}/stats?weeks=${n}`), none = !s.total.views && !s.total.clicks && !s.total.impressions;
     body.replaceChildren(...[h('div', { class: 'card gap' }, tiles(s, true), s.total.badge > 0 && h('p', { class: 'hint gap' }, `${s.total.badge} of these views came from your own site, usually through your badge.`)),
       none && h('div', { class: 'state' }, h('div', { class: 'grow' }, h('b', {}, s.since ? 'No visits in this period' : 'Counting has just started'), h('p', { class: 'small' }, 'A badge on your site and a complete listing both help.')), h('div', { class: 'acts' }, h('a', { class: 'btn primary', href: '#badge' }, 'Get your badge'))),
+      visitsCard(s), h('div', { class: 'duo' }, sourcesCard(s, pageName), placesCard(s)),
       h('div', { class: 'card gap' }, h('h2', {}, 'Impressions per week'), bars(s.weeks, 'impressions', 'Impressions'), h('p', { class: 'hint gap' }, `Views of the ${s.pages} pages you appear on, such as category lists, guides and comparisons.`, s.places.length ? [' Most seen on: ', s.places.slice(0, 3).map((p, i) => [i ? ', ' : '', h('a', { href: SITE + p.path, target: '_blank', rel: 'noopener' }, pageName(p.path))]), '.'] : '')),
       h('div', { class: 'card' }, h('h2', {}, 'Listing views per week'), bars(s.weeks, 'views', 'Views')), h('div', { class: 'card' }, h('h2', {}, 'Clicks to your website per week'), bars(s.weeks, 'clicks', 'Clicks')),
-      h('p', { class: 'hint gap' }, `A view counts once someone spends a few seconds on a page, once per person per day. Automated visits are left out, so these are lower than raw page loads. Each bar is seven days.${s.since ? ` Counting began ${when(s.since)}.` : ''}`)].filter(Boolean));
+      alsoCard(s, pageName),
+      h('p', { class: 'hint gap' }, `A view counts once someone spends a few seconds on a page, once per person per day. Automated visits are left out of every number except the split at the top. We use no cookies and keep only daily totals. Each bar is seven days.${s.since ? ` Counting began ${when(s.since)}.` : ''}`)].filter(Boolean));
   };
   render(h('div', { class: 'row' }, h('div', { class: 'grow' }, h('h1', {}, 'Analytics'), h('p', { class: 'lead' }, `How buyers find ${cur.title} and click through.`)), seg), body);
   await draw();
 }
+/* ---- who visited, from where, and what else they looked at ---- */
+const plural = (n, one, many = one + 's') => `${n.toLocaleString()} ${n === 1 ? one : many}`;
+const outLink = (href, text) => h('a', { href: href.startsWith('/') ? SITE + href : href, target: '_blank', rel: 'noopener' }, text);
+const meterRows = (rows, empty) => {
+  if (!rows.length) return h('p', { class: 'small muted' }, empty);
+  const top = Math.max(...rows.map(r => r.n));
+  return h('ul', { class: 'mrows' }, rows.map(r => h('li', {}, h('div', { class: 'mtop' }, h('span', { class: 'grow' }, r.label), h('b', {}, r.n.toLocaleString())), h('div', { class: 'mbar' }, h('i', { style: `width:${Math.max(3, Math.round((100 * r.n) / top))}%` })), r.detail && h('span', { class: 'small muted' }, r.detail))));
+};
+function visitsCard(s) {
+  const v = s.visits;
+  if (!v || !v.loads) return h('div', { class: 'card gap' }, h('h2', {}, 'Who visited your listing'), h('p', { class: 'small muted' }, 'This splits people from automated visits. It starts with your next visitor.'));
+  const parts = [['people', 'People who read it', v.people], ['quick', 'Left within seconds', v.quick], ['auto', 'Automated', v.auto]].filter(x => x[2] > 0);
+  const pct = n => Math.round((100 * n) / v.loads);
+  return h('div', { class: 'card gap' }, h('div', { class: 'row head' }, h('h2', { class: 'grow' }, 'Who visited your listing'), h('span', { class: 'small muted' }, `${plural(v.loads, 'visit')}${v.since > s.weeks[0].from ? `, since ${when(v.since)}` : ''}`)),
+    h('div', { class: 'mix', role: 'img', 'aria-label': parts.map(p => `${p[1]}: ${p[2]}`).join(', ') }, parts.map(([k, , n]) => h('i', { class: k, style: `flex:${n}` }))),
+    h('div', { class: 'legend' }, parts.map(([k, t, n]) => h('div', {}, h('span', { class: 'dot ' + k }), h('b', {}, n.toLocaleString()), ` ${t} `, h('span', { class: 'muted' }, `${pct(n)}%`)))),
+    h('p', { class: 'hint gap' }, 'Automated means crawlers, headless browsers and traffic from cloud servers. We never count those as views. Crawlers that do not run scripts, which includes most AI crawlers, are not seen at all.'));
+}
+const GROUPS = [['dir', 'From the directory'], ['search', 'Search engines'], ['ai', 'AI assistants'], ['own', 'Your own site'], ['social', 'Social'], ['site', 'Other sites'], ['direct', 'Direct or unknown']];
+function sourcesCard(s, pageName) {
+  const g = {};
+  for (const r of s.sources || []) {
+    const k = r.src.startsWith('/') || r.src === 'directory' ? 'dir' : r.src.split(':')[0], name = r.src.startsWith('/') ? (r.src === '/' ? 'Home page' : r.title || pageName(r.src)) : r.src === 'directory' ? 'Other pages' : r.src.split(':').slice(1).join(':');
+    (g[k] = g[k] || { n: 0, parts: [] }).n += r.n; if (name) g[k].parts.push([name, r.n]);
+  }
+  const rows = GROUPS.filter(([k]) => g[k]).map(([k, label]) => ({ label, n: g[k].n, detail: g[k].parts.slice(0, 3).map(([a, b]) => `${a} ${b}`).join(', ') })).sort((a, b) => b.n - a.n);
+  return h('div', { class: 'card' }, h('h2', {}, 'How people found you'), h('div', { class: 'gap' }), meterRows(rows, 'Shows up after your first visitors.'), g.ai && h('p', { class: 'hint gap' }, `${plural(g.ai.n, 'person', 'people')} came from an AI assistant's answer.`));
+}
+function placesCard(s) {
+  let name = c => c; try { const d = new Intl.DisplayNames(undefined, { type: 'region' }); name = c => d.of(c) || c; } catch { /* old browser */ }
+  return h('div', { class: 'card' }, h('h2', {}, 'Where they are'), h('div', { class: 'gap' }), meterRows((s.countries || []).map(r => ({ label: name(r.cc), n: r.n })), 'Shows up after your first visitors.'));
+}
+function alsoCard(s, pageName) {
+  const a = s.also || { products: [], pages: [] }, none = !a.products.length && !a.pages.length;
+  const list = (rows, href, label) => h('ol', { class: 'ranked' }, rows.map(r => h('li', {}, outLink(href(r), label(r)), h('span', { class: 'muted small' }, plural(r.n, 'person', 'people')))));
+  return h('div', { class: 'card gap' }, h('h2', {}, 'What else they looked at'), h('p', { class: 'small muted' }, 'Other products and pages that people who viewed your listing opened the same day.'),
+    none ? h('p', { class: 'small muted gap' }, 'Shows up once your visitors look around the directory.') : h('div', { class: 'split2 gap' },
+      h('div', {}, h('h3', {}, 'Products'), a.products.length ? list(a.products, r => `/products/${r.slug}/`, r => r.title) : h('p', { class: 'small muted' }, 'None yet.'), a.products.length > 0 && h('a', { class: 'small', href: '#market' }, 'See your market')),
+      h('div', {}, h('h3', {}, 'Pages'), a.pages.length ? list(a.pages, r => r.path, r => r.title || pageName(r.path)) : h('p', { class: 'small muted' }, 'None yet.'))));
+}
+
+/* ---- market: competitors, newcomers and every list you are on ---- */
+const KINDS = [['guide', 'Guides'], ['category', 'Categories'], ['comparison', 'Comparisons'], ['alternatives', 'Alternatives pages'], ['stack', 'Starter stacks'], ['integration', 'Integrations'], ['page', 'Other pages'], ['listing', 'Other product pages']];
+async function market() {
+  const m = await api('GET', `/listings/${cur.slug}/market`);
+  const why = c => [c.vs && h('a', { class: 'chip info', href: SITE + c.vs, target: '_blank', rel: 'noopener' }, 'Compared with you'), c.alt && h('span', { class: 'chip' }, 'On your alternatives page'), c.of && h('span', { class: 'chip' }, 'Lists you as an alternative'), c.co && h('span', { class: 'chip ok' }, `${c.co} of your visitors viewed it`), !c.vs && !c.alt && !c.of && !c.co && c.sim && h('span', { class: 'chip' }, 'Same buyers and category')];
+  const comp = h('div', { class: 'card gap' }, h('h2', {}, 'Closest competitors'), h('p', { class: 'small muted' }, 'Ranked by our comparisons and alternatives pages, by what your visitors also viewed, and by category, property type and buyer.'),
+    m.competitors.length ? h('ol', { class: 'peers gap' }, m.competitors.map((c, i) => h('li', {}, h('span', { class: 'n' }, String(i + 1)), logoOf(c.logo, c.title), h('div', { class: 'grow' }, outLink(`/products/${c.slug}/`, c.title), h('div', { class: 'why' }, why(c)))))) : h('p', { class: 'small muted gap' }, 'None yet.'));
+  const fresh = h('div', { class: 'card' }, h('h2', {}, 'New in your market'), h('p', { class: 'small muted' }, `Listed in the last four months, in ${m.categories.length ? m.categories.join(', ') : 'your categories'} or among your competitors.`),
+    m.fresh.length ? h('ul', { class: 'newbies gap' }, m.fresh.map(f => h('li', {}, logoOf(f.logo, f.title), h('div', { class: 'grow' }, outLink(`/products/${f.slug}/`, f.title), h('span', { class: 'small muted' }, [`Listed ${when(f.added)}`, ...f.cats].join(' · '))), h('a', { class: 'btn sm', href: `${SITE}/products/${f.slug}/`, target: '_blank', rel: 'noopener' }, 'View')))) : h('p', { class: 'small muted gap' }, 'Nothing new in the last four months.'));
+  const by = {}; for (const l of m.lists) (by[l.kind] = by[l.kind] || []).push(l);
+  const ranked = m.lists.filter(l => l.rank), seen = m.lists.reduce((t, l) => t + l.views, 0);
+  const group = ([k, label]) => by[k] && h('div', { class: 'lgroup' }, h('h3', {}, label, h('span', { class: 'muted' }, ` ${by[k].length}`)), h('ul', { class: 'lists' }, by[k].slice(0, k === 'listing' ? 6 : 50).map(l => h('li', {}, h('div', { class: 'grow' }, outLink(l.path, l.title || l.path), l.rank && h('span', { class: 'chip ' + (l.tier === 1 ? 'warn' : 'info') }, `No. ${l.rank} of ${l.of}`)), h('span', { class: 'small muted' }, l.views ? plural(l.views, 'view') : '')))), k === 'listing' && by[k].length > 6 && h('p', { class: 'small muted' }, `And ${by[k].length - 6} more product pages that link to you.`));
+  const lists = h('div', { class: 'card gap' }, h('div', { class: 'row head' }, h('h2', { class: 'grow' }, 'Lists you are on'), h('span', { class: 'small muted' }, `${plural(m.lists.length, 'page')}${seen ? `, ${plural(seen, 'view')} in 4 weeks` : ''}`)),
+    ranked.length > 0 && h('p', { class: 'small' }, `You are ranked in ${plural(ranked.length, 'guide')}. `, h('a', { href: '#badge' }, 'Get the badges')),
+    m.lists.length ? KINDS.map(group) : h('p', { class: 'small muted' }, 'No pages link to you yet.'));
+  render(h('h1', {}, 'Your market'), h('p', { class: 'lead' }, `Who buyers weigh against ${cur.title}, what is new around you, and every page that shows you.`), comp, fresh, lists,
+    h('p', { class: 'hint gap' }, 'We never show another vendor\'s numbers here, only what your own visitors did and what is on our public pages.'));
+}
 async function badgePage() {
   const l = await api('GET', '/listings/' + cur.slug), page = `${SITE}/products/${cur.slug}/`, won = unlocked(l), listed = l.badge.list.find(b => b.kind === 'listed'), old = seenBadges.get();
   const block = (t, v) => { const a = h('textarea', { rows: 2, readOnly: true, 'aria-label': t }); a.value = v; return h('div', { class: 'gap' }, h('div', { class: 'row' }, h('b', { class: 'grow small' }, t), button('Copy', 'sm', () => copy(v, 'Copied'))), a); };
-  const formats = b => h('details', { class: 'q' }, h('summary', {}, 'All formats'), block('HTML, for your website', html(b)), block('Markdown, for a README or docs', `[![${b.alt}](${b.src})](${page})`), block('Image address', b.src));
-  const card = (b, title, why) => h('div', { class: 'card won' + (b.tier === 1 ? ' gold' : '') }, h('div', { class: 'row topline' }, h('div', { class: 'grow' }, h('h3', {}, title, b.kind === 'top' && old.length && !old.includes(b.src) ? h('span', { class: 'chip ok' }, 'New') : null), h('p', { class: 'small muted' }, why)), button('Copy code', 'sm', () => copy(html(b)))), h('div', { class: 'shelf' }, h('img', { src: b.src, alt: b.alt })), formats(b));
+  const formats = b => h('details', { class: 'q' }, h('summary', {}, 'All formats'), block('Seal, HTML for your website', html(b, true)), block('Strip, HTML for your website', html(b)), block('Markdown, for a README or docs', `[![${b.alt}](${b.src})](${page})`), block('Image addresses', `${b.seal}\n${b.src}`));
+  const tierClass = b => (b.kind !== 'top' ? '' : b.tier === 1 ? ' gold' : b.tier === 3 ? ' silver' : b.tier === 5 ? ' bronze' : ' blue');
+  const card = (b, title, why) => h('div', { class: 'card won' + tierClass(b) }, h('div', { class: 'row topline' }, h('div', { class: 'grow' }, h('h3', {}, title, b.kind === 'top' && old.length && !old.includes(b.src) ? h('span', { class: 'chip ok' }, 'New') : null), h('p', { class: 'small muted' }, why))),
+    h('div', { class: 'shelf two' }, b.seal && h('figure', {}, h('img', { src: b.seal, alt: b.alt, width: 120, height: 136 }), h('figcaption', {}, button('Copy seal', 'sm', () => copy(html(b, true))))), h('figure', {}, h('img', { src: b.src, alt: b.alt, height: 44 }), h('figcaption', {}, button('Copy strip', 'sm', () => copy(html(b)))))), formats(b));
   render(h('h1', {}, won.length ? 'Your badges' : 'Your badge'), h('p', { class: 'lead' }, 'Each one links buyers to your profile. Most companies put it in the footer or next to customer logos.'), h('div', { class: 'gap' }), badgeBox(l, true),
     won.length > 0 && [h('h2', {}, `Unlocked (${won.length})`), h('p', { class: 'small muted' }, 'You earned these by being ranked in our guides. They are only given to products that are.'), h('div', { class: 'shelves gap' }, won.map(b => card(b, `${tierOf(b)} in ${b.guide}`, ['Ranked ', String(b.rank), ' of ', String(b.of), ' in ', h('a', { href: b.page, target: '_blank', rel: 'noopener' }, 'this guide'), '.'])))],
     listed && [h('h2', {}, won.length ? 'Also yours' : 'Listed'), h('div', { class: 'shelves' }, card(listed, 'Listed', 'For every product in the directory.'))],
