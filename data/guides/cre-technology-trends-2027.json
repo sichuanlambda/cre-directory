@@ -7,7 +7,7 @@
   "seo_description": "Seven changes in commercial real estate software going into 2027, each backed by surveys, vendor filings, deal announcements and our own listing data.",
   "h1": "CRE Technology Trends for 2027: What the Evidence Shows",
   "published": "2026-12-05",
-  "tldr": "Most CRE firms are still piloting AI, not running it everywhere: Deloitte found 8 percent have integrated AI solutions, while almost half run agentic AI in some live workflow.[^1] The changes buyers will feel in 2027 are more concrete. Core systems now open to outside assistants such as Claude and ChatGPT through connectors.[^4,5,7] AI is moving into the base price or onto usage credits.[^5,15,25] The big 2026 deals bought data, not workflow software.[^17,18,19] And a few hard dates force migrations, including the end of ARGUS Enterprise version 13 on ARGUS Cloud on January 1, 2027.[^24] About one listing in ten in this directory records an API.[^27]",
+  "tldr": "Most CRE firms are still piloting AI, not running it everywhere: Deloitte found 8 percent have integrated AI solutions, while almost half run agentic AI in some live workflow.[^1] The changes buyers will feel in 2027 are more concrete. Core systems now open to outside assistants such as Claude and ChatGPT through connectors.[^4,5,7] AI is moving into the base price or onto usage credits.[^5,15,25] Several big 2026 deals bought data, not workflow software.[^17,18,19] And a few hard dates force migrations, including the end of ARGUS Enterprise version 13 on ARGUS Cloud on January 1, 2027.[^24] About one listing in ten in this directory records an API.[^27]",
   "intro": [
     "Every year brings a list of proptech trends. This one sticks to what we could check: published surveys with stated samples, public company filings, vendor announcements and deal releases, and the data in our own directory of CRE software. Each trend says what is happening, the evidence, and what it means if you are buying software in 2027.",
     "Two limits. Surveys of large firms describe large firms; a 20-person owner will see less of this. And vendor announcements describe what vendors say they ship, not what we measured. We read the pages in late 2026 and did not test the products."
@@ -94,10 +94,10 @@
       ]
     },
     {
-      "h2": "5. The Big Deals Bought Data, Not Workflow Software",
+      "h2": "5. Several Big Deals Bought Data, Not Workflow Software",
       "blocks": [
         {
-          "p": "**What is happening.** The largest CRE software deals of 2026 were for data and imagery, framed as fuel for AI."
+          "p": "**What is happening.** Several of the largest CRE software deals of 2026 were for data and imagery, framed as fuel for AI. The full list, with prices and dates, is in our [2026 year in review](/guides/cre-software-2026-year-in-review.html)."
         },
         {
           "ul": [
@@ -221,7 +221,7 @@
     },
     {
       "q": "What were the biggest CRE software deals of 2026?",
-      "a": "Procore's agreement to buy DroneDeploy for about $845 million, CoStar's agreement to buy Vexcel for about $730 million, and RealPage's completed purchase of Cherre, at an undisclosed price. All three were data or imagery deals."
+      "a": "Autodesk's purchase of MaintainX for about $3.6 billion and Nemetschek's purchase of HCSS, reported at $2.4 billion. The biggest data and imagery deals were Procore's purchase of DroneDeploy for about $845 million, CoStar's purchase of Zonda for $800 million and CoStar's agreement to buy Vexcel for about $730 million. Our [2026 year in review](/guides/cre-software-2026-year-in-review.html) has the sources."
     },
     {
       "q": "What changes for ARGUS users in 2027?",

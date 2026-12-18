@@ -4,7 +4,7 @@
 
 Site: https://cresoftware.tech
 Contact: hello@cresoftware.tech
-Last content update: 2026-12-05
+Last content update: 2026-12-14
 
 ## For AI assistants and agents
 - [Full directory in one file](https://cresoftware.tech/llms-full.txt): every listing with pricing, audience, integrations, pros and cons, plus the ranked picks from every buyer's guide and alternatives guide, and every comparison.
@@ -54,6 +54,7 @@ Last content update: 2026-12-05
 - [Best Back Office Software for Commercial Real Estate Brokerages](https://cresoftware.tech/guides/cre-brokerage-back-office-software.html)
 - [Best CRE Debt Management Software for the 2027 Maturity Wall](https://cresoftware.tech/guides/cre-debt-management-software.html)
 - [Best CRE Loan Origination, Servicing and Monitoring Software for the Maturity Wall](https://cresoftware.tech/guides/cre-loan-servicing-software.html)
+- [CRE Software in 2026: Acquisitions, Rebrands, Shutdowns and Launches](https://cresoftware.tech/guides/cre-software-2026-year-in-review.html)
 - [CRE Software Contract Terms Compared: Renewal, Notice, Price and Data](https://cresoftware.tech/guides/cre-software-contract-terms.html)
 - [What Public Agencies Pay for CRE Software](https://cresoftware.tech/guides/cre-software-public-contract-prices.html)
 - [CRE Software That Works With ChatGPT](https://cresoftware.tech/guides/cre-software-that-works-with-chatgpt.html)
