@@ -2309,7 +2309,7 @@ const FREE_PAGES = FREE_TOOLS.pages();
 for (const [p, html] of FREE_PAGES) writePage(p, html);
 REF_PAGES.writeIndex();
 const BADGES = writeBadges();
-injectBetween('submit.html', '<!-- PORTAL:START -->', '<!-- PORTAL:END -->', PORTAL ? `<div class="buyer-tip" style="margin:0 0 24px"><strong>Work for the company?</strong> <a href="${PORTAL}/">Sign in to the vendor portal</a> to add your product, follow its review and keep it up to date. Use the form below to suggest someone else's tool.</div>` : '');
+injectBetween('submit.html', '<!-- PORTAL:START -->', '<!-- PORTAL:END -->', PORTAL ? `<p class="submit-cta"><a href="${PORTAL}/" class="cta-btn">Sign in to the vendor portal</a></p>` : '<p>New submissions are paused. Please check back soon.</p>');
 writePage('/badges/', renderBadgesPage());
 
 // ---------- hand-maintained pages: injected blocks between marker comments ----------
