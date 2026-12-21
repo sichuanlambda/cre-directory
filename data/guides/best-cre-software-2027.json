@@ -219,7 +219,7 @@
       "best_for": "Owners, lenders and appraisers whose counterparties expect ARGUS cash flow models",
       "paras": [
         "ARGUS ranks first in our [investment and valuation guide](/guides/investment-valuation.html). It is now sold as ARGUS Intelligence: every subscription includes ARGUS Enterprise for discounted cash flow and traditional valuation, plus Asset Manager, Portfolio Manager and ARGUS Assist, an AI chat that queries and updates models in plain language. Benchmark Manager is an add-on.[^14] For faster first-pass underwriting, see our [AI underwriting guide](/guides/ai-underwriting-software.html).",
-        "What changed: two hard dates. From January 1, 2027, ARGUS Enterprise version 13 on ARGUS Cloud is permanently discontinued, and Citrix access ends in early January 2027 in favor of browser access.[^15] Altus Group decided in November 2025 to stay independent after reviewing offers.[^16]"
+        "What changed: two hard dates. From January 15, 2027, ARGUS Enterprise version 13 on ARGUS Cloud is permanently discontinued, and Citrix access ends in early January 2027 in favor of browser access.[^15] Altus Group decided in November 2025 to stay independent after reviewing offers.[^16]"
       ],
       "good": [
         "The model format counterparties expect",
@@ -228,7 +228,7 @@
       ],
       "bad": [
         "No dollar prices published",
-        "Version 13 cloud users must upgrade before January 1, 2027",
+        "Version 13 comes off ARGUS Cloud by December 31, 2026, so its users must upgrade",
         "Steep learning curve"
       ],
       "pricing": "Tiered asset-based pricing with unlimited seats; brokers and service providers can keep seat-based pricing with ARGUS Assist credits. No dollar figures published.[^14]"
@@ -429,7 +429,7 @@
           "ul": [
             "**Connectors to outside assistants.** Five of the thirteen vendors now state a connection to Claude, ChatGPT, Copilot or Gemini, or MCP support: Yardi, Buildout, Dealpath, CompStak and Placer.ai.[^3,9,13,18,21] Covercy's Neo and Visual Lease's Ask AI work inside their own products.[^5,27] Plotzy has no connector, but its access guide lets assistants and browser agents work on a user's account.[^39] Ask which plan includes a connector before you count on it.",
             "**AI on credits.** Procore and ARGUS meter AI with credits, and Placer.ai analyses through its connector use credits too.[^14,21,23]",
-            "**Hard dates.** ARGUS Enterprise version 13 on ARGUS Cloud ends January 1, 2027.[^15]",
+            "**Hard dates.** ARGUS Enterprise version 13 on ARGUS Cloud ends January 15, 2027.[^15]",
             "**Ownership.** Visual Lease sits inside CoStar, Procore now owns DroneDeploy, and Altus Group stayed independent.[^6,16,24]"
           ]
         }

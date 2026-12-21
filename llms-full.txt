@@ -1147,7 +1147,6 @@ Cons: Built for short- and mid-term rentals, not for commercial real estate owne
 
 ### Xceligent
 - Listing: https://cresoftware.tech/products/xceligent/
-- Website: https://www.xceligent.com
 - Categories: Data & Analytics, Listing Services
 - Pricing: Defunct
 - Property types: Industrial, Office, Retail
@@ -1241,9 +1240,9 @@ Cons: No published pricing; demo-based sales process; Now part of StarRez, so lo
 - Pricing: Quote-based
 - For: Senior Living Operators, Sales & Marketing Teams, Clinical Directors, Finance Teams, Executive Directors
 - Property types: Senior Living
-- Last checked: 2026-08-30
+- Last checked: 2026-12-21
 
-Aline is an integrated operating system for senior living, formed from the combination of Enquire, Glennis, and Sherpa, that connects the workflows, data, and teams senior care runs on. Modules cover growth (CRM, Smart Referral CRM, contact center, nurture campaigns), resident living (clinical care workflows, eMAR, quality and compliance, dining menus, point of sale), and financials (leasing, billing, payments, and accounting). Aline Intelligence provides cross-platform analytics, and the company cites more than 9,300 communities on the platform with over 100 integrations including Epic, HubSpot, Caring.com, and A Place for Mom. Pricing is not published; prospects book a call with sales.
+Aline is an integrated operating system for senior living, formed from the combination of Enquire, Glennis, and Sherpa, that connects the workflows, data, and teams senior care runs on. Modules cover growth (CRM, Smart Referral CRM, contact center, nurture campaigns), resident living (clinical care workflows, eMAR, quality and compliance, dining menus, point of sale), and financials (leasing, billing, payments, and accounting). Aline Intelligence provides cross-platform analytics, and the company cites more than 9,000 communities on the platform with over 100 integrations including Epic, HubSpot, Caring.com, and A Place for Mom. Pricing is not published; prospects book a call with sales.
 
 Pros: Covers the full senior living stack from lead to move-in to care to billing; Large integration ecosystem including Epic, HubSpot, and major referral sources; Strong CRM heritage from Enquire and Sherpa for occupancy-focused operators
 Cons: No published pricing; sales-call driven process; Recently merged product lines may vary in maturity and consistency; Scope is senior living only
@@ -1545,9 +1544,9 @@ Cons: No published pricing tiers; Smaller vendor with less market presence than 
 - Pricing: Quote-based
 - For: Facility Managers, Maintenance Teams, Operations Leaders, Property Managers
 - Property types: Commercial, Office, Retail, Healthcare
-- Last checked: 2026-08-30
+- Last checked: 2026-12-21
 
-Facilio is a connected buildings operations platform built around an AI-powered CMMS for portfolios of commercial properties. It unifies work orders, preventive maintenance, asset lifecycle management, inspections, compliance tracking, field service, and vendor management, with reports and dashboards across sites. The platform adds AI agents, including the Atom Suite for workflow automation and Mira for helpdesk operations, plus workflow automation and invoice verification. Connected Buildings capabilities extend into energy monitoring, fault detection, and refrigeration compliance. It serves facility and operations teams in commercial real estate, retail, healthcare, education, and corporate portfolios, with a mobile CMMS app for field teams.
+Facilio is a connected buildings operations platform built around an AI-powered CMMS for portfolios of commercial properties. It unifies work orders, preventive maintenance, asset lifecycle management, inspections, compliance tracking, field service, and vendor management, with reports and dashboards across sites. The platform adds the Atom Agentic Suite of AI agents, including Helpdesk AI, service intake and dispatch, vendor coordination, invoice validation, compliance AI and reporting AI, plus an MCP connection for AI assistants and workflow automation. Connected Buildings capabilities extend into energy monitoring, fault detection, and refrigeration compliance. It serves facility and operations teams in commercial real estate, retail, healthcare, education, and corporate portfolios, with a mobile CMMS app for field teams.
 
 Pros: Unifies CMMS, vendor management, and energy data in one platform; AI agents for workflow automation and helpdesk operations; Mobile app for field maintenance teams; Serves multiple building-heavy verticals beyond CRE
 Cons: No published prices; Standard, Essential, and Enterprise tiers are quote-based; Enterprise-oriented scope can be heavy for small portfolios; No free trial advertised
@@ -2217,15 +2216,15 @@ Cons: Enterprise pricing not publicly available; Smart home hardware installatio
 - Listing: https://cresoftware.tech/products/rentology/
 - Website: https://rentology.ai
 - Categories: Property Management, AI & Automation
-- Pricing: Subscription, from $149/month, free trial. Plans: Base $149/mo; Additional properties From $30/property/mo
+- Pricing: Subscription, from $49/month, free trial. Plans: First home $49/mo; Each additional home $25/home/mo; Included usage and extras Varies
 - For: Property Managers, Short-Term Rental Operators, Corporate Housing Operators, Landlords
 - Property types: Residential, Short-Term Rental, Multifamily
-- Last checked: 2026-10-03
+- Last checked: 2026-12-21
 
-Rentology is a cloud property management platform for operators who run short-term, mid-term and long-term rentals side by side. One account covers a shared inbox for guest, tenant and owner messages with AI-drafted replies, turnover and maintenance scheduling, a revenue management module that recommends and pushes nightly rates, and monthly owner statements with an owner portal. For mid-term stays it answers Furnished Finder housing requests by text, prospects nearby employers for corporate housing, and issues proposals and a single monthly invoice. Cleaners, contractors and owners each get their own app view, and an MCP connection lets AI assistants such as Claude query portfolio data. The site lists Airbnb, Vrbo, Zillow, Furnished Finder, OwnerRez, PriceLabs, Stripe and Twilio as live integrations. Rentology was built by the founder of PeachHaus Group, an Atlanta rental operator that runs its own portfolio on it. Pricing is a flat monthly fee by property count, never a percentage of bookings.
+Rentology is a cloud property management platform for operators who run short-term, mid-term and long-term rentals side by side. One account covers a shared inbox for guest, tenant and owner messages with AI-drafted replies, turnover and maintenance scheduling, a revenue management module that recommends and pushes nightly rates, and monthly owner statements with an owner portal. For mid-term stays it answers Furnished Finder housing requests by text, prospects nearby employers for corporate housing, and issues proposals and a single monthly invoice. Team, cleaners, vendors, owners and tenants each get their own mobile app, and an MCP connection lets AI assistants such as Claude query portfolio data. The site lists Airbnb, Vrbo, Zillow, Furnished Finder, OwnerRez, Stripe and Twilio as live integrations. Rentology was built by the founder of PeachHaus Group, an Atlanta rental operator that runs its own portfolio on it. Pricing is $49 a month for the first home and $25 for each additional home, with every feature included.
 
-Pros: Published flat pricing by property count from $149/month, with a 14-day trial and no card required; Handles short-term, mid-term and long-term rentals in one account rather than separate products; Built and used daily by an operating Atlanta property manager; Mid-term tooling (Furnished Finder follow-up, corporate prospecting, proposals) is uncommon in this price range
-Cons: New product launched in 2026 with no independent user reviews yet; Third-party listings show a different starting price ($299) than the vendor site ($149), so confirm current pricing; Residential rental focus; not built for office, retail or industrial portfolios; Tenant mobile app is listed as coming soon
+Pros: Published pricing: $49 a month for the first home and $25 for each additional home, every feature included, 14-day trial with no card required; Handles short-term, mid-term and long-term rentals in one account rather than separate products; Built and used daily by an operating Atlanta property manager; Mid-term tooling (Furnished Finder follow-up, corporate prospecting, proposals) is uncommon in this price range
+Cons: New product launched in 2026 with no independent user reviews yet; Residential rental focus; not built for office, retail or industrial portfolios; AI credits, texts and call minutes are capped per home; smart devices, extra numbers and higher limits cost extra
 
 ### RentRedi
 - Listing: https://cresoftware.tech/products/rentredi/
@@ -2316,7 +2315,6 @@ Cons: Pricing not publicly available; quotes come through a demo request; Curren
 
 ### Rezi
 - Listing: https://cresoftware.tech/products/rezi/
-- Website: https://www.rezi.com
 - Categories: Property Management
 - Pricing: Quote-based
 - Property types: Commercial
@@ -2332,7 +2330,7 @@ Cons: Not a CRE product, appears to be resume builder; Listing may need URL upda
 - Pricing: Subscription
 - For: Residence Life Professionals, Housing Staff, Resident Assistants, Student Affairs Administrators
 - Property types: Student Housing
-- Last checked: 2026-08-30
+- Last checked: 2026-12-21
 
 Roompact is residence life management software for colleges and universities that fills the gap between housing management systems and student conduct tools. Rather than handling room assignments or facilities operations, it focuses on community engagement, residential curriculum and competency tracking, and care and case management for students living on campus. Assessment capabilities help residence life departments measure learning and engagement outcomes that support student retention. The company is family-owned and B-Corp certified, offers free on-campus training and support, and does not require multi-year contracts. It also publishes free professional resources for the residence life field, including a blog, webinars, books, and a podcast.
 
@@ -2442,10 +2440,10 @@ Cons: No published pricing - trial and quotes on request; Inspection-focused rat
 - Listing: https://cresoftware.tech/products/snappt/
 - Website: https://snappt.com
 - Categories: Property Management, AI & Automation
-- Pricing: Quote-based
+- Pricing: Quote-based. Plans: Standard Not published; Professional Not published; Enterprise Not published
 - For: Property Managers, Leasing Teams, Operators, Screening Providers
 - Property types: Multifamily
-- Last checked: 2026-08-30
+- Last checked: 2026-12-21
 
 Snappt is an AI-enabled fraud detection and verification platform for property management and tenant screening workflows. It authenticates application documents such as pay stubs and bank statements through metadata analysis to catch manipulated financials, backed by a dedicated Fraud Forensics team. Verification services span income (including non-traditional sources and real-time payroll connections), identity with biometric checks, employment, and rental payment history. The platform integrates with major property management systems including Entrata, RealPage, Yardi, and ResMan, and is SOC 2 Type II certified and Fair Housing compliant.
 
@@ -2588,7 +2586,7 @@ Cons: Pricing is not published on the site; Engagement-centric; full association
 - Pricing: Quote-based
 - For: Property Managers, Vacation Rental Operators, Owners, Housekeeping Teams, Revenue Managers
 - Property types: Short-Term Rental, Residential
-- Last checked: 2026-08-30
+- Last checked: 2026-12-21
 
 Track is an enterprise-class property management software suite from TravelNet Solutions built for professional short-term vacation rental operators. The platform centers on TrackPMS for multi-unit operations and layers on trust accounting with audit trails for owner payouts, TrackCRM for guest lifecycle management, and TrackDistribution for real-time channel synchronization across OTAs like Airbnb and Vrbo. Additional modules cover lead management (TrackPulse), native payments, custom direct booking engines and websites, housekeeping and maintenance automation, and an owner portal for communication and financial visibility. The company highlights 80+ native integrations and agentic AI features for guest interaction and operational tasks. Pricing is quote-based.
 
@@ -3291,7 +3289,6 @@ Cons: No published pricing - sales-led purchase process; Oriented to rental/mult
 
 ### Floored
 - Listing: https://cresoftware.tech/products/floored/
-- Website: https://www.floored.com
 - Categories: CRM & Marketing, Broker Tools
 - Pricing: Acquired by CBRE
 - Property types: Industrial, Office, Retail
@@ -3963,7 +3960,7 @@ Cons: Full CRM, SSO, API integrations and configurable workflows are Enterprise 
 - Pricing: Subscription, from $12/month. Plans: Individual $12/mo; Professional $24/mo; Team $99/mo; Enterprise Custom
 - For: Investment Analysts, Acquisitions Teams, Real Estate Investors, Investment Firms
 - Property types: Multifamily, Office, Retail, Industrial, Self-Storage, Mixed-Use, Hospitality, Land
-- Last checked: 2026-10-20
+- Last checked: 2026-12-21
 
 Altyst is a browser-based real estate underwriting platform that generates complete investment models from deal documents. Users upload offering memorandums, rent rolls, and financial statements as PDF, Excel, or CSV; AI extracts the data, flags conflicts between documents with confidence levels for human review, and every figure keeps provenance back to its source. The financial math itself is deterministic rather than AI-generated: the platform builds pro forma operating models (gross rent, vacancy, expenses, NOI), sizes debt by LTV, DSCR, and debt yield constraints, models lease rollovers with tenant improvement costs, and runs base, upside, and downside scenarios with sensitivity grids. All inputs remain editable with the full model recomputing live, and outputs export as Excel workbooks with live formulas (scenario and sensitivity results export as values), PDF memos, and editable PowerPoint decks. The vendor states it does not hold a SOC 2 or ISO 27001 certification. Supported property types include multifamily, office, retail, industrial, self-storage, mixed-use, hospitality, and land development.
 
@@ -4016,15 +4013,15 @@ Cons: No published pricing - sales-led process; Built for financial institutions
 - Listing: https://cresoftware.tech/products/appraise-it-pro/
 - Website: https://www.sfrep.com
 - Categories: Investment & Valuation
-- Pricing: Subscription, from $49/month, free trial. Plans: Silver $49/month; Gold $69/month; Platinum $99/month
+- Pricing: Subscription, from $49/month, free trial. Plans: Silver $49/month ($588 a year); Gold $69/month ($828 a year); Platinum $99/month ($1,188 a year)
 - For: Appraisers
 - Property types: Residential
-- Last checked: 2026-12-01
+- Last checked: 2026-12-21
 
-Appraise-It Pro is form-filling software from Software for Real Estate Professionals Inc. (SFREP) for creating, writing, and delivering appraisal reports, with UAD 3.6 report capabilities available in public beta. The suite bundles Comp Manager for organizing comparable property data, Image Manager for photos, Sketch-It for property sketching, and digital signatures. Advanced capabilities include a UAD module, AppraisalPort export, unlimited street maps, and MISMO report viewing. The desktop product is sold on subscription tiers, a free demo download is available, and phone support runs weekdays with weekend coverage.
+Appraise-It Pro is form-filling software from Software for Real Estate Professionals Inc. (SFREP) for creating, writing, and delivering appraisal reports, with UAD 3.6 report capabilities available in public beta. The suite bundles Comp Manager for organizing comparable property data, Image Manager for photos, Sketch-It for property sketching, and digital signatures. Advanced capabilities include a UAD module, AppraisalPort export, unlimited street maps, and MISMO report viewing. The desktop product is sold on subscription tiers, a free demo download is available, the UAD 3.6 beta can be tried free for six months, and phone support runs weekdays with weekend coverage.
 
 Pros: Complete report-writing toolkit: comps, images, sketching, and signatures in one suite; UAD 3.6 support already in public beta; Free demo download to evaluate before buying; Live phone support on weekdays plus weekend coverage
-Cons: Desktop-only software - no cloud or mobile companion advertised; Tier pricing is not displayed on the homepage; Small vendor with a residential focus
+Cons: Windows-only desktop software; the vendor lists Windows 10 or newer and Windows Server, with no Mac version listed; Mobile support is limited to the Inspect-a-Lot iPad app for field notes and photos, included only in the Platinum plan; UAD 3.6 support is still labeled a public beta, although the GSE mandate date for lenders was November 2, 2026; Small vendor with a residential focus
 
 ### Aprao
 - Listing: https://cresoftware.tech/products/aprao/
@@ -4047,7 +4044,7 @@ Cons: Pricing is not published on the website; Focused on development appraisal 
 - Pricing: Subscription (annual platform fee), from $500/month
 - For: Investors, Brokers, Lenders, Property Managers, Acquisition Teams
 - Property types: Multifamily, Commercial
-- Last checked: 2026-10-20
+- Last checked: 2026-12-21
 
 Archer is an AI platform that automates multifamily real estate analysis for investors, brokers, lenders and property managers, and now describes itself as a multifamily real estate intelligence platform. It parses rent rolls and T-12s automatically (the vendor says in under 10 seconds), underwrites assets, loads a firm's own Excel model, and benchmarks assumptions using proprietary market analysis models and comps. Teams manage their deal pipeline and sourcing strategy in the same interface and generate broker opinions of value, with add-ons for asset management, loan servicing and sourcing. Archer RE Inc. was founded in 2019. Pricing combines an annual platform fee with a usage, deals or unlimited option, all with unlimited users; the pricing page headline lists multifamily underwriting from $500 a month.
 
@@ -4062,12 +4059,12 @@ Cons: Only an entry figure is published; plan details need a demo; Broad scope m
 - For: Investment Analysts, Appraisers, Asset Managers, Underwriters, Portfolio Managers
 - Property types: Office, Industrial, Retail, Multifamily, Mixed-Use
 - Integrations: [object Object], [object Object], [object Object], [object Object], [object Object]
-- Last checked: 2026-02-17
+- Last checked: 2026-12-21
 
-ARGUS Software by Altus Group is the industry-standard commercial real estate valuation and cash flow forecasting platform, taught in over 200 universities worldwide. The ARGUS suite includes Enterprise for property-level DCF analysis, Intelligence for portfolio performance monitoring, EstateMaster for development feasibility, Developer for complex multi-stage projects, Taliance for fund management modeling, and ValueInsight for valuation lifecycle management. It is the go-to tool for institutional investors, appraisers, and asset managers performing commercial property valuations globally.
+ARGUS Software by Altus Group is the industry-standard commercial real estate valuation and cash flow forecasting platform, taught in over 200 universities worldwide. The ARGUS suite centers on the ARGUS Intelligence Platform, which now includes ARGUS Enterprise for property-level DCF analysis along with asset and portfolio management, EstateMaster for development feasibility, Developer for complex multi-stage projects, Taliance for fund management modeling, and ValueInsight for valuation lifecycle management. It is the go-to tool for institutional investors, appraisers, and asset managers performing commercial property valuations globally.
 
 Pros: Industry standard for CRE valuation, recognized globally by investors, appraisers, and lenders; Comprehensive suite covering valuation, development feasibility, and fund management; Taught in 200+ universities, strong talent pipeline of trained users; Deep DCF modeling capabilities unmatched by competitors; Strong support community and training/certification programs
-Cons: Steep learning curve, requires significant training to use effectively; Enterprise pricing not accessible for small firms or individual brokers; Legacy desktop roots, cloud transition still evolving; User interface can feel dated compared to modern SaaS products
+Cons: Steep learning curve, requires significant training to use effectively; Enterprise pricing not accessible for small firms or individual brokers; Version 13 users must move: Altus says it comes off ARGUS Cloud by December 31, 2026, and all access ends January 15, 2027; User interface can feel dated compared to modern SaaS products
 
 ### Assetti
 - Listing: https://cresoftware.tech/products/assetti/
@@ -4406,12 +4403,12 @@ Cons: Filed for Chapter 11 on September 22, 2026; operations continue under cour
 - Pricing: Subscription (custom quote)
 - For: Brokers, Investment Teams, Analysts, Marketing Teams
 - Property types: Commercial, Multifamily
-- Last checked: 2026-10-20
+- Last checked: 2026-12-21
 
-IntellCRE is an AI platform that combines commercial real estate underwriting with automated marketing production for brokers. It generates offering memorandums, broker opinions of value, pitch decks, brochures, listing websites and flipbooks from deal data. The underwriting side starts from an address or from uploaded rent rolls, T-12s and operating statements (Excel or PDF) read by its rent roll and T-12 parsers, and covers financial modeling, sensitivity analysis, equity waterfalls and valuation. Comparable analysis draws on 150 million residential and multifamily property records, deal sourcing tools (Dealfinder and Dealbox) surface opportunities, and a concierge service can produce materials hands-on. It lists twelve property types, from multifamily and office to net lease, self-storage and mobile home parks. Pricing is not published; the site offers sign-up and a booked call.
+IntellCRE describes itself as an AI growth engine for commercial real estate brokerages. Brokers upload deal documents such as rent rolls, T-12s, offering memorandums and Excel models, and the platform produces offering memorandums, broker opinions of value, pitch decks, flyers, flipbooks, listing websites and deal rooms from the same data. It also covers underwriting, with AI valuations and comps from deal documents, sensitivity analysis, refinancing scenarios and support for a firm's own Excel models. Around that sit a client portal, CRM, deal pipeline, comp libraries and market overviews. Files can sync from Google Drive, OneDrive and SharePoint, and deals can be worked on from AI assistants such as Claude and ChatGPT through its connector. It lists twelve property types, from multifamily and office to net lease, self-storage and mobile home parks. Pricing is not published; the site offers a free start and a booked demo without stating the terms.
 
-Pros: Unusual combination of underwriting and marketing-asset generation in one tool; Large property-record database (150 million residential and multifamily records) for comps and sourcing; Concierge option for hands-off production of marketing materials
-Cons: No published pricing; demo-led for full plans; Breadth across marketing and underwriting may exceed the needs of analysis-only teams; Marketing output quality still depends on the underlying deal data supplied
+Pros: Underwriting, marketing materials, listing sites and deal rooms built from one set of deal data; Works from your own Excel underwriting models as well as uploaded documents; Connects to AI assistants such as Claude and ChatGPT
+Cons: No published pricing; the site offers a free start but does not state its limits; Breadth across marketing and underwriting may exceed the needs of analysis-only teams; Marketing output quality still depends on the underlying deal data supplied
 
 ### Intex
 - Listing: https://cresoftware.tech/products/intex/
@@ -4420,7 +4417,7 @@ Cons: No published pricing; demo-led for full plans; Breadth across marketing an
 - Pricing: Quote-based
 - For: Bond Investors, Traders, Analysts, Portfolio Managers, Risk Managers, Issuers
 - Property types: Commercial, Multifamily
-- Last checked: 2026-08-30
+- Last checked: 2026-12-21
 
 Intex Solutions provides cashflow modeling and data analytics software for global securitization markets, including CMBS, RMBS, ABS, and CLO securities. The company maintains what it describes as the most accurate, independent, and complete cashflow model library, with models for over 50,000 deals used to analyze and value structured securities. Its models and data are accessible through user interface platforms, client-resident and web-service APIs, and Excel plug-ins, supporting trading, research, portfolio management, risk management, and deal structuring workflows. For commercial real estate professionals, the CMBS deal library underpins bond and loan-level analysis by investors and issuers. Founded in 1985, Intex is privately held and based in Boston, with offices in London and Shanghai.
 
@@ -4472,12 +4469,11 @@ Cons: No published pricing; Focused on listed real estate (REITs) rather than di
 
 ### Lobby CRE
 - Listing: https://cresoftware.tech/products/lobby-cre/
-- Website: https://www.lobbycre.ai
 - Categories: Investment & Valuation, AI & Automation, Data & Analytics
 - Pricing: Quote-based
 - For: Investment Manager, Acquisitions, Asset Manager
 - Property types: Commercial
-- Last checked: 2026-12-01
+- Last checked: 2026-12-21
 
 Lobby CRE is an AI-powered commercial real estate platform that serves top real estate firms with intelligent tools for deal analysis, market research, and portfolio management. The platform leverages artificial intelligence to streamline CRE workflows, helping professionals make faster, data-driven decisions. Lobby CRE positions itself as the AI layer powering CRE operations for leading firms, though specific feature details require direct engagement with the company.
 
@@ -4638,7 +4634,6 @@ Cons: Sparse public marketing site with thin documentation and no published pric
 
 ### Real Data
 - Listing: https://cresoftware.tech/products/real-data/
-- Website: https://www.realdata.com
 - Categories: Investment & Valuation
 - Pricing: One-time purchase. Plans: Individual Products $99-$399 one-time
 - Property types: Commercial
@@ -5223,11 +5218,11 @@ Cons: No published pricing; Yardi link is file-based rather than API, and MRI is
 - For: Rental Property Investors, Landlords
 - Property types: Residential, Multifamily
 - Integrations: [object Object], [object Object], [object Object], [object Object]
-- Last checked: 2026-11-02
+- Last checked: 2026-12-21
 
-Stessa, part of Roofstock, is a rental property finance app used by more than 350,000 landlords. It automates bookkeeping with bank feeds and receipt scanning, produces Tax Package and Schedule E reports, and adds online rent collection, RentPrep tenant screening, vacancy marketing, maintenance tracking, legal forms and eSignatures. Per-property bank accounts are provided through Thread Bank, with variable APY that depends on plan and balance. The free Essentials plan includes unlimited properties in one portfolio; Manage ($12 a month billed annually, $15 monthly) adds a Schedule E report, 60+ legal forms and one eSignature a month; Pro ($28 billed annually, $35 monthly) adds unlimited portfolios, all advanced reports, budgeting and pro forma, unlimited receipt scanning, seven eSignatures a month and the highest banking yield. Full-service property management is offered through Mynd.
+Stessa, part of Roofstock, is a rental property finance app used by more than 350,000 landlords. It automates bookkeeping with bank feeds and receipt scanning, produces Tax Package and Schedule E reports, and adds online rent collection, RentPrep tenant screening, vacancy marketing, maintenance tracking, legal forms and eSignatures. Per-property bank accounts are provided through Thread Bank, with variable APY that depends on plan and balance. The free Essentials plan includes unlimited properties in one portfolio; Manage ($12 a month billed annually, $15 monthly) adds a Schedule E report, 60+ legal forms and one eSignature a month; Pro ($28 billed annually, $35 monthly) adds unlimited portfolios, all advanced reports, budgeting and pro forma, unlimited receipt scanning, seven eSignatures a month and the highest banking yield. Full-service property management is offered through Roofstock, whose management arm is Mynd.
 
-Pros: Generous free tier with unlimited properties and core features; Purpose-built for rental property investors, not adapted from generic accounting software; Per-property bank accounts with variable APY up to 3.49% on Pro; Extremely easy to use, designed for non-technical landlords; Part of Roofstock, with full-service management available through Mynd
+Pros: Generous free tier with unlimited properties and core features; Purpose-built for rental property investors, not adapted from generic accounting software; Per-property bank accounts with variable APY up to 3.73% on Pro; Extremely easy to use, designed for non-technical landlords; Part of Roofstock, with full-service management available through Mynd
 Cons: Budgeting, all advanced reports and unlimited portfolios require Pro ($28 to $35/month); eSignatures are metered: one a month on Manage, seven on Pro; Primarily designed for individual investors, not for property management companies; no trust accounting; Limited commercial property support
 
 ### TheGuarantors
@@ -5349,12 +5344,12 @@ Cons: Early-stage product with a limited track record; Coverage centers on publi
 - For: Commercial Real Estate Brokers, Marketing Teams, Operations Leaders, Brokerage Owners
 - Property types: Commercial, Office, Industrial, Retail, Investment Properties
 - Developer access: MCP server (Buildout customers; the vendor says MCP connectivity lets compatible AI assistants reach supported brokerage data)
-- Last checked: 2026-12-05
+- Last checked: 2026-12-21
 
 Buildout is a comprehensive connected software platform built specifically for commercial real estate brokerages, combining CRM, marketing, data, and back-office automation to help brokers win more listings and close more deals faster. Used by over 50,000 CRE brokers, the platform leverages AI-powered features for prospecting, workflow automation, and intelligent targeting. Buildout provides a complete suite of tools from finding properties to closing transactions, designed to scale from solo brokers to multi-office brokerages.
 
 Pros: Purpose-built for CRE brokers, not a generic CRM adapted for real estate; Strong AI features across prospecting, marketing, and CRM that save real time; Modular, start with one product and expand as needs grow; 40M+ property database gives strong prospecting foundation; 50,000+ broker user base means active development and community
-Cons: Only a starting rate is published; detailed pricing needs a demo; Best suited for brokerages, not landlords or investors; Newer AI features (Rethink+, Showcase AI) are still maturing; Less suited for enterprise portfolio management vs. deal-focused workflows
+Cons: Prices are not published; every package is quote-based after a demo; Best suited for brokerages, not landlords or investors; Newer AI features (Rethink+, Showcase AI) are still maturing; Less suited for enterprise portfolio management vs. deal-focused workflows
 
 ### CommissionTrac
 - Listing: https://cresoftware.tech/products/commissiontrac/
@@ -5828,8 +5823,8 @@ Cons: Limited to broker networking, not a transaction platform; Premium features
 - Categories: Broker Tools, CRM & Marketing, Accounting & Finance
 - Pricing: Subscription, from $50/month (Lite, 4 seats). Plans: Lite $50/mo (4 seats) or $100/mo (10 seats); Standard From $150/mo; Enterprise From $1,000/mo
 - For: Brokers, Brokerage Owners, Agents, Teams, Operations Staff
-- Property types: Residential, Commercial
-- Last checked: 2026-08-30
+- Property types: Residential
+- Last checked: 2026-12-21
 
 TotalBrokerage is a cloud-based brokerage management platform, launched in 2015, that combines CRM, transaction management, e-signature, commission accounting, and reporting in a single system. Transaction tools emphasize document security and audit readiness, while commission accounting automates agent payouts with customizable calculation rules and agent billing. Real-time dashboards report on profitability, agent performance, and deal status, and the platform connects to other tools through an API and Zapier. Customers listed on the site include recognizable brands such as SERHANT. and Corcoran. Published pricing starts at $50/month for the Lite tier, with a modular Standard platform from $150/month and Enterprise plans from $1,000/month.
 
@@ -6014,9 +6009,9 @@ Cons: Pricing undisclosed; sold through demos to larger projects; Depends on BIM
 - Pricing: Quote-based
 - For: Construction Lenders, Loan Administrators, Developers, Owners, General Contractors, Credit & Risk Teams
 - Property types: Commercial, Residential
-- Last checked: 2026-08-30
+- Last checked: 2026-12-21
 
-Built Technologies is a real estate and construction finance platform serving lenders, owners, developers, and contractors. For lenders it handles construction loan administration, including draws, budgets, inspections, and risk mitigation, with an AI Draw Agent that automates draw processing. Deal management tools cover the origination pipeline, offering memorandum extraction, underwriting, and portfolio reporting. Construction financials modules manage budgets, invoices, lien waivers, capital requests, compliance tracking, and payments. The platform connects to systems such as Sage, Yardi, and Procore.
+Built Technologies is a real estate and construction finance platform serving lenders, owners, developers, and contractors. For lenders it handles construction loan administration, including draws, budgets, inspections, and risk mitigation, with an AI Draw Agent that automates draw processing. Deal management tools cover the origination pipeline, offering memorandum extraction, underwriting, and portfolio reporting. Construction financials modules manage budgets, invoices, job costing, lien waivers, capital requests, compliance tracking, and payments. The platform connects to systems such as Sage, Yardi, and Procore.
 
 Pros: Covers the full construction finance workflow from origination through draws and payments; Serves banks, private credit firms, developers, and contractors on one platform; AI automation for draw processing and risk monitoring
 Cons: No published pricing; sales process required; Enterprise-oriented scope can exceed the needs of small lenders or developers; Deep value depends on integrating with existing accounting and core systems
@@ -6611,9 +6606,9 @@ Cons: Pricing is not published; sales-led process; Owner-side focus means field-
 - Pricing: Quote-based
 - For: Developers, Contractors, Architects, Permit Coordinators, Project Managers
 - Property types: Commercial, Residential
-- Last checked: 2026-08-30
+- Last checked: 2026-12-21
 
-Pulley is a construction permitting platform that describes itself as an expert permitting partner powered by AI. Project teams use it to identify permitting requirements upfront, collaborate on submittals, submit applications, track permit status in real time, and respond to comments from city reviewers. The cloud platform manages permits across many jurisdictions and pairs software with permitting expertise, giving teams a managed process rather than a dashboard alone. It is used by developers, contractors, and architects on development and buildout projects.
+Pulley is a managed commercial construction permitting service that combines in-house permitting experts with AI software. Its team of 75+ licensed architects, former plan reviewers and city planners prepares applications, submits permits, coordinates with building departments and resolves reviewer comments, while the software tracks status and approval forecasts across jurisdictions. It also sells Private Plan Review, live in Florida, Tennessee, Arkansas, New Hampshire and Georgia, and Pathfinder, a permit diligence product for evaluating sites. It is built for owners, developers and architects who run many similar projects in many places. Pulley announced a $64 million raise in November 2026.
 
 Pros: Combines permitting software with human permitting expertise; Tracks requirements, submittals, and city comments across many jurisdictions; Forecast-oriented tracking helps teams plan around approval timelines
 Cons: No published pricing; Younger company (founded 2021) with a shorter track record than incumbents; Managed-service model may be more than teams wanting pure self-serve software
@@ -6866,7 +6861,6 @@ Cons: No published prices; even Pay As You Go starts with a sales conversation; 
 
 ### CityBldr
 - Listing: https://cresoftware.tech/products/citybldr/
-- Website: https://www.citybldr.com
 - Categories: Site Selection, Construction & Development
 - Pricing: Subscription. Plans: Standard Contact for pricing
 - Property types: Commercial
@@ -7140,9 +7134,9 @@ Cons: Europe-focused; limited relevance for North American portfolios; No publis
 - Pricing: Quote-based
 - For: Brokers, Site Selection Analysts, Retail Real Estate Teams, Market Researchers
 - Property types: Retail, Office, Industrial, Land
-- Last checked: 2026-11-29
+- Last checked: 2026-12-21
 
-REGIS Online is the commercial real estate mapping and site selection product from Sites USA, a Chandler, Arizona GIS company that says it has offered mapping and demographic software since 1992. Users map competition, demographic trends and their own data for any U.S. location, run trade-area and demographic reports, and build custom-styled maps and reports for marketing. Higher tiers add modules such as Void Analysis, Market Optimization and Market Match, plus data including traffic counts, mobile data and active listings. The vendor says there are no credits, so maps and reports are unlimited during a subscription. It is aimed at brokers, brand site-selection teams and other CRE professionals. REGIS Online is sold as Starter, Standard and Plus subscriptions. Prices are not published, and buyers are directed to book a demo or call the company. The site also references a commercial real estate API, but its details are not public.
+REGIS Online is the commercial real estate mapping and site selection product from Sites USA, a Chandler, Arizona GIS company that says it has offered mapping and demographic software since 1992. Users map competition, demographic trends and their own data for any U.S. location, run trade-area and demographic reports, and build custom-styled maps and reports for marketing. Higher tiers add modules such as Void Analysis, Market Optimization and Market Match, plus data including traffic counts, mobile data and active listings. The vendor says there are no credits, so maps and reports are unlimited during a subscription. It is aimed at brokers, brand site-selection teams and other CRE professionals. REGIS Online is sold as Starter, Standard and Plus subscriptions. Prices are not published, and buyers are directed to book a demo or call the company. The vendor also documents a REGIS Online API that returns demographics, traffic counts, merchant counts, void analysis and trade areas, with a quickstart guide; API pricing was not listed on the page.
 
 Pros: Long-running vendor: Sites USA says it has offered mapping software since 1992; Unlimited maps and demographic reports with no credits, per the vendor; Three published plan tiers with a clear feature ladder from Starter to Plus; Covers demographics, traffic, mobile data and listings in one browser-based tool
 Cons: Prices are not published; buyers must book a demo or call; No free trial or free tier is listed; Focused on mapping and market data; it is not a CRM or deal management system; Little independent coverage or third-party reviews
@@ -7210,15 +7204,15 @@ Cons: Sold to economic development organizations rather than CRE firms; No publi
 - Listing: https://cresoftware.tech/products/abstria/
 - Website: https://www.abstria.com
 - Categories: Legal & Compliance, AI & Automation
-- Pricing: Quote-based, free trial. Plans: Free Trial Free; Enterprise Contact sales
+- Pricing: Pay per document, from $25 per document, free trial. Plans: Free trial Free; Pay as you go $25 per document; Volume and private deployment Ask in a demo
 - For: Real Estate Attorneys, Due Diligence Teams, Asset Managers, Property Managers, Lease Administrators
 - Property types: Office, Retail, Industrial, Mixed-Use
-- Last checked: 2026-10-20
+- Last checked: 2026-12-21
 
-Abstria is a lease abstraction tool for commercial real estate teams. Users upload leases, amendments, SNDAs, estoppels, LOIs and related documents as PDFs, and the software extracts more than 200 structured fields per lease, with each field hyperlinked to the page and clause it came from. Results open in a dual-panel editor beside the source PDF for review, and uploaded amendments are compared against the original lease so changed values appear side by side. Leases are organized in a building, tenant and document hierarchy, and a portfolio assistant answers plain-language questions such as which leases expire in the next 90 days. Abstracts export to PDF or Word through reusable export profiles, and the app has admin and contributor roles, an audit trail and a review status workflow. Enterprise plans add Microsoft single sign-on and API access, and SharePoint integration is offered as a custom engagement. Abstria is built and run by Al Rafay Consulting, LLC, a Microsoft Solutions Partner based in Bolingbrook, Illinois, and is hosted on Azure. A self-serve free trial is available; paid pricing is not published.
+Abstria is a lease abstraction tool for commercial real estate teams. Users upload leases, amendments and acknowledgement letters as PDF or Word files, and the software fills 100+ standard fields per lease plus any custom fields an admin adds, each citing the lease sections it came from. Values open beside the source document for review, and amendments are applied in order so each field shows one current answer, with a change trail. Leases are organized in a portfolio register of properties and tenants, and a portfolio assistant answers plain-language questions across leases. Abstracts export to Word or PDF through export profiles. There is no public API; SharePoint and API connections are custom integrations on request, and larger portfolios can run Abstria in their own Azure tenant. Abstria is operated by CAMARC LLC, doing business as Abstria, and built by Al Rafay Consulting, a Microsoft Solutions Partner, on Microsoft Azure. Pricing is $25 per document, with 3 documents free and no subscription.
 
-Pros: Every field is linked to its source clause, which suits legal and diligence review; Handles amendments and related documents such as SNDAs and estoppels, not just the base lease; Self-serve free trial alongside a sales-led enterprise path; Backed by an established Microsoft partner consultancy rather than a solo founder
-Cons: New product with a thin track record and few independent user reviews; No published pricing; paid plans require contacting sales; SSO and API access are Enterprise-only, and SharePoint integration is a custom engagement; Accuracy and speed figures on the site are vendor claims
+Pros: Every field cites the lease sections it came from, which suits legal and diligence review; Applies amendments in order and handles acknowledgement letters, not just the base lease; Published per-document price with 3 free documents and no per-user fees; Backed by an established Microsoft partner consultancy rather than a solo founder
+Cons: New product with a thin track record and few independent user reviews; Pay-per-document pricing adds up for large lease files; each lease, amendment and acknowledgement letter counts as one document, and each 250 pages counts as one; No public API; connections such as SharePoint are custom integrations on request; Speed claims are the vendor's own, and it says results can differ between runs on the same documents
 
 ### CertifID
 - Listing: https://cresoftware.tech/products/certifid/
@@ -7465,7 +7459,7 @@ Cons: Pro and Complete pricing is not published; No Yardi or MRI integration doc
 - Pricing: Subscription, from $39/user/month, free trial. Plans: Essentials $39 per user/month, billed annually; Professional $59 per user/month, billed annually; Enterprise Contact sales
 - For: Architects, Engineers, Contractors, Building Officials, Development Managers
 - Property types: Commercial, Residential, Mixed-Use
-- Last checked: 2026-12-05
+- Last checked: 2026-12-21
 
 UpCodes is a building code research platform used by architects, engineers, contractors, building officials and project teams to find the codes that apply to a building. It hosts city, state and federal code adoptions with local amendments; the vendor cites more than 6,700 code adoptions and about 15 million code sections, with tens of thousands of sections updated each month. Copilot, its AI assistant, answers code questions scoped to a jurisdiction with inline citations and diagrams, can use uploaded project documents for context, and drafts specifications and QA/QC checklists. AI Plan Review, offered on Enterprise plans, checks an uploaded drawing set against the code adopted in the project's jurisdiction and flags findings by severity. The platform also includes more than 12,000 assemblies, 270,000 building products and 2,000 diagrams, plus projects, bookmarks, comments and a code calculator. The vendor says Copilot does not train on customer conversations or documents, and the Professional plan adds SAML single sign-on. Pricing is published: Essentials is $39 per user per month billed annually ($45 billed monthly), Professional with unlimited Copilot is $59 ($68 billed monthly), and Enterprise is quoted. Both self-serve plans offer a two-week free trial. For developers and owners, it is a design-phase compliance tool rather than a property operations product.
 
@@ -7687,12 +7681,11 @@ Cons: Primarily focused on UAE and Gulf states, limited global coverage; Agent l
 
 ### QuantumListing
 - Listing: https://cresoftware.tech/products/quantumlisting/
-- Website: https://quantumlisting.com
 - Categories: Listing Services, CRM & Marketing, Broker Tools
 - Pricing: Freemium, from $89.99/year (Premium), free plan, free trial. Plans: Basic Free; Premium $89.99/year (first 30 days free); Enterprise Custom
 - For: Brokers, Agents, Property Owners, Tenants
 - Property types: Commercial
-- Last checked: 2026-12-01
+- Last checked: 2026-12-21
 
 QuantumListing is a commercial real estate listing service for brokers, agents, and owners across the United States, used to search, post, and share commercial properties for sale or lease. All members' active listings are publicly viewable without payment or registration, and listings can be shared directly to social media accounts. Search covers criteria such as location, property type, and price, and premium members get real-time analytics on listing views, profile views, and shares. Basic members can save listings and post Wants for space they are seeking, while premium members can post unlimited property and business-for-sale listings. Enterprise memberships are offered for higher-volume brokers and whole organizations.
 
@@ -7908,7 +7901,7 @@ Cons: No published pricing; Multifamily only; no commercial office offering desc
 - Pricing: Quote-based
 - For: Asset Managers, Property Managers, Workplace Managers, Landlords
 - Property types: Office, Commercial, Mixed-Use
-- Last checked: 2026-08-30
+- Last checked: 2026-12-21
 
 Equiem is a tenant experience and smart building platform that brings building operations, flexible space management, and community engagement into one system, Equiem One, for commercial real estate owners and operators. Its modules span Engage for tenant community and events, Ops for property management automation, Flex for flexible space revenue, Data for analytics dashboards, Connect for third-party integrations and APIs, and Hybrid for hybrid workplace tools. The platform ships with tenant-facing iOS and Android apps. Equiem reports deployment across 800+ buildings and 145M+ square feet in 25+ countries, serving A-grade offices, business parks, B and C grade properties, and mixed-use developments.
 
@@ -7922,7 +7915,7 @@ Cons: No published pricing; Oriented to office and mixed-use landlords rather th
 - Pricing: Quote-based. Plans: Pilot Contact for pricing; Foundation Contact for pricing; Integrated Contact for pricing; Enterprise Contact for pricing
 - For: Owners and Operators, Asset Managers, Property Managers, Developers, Flex and Coworking Operators
 - Property types: Office, Mixed-Use, Industrial, Life Sciences, Flex
-- Last checked: 2026-11-02
+- Last checked: 2026-12-21
 
 HqO positions itself as the system of action for commercial real estate: a shared record of each building (Digital Grid), an operating layer (HqOS) and an AI operator called REX that answers plain-language portfolio questions, generates role-specific reports and handles routine triage, routing and drafting with human approval. Five suites run on HqOS: Portfolio, Experience, Operations, Commerce and Intelligence, covering leases, service requests, access control, analytics and tenant health, with channels across web, mobile and wallets, vendor and merchant portals, kiosks and signage, and integrations. HqO says it powers 1B+ square feet across 2,000 properties in 32 countries for 100+ asset managers and REITs, across office and mixed-use, industrial, life sciences, flex and coworking, and campuses. The workplace research firm Leesman has been part of HqO since 2022. Pricing is tiered (Pilot, Foundation, Integrated, Enterprise) and scoped to the portfolio, with no published prices.
 
@@ -9052,7 +9045,6 @@ Cons: Not a product, venture capital firm; Investments are for institutional/acc
 
 ### PeerStreet
 - Listing: https://cresoftware.tech/products/peerstreet/
-- Website: https://www.peerstreet.com
 - Categories: Crowdfunding & Investing
 - Pricing: Defunct
 - Property types: Commercial
@@ -9996,8 +9988,8 @@ Ranked alternatives: 1. Plotzy, 2. Gridics, 3. Regrid, 4. Landvision, 5. Archist
 - [Altyst vs Minervian AI](https://cresoftware.tech/compare/altyst-vs-minervian-ai/): Altyst and Minervian AI both turn an OM and rent roll into a deterministic underwriting model in the browser; Altyst covers more asset classes and outputs, while Minervian goes deeper on lease-by-lease cash flow, debt and waterfalls and has a free tier.
 - [Apers vs Altyst](https://cresoftware.tech/compare/apers-vs-altyst/): Apers builds formula-based Excel models from deal documents and covers specialist structures such as LIHTC and ground leases; Altyst runs a deterministic browser model with memo and deck outputs at a lower price.
 - [Radix Underwriting vs Clik.ai](https://cresoftware.tech/compare/radix-underwriting-vs-clik-ai/): Radix Underwriting (formerly redIQ) is the multifamily specialist tied to Radix market data; Clik.ai automates underwriting across eight asset classes for lenders, including agency workbooks.
-- [Henry vs IntellCRE](https://cresoftware.tech/compare/henry-vs-intellcre/): Henry is an AI analyst for brokerage teams that builds underwriting, decks and buyer lists inside email and Excel; IntellCRE pairs underwriting with a wide range of generated marketing materials and a concierge service.
-- [Prophia vs Abstria](https://cresoftware.tech/compare/prophia-vs-abstria/): Prophia is an established lease abstraction and management platform for owners with expert-reviewed abstracts and stacking plans; Abstria is a new self-serve abstraction tool that links 200+ fields to their source clauses.
+- [Henry vs IntellCRE](https://cresoftware.tech/compare/henry-vs-intellcre/): Henry is an AI analyst for brokerage teams that builds underwriting, decks and buyer lists inside email and Excel; IntellCRE pairs underwriting with a wide range of generated marketing materials, listing sites and deal rooms.
+- [Prophia vs Abstria](https://cresoftware.tech/compare/prophia-vs-abstria/): Prophia is an established lease abstraction and management platform for owners with expert-reviewed abstracts and stacking plans; Abstria is a new self-serve abstraction tool that ties 100+ standard fields to the lease sections they came from, at $25 per document.
 - [EliseAI vs Funnel Leasing](https://cresoftware.tech/compare/eliseai-vs-funnel-leasing/): EliseAI is an AI-first leasing and resident operations agent that plugs into many systems, including Funnel; Funnel is a multifamily front-office CRM with its own AI, Fenix, built in.
 - [EliseAI vs Respage](https://cresoftware.tech/compare/eliseai-vs-respage/): EliseAI is a pure AI operations agent for leasing and resident work; Respage pairs its ResMate AI leasing assistant with apartment marketing services and a CRM, and describes a per-unit pricing structure.
 - [TestFit vs Deepblocks](https://cresoftware.tech/compare/testfit-vs-deepblocks/): TestFit generates editable site plans and massing across many building types, with published plans from $75 per user per month to $15,000+ a year; Deepblocks pairs 3D massing with a live pro forma for US cities from $99.99 a month.
