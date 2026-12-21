@@ -27137,7 +27137,12 @@
       "Gmail",
       "Outlook",
       "ChatGPT",
-      "Claude"
+      "Claude",
+      "Perplexity",
+      "Grok",
+      "Claude Code",
+      "Codex",
+      "Cursor"
     ],
     "company": {
       "name": "DealNav",
@@ -27162,7 +27167,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-12-20",
     "is_verified": false,
     "is_featured": false,
     "domain": "deal-nav.com",
@@ -27181,7 +27186,8 @@
         "Public API",
         "AI assistant connection (ChatGPT, Claude)"
       ],
-      "how": "Included on every plan; docs URL not found"
+      "how": "Included on every plan; setup guide at the docs_url covers chat apps, developer tools and the API.",
+      "docs_url": "https://deal-nav.com/guides/ai-agents-api"
     }
   },
   {
@@ -87096,5 +87102,2123 @@
       "PAYscan"
     ],
     "logo_url": "/img/logos/yardi-breeze.png"
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/allocations/1.webp",
+        "caption": "Allocations real estate SPV page with a sample property vehicle",
+        "source_url": "https://www.allocations.com/real-estate-spv",
+        "captured": "2026-12-20"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-20",
+    "seo": {},
+    "title": "Allocations",
+    "slug": "allocations",
+    "url": "https://www.allocations.com",
+    "domain": "allocations.com",
+    "logo_url": "/img/logos/allocations.png",
+    "headline": "SPV and fund formation, banking, investor onboarding and administration, including real estate SPVs.",
+    "tagline": "Launch and administer SPVs and funds.",
+    "short_description": "Platform for forming and administering SPVs and funds, with a real estate SPV offering and published flat fees from $9,950.",
+    "description": "Allocations is a platform and service for forming and running special purpose vehicles and funds. The vendor says it handles entity formation, EIN and filings, a dedicated bank account, operating agreements and subscription documents from templates, investor KYC, accreditation and e-signature, and closing and wires. Its site has a dedicated real estate SPV page that describes one entity per property, with a sample waterfall of preferred return and sponsor promote. Published pricing is a one-time fee for a Standard SPV, which is limited to US startup investments, a higher one-time fee for a Premium SPV that the site says covers real estate and other asset types, and an annual subscription for funds, with per-investor and per-close add-ons in a fee schedule. The vendor also offers tax preparation, compliance and migration services, and a secondary market run by a separate FINRA member affiliate. It is broader than real estate and is aimed at fund managers and syndicate leads.",
+    "categories": [
+      "Crowdfunding & Investing",
+      "Accounting & Finance",
+      "Legal & Compliance"
+    ],
+    "primary_category": "crowdfunding-investing",
+    "target_audience": {
+      "roles": [
+        "Syndicators",
+        "Fund Managers",
+        "Sponsors",
+        "Investors"
+      ],
+      "company_sizes": [
+        "Solo",
+        "Small",
+        "Mid-Market"
+      ],
+      "property_types": [
+        "Multifamily",
+        "Commercial",
+        "Mixed Use"
+      ]
+    },
+    "property_types": [
+      "Multifamily",
+      "Commercial",
+      "Mixed Use"
+    ],
+    "feature_groups": [
+      {
+        "name": "Formation",
+        "features": [
+          {
+            "name": "Entity Formation",
+            "description": "Entity formation, EIN and regulatory filings, plus a bank account opened for each SPV or fund, per the vendor."
+          },
+          {
+            "name": "Legal Documents",
+            "description": "Operating agreements, subscription documents and side letters generated from templates."
+          }
+        ]
+      },
+      {
+        "name": "Investor Management",
+        "features": [
+          {
+            "name": "Investor Onboarding",
+            "description": "KYC, accreditation and e-signature in one flow, with commitment tracking through closing."
+          },
+          {
+            "name": "Deal Room",
+            "description": "Branded deal room with documents and terms for investors."
+          }
+        ]
+      },
+      {
+        "name": "Administration",
+        "features": [
+          {
+            "name": "Distributions",
+            "description": "Distributions in cash or stablecoin, with fees listed in a published schedule."
+          },
+          {
+            "name": "Migration and Tax Services",
+            "description": "Migration of existing SPVs from other providers, plus tax preparation and compliance services."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Flat fee",
+      "starting_price": "$9,950 one-time (Standard SPV, US startup investments only)",
+      "free_trial": false,
+      "free_tier": false,
+      "plans": [
+        {
+          "name": "Standard SPV",
+          "price": "$9,950 one-time",
+          "description": "Up to 35 investors, 1 closing, 1 asset, US startup investments; additional fees apply."
+        },
+        {
+          "name": "Premium SPV",
+          "price": "$19,500 one-time",
+          "description": "Up to 50 investors; the vendor lists real estate among eligible asset types; additional closes and tranched capital calls cost extra."
+        },
+        {
+          "name": "Fund",
+          "price": "$19,500 per year",
+          "description": "Up to 249 investors for VC assets or 99 for non-VC assets, unlimited closes, 30 assets included."
+        }
+      ]
+    },
+    "pricing_model": "Flat fee",
+    "is_free": false,
+    "pros": [
+      "Published flat fees rather than a percentage of capital raised",
+      "Dedicated real estate SPV page with a sample structure and waterfall",
+      "Formation, banking, investor onboarding and administration in one place",
+      "Covered by independent press such as TechCrunch and VentureBeat, though mostly about its venture business"
+    ],
+    "cons": [
+      "Built mainly for venture SPVs and funds; real estate is one use among several",
+      "The lowest listed price applies only to US startup investments, so real estate SPVs fall under the higher Premium tier",
+      "Per-investor, per-close and distribution add-ons raise the cost, so the fee schedule needs a careful read",
+      "Not a property management or asset management system"
+    ],
+    "company": {
+      "name": "Allocations"
+    },
+    "integrations": [],
+    "api": {
+      "access": [],
+      "docs_url": "",
+      "mcp_docs_url": "",
+      "how": "No public API or MCP documentation was checked."
+    }
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/altrio/1.webp",
+        "caption": "Altrio homepage with a clip of its email deal capture",
+        "source_url": "https://altrio.com",
+        "captured": "2026-12-20"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-20",
+    "seo": {},
+    "title": "Altrio",
+    "slug": "altrio",
+    "url": "https://altrio.com",
+    "domain": "altrio.com",
+    "logo_url": "/img/logos/altrio.png",
+    "headline": "Deal sourcing, screening and pipeline management for CRE investors and lenders.",
+    "tagline": "Deal capture, scoring and pipeline tracking.",
+    "short_description": "Deal platform for CRE investors and lenders: captures broker emails and OMs, scores deals and tracks the pipeline.",
+    "description": "Altrio is a deal platform for commercial real estate investors, lenders and developers. It connects to Outlook or Gmail, captures deals that whitelisted brokers email, and turns brochures and offering memorandums into populated deal records that the vendor says are checked by trained CRE reviewers. It also adds listings from brokerage sites that match a user's buy box and scores each deal against that buy box. The pipeline view tracks active, closed, passed and lost deals, and the product includes a comparables database and an AI chat interface. An Enterprise tier adds configurable workflows, portfolio allocations, a full CRM, SSO and API integrations, with a build-with-us service for firms adding AI to their deal process. The company is based in Toronto and was founded in 2020. Pro pricing is published per user per month.",
+    "categories": [
+      "Investment & Valuation",
+      "AI & Automation",
+      "CRM & Marketing"
+    ],
+    "primary_category": "investment-valuation",
+    "target_audience": {
+      "roles": [
+        "Acquisitions Teams",
+        "Investors",
+        "Lenders",
+        "Developers"
+      ],
+      "company_sizes": [
+        "Small",
+        "Mid-Market",
+        "Enterprise"
+      ],
+      "property_types": [
+        "Commercial Real Estate"
+      ]
+    },
+    "property_types": [
+      "Commercial Real Estate"
+    ],
+    "feature_groups": [
+      {
+        "name": "Deal Sourcing & Screening",
+        "features": [
+          {
+            "name": "Email Deal Capture",
+            "description": "Captures deals from whitelisted broker senders via a connected Outlook or Gmail account and populates deal records from brochures and OMs."
+          },
+          {
+            "name": "Brokerage Listings",
+            "description": "Adds listings from dozens of brokerages that match a user's buy box."
+          },
+          {
+            "name": "Buy Box Scoring",
+            "description": "Scores each deal against the buy box when it arrives."
+          }
+        ]
+      },
+      {
+        "name": "Pipeline & Data",
+        "features": [
+          {
+            "name": "Pipeline Management",
+            "description": "Tracks active, closed, passed and lost deals in one view with sortable, filterable fields."
+          },
+          {
+            "name": "Comparables Database",
+            "description": "Comparable sales data included in the Pro plan."
+          },
+          {
+            "name": "AI Chat",
+            "description": "Chat interface for asking questions about deals."
+          }
+        ]
+      },
+      {
+        "name": "Enterprise",
+        "features": [
+          {
+            "name": "Configurable Workflows",
+            "description": "Routing and workflow settings for larger teams."
+          },
+          {
+            "name": "CRM and Portfolio",
+            "description": "Full-featured CRM and portfolio allocations."
+          },
+          {
+            "name": "SSO and API",
+            "description": "Single sign-on, role-based permissions and API integrations."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Subscription",
+      "starting_price": "$49 per user per month (Pro); Enterprise is custom",
+      "free_trial": true,
+      "free_tier": false,
+      "plans": [
+        {
+          "name": "Pro",
+          "price": "$49/user/month",
+          "description": "30-day free trial, no credit card required. Email connection, deal capture and scoring, listings matched to a buy box, pipeline, comparables database and AI chat."
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom",
+          "description": "Everything in Pro plus configurable workflows, portfolio allocations, full CRM, SSO and role-based permissions, API integrations and premium support."
+        }
+      ]
+    },
+    "pricing_model": "Subscription",
+    "is_free": false,
+    "pros": [
+      "Published per-user price with a 30-day trial that needs no credit card",
+      "Covers sourcing, screening and pipeline in one product",
+      "Independent press coverage of its 2022 funding round",
+      "The vendor says it has been audited for SOC 2 Type 2"
+    ],
+    "cons": [
+      "Aimed at investors and lenders, so brokers and property managers get less from it",
+      "Enterprise features such as CRM, SSO and API sit behind custom pricing",
+      "The vendor says reviewers check documents; accuracy and turnaround should be tested on your own deal flow",
+      "Listing coverage depends on which brokerages the vendor supports"
+    ],
+    "company": {
+      "name": "Altrio Inc.",
+      "headquarters": "Toronto, Ontario, Canada"
+    },
+    "integrations": [],
+    "api": {
+      "access": [
+        "API integrations (Enterprise)"
+      ],
+      "docs_url": "",
+      "mcp_docs_url": "",
+      "how": "The vendor lists API integrations as an Enterprise feature; no public documentation was found."
+    }
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/cellect-fi/1.webp",
+        "caption": "Cellect Fi product page showing its Fund and Build sections",
+        "source_url": "https://www.cellect.ai/products/fi",
+        "captured": "2026-12-20"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-20",
+    "seo": {},
+    "title": "Cellect Fi",
+    "slug": "cellect-fi",
+    "url": "https://www.cellect.ai/products/fi",
+    "domain": "cellect.ai",
+    "logo_url": "/img/logos/cellect-fi.png",
+    "headline": "Fund, build and book software for real estate developers managing many project entities.",
+    "tagline": "Underwriting, draws and project accounting.",
+    "short_description": "Development management software for underwriting, investor reporting, construction budgets, loan draws and project accounting.",
+    "description": "Cellect Fi is software for real estate developers and owner-operators who run many project entities. The vendor describes it as covering three areas: funding (underwriting models, investor onboarding and LP reporting), building (budgets by cost code, draws, RFIs and change orders) and booking (invoice intake, bank reconciliation, statements and cash forecasting). The vendor says it syncs with QuickBooks Online and connects to AppFolio, Microsoft 365, Google Workspace and Slack, and that it offers an open API and OAuth-scoped MCP access. Pricing is per firm by number of LLCs, published at $125 per month for up to 3 LLCs, with an optional done-for-you review add-on. The company behind it is CellectAI Inc., whose site terms date from July 2025. The vendor publishes one customer case study, a small multifamily developer in Jersey City, with figures reported by that customer's management.",
+    "categories": [
+      "Construction & Development",
+      "Accounting & Finance",
+      "Investment & Valuation"
+    ],
+    "primary_category": "construction-development",
+    "target_audience": {
+      "roles": [
+        "Real Estate Developers",
+        "Owner-Operators",
+        "Development Finance Teams",
+        "Controllers"
+      ],
+      "company_sizes": [
+        "Small",
+        "Mid-Market"
+      ],
+      "property_types": [
+        "Multifamily",
+        "Mixed-Use",
+        "Development"
+      ]
+    },
+    "property_types": [
+      "Multifamily",
+      "Mixed-Use",
+      "Development"
+    ],
+    "feature_groups": [
+      {
+        "name": "Fund",
+        "features": [
+          {
+            "name": "Underwriting and Reporting",
+            "description": "Proforma models, scenarios and returns, plus LP onboarding and portal reporting."
+          }
+        ]
+      },
+      {
+        "name": "Build",
+        "features": [
+          {
+            "name": "Budgets and Draws",
+            "description": "Budget by cost code, committed, incurred and paid tracking, and draw packages."
+          },
+          {
+            "name": "RFIs and Change Orders",
+            "description": "Questions and changes answered in a thread and applied to the budget line."
+          }
+        ]
+      },
+      {
+        "name": "Book",
+        "features": [
+          {
+            "name": "Payables and Reconciliation",
+            "description": "Invoices read, coded and matched to vendors, with bank matching and QuickBooks Online sync."
+          },
+          {
+            "name": "Cash Forecasting",
+            "description": "Statements and cash planning across project entities."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Subscription",
+      "starting_price": "$125/month for up to 3 LLCs",
+      "free_trial": false,
+      "free_tier": false,
+      "plans": [
+        {
+          "name": "Up to 3 LLCs",
+          "price": "$125/month",
+          "description": "Billed monthly, cancel anytime."
+        },
+        {
+          "name": "Up to 10 LLCs",
+          "price": "$350/month",
+          "description": "Billed monthly, cancel anytime."
+        },
+        {
+          "name": "Up to 25 LLCs",
+          "price": "$750/month",
+          "description": "Billed monthly, cancel anytime."
+        },
+        {
+          "name": "More than 25 LLCs",
+          "price": "Custom",
+          "description": "Custom pricing."
+        },
+        {
+          "name": "Done-for-you review",
+          "price": "From $499/month",
+          "description": "Optional add-on where Cellect reviews and handles books, draws and reports; quoted per firm."
+        }
+      ]
+    },
+    "pricing_model": "Subscription",
+    "is_free": false,
+    "pros": [
+      "Published per-firm pricing tied to the number of LLCs",
+      "Covers underwriting, construction budgets, draws and accounting in one system",
+      "QuickBooks Online sync and API access included in the stated price",
+      "Public trust center and a published cost-to-complete benchmark"
+    ],
+    "cons": [
+      "New company: its domain and site terms date from mid-2025, so the track record is short",
+      "Only one customer case study, with figures reported by that customer",
+      "The site shows no self-serve sign-up or free trial; getting started goes through a contact form",
+      "SOC 2 Type I is listed as pending on the trust center"
+    ],
+    "company": {
+      "name": "CellectAI Inc."
+    },
+    "integrations": [
+      "QuickBooks Online",
+      "AppFolio",
+      "Microsoft 365",
+      "Google Workspace",
+      "Slack"
+    ],
+    "api": {
+      "access": [
+        "REST API",
+        "MCP server"
+      ],
+      "docs_url": "",
+      "mcp_docs_url": "",
+      "how": "The vendor says Open API access and OAuth-scoped MCP access are included in all plans."
+    }
+  },
+  {
+    "screenshots": [],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-20",
+    "seo": {},
+    "title": "CogniCrew",
+    "slug": "cognicrew",
+    "url": "https://cognicrew.com",
+    "domain": "cognicrew.com",
+    "logo_url": "/img/logos/cognicrew.png",
+    "headline": "AI employees for back-office roles in commercial real estate, lending, insurance, title and fund administration.",
+    "tagline": "Role-based AI staff with human approval levels.",
+    "short_description": "AI employees for CRE back-office roles such as transaction coordination, set up inside a firm's existing tools.",
+    "description": "CogniCrew provides AI employees that each handle one back-office role, such as transaction coordinator, loan processing coordinator or title and escrow coordinator, for commercial real estate, mortgage and lending, insurance, title and escrow and fund administration firms. The vendor says its team configures each employee to the client's workflows and tools, with no technical work needed from the client. Each can run at one of three autonomy levels, from full human oversight to controlled autonomous operation, and every action is logged. The vendor says deployments typically go live in about seven days and that its security practices are independently assessed by Schellman. CogniCrew is a venture of eCognition Labs, an AI development firm based in Irvine, California. Pricing is not published; the vendor directs buyers to contact it and says there is no free trial.",
+    "categories": [
+      "AI & Automation",
+      "Broker Tools"
+    ],
+    "primary_category": "ai-automation",
+    "target_audience": {
+      "roles": [
+        "Brokers",
+        "Lenders",
+        "Title and Escrow Teams",
+        "Fund Administrators"
+      ],
+      "company_sizes": [
+        "Small",
+        "Mid-Market",
+        "Enterprise"
+      ],
+      "property_types": [
+        "Commercial Real Estate"
+      ]
+    },
+    "property_types": [
+      "Commercial Real Estate"
+    ],
+    "feature_groups": [
+      {
+        "name": "AI Employees",
+        "features": [
+          {
+            "name": "Transaction Coordinator",
+            "description": "Role-specific AI worker for deal coordination."
+          },
+          {
+            "name": "Loan Processing Coordinator",
+            "description": "AI worker for mortgage and lending back-office tasks."
+          },
+          {
+            "name": "Title and Escrow, Insurance and Fund Administration Coordinators",
+            "description": "Other role-specific AI workers listed by the vendor."
+          }
+        ]
+      },
+      {
+        "name": "Controls",
+        "features": [
+          {
+            "name": "Autonomy Levels",
+            "description": "Choice of Full Human Oversight, Approve-to-Execute or Controlled Autonomous, set per AI employee."
+          },
+          {
+            "name": "Audit Trail",
+            "description": "The vendor says every AI employee action is logged."
+          },
+          {
+            "name": "Managed Onboarding",
+            "description": "The vendor handles discovery, configuration and calibration."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Quote-based",
+      "starting_price": "Contact for pricing",
+      "free_trial": false,
+      "free_tier": false,
+      "plans": [
+        {
+          "name": "Custom",
+          "price": "Contact for pricing",
+          "description": "No published prices. The vendor states there is no free trial."
+        }
+      ]
+    },
+    "pricing_model": "Quote-based",
+    "is_free": false,
+    "pros": [
+      "Roles are aimed at CRE, lending, title and fund administration back offices",
+      "Per-agent control over how much a human approves",
+      "Vendor names its parent company, eCognition Labs, with a listed headquarters",
+      "Managed setup, so little internal technical work"
+    ],
+    "cons": [
+      "No published pricing and no free trial",
+      "Evidence of customers or independent reviews is thin; only a Crunchbase profile turned up",
+      "Much of the detail (deployment time, security assessment) is vendor description that should be confirmed",
+      "Works through a managed engagement, so it is less suited to self-serve buyers"
+    ],
+    "company": {
+      "name": "CogniCrew (eCognition Labs)",
+      "headquarters": "Irvine, California"
+    },
+    "integrations": [],
+    "api": {
+      "access": [],
+      "docs_url": "",
+      "mcp_docs_url": "",
+      "how": "No public API documentation found."
+    }
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/cyango/1.webp",
+        "caption": "Cyango homepage with a virtual tour open in its editor",
+        "source_url": "https://cyango.com",
+        "captured": "2026-12-20"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-20",
+    "seo": {},
+    "title": "Cyango",
+    "slug": "cyango",
+    "url": "https://cyango.com",
+    "domain": "cyango.com",
+    "logo_url": "/img/logos/cyango.png",
+    "headline": "No-code builder for 360 virtual tours, 3D scenes, Gaussian splat experiences and WebXR apps.",
+    "tagline": "Virtual tours and 3D walkthroughs published from one link.",
+    "short_description": "No-code platform for 360 virtual tours, 3D scenes and WebXR, with a Matterport importer and a free plan.",
+    "description": "Cyango is a no-code platform for building 360 degree virtual tours, 3D scenes, Gaussian splat scenes and WebXR experiences. In its xr/studio editor, users place panoramas, 3D models, hotspots, media and actions, then publish to one link that the vendor says opens on phones, desktops and VR headsets, with mobile AR on iOS and Android. A separate importer, xr/migrator, brings in tours from 3DVista, krpano, Pannellum, Pano2VR, CloudPano, Panotour and Matterport. The vendor lists real estate walkthroughs, floor plans and construction progress capture among its use cases, alongside tourism, retail and education. Cyango also offers a hosted MCP connection so AI assistants can edit a scene, and Pro plans can export a static build to self-host. Pricing is published in euros: a free plan that cannot publish, Pro at 29.99 per month or 251.88 per year, and Enterprise at 199 per month or 1,990 per year.",
+    "categories": [
+      "CRM & Marketing",
+      "Construction & Development"
+    ],
+    "primary_category": "crm-marketing",
+    "target_audience": {
+      "roles": [
+        "Brokers",
+        "Property Marketers",
+        "Developers",
+        "Contractors"
+      ],
+      "company_sizes": [
+        "Solo",
+        "Small",
+        "Mid-Market"
+      ],
+      "property_types": [
+        "Residential",
+        "Commercial",
+        "Hospitality"
+      ]
+    },
+    "property_types": [
+      "Residential",
+      "Commercial",
+      "Hospitality"
+    ],
+    "feature_groups": [
+      {
+        "name": "Building Tours",
+        "features": [
+          {
+            "name": "xr/studio Editor",
+            "description": "No-code editor for 360 tours, 3D scenes and Gaussian splats with hotspots, media and actions."
+          },
+          {
+            "name": "xr/panoconnect",
+            "description": "Links a set of 360 photos of one place into a tour that can be reviewed on a map before publishing."
+          },
+          {
+            "name": "xr/converter",
+            "description": "Turns video into Gaussian splats and splats into collision meshes; Pro plan."
+          }
+        ]
+      },
+      {
+        "name": "Import and Publishing",
+        "features": [
+          {
+            "name": "xr/migrator",
+            "description": "Imports tours from 3DVista, krpano, Pannellum, Pano2VR, CloudPano, Panotour and Matterport."
+          },
+          {
+            "name": "Multi-device Publishing",
+            "description": "Publishes to web, mobile AR and WebXR headsets from one link on paid plans."
+          },
+          {
+            "name": "Static Export",
+            "description": "Pro plan can export a story and host it on the user's own server or CDN."
+          }
+        ]
+      },
+      {
+        "name": "AI Access",
+        "features": [
+          {
+            "name": "MCP Bridge",
+            "description": "Lets ChatGPT, Claude or other assistants add or edit scenes in an open xr/studio story."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Freemium",
+      "starting_price": "Free; Pro from 20.99 euros/month billed yearly",
+      "free_trial": false,
+      "free_tier": true,
+      "plans": [
+        {
+          "name": "Free",
+          "price": "0 euros",
+          "description": "Build in xr/studio with unlimited drafts and scenes; publishing to web, mobile and AR/VR needs a paid plan."
+        },
+        {
+          "name": "Pro",
+          "price": "29.99 euros/month, or 251.88 euros/year",
+          "description": "Per workspace. Unlimited published stories, export and self-host, xr/converter and MCP bridge; the yearly price equals 20.99 euros a month."
+        },
+        {
+          "name": "Enterprise",
+          "price": "199 euros/month, or 1,990 euros/year",
+          "description": "Everything in Pro plus priority support, onboarding, higher limits and custom invoicing; the yearly price equals 165.83 euros a month."
+        }
+      ]
+    },
+    "pricing_model": "Freemium",
+    "is_free": false,
+    "pros": [
+      "Pricing is published in euros, with a free plan for building",
+      "Imports existing tours from Matterport, 3DVista, krpano and others",
+      "Can export a static build to host on your own server (Pro plan)",
+      "Independent directory listings and an app store entry exist"
+    ],
+    "cons": [
+      "General XR tool, not built only for commercial real estate; property use is one of several listed use cases",
+      "Publishing requires a paid plan, so the free plan cannot be used to share tours",
+      "Small Portuguese company with a limited public track record in CRE",
+      "Matterport import reads files you download from your own account, not a direct live connection"
+    ],
+    "company": {
+      "name": "Wishes and Intuition Unip. LDA (Cyango)",
+      "headquarters": "Évora, Portugal"
+    },
+    "integrations": [
+      "Matterport",
+      "3DVista",
+      "krpano",
+      "Pannellum",
+      "Pano2VR",
+      "CloudPano",
+      "Panotour",
+      "Shopify",
+      "ChatGPT",
+      "Claude"
+    ],
+    "api": {
+      "access": [
+        "MCP server"
+      ],
+      "docs_url": "",
+      "mcp_docs_url": "",
+      "how": "Hosted MCP bridge for AI assistants; included on Pro."
+    }
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/dash-process-street/1.webp",
+        "caption": "Dash homepage with sample chats in Slack and on a phone",
+        "source_url": "https://dashpup.ai",
+        "captured": "2026-12-20"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-20",
+    "seo": {},
+    "title": "Dash by Process Street",
+    "slug": "dash-process-street",
+    "url": "https://dashpup.ai",
+    "domain": "dashpup.ai",
+    "logo_url": "/img/logos/dash-process-street.png",
+    "headline": "AI teammate from Process Street that works in Slack, Microsoft Teams, text and email, with a property management use case.",
+    "tagline": "An AI teammate for small operating teams.",
+    "short_description": "Process Street AI teammate for Slack, Teams, text and email, with property management connectors and approval before it acts.",
+    "description": "Dash is an AI teammate built by Process Street that teams message in Slack, Microsoft Teams, text, email or web chat. It is a general-purpose product for small and midsize businesses, and the site has a property management page showing prompts against Rentvine, Buildium and DoorLoop for work order status, occupancy and renewals, and owner reports. The vendor says Dash connects to more than 3,000 tools, reads directly, and holds sends and changes for a person to approve unless someone with authority sets an action to run on its own. It also takes meeting notes, keeps team memory and can run recurring jobs. The vendor states it is SOC 2 Type II attested and ISO 27001 certified. Pricing is a free start with $100 in credits, then one shared monthly credit plan per workspace beginning at $50, with no per-seat fees.",
+    "categories": [
+      "AI & Automation",
+      "Property Management"
+    ],
+    "primary_category": "ai-automation",
+    "target_audience": {
+      "roles": [
+        "Property Managers",
+        "Operations Managers",
+        "Back Office Staff"
+      ],
+      "company_sizes": [
+        "Small",
+        "Mid-Market"
+      ],
+      "property_types": [
+        "Residential",
+        "Multifamily",
+        "Single Family"
+      ]
+    },
+    "property_types": [
+      "Residential",
+      "Multifamily",
+      "Single Family"
+    ],
+    "feature_groups": [
+      {
+        "name": "Where It Works",
+        "features": [
+          {
+            "name": "Chat and Email Channels",
+            "description": "Slack, Microsoft Teams, text, email and web chat."
+          },
+          {
+            "name": "Meeting Notes",
+            "description": "Joins calls to take notes."
+          }
+        ]
+      },
+      {
+        "name": "Work Automation",
+        "features": [
+          {
+            "name": "Tool Connections",
+            "description": "The vendor says it connects to more than 3,000 tools, including property systems such as Buildium, Rentvine and DoorLoop."
+          },
+          {
+            "name": "Approval Flow",
+            "description": "Sends and changes wait for approval by default; authorized users can set actions to run automatically."
+          },
+          {
+            "name": "Recurring Roles and Projects",
+            "description": "Scheduled jobs, projects, shared memory and live boards."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Usage-based",
+      "starting_price": "Free to start with $100 in credits; Team plans from $50/month",
+      "free_trial": false,
+      "free_tier": true,
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "description": "$100 in free credits, all features, no credit card."
+        },
+        {
+          "name": "Team",
+          "price": "From $50/month",
+          "description": "Shared credit plan for the whole workspace, starting at 20,000 credits monthly; unlimited team members; higher tiers listed up to $50,000/month."
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom",
+          "description": "SSO and SCIM, custom data controls and approval policies."
+        }
+      ]
+    },
+    "pricing_model": "Usage-based",
+    "is_free": false,
+    "pros": [
+      "Published pricing with a free start and no per-seat fees",
+      "Approval step before it sends or changes anything by default",
+      "Property management examples for Buildium, Rentvine and DoorLoop",
+      "Backed by an established operations software company, Process Street"
+    ],
+    "cons": [
+      "General-purpose assistant; property management is one of several use cases and CRE use is not shown",
+      "Domain registered in May 2026, so the product is new with a thin track record",
+      "No independent reviews were found, and the security claims are the vendor's own",
+      "Credit-based pricing makes monthly cost hard to predict"
+    ],
+    "company": {
+      "name": "Process Street"
+    },
+    "integrations": [
+      "AppFolio",
+      "Buildium",
+      "Rentvine",
+      "DoorLoop",
+      "LeadSimple",
+      "Innago",
+      "TenantCloud"
+    ],
+    "api": {
+      "access": [],
+      "docs_url": "",
+      "mcp_docs_url": "",
+      "how": "The site mentions custom MCP connections for Dash; no public API was checked."
+    }
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/dealdeploy/1.webp",
+        "caption": "DealDeploy homepage with a sample question answered from call notes",
+        "source_url": "https://dealdeploy.com",
+        "captured": "2026-12-20"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-20",
+    "seo": {},
+    "title": "DealDeploy",
+    "slug": "dealdeploy",
+    "url": "https://dealdeploy.com",
+    "domain": "dealdeploy.com",
+    "logo_url": "/img/logos/dealdeploy.png",
+    "headline": "Indexes a firm's documents so Claude and ChatGPT can answer questions from them.",
+    "tagline": "Document search for AI assistants, built for investment teams.",
+    "short_description": "Connects a firm's files to Claude and ChatGPT so investment teams can ask questions across their own documents.",
+    "description": "DealDeploy indexes the files an investment firm already stores, including contracts, models, decks, IC memos and appraisals, and links them to the companies and people they mention. Teams then ask questions in Claude or ChatGPT through a connector, and answers cite the documents read. The vendor says an administrator chooses which folders are read, that sensitive items such as social security numbers, bank details and passwords are redacted, and that compensation and HR records are held back. It lists SharePoint, Box, Google Drive, Affinity, HubSpot, Granola and email as sources, and says access can be restricted by team and each search is logged. The marketing examples mostly come from private equity, with some real estate appraisal and lease questions. The vendor does not publish prices; it says pricing is per firm and there is no implementation fee.",
+    "categories": [
+      "AI & Automation",
+      "Investment & Valuation"
+    ],
+    "primary_category": "ai-automation",
+    "target_audience": {
+      "roles": [
+        "Investment Professionals",
+        "Appraisers",
+        "Asset Managers"
+      ],
+      "company_sizes": [
+        "Mid-Market",
+        "Enterprise"
+      ],
+      "property_types": [
+        "Commercial Real Estate"
+      ]
+    },
+    "property_types": [
+      "Commercial Real Estate"
+    ],
+    "feature_groups": [
+      {
+        "name": "Document Search",
+        "features": [
+          {
+            "name": "Connected Sources",
+            "description": "Reads files from sources such as SharePoint, Box, Google Drive, Affinity, HubSpot and email, according to the vendor."
+          },
+          {
+            "name": "Entity Linking",
+            "description": "Links each file to the companies and people it mentions."
+          },
+          {
+            "name": "Claude and ChatGPT Access",
+            "description": "Teams ask questions in the assistants they already use."
+          }
+        ]
+      },
+      {
+        "name": "Controls",
+        "features": [
+          {
+            "name": "Sensitive Data Screening",
+            "description": "The vendor says files are screened for personal and banking information and HR records."
+          },
+          {
+            "name": "Access Controls and Logs",
+            "description": "Access can be restricted by team and searches are logged, per the vendor."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Quote-based",
+      "starting_price": "Contact for pricing",
+      "free_trial": false,
+      "free_tier": false,
+      "plans": [
+        {
+          "name": "Per firm",
+          "price": "Contact for pricing",
+          "description": "The vendor says pricing is per firm rather than per seat, with no implementation fee. Demo booking is available."
+        }
+      ]
+    },
+    "pricing_model": "Quote-based",
+    "is_free": false,
+    "pros": [
+      "Works inside Claude and ChatGPT, so little new software to learn",
+      "Admin picks the folders it can read and can restrict access by team",
+      "Original files stay in the source system, according to the vendor",
+      "Has a public trust center page for security details"
+    ],
+    "cons": [
+      "No published pricing and no free trial",
+      "Examples are mostly private equity; real estate fit is less clearly shown",
+      "No independent coverage or reviews turned up, and the site does not name its team",
+      "Benchmark claims against SharePoint search are the vendor's own and the full data is only available on request"
+    ],
+    "company": {
+      "name": "DealDeploy, Inc."
+    },
+    "integrations": [],
+    "api": {
+      "access": [
+        "Claude connector",
+        "ChatGPT connector"
+      ],
+      "docs_url": "",
+      "mcp_docs_url": "",
+      "how": "Connects to Claude and ChatGPT as a connector; no public API docs found."
+    }
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/propensa/1.webp",
+        "caption": "Propensa homepage with its AI assistant panel",
+        "source_url": "https://www.propensa.com",
+        "captured": "2026-12-20"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-20",
+    "seo": {},
+    "title": "Propensa",
+    "slug": "propensa",
+    "url": "https://www.propensa.com",
+    "domain": "propensa.com",
+    "logo_url": "/img/logos/propensa.png",
+    "headline": "Deal management and commission tracking for commercial real estate brokers.",
+    "tagline": "Broker CRM with Claude and ChatGPT access.",
+    "short_description": "Deal management CRM for commercial brokers: properties, clients, milestones, commissions and client reports, with Claude and ChatGPT access.",
+    "description": "Propensa is cloud software for commercial real estate brokers, operated by Swifton Digital of Draper, Utah. The vendor says the first version was built in 1999 to track listing activity and has since been rebuilt for the web. It tracks properties, clients, leases and deals, with critical dates and milestones, follow-up reminders, commission forecasting by milestone and quarter, and one-click activity reports for clients. A map view shows a broker's book with parcel owner of record and area demographics, limited to 40 parcel lookups a month per agent on the Individual plan. Brokers can also connect Propensa to Claude or ChatGPT through a remote MCP server to review and update the pipeline in plain language. Plans are published, and each starts with a 14-day free trial that requires a card.",
+    "categories": [
+      "CRM & Marketing",
+      "Broker Tools",
+      "AI & Automation"
+    ],
+    "primary_category": "crm-marketing",
+    "target_audience": {
+      "roles": [
+        "Commercial Brokers",
+        "Tenant Rep Brokers",
+        "Landlord Rep Brokers",
+        "Brokerage Managers"
+      ],
+      "company_sizes": [
+        "Solo",
+        "Small",
+        "Mid-Market"
+      ],
+      "property_types": [
+        "Office",
+        "Retail",
+        "Industrial",
+        "Land"
+      ]
+    },
+    "property_types": [
+      "Office",
+      "Retail",
+      "Industrial",
+      "Land"
+    ],
+    "feature_groups": [
+      {
+        "name": "Deal Tracking",
+        "features": [
+          {
+            "name": "Deals and Milestones",
+            "description": "Critical dates and milestone tracking with business-day math, LOI and due diligence steps."
+          },
+          {
+            "name": "Commission Forecasting",
+            "description": "Forecasts by milestone, quarter and year."
+          }
+        ]
+      },
+      {
+        "name": "Clients and Reporting",
+        "features": [
+          {
+            "name": "Client Reports",
+            "description": "One-click activity reports as PDF or email, plus Site Packages with client feedback."
+          },
+          {
+            "name": "Co-broke Sharing",
+            "description": "Share deals and contacts with agents at other firms."
+          }
+        ]
+      },
+      {
+        "name": "Map and AI",
+        "features": [
+          {
+            "name": "Parcel Map",
+            "description": "Book on one map with parcel owner of record and demographics, 40 lookups a month per agent on Individual."
+          },
+          {
+            "name": "Claude and ChatGPT",
+            "description": "Remote MCP server to query and update the pipeline from an AI assistant."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Subscription",
+      "starting_price": "$49/month",
+      "free_trial": true,
+      "free_tier": false,
+      "plans": [
+        {
+          "name": "Individual",
+          "price": "$49/month",
+          "description": "One agent seat plus 2 guest logins; 14-day free trial, card required."
+        },
+        {
+          "name": "Team",
+          "price": "$149/month",
+          "description": "5 agent seats plus 10 guest logins."
+        },
+        {
+          "name": "Company",
+          "price": "$499/month",
+          "description": "20 agent seats plus 40 guest logins, multi-office reporting and branding."
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom Quote",
+          "description": "Custom seat count, unlimited read-only guests, account manager."
+        }
+      ]
+    },
+    "pricing_model": "Subscription",
+    "is_free": false,
+    "pros": [
+      "Published monthly pricing with a 14-day trial",
+      "Built around broker workflows such as milestones, follow-ups and commissions",
+      "Works from Claude or ChatGPT through a remote MCP server",
+      "Operated by a company that says it has served brokers since 1999"
+    ],
+    "cons": [
+      "Very few independent user reviews; the Capterra and GetApp listings show no ratings",
+      "Parcel owner lookups are capped at 40 a month per agent on the Individual plan",
+      "Trial requires a card, billing starts after 14 days",
+      "Aimed at brokers; not a property management or investor tool"
+    ],
+    "company": {
+      "name": "Swifton Digital",
+      "headquarters": "Draper, Utah"
+    },
+    "integrations": [
+      "Google",
+      "Microsoft 365",
+      "Claude",
+      "ChatGPT"
+    ],
+    "api": {
+      "access": [
+        "MCP server"
+      ],
+      "docs_url": "",
+      "mcp_docs_url": "https://www.propensa.com/connect",
+      "how": "The vendor offers a remote MCP server; setup is described in its connection guide."
+    }
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/proprietio/1.webp",
+        "caption": "Proprietio homepage with a sample portfolio dashboard",
+        "source_url": "https://www.proprietio.com",
+        "captured": "2026-12-20"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-20",
+    "seo": {},
+    "logo_url": "/img/logos/proprietio.png",
+    "integrations": [],
+    "title": "Proprietio",
+    "url": "https://www.proprietio.com",
+    "domain": "proprietio.com",
+    "headline": "Property management software for residential, association and commercial portfolios in the US and Canada.",
+    "tagline": "Rent, leases, maintenance and accounting with flat plan pricing.",
+    "short_description": "Property management for US and Canadian portfolios: rent, leases, maintenance, GL accounting and owner portals, flat price per plan.",
+    "description": "Proprietio is a cloud property management platform for landlords, management companies, associations and commercial owners in the US and Canada. It covers rent collection through Stripe and offline methods, leases with built-in e-signature, maintenance requests, double-entry general ledger accounting with 1099 forms, and portals for tenants and owners. The vendor says it also offers AI features for lease drafting, bill scanning and maintenance triage, state-specific lease rules, and a connector for Claude and ChatGPT. The site lists a commercial plan group with CAM and NNN handling and a flat monthly price. Plans are priced by unit band rather than per door, up to 1,000 units, with custom pricing above that. The vendor says it was founded in 2023, opened to the public in October 2025 and runs its own buildings on the product. Reviews on third party directories are sparse.",
+    "categories": [
+      "Property Management",
+      "Accounting & Finance",
+      "AI & Automation"
+    ],
+    "primary_category": "property-management",
+    "target_audience": {
+      "roles": [
+        "Property Managers",
+        "Landlords",
+        "Property Owners",
+        "HOA Boards"
+      ],
+      "company_sizes": [
+        "Solo",
+        "Small",
+        "Mid-Market"
+      ],
+      "property_types": [
+        "Multifamily",
+        "Single-Family",
+        "Commercial",
+        "Self-Storage",
+        "HOA"
+      ]
+    },
+    "property_types": [
+      "Multifamily",
+      "Single-Family",
+      "Commercial",
+      "Self-Storage",
+      "HOA"
+    ],
+    "feature_groups": [
+      {
+        "name": "Rent and accounting",
+        "features": [
+          {
+            "name": "Rent collection",
+            "description": "Stripe card and ACH plus offline methods such as Zelle, Venmo, wire and check; the vendor says it adds no platform fee on rent."
+          },
+          {
+            "name": "General ledger",
+            "description": "Double-entry accounting with 1099 forms and, on higher plans, QuickBooks sync and bank reconciliation."
+          }
+        ]
+      },
+      {
+        "name": "Leasing and operations",
+        "features": [
+          {
+            "name": "Leases and e-signature",
+            "description": "Lease records, state-specific rules and built-in e-signature."
+          },
+          {
+            "name": "Maintenance",
+            "description": "Maintenance tracking with resident and staff mobile apps."
+          },
+          {
+            "name": "Owner portal",
+            "description": "Owner statements and portal access; seat counts vary by plan."
+          }
+        ]
+      },
+      {
+        "name": "AI and access",
+        "features": [
+          {
+            "name": "Proprietio AI",
+            "description": "The vendor describes drafted reminders, lease drafting, bill scanning and repair triage that wait for user approval."
+          },
+          {
+            "name": "Connector and API",
+            "description": "A Claude and ChatGPT connector and API access are listed from the Lite plan."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Subscription",
+      "starting_price": "Free for 1 unit on approval; paid plans from $29/month",
+      "free_trial": true,
+      "free_tier": true,
+      "plans": [
+        {
+          "name": "One",
+          "price": "$0",
+          "description": "1 unit, on approval, no credit card; web app only."
+        },
+        {
+          "name": "Lite",
+          "price": "$29/month",
+          "description": "Up to 10 units."
+        },
+        {
+          "name": "Standard",
+          "price": "$99/month",
+          "description": "Up to 50 units; a 100-unit tier is listed at $179/month."
+        },
+        {
+          "name": "Growth",
+          "price": "$279/month",
+          "description": "Up to 150 units; a 250-unit tier is listed at $429/month."
+        },
+        {
+          "name": "Growth Plus",
+          "price": "$799/month",
+          "description": "Up to 500 units."
+        },
+        {
+          "name": "Advanced",
+          "price": "$1,199/month",
+          "description": "Up to 750 units."
+        },
+        {
+          "name": "Pro",
+          "price": "$1,699/month",
+          "description": "Up to 1,000 units."
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom",
+          "description": "Above 1,000 units, priced per door by quote."
+        }
+      ]
+    },
+    "pricing_model": "Subscription",
+    "is_free": false,
+    "pros": [
+      "Published plan prices, with a free single-unit tier and a 15-day trial per the vendor",
+      "Price stays flat within a unit band instead of rising per door",
+      "Covers residential, association and commercial portfolios in one product",
+      "Full double-entry accounting and owner portals on paid plans"
+    ],
+    "cons": [
+      "Recent public launch (October 2025 per the vendor) and a thin track record",
+      "Independent reviews are sparse; directory listings show no user reviews",
+      "Stripe processing fees are charged separately, and commercial plan pricing should be confirmed on the vendor's commercial tab",
+      "Higher tiers are mainly sold through demos"
+    ],
+    "company": {
+      "name": "Square Working LLC (Proprietio)"
+    },
+    "api": {
+      "access": [
+        "REST API",
+        "MCP server"
+      ],
+      "docs_url": "",
+      "mcp_docs_url": "",
+      "how": "The pricing page lists API access and a Claude and ChatGPT connector from the Lite plan; check the vendor for details."
+    },
+    "slug": "proprietio"
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/realai/1.webp",
+        "caption": "RealAI homepage with a neighborhood income map",
+        "source_url": "https://realai.com",
+        "captured": "2026-12-20"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-20",
+    "seo": {},
+    "title": "RealAI",
+    "slug": "realai",
+    "url": "https://realai.com",
+    "domain": "realai.com",
+    "logo_url": "/img/logos/realai.png",
+    "headline": "AI agents for real estate underwriting, valuation and market analysis on a proprietary datamart.",
+    "tagline": "Underwriting and market analysis with cited data.",
+    "short_description": "AI analyst for real estate underwriting, valuation and market work, backed by a data set of US properties and rents.",
+    "description": "RealAI is an analysis platform that pairs AI agents with a proprietary datamart of US properties, rents, sales and household data. Users name a property or market, or upload documents, and the product returns underwriting, valuation and market work such as Excel models, presentations and reports. The vendor says the datamart covers more than 126 million US properties and about 20 million daily rental unit samples, and that figures are checked against it. The site is oriented toward multifamily. RealAI is also offered as a connector for Claude and ChatGPT. The company says it is a subsidiary of Fundrise, and its terms name RealAI Systems, LLC as a wholly owned subsidiary of Rise Companies Corp. A free plan and a Professional plan at $50 a month billed yearly, or $80 billed monthly, are published, with custom Enterprise pricing for teams.",
+    "categories": [
+      "Investment & Valuation",
+      "Data & Analytics",
+      "AI & Automation"
+    ],
+    "primary_category": "investment-valuation",
+    "target_audience": {
+      "roles": [
+        "Investors",
+        "Underwriters",
+        "Acquisitions Teams",
+        "Asset Managers"
+      ],
+      "company_sizes": [
+        "Solo",
+        "Small",
+        "Mid-Market",
+        "Enterprise"
+      ],
+      "property_types": [
+        "Multifamily"
+      ]
+    },
+    "property_types": [
+      "Multifamily"
+    ],
+    "feature_groups": [
+      {
+        "name": "Analysis",
+        "features": [
+          {
+            "name": "Underwriting and Valuation Agents",
+            "description": "AI agents that produce underwriting, valuation and market analysis; the Professional plan allows customizing agents."
+          },
+          {
+            "name": "Document Outputs",
+            "description": "Excel models, presentations and reports generated from chat requests."
+          },
+          {
+            "name": "Scheduled Analysis",
+            "description": "Recurring analysis runs on the Professional plan."
+          }
+        ]
+      },
+      {
+        "name": "Data",
+        "features": [
+          {
+            "name": "Proprietary Datamart",
+            "description": "Properties, rents, sales and household data that the vendor says backs each figure."
+          },
+          {
+            "name": "Interactive Map",
+            "description": "Public map for exploring multifamily properties and markets."
+          }
+        ]
+      },
+      {
+        "name": "Connections",
+        "features": [
+          {
+            "name": "Claude and ChatGPT Connector",
+            "description": "Lets users query RealAI data from Claude and ChatGPT."
+          },
+          {
+            "name": "Enterprise Connections",
+            "description": "Yardi and SharePoint connections on the Enterprise plan."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Freemium",
+      "starting_price": "Free; Professional $50/month billed annually or $80 billed monthly",
+      "free_trial": false,
+      "free_tier": true,
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0/month",
+          "description": "Chat analysis, Excel model generation, presentations, file upload and storage, and the Claude and ChatGPT connector."
+        },
+        {
+          "name": "Professional",
+          "price": "$50/month billed annually, or $80/month",
+          "description": "Higher monthly usage, customizable agents, scheduled recurring analysis and more plugin access."
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom",
+          "description": "Team-wide usage, shared custom agents, Yardi and SharePoint connections, private data warehouse and priority support."
+        }
+      ]
+    },
+    "pricing_model": "Freemium",
+    "is_free": false,
+    "pros": [
+      "Published pricing with a free plan",
+      "Backed by Fundrise, a known operator, with named leadership",
+      "Covered by independent outlets including CNBC, Bisnow and IREI",
+      "Works inside Claude and ChatGPT as well as on its own site"
+    ],
+    "cons": [
+      "Focus is multifamily and residential data; other property types are less covered",
+      "The product launched in early 2026, so its track record is short",
+      "Usage limits on the free and Professional plans are not stated in numbers",
+      "Output accuracy depends on its data coverage, so key figures should be checked"
+    ],
+    "company": {
+      "name": "RealAI Systems, LLC"
+    },
+    "integrations": [],
+    "api": {
+      "access": [
+        "MCP server",
+        "Claude and ChatGPT connector"
+      ],
+      "docs_url": "",
+      "mcp_docs_url": "",
+      "how": "The vendor offers a connector for Claude and ChatGPT and says it can connect to MCP servers; see the vendor's help center."
+    }
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/rentest/1.webp",
+        "caption": "RentEst homepage with the rent estimate form",
+        "source_url": "https://rentest.ai",
+        "captured": "2026-12-20"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-20",
+    "seo": {},
+    "title": "RentEst",
+    "slug": "rentest",
+    "url": "https://rentest.ai",
+    "domain": "rentest.ai",
+    "logo_url": "/img/logos/rentest.png",
+    "headline": "Rent estimates for US residential properties from nearby comparable rentals, with branded reports.",
+    "tagline": "Rent estimates and branded rental reports.",
+    "short_description": "Rent estimates for US residential properties by address or ZIP, using nearby rental comps, with branded reports and an API.",
+    "description": "RentEst estimates monthly rent for US residential properties, including single-family, condo, townhome and small multifamily units, from an address or ZIP code. The user picks property type, bedrooms and bathrooms and sees the estimate with the comparable rentals behind it. Paid plans add reports carrying the user's own branding, comparables filtering and export, and API credits for programmatic access to rent data. The vendor also offers a lead-generation report button for property managers to place on a website or in email, city and ZIP rent pages, and simple investor calculators such as cap rate and the 1 percent rule. The vendor claims about 8.1 million rental properties processed and a 6.2 percent mean estimate error; neither figure has been independently checked.",
+    "categories": [
+      "Investment & Valuation",
+      "Property Management"
+    ],
+    "primary_category": "investment-valuation",
+    "target_audience": {
+      "roles": [
+        "Property Managers",
+        "Real Estate Investors",
+        "Agents",
+        "Analysts"
+      ],
+      "company_sizes": [
+        "Solo",
+        "Small",
+        "Mid-Market"
+      ],
+      "property_types": [
+        "Single-Family",
+        "Multifamily",
+        "Condo",
+        "Townhome"
+      ]
+    },
+    "property_types": [
+      "Single-Family",
+      "Multifamily",
+      "Condo",
+      "Townhome"
+    ],
+    "feature_groups": [
+      {
+        "name": "Estimates",
+        "features": [
+          {
+            "name": "Rent estimate",
+            "description": "Estimate by address or ZIP with bedroom, bathroom and property type filters."
+          },
+          {
+            "name": "Comparables",
+            "description": "Nearby rentals behind each estimate; filtering and export on paid plans."
+          }
+        ]
+      },
+      {
+        "name": "Reports and API",
+        "features": [
+          {
+            "name": "Branded reports",
+            "description": "Client-ready rent reports with the user's branding on paid plans."
+          },
+          {
+            "name": "Lead-generation report",
+            "description": "A free rental analysis button for a website or email that delivers a branded report."
+          },
+          {
+            "name": "API credits",
+            "description": "Programmatic access to rent data, with top-up packs."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Freemium",
+      "starting_price": "Free; Pro $144/year",
+      "free_trial": true,
+      "free_tier": true,
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "description": "10 comparables, no branded reports, no comparables filtering or export, 100 one-time API credits."
+        },
+        {
+          "name": "Pro",
+          "price": "$144/year (shown as $12/month, billed annually)",
+          "description": "500 branded reports, unlimited comparables, filtering and export, 500 API credits a month."
+        },
+        {
+          "name": "Scale",
+          "price": "$499/year (shown as $42/month, billed annually)",
+          "description": "Unlimited branded reports and team members, 1,500 API credits a month."
+        },
+        {
+          "name": "API credit top-ups",
+          "price": "$29 to $999 one time",
+          "description": "1,000 credits for $29, 5,000 for $99, 100,000 for $999; custom enterprise bundles."
+        }
+      ]
+    },
+    "pricing_model": "Freemium",
+    "is_free": false,
+    "pros": [
+      "Free tier and published prices, with a free trial on paid plans",
+      "Shows the comparable rentals behind each estimate",
+      "Flat team pricing on the Scale plan with unlimited members",
+      "API credits and top-up packs are priced openly"
+    ],
+    "cons": [
+      "Residential only, so commercial and large multifamily owners will not get what they need",
+      "Accuracy and volume figures are the vendor's own claims",
+      "The site does not name the company or people behind it",
+      "Listed on Capterra and G2, but no user reviews turned up"
+    ],
+    "company": {
+      "name": "RentEst"
+    },
+    "integrations": [],
+    "api": {
+      "access": [
+        "API credits"
+      ],
+      "docs_url": "",
+      "mcp_docs_url": "",
+      "how": "Programmatic access is paid with API credits included in plans; documentation was not reviewed."
+    }
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/rentsera/1.webp",
+        "caption": "Rentsera homepage with a sample operations dashboard",
+        "source_url": "https://rentsera.com",
+        "captured": "2026-12-20"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-20",
+    "seo": {},
+    "logo_url": "/img/logos/rentsera.png",
+    "integrations": [],
+    "title": "Rentsera",
+    "url": "https://rentsera.com",
+    "domain": "rentsera.com",
+    "headline": "Property management software for Canadian landlords and property managers, priced in CAD.",
+    "tagline": "Rent, leases, maintenance and accounting in one workspace.",
+    "short_description": "Canadian property management software: PAD and card rent collection, leases, maintenance, trust accounting and an AI assistant, in CAD.",
+    "description": "Rentsera is property management software built for landlords and property managers in Canada. It handles rent collection by pre-authorized debit or card, online rental applications, lease creation and e-signature, maintenance work orders with a vendor portal, and tenant and owner portals. Accounting covers trust accounts, owner statements, bank reconciliation and reports. An optional AI assistant prepares drafts that the user approves. The vendor lists residential, multifamily, single-family and commercial portfolios, and says it covers GST, HST, PST and QST and Ontario and BC lease forms. Several items, including tenant screening, some payment features and certain AI agents, are marked as coming soon. Every plan includes 10 units, with a per-unit charge above that, and every plan starts with a 14-day trial. The company behind it is Rentsera Inc.",
+    "categories": [
+      "Property Management",
+      "Accounting & Finance",
+      "AI & Automation"
+    ],
+    "primary_category": "property-management",
+    "target_audience": {
+      "roles": [
+        "Landlords",
+        "Property Managers",
+        "Property Owners"
+      ],
+      "company_sizes": [
+        "Solo",
+        "Small",
+        "Mid-Market"
+      ],
+      "property_types": [
+        "Multifamily",
+        "Single-Family",
+        "Commercial",
+        "Mixed-Use"
+      ]
+    },
+    "property_types": [
+      "Multifamily",
+      "Single-Family",
+      "Commercial",
+      "Mixed-Use"
+    ],
+    "feature_groups": [
+      {
+        "name": "Payments and accounting",
+        "features": [
+          {
+            "name": "Rent collection",
+            "description": "Pre-authorized debit and card payments, AutoPay and pay links."
+          },
+          {
+            "name": "Accounting",
+            "description": "Trust accounts, owner statements, bank reconciliation and financial reports in CAD."
+          }
+        ]
+      },
+      {
+        "name": "Leasing and operations",
+        "features": [
+          {
+            "name": "Applications and e-signature",
+            "description": "Online rental applications and lease signing, with Ontario and BC lease forms."
+          },
+          {
+            "name": "Maintenance",
+            "description": "Work orders and a vendor portal."
+          },
+          {
+            "name": "Portals",
+            "description": "Tenant portal on all plans; owner portal on Pro and Premium."
+          }
+        ]
+      },
+      {
+        "name": "AI assistant",
+        "features": [
+          {
+            "name": "AI Assistant",
+            "description": "Prepares drafts and records for the user to approve; offered as an add-on on higher plans per the pricing page."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Subscription",
+      "starting_price": "From CA$71.20/month billed yearly (CA$89 monthly) with 10 units included",
+      "free_trial": true,
+      "free_tier": false,
+      "plans": [
+        {
+          "name": "Starter",
+          "price": "CA$71.20/month billed yearly",
+          "description": "10 units included, then CA$1.92 per unit on yearly billing; prices before tax."
+        },
+        {
+          "name": "Pro",
+          "price": "CA$151.20/month billed yearly",
+          "description": "10 units included, then CA$3.04 per unit on yearly billing; adds workflows and owner portal."
+        },
+        {
+          "name": "Premium",
+          "price": "CA$215.20/month billed yearly",
+          "description": "10 units included, then CA$4.16 per unit on yearly billing; adds unlimited users and e-signature requests."
+        }
+      ]
+    },
+    "pricing_model": "Subscription",
+    "is_free": false,
+    "pros": [
+      "Published CAD pricing with 10 units in every base price",
+      "Built around Canadian rules: PAD payments, sales taxes and provincial leases",
+      "Each tier states what an extra unit costs",
+      "14-day trial on every plan"
+    ],
+    "cons": [
+      "No independent reviews or press found; the site's claim of 20+ reviews could not be verified",
+      "Several features are marked coming soon, including screening and some AI agents",
+      "Mainly residential in focus; commercial support is listed but less detailed",
+      "Canada only"
+    ],
+    "company": {
+      "name": "Rentsera Inc"
+    },
+    "api": {
+      "access": [],
+      "docs_url": "",
+      "mcp_docs_url": "",
+      "how": ""
+    },
+    "slug": "rentsera"
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/retrolux/1.webp",
+        "caption": "Retrolux homepage describing audits, estimates and proposals",
+        "source_url": "https://www.retrolux.com",
+        "captured": "2026-12-20"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-20",
+    "seo": {},
+    "title": "Retrolux",
+    "slug": "retrolux",
+    "url": "https://www.retrolux.com",
+    "domain": "retrolux.com",
+    "logo_url": "/img/logos/retrolux.png",
+    "headline": "Lighting audits, estimates and proposals for retrofit contractors and ESCOs.",
+    "tagline": "From field audit to branded proposal.",
+    "short_description": "Lighting retrofit software for field audits, replacement product selection, cost and savings estimates, and branded proposals.",
+    "description": "Retrolux is cloud software for lighting retrofit contractors, energy service companies and turnkey providers. The vendor says the product began in 2012 and works online or offline. Users record fixtures, photos and schedules in a mobile audit, choose replacement products from manufacturer catalogs, compare costs, energy savings and rebate estimates, and produce branded proposals with cash flow and payback. It is relevant to building owners and operators mainly through the contractors who use it for retrofit work. Plans are published and priced by the number of new projects started each month, with unlimited users on every plan. The Retrolux business and its customer subscriptions moved from Retrolux, Inc. to 1333701 BC Ltd. in 2026, and the vendor has posted a statement that it is not shutting down.",
+    "categories": [
+      "Energy & Sustainability",
+      "Construction & Development"
+    ],
+    "primary_category": "energy-sustainability",
+    "target_audience": {
+      "roles": [
+        "Lighting Contractors",
+        "ESCOs",
+        "Turnkey Providers",
+        "Energy Managers"
+      ],
+      "company_sizes": [
+        "Small",
+        "Mid-Market"
+      ],
+      "property_types": [
+        "Commercial",
+        "Industrial",
+        "Retail",
+        "Office"
+      ]
+    },
+    "property_types": [
+      "Commercial",
+      "Industrial",
+      "Retail",
+      "Office"
+    ],
+    "feature_groups": [
+      {
+        "name": "Audit",
+        "features": [
+          {
+            "name": "Mobile Lighting Audit",
+            "description": "Fixture counts, photos, schedules and floor-plan pins, usable offline."
+          }
+        ]
+      },
+      {
+        "name": "Design and Estimating",
+        "features": [
+          {
+            "name": "Product Selection",
+            "description": "Replacement options built from manufacturer catalogs, with cost, savings and rebate comparison."
+          }
+        ]
+      },
+      {
+        "name": "Proposals",
+        "features": [
+          {
+            "name": "Branded Proposals",
+            "description": "Proposals with costs, rebates, cash flow and payback from project data."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Subscription",
+      "starting_price": "$199/month (Starter)",
+      "free_trial": false,
+      "free_tier": false,
+      "plans": [
+        {
+          "name": "Starter",
+          "price": "$199/month",
+          "description": "5 new projects a month; $166/month billed annually."
+        },
+        {
+          "name": "Growth",
+          "price": "$399/month",
+          "description": "15 new projects a month; $333/month billed annually."
+        },
+        {
+          "name": "Scale",
+          "price": "$799/month",
+          "description": "50 new projects a month; $666/month billed annually."
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom",
+          "description": "More than 50 projects a month or several locations; scoped per organization."
+        }
+      ]
+    },
+    "pricing_model": "Subscription",
+    "is_free": false,
+    "pros": [
+      "Published pricing with unlimited users on every plan",
+      "Offline-capable mobile audit app",
+      "Manufacturer catalogs, rebates and branded proposals in one project",
+      "Trade press coverage of partnerships going back several years"
+    ],
+    "cons": [
+      "Serves lighting contractors and ESCOs, so building owners reach it only through their contractors",
+      "Pricing rises with the number of new projects started",
+      "Business moved to a new legal entity in 2026 and the vendor has had to publish a statement that it is not shutting down",
+      "Press coverage found is mostly vendor partnership announcements"
+    ],
+    "company": {
+      "name": "1333701 BC Ltd. (doing business as Retrolux)"
+    },
+    "integrations": [],
+    "api": {
+      "access": [
+        "MCP server"
+      ],
+      "docs_url": "",
+      "mcp_docs_url": "",
+      "how": "The site lists an AI assistants (MCP) page; details not checked."
+    }
+  },
+  {
+    "screenshots": [
+      {
+        "src": "/img/screenshots/ziplytica/1.webp",
+        "caption": "Ziplytica homepage with a sample list of leads for one ZIP",
+        "source_url": "https://www.ziplytica.com",
+        "captured": "2026-12-20"
+      }
+    ],
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-20",
+    "seo": {},
+    "title": "Ziplytica",
+    "slug": "ziplytica",
+    "url": "https://www.ziplytica.com",
+    "domain": "ziplytica.com",
+    "logo_url": "/img/logos/ziplytica.png",
+    "headline": "ZIP-code territories with building-permit and distress leads for brokerages.",
+    "tagline": "Own the Zip.",
+    "short_description": "Territory subscriptions that give brokerages building-permit and distress leads by ZIP, with owner lookup and direct mail.",
+    "description": "Ziplytica sells ZIP code territory seats to real estate brokerages, investors and wholesalers. A seat gives access to daily building-permit filings in covered metros and to Firston Sight, the vendor's distress lead feed covering vacant, tired-landlord and bank-owned properties. Users claim leads, look up owners, run Instant Trace to match owners on an uploaded address list, and send postcards or handwritten letters from a web and mobile workspace called Command Center. Seats come as Shared, Premier or Exclusive, which limits how many firms hold a ZIP. A monthly credit balance pays for lookups and mail. The vendor says permit leads exist only in specific markets and that Firston Sight is not available in New York City's five boroughs. A free ZIP Snapshot is offered.",
+    "categories": [
+      "Broker Tools",
+      "Data & Analytics",
+      "CRM & Marketing"
+    ],
+    "primary_category": "broker-tools",
+    "target_audience": {
+      "roles": [
+        "Brokers",
+        "Investors",
+        "Wholesalers",
+        "Acquisition Teams"
+      ],
+      "company_sizes": [
+        "Solo",
+        "Small",
+        "Mid-Market"
+      ],
+      "property_types": [
+        "Residential",
+        "Commercial",
+        "Multifamily"
+      ]
+    },
+    "property_types": [
+      "Residential",
+      "Commercial",
+      "Multifamily"
+    ],
+    "feature_groups": [
+      {
+        "name": "Leads",
+        "features": [
+          {
+            "name": "Building-permit leads",
+            "description": "Commercial and residential permit filings by ZIP in the metros the vendor covers."
+          },
+          {
+            "name": "Firston Sight",
+            "description": "Distress leads for vacant, tired-landlord and bank-owned properties, with owner contacts where allowed."
+          },
+          {
+            "name": "Priority lead",
+            "description": "Flags a property that has both a permit and a distress signal."
+          }
+        ]
+      },
+      {
+        "name": "Outreach",
+        "features": [
+          {
+            "name": "Owner lookup and Instant Trace",
+            "description": "Looks up owners, including behind LLCs, and matches owners on an uploaded list."
+          },
+          {
+            "name": "Direct mail",
+            "description": "Postcards and handwritten letters sent from Command Center, paid in credits."
+          },
+          {
+            "name": "Command Center",
+            "description": "Browser and mobile workspace for claiming and working leads."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Subscription",
+      "starting_price": "Firston Sight from $79/month per ZIP; permit territories from $199/month per ZIP",
+      "free_trial": false,
+      "free_tier": true,
+      "plans": [
+        {
+          "name": "Permit territory, Shared",
+          "price": "From $199/month",
+          "description": "Up to 6 firms per ZIP; building permits plus Firston Sight; 80 credits a month. Price can rise as seats fill."
+        },
+        {
+          "name": "Permit territory, Premier",
+          "price": "From $399/month",
+          "description": "Up to 3 firms per ZIP; 180 credits a month; adds Priority lead."
+        },
+        {
+          "name": "Permit territory, Exclusive",
+          "price": "From $1,299/month",
+          "description": "One firm per ZIP; 300 credits a month."
+        },
+        {
+          "name": "Firston Sight only, Shared",
+          "price": "From $79/month",
+          "description": "No permit feed; 40 credits a month."
+        },
+        {
+          "name": "Firston Sight only, Premier",
+          "price": "From $149/month",
+          "description": "100 credits a month."
+        },
+        {
+          "name": "Firston Sight only, Exclusive",
+          "price": "From $299/month",
+          "description": "200 credits a month."
+        }
+      ]
+    },
+    "pricing_model": "Subscription",
+    "is_free": false,
+    "pros": [
+      "Plan prices and credit costs are published, month to month with no setup fee",
+      "Combines permit and distress signals with owner lookup and mailing in one workspace",
+      "Founder is named and the company publishes terms and a privacy policy",
+      "Free ZIP Snapshot lets a firm look before buying"
+    ],
+    "cons": [
+      "New product: the domain was registered in March 2026 and the track record is thin",
+      "Only a vendor-fed software directory listing was found as outside coverage, with no reviews",
+      "Permit leads are limited to about a dozen listed metros, and Firston Sight is unavailable in New York City's five boroughs",
+      "Seat prices can rise as a ZIP fills, so the listed price is a floor",
+      "Residential flipper and wholesaler use is a large part of the pitch, so fit for commercial brokers is partial"
+    ],
+    "company": {
+      "name": "Ziplytica, Inc.",
+      "headquarters": "Boston, Massachusetts"
+    },
+    "integrations": [],
+    "api": {
+      "access": [],
+      "docs_url": "",
+      "mcp_docs_url": "",
+      "how": "No public API stated."
+    }
   }
 ]

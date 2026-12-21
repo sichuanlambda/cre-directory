@@ -1,0 +1,17 @@
+{
+  "tool_name": "YiluAPI (一路API)",
+  "website": "https://yiluapi.top",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "AI & Automation",
+  "description": "General-purpose GPT API gateway for developers with OpenAI-compatible access to GPT models.",
+  "pricing": "Paid, Alipay top-up min ¥10, ¥1=$1 credit, GPT-Pro 0.16x, invoicing available, unused balance refundable.",
+  "submitter_name": "",
+  "relationship": "",
+  "notes": "YiluAPI is a paid, general-purpose GPT API gateway for developers (not CRE-specific), offering OpenAI-compatible access (https://yiluapi.top/v1) to GPT models including gpt-5.6-sol, gpt-6.2-astra, gpt-6.2-sol, gpt-6.1-sol, gpt-6-sol, gpt-6-astra, codex-auto-review. Developers building AI/automation tools, including CRE workflows, can integrate via API. Pricing: Paid, Alipay top-up min ¥10, ¥1=$1 credit, GPT-Pro 0.16x, invoicing available, unused balance refundable. Founded June 2026, China. Contact: q, 1431241702@qq.com.",
+  "screenshot_urls": "",
+  "submitted_at": "2026-12-15T01:32:06.608Z",
+  "source": "web-form",
+  "status": "rejected",
+  "rejected_reason": "Not commercial real estate software.",
+  "processed_at": "2026-12-20"
+}

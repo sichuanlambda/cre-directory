@@ -1,0 +1,17 @@
+{
+  "tool_name": "Concrete Price Calculator",
+  "website": "https://concretepricecalculator.com/",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "Construction & Development",
+  "description": "A free, lightweight concrete calculator that estimates concrete volume, bags, and installed cost for slabs, driveways, foundations, and patios.",
+  "pricing": "Free to use; no signup required. The calculator runs in the browser.",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "Submitted on behalf of the site owner for editorial consideration. Concrete Price Calculator is an independent, lightweight concrete quantity and cost calculator for U.S. projects. Visitors enter slab dimensions, thickness, waste factor, and a U.S. metro to see estimated cubic yards, 80 lb bags, and an installed cost range. Separate calculators cover driveways, foundations, patios, bags, and cost per yard. It is a focused estimating tool rather than a full commercial real estate or construction management suite; results are planning estimates, not supplier or contractor quotes. Listing is at the editors' discretion.",
+  "screenshot_urls": "",
+  "submitted_at": "2026-12-17T15:45:15.835Z",
+  "source": "web-form",
+  "status": "rejected",
+  "rejected_reason": "Single free homeowner calculator with no company named; domain registered 2026-10-04.",
+  "processed_at": "2026-12-20"
+}

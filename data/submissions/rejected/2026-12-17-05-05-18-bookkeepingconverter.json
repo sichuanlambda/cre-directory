@@ -1,0 +1,17 @@
+{
+  "tool_name": "BookkeepingConverter",
+  "website": "https://bookkeepingconverter.com/",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "Accounting & Finance",
+  "description": "Privacy-First Bank Statement PDF to Excel, QBO & Xero",
+  "pricing": "Freemium ($0 free tier available)",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "Convert PDF bank statements to Excel, CSV, QuickBooks QBO/IIF, Xero, DATEV & Tally XML 100% locally in your browser with mathematical balance verification.",
+  "screenshot_urls": "",
+  "submitted_at": "2026-12-17T05:05:18.028Z",
+  "source": "web-form",
+  "status": "rejected",
+  "rejected_reason": "General bank statement converter, not real estate software; domain registered 2026-12-11.",
+  "processed_at": "2026-12-20"
+}
