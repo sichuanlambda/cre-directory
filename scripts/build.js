@@ -51,6 +51,20 @@ const photoLd = ph => ({ "@context": "https://schema.org", "@type": "ImageObject
   "copyrightNotice": ph.photographer, "license": "https://unsplash.com/license", "acquireLicensePage": ph.photo_url });
 const photoPreload = ph => `<link rel="preload" as="image" href="${ph.src_small}" media="(max-width: 800px)" fetchpriority="high">
   <link rel="preload" as="image" href="${ph.src}" media="(min-width: 801px)" fetchpriority="high">`;
+// Pixel size of a local WebP or PNG, or null.
+function imageSize(src) {
+  const f = path.join(ROOT, String(src));
+  if (!String(src).startsWith('/img/') || !fs.existsSync(f)) return null;
+  const b = fs.readFileSync(f);
+  if (b.length < 30) return null;
+  if (b.toString('latin1', 1, 4) === 'PNG') return { w: b.readUInt32BE(16), h: b.readUInt32BE(20) };
+  if (b.toString('latin1', 8, 12) !== 'WEBP') return null;
+  const kind = b.toString('latin1', 12, 16);
+  if (kind === 'VP8X') return { w: b.readUIntLE(24, 3) + 1, h: b.readUIntLE(27, 3) + 1 };
+  if (kind === 'VP8L') { const n = b.readUInt32LE(21); return { w: (n & 0x3fff) + 1, h: ((n >> 14) & 0x3fff) + 1 }; }
+  return kind === 'VP8 ' ? { w: b.readUInt16LE(26) & 0x3fff, h: b.readUInt16LE(28) & 0x3fff } : null;
+}
+
 function socialMeta({ title, description, canonical, ogType = 'website', og }) {
   const o = og || DEFAULT_OG;
   return `<meta property="og:title" content="${esc(title)}">
@@ -883,9 +897,11 @@ function renderProductPage(product) {
   // Screenshots: captured from the vendor's public site by scripts/screenshot.js (see docs/SCREENSHOTS.md).
   const shots = (product.screenshots || []).map(s => typeof s === 'string' ? { src: s } : s).filter(s => s && s.src);
   const shotHost = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+  // Phone screenshots are tall and narrow: show them at their own size instead of stretching them to the gallery width.
+  const portrait = s => { const d = imageSize(s.src); return d && d.h > d.w ? d : null; };
   const screenshotsHTML = shots.length ? `<div class="screenshot-gallery" id="sec-screenshots">
         <h2>${esc(product.title)} Screenshots</h2>
-        <div class="screenshot-scroll">${shots.map((s, i) => `<figure class="screenshot-figure"><a href="${esc(s.src)}" target="_blank" rel="noopener"><img src="${esc(s.src)}" alt="${esc(s.alt || s.caption || `${product.title} screenshot ${i + 1}`)}" width="1280" height="800" loading="lazy"></a>${s.caption ? `<figcaption>${esc(s.caption)}</figcaption>` : ''}</figure>`).join('')}</div>
+        <div class="screenshot-scroll">${shots.map((s, i) => `<figure class="screenshot-figure${portrait(s) ? ' is-phone' : ''}"><a href="${esc(s.src)}" target="_blank" rel="noopener"><img src="${esc(s.src)}" alt="${esc(s.alt || s.caption || `${product.title} screenshot ${i + 1}`)}" width="${portrait(s)?.w || 1280}" height="${portrait(s)?.h || 800}" loading="lazy"></a>${s.caption ? `<figcaption>${esc(s.caption)}</figcaption>` : ''}</figure>`).join('')}</div>
         <p class="screenshot-credit">Images from ${esc(shotHost(shots[0].source_url || product.url) || product.title)}${shots[0].captured ? `, captured ${fmtDate(shots[0].captured)}` : ''}.</p>
       </div>` : '';
 

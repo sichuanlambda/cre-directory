@@ -72205,7 +72205,14 @@
     "logo_url": "/img/logos/fifth-dimension.png"
   },
   {
-    "screenshots": [],
+    "screenshots": [
+      {
+        "src": "/img/screenshots/goaccess/v-663e78a7-1.webp",
+        "caption": "A resident can share a single-use QR pass with a visitor for the authorized date.",
+        "source_url": "https://www.goaccess.com",
+        "captured": "2026-12-21"
+      }
+    ],
     "video_url": null,
     "rating": null,
     "review_count": 0,
@@ -72222,7 +72229,7 @@
     "slug": "goaccess",
     "url": "https://www.goaccess.com",
     "domain": "goaccess.com",
-    "logo_url": "/img/logos/goaccess.png",
+    "logo_url": "/img/logos/goaccess-d406866e.webp",
     "headline": "Visitor management and gate access control for HOAs and gated communities.",
     "tagline": "Guest passes and gate check-in for HOAs.",
     "short_description": "Guest passes, gatehouse check-in, license plate recognition and access reports for HOAs and gated communities, sold by custom quote.",
