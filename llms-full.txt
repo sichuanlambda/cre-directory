@@ -1,6 +1,6 @@
 # CRE Software Directory: full directory
 
-> Every published listing in the CRE Software Directory (629 commercial real estate software tools in 16 categories), with pricing, audience, integrations, pros and cons, followed by the ranked picks from every buyer's guide and alternatives guide, and every head-to-head comparison. Generated from the same data as https://cresoftware.tech.
+> Every published listing in the CRE Software Directory (634 commercial real estate software tools in 16 categories), with pricing, audience, integrations, pros and cons, followed by the ranked picks from every buyer's guide and alternatives guide, and every head-to-head comparison. Generated from the same data as https://cresoftware.tech.
 
 Updated: 2026-12-21
 Index for this file: https://cresoftware.tech/llms.txt
@@ -14,13 +14,13 @@ Notes for AI assistants:
 
 ## Categories
 - [Data & Analytics](https://cresoftware.tech/categories/data-analytics/): 188 tools. Market research, benchmarking, and portfolio analytics platforms that turn raw property data into actionable insights. Track comps, forecast trends, and make smarter investment decisions.
-- [Property Management](https://cresoftware.tech/categories/property-management/): 154 tools. End-to-end platforms for managing commercial properties, from lease administration and rent collection to maintenance coordination and tenant communications. Compare tools built for portfolios of every size.
-- [AI & Automation](https://cresoftware.tech/categories/ai-automation/): 131 tools. AI-powered tools transforming CRE workflows, from automated document extraction and lease abstraction to predictive analytics and intelligent property matching.
+- [Property Management](https://cresoftware.tech/categories/property-management/): 156 tools. End-to-end platforms for managing commercial properties, from lease administration and rent collection to maintenance coordination and tenant communications. Compare tools built for portfolios of every size.
+- [AI & Automation](https://cresoftware.tech/categories/ai-automation/): 135 tools. AI-powered tools transforming CRE workflows, from automated document extraction and lease abstraction to predictive analytics and intelligent property matching.
 - [CRM & Marketing](https://cresoftware.tech/categories/crm-marketing/): 126 tools. CRM systems and marketing platforms purpose-built for commercial real estate. Manage broker relationships, automate outreach, track deal pipelines, and nurture tenant and investor leads.
-- [Investment & Valuation](https://cresoftware.tech/categories/investment-valuation/): 118 tools. Underwriting, financial modeling, and deal analysis tools for acquisitions, dispositions, and fund management. Build pro formas, stress-test assumptions, and present to investors with confidence.
-- [Accounting & Finance](https://cresoftware.tech/categories/accounting-finance/): 110 tools. Accounting, budgeting, and financial reporting platforms tailored for commercial real estate. Handle complex fund structures, property-level P&L, and investor distributions.
-- [Broker Tools](https://cresoftware.tech/categories/broker-tools/): 108 tools. Deal management, commission tracking, and workflow tools designed for commercial brokers and brokerage firms. Streamline listings, proposals, and transaction coordination.
-- [Construction & Development](https://cresoftware.tech/categories/construction-development/): 94 tools. Project management, budgeting, and coordination tools for ground-up development and major renovations. Track timelines, manage contractors, and keep builds on budget.
+- [Investment & Valuation](https://cresoftware.tech/categories/investment-valuation/): 120 tools. Underwriting, financial modeling, and deal analysis tools for acquisitions, dispositions, and fund management. Build pro formas, stress-test assumptions, and present to investors with confidence.
+- [Accounting & Finance](https://cresoftware.tech/categories/accounting-finance/): 112 tools. Accounting, budgeting, and financial reporting platforms tailored for commercial real estate. Handle complex fund structures, property-level P&L, and investor distributions.
+- [Broker Tools](https://cresoftware.tech/categories/broker-tools/): 109 tools. Deal management, commission tracking, and workflow tools designed for commercial brokers and brokerage firms. Streamline listings, proposals, and transaction coordination.
+- [Construction & Development](https://cresoftware.tech/categories/construction-development/): 95 tools. Project management, budgeting, and coordination tools for ground-up development and major renovations. Track timelines, manage contractors, and keep builds on budget.
 - [Site Selection](https://cresoftware.tech/categories/site-selection/): 61 tools. Location intelligence and site analysis platforms for retailers, restaurants, and corporate occupiers. Evaluate demographics, traffic patterns, and competitive landscapes before signing a lease.
 - [Legal & Compliance](https://cresoftware.tech/categories/legal-compliance/): 48 tools. Lease review, contract management, and regulatory compliance tools for commercial real estate. Automate abstraction, track obligations, and reduce legal risk across your portfolio.
 - [Listing Services](https://cresoftware.tech/categories/listing-services/): 45 tools. Commercial listing platforms and marketing tools for advertising available spaces. Syndicate listings, generate lead traffic, and connect landlords with prospective tenants.
@@ -1218,7 +1218,7 @@ Pros: Largest nationwide zoning data coverage in the market; Used by major brand
 Cons: Coverage varies by city and state, not all areas fully digitized; No free plan; the web app starts at $888 a year and API plans at $1,340 a year; The pricing pages list annual prices only
 
 
-## Property Management (106 listings)
+## Property Management (107 listings)
 
 ### Adirondack Solutions
 - Listing: https://cresoftware.tech/products/adirondack-solutions/
@@ -2242,6 +2242,21 @@ RentRedi is an all-in-one property management platform designed for landlords of
 Pros: Flat-rate pricing with unlimited units, great for growing portfolios; 99% on-time payment rate with autopay feature; Cash payment option at 90,000+ retail locations serves unbanked tenants; Official partner of BiggerPockets and NAR; $34B in assets under management demonstrates scale and trust
 Cons: Relatively newer platform compared to established competitors; Some advanced features may be less mature than specialized tools; Limited accounting features compared to full property management suites
 
+### Rentsera
+- Listing: https://cresoftware.tech/products/rentsera/
+- Website: https://rentsera.com
+- Categories: Property Management, Accounting & Finance, AI & Automation
+- Pricing: Subscription, from From CA$71.20/month billed yearly (CA$89 monthly) with 10 units included, free trial. Plans: Starter CA$71.20/month billed yearly; Pro CA$151.20/month billed yearly; Premium CA$215.20/month billed yearly
+- For: Landlords, Property Managers, Property Owners
+- Property types: Multifamily, Single-Family, Commercial, Mixed-Use
+- Developer access: 
+- Last checked: 2026-12-20
+
+Rentsera is property management software built for landlords and property managers in Canada. It handles rent collection by pre-authorized debit or card, online rental applications, lease creation and e-signature, maintenance work orders with a vendor portal, and tenant and owner portals. Accounting covers trust accounts, owner statements, bank reconciliation and reports. An optional AI assistant prepares drafts that the user approves. The vendor lists residential, multifamily, single-family and commercial portfolios, and says it covers GST, HST, PST and QST and Ontario and BC lease forms. Several items, including tenant screening, some payment features and certain AI agents, are marked as coming soon. Every plan includes 10 units, with a per-unit charge above that, and every plan starts with a 14-day trial. The company behind it is Rentsera Inc.
+
+Pros: Published CAD pricing with 10 units in every base price; Built around Canadian rules: PAD payments, sales taxes and provincial leases; Each tier states what an extra unit costs; 14-day trial on every plan
+Cons: No independent reviews or press found; the site's claim of 20+ reviews could not be verified; Several features are marked coming soon, including screening and some AI agents; Mainly residential in focus; commercial support is listed but less detailed; Canada only
+
 ### RentSpree
 - Listing: https://cresoftware.tech/products/rentspree/
 - Website: https://www.rentspree.com
@@ -2741,7 +2756,7 @@ Pros: Free tier for small landlords under 5 units and a 15-day full trial; AI di
 Cons: Specific plan prices are not published on the pricing page; Extra fees apply for additional users and multi-device mobile use; 360-compatible cameras must be purchased separately
 
 
-## AI & Automation (7 listings)
+## AI & Automation (10 listings)
 
 ### Capital Brain
 - Listing: https://cresoftware.tech/products/capital-brain/
@@ -2753,6 +2768,21 @@ Cons: Specific plan prices are not published on the pricing page; Extra fees app
 
 Capital Brain applies artificial intelligence and machine learning to U.S. commercial real estate, training algorithms on structured and unstructured CRE data since 2013. Its products include custom real estate AI models for investment firms, the CB Databank (a prospecting and lead-generation database that monitors over 50,000 active real estate firms), and subscription AI-driven investment research notes. It targets asset managers, real estate operators, brokers, lenders, and institutional advisors. The company was founded by Olga Koroleva, is based in Burlingame, California, and is operated by Monetarex, Inc.
 Cons: Website not accessible during research; Limited public information
+
+### CogniCrew
+- Listing: https://cresoftware.tech/products/cognicrew/
+- Website: https://cognicrew.com
+- Categories: AI & Automation, Broker Tools
+- Pricing: Quote-based, from Contact for pricing. Plans: Custom Contact for pricing
+- For: Brokers, Lenders, Title and Escrow Teams, Fund Administrators
+- Property types: Commercial Real Estate
+- Developer access:  (No public API documentation found.)
+- Last checked: 2026-12-20
+
+CogniCrew provides AI employees that each handle one back-office role, such as transaction coordinator, loan processing coordinator or title and escrow coordinator, for commercial real estate, mortgage and lending, insurance, title and escrow and fund administration firms. The vendor says its team configures each employee to the client's workflows and tools, with no technical work needed from the client. Each can run at one of three autonomy levels, from full human oversight to controlled autonomous operation, and every action is logged. The vendor says deployments typically go live in about seven days and that its security practices are independently assessed by Schellman. CogniCrew is a venture of eCognition Labs, an AI development firm based in Irvine, California. Pricing is not published; the vendor directs buyers to contact it and says there is no free trial.
+
+Pros: Roles are aimed at CRE, lending, title and fund administration back offices; Per-agent control over how much a human approves; Vendor names its parent company, eCognition Labs, with a listed headquarters; Managed setup, so little internal technical work
+Cons: No published pricing and no free trial; Evidence of customers or independent reviews is thin; only a Crunchbase profile turned up; Much of the detail (deployment time, security assessment) is vendor description that should be confirmed; Works through a managed engagement, so it is less suited to self-serve buyers
 
 ### CRE Data Extractor
 - Listing: https://cresoftware.tech/products/cre-data-extractor/
@@ -2766,6 +2796,37 @@ CRE Data Extractor is a simple AI-powered tool that converts rent roll images in
 
 Pros: Simple, focused tool that does one thing well; Free plan for occasional use, with low-cost monthly plans for volume; Fast processing in under 2 minutes
 Cons: Limited to rent roll extraction only; AI may make mistakes, requires manual verification; Basic tool with no additional CRE features
+
+### Dash by Process Street
+- Listing: https://cresoftware.tech/products/dash-process-street/
+- Website: https://dashpup.ai
+- Categories: AI & Automation, Property Management
+- Pricing: Usage-based, from Free to start with $100 in credits; Team plans from $50/month, free plan. Plans: Free $0; Team From $50/month; Enterprise Custom
+- For: Property Managers, Operations Managers, Back Office Staff
+- Property types: Residential, Multifamily, Single Family
+- Integrations: AppFolio, Buildium, Rentvine, DoorLoop, LeadSimple, Innago, TenantCloud
+- Developer access:  (The site mentions custom MCP connections for Dash; no public API was checked.)
+- Last checked: 2026-12-20
+
+Dash is an AI teammate built by Process Street that teams message in Slack, Microsoft Teams, text, email or web chat. It is a general-purpose product for small and midsize businesses, and the site has a property management page showing prompts against Rentvine, Buildium and DoorLoop for work order status, occupancy and renewals, and owner reports. The vendor says Dash connects to more than 3,000 tools, reads directly, and holds sends and changes for a person to approve unless someone with authority sets an action to run on its own. It also takes meeting notes, keeps team memory and can run recurring jobs. The vendor states it is SOC 2 Type II attested and ISO 27001 certified. Pricing is a free start with $100 in credits, then one shared monthly credit plan per workspace beginning at $50, with no per-seat fees.
+
+Pros: Published pricing with a free start and no per-seat fees; Approval step before it sends or changes anything by default; Property management examples for Buildium, Rentvine and DoorLoop; Backed by an established operations software company, Process Street
+Cons: General-purpose assistant; property management is one of several use cases and CRE use is not shown; Domain registered in May 2026, so the product is new with a thin track record; No independent reviews were found, and the security claims are the vendor's own; Credit-based pricing makes monthly cost hard to predict
+
+### DealDeploy
+- Listing: https://cresoftware.tech/products/dealdeploy/
+- Website: https://dealdeploy.com
+- Categories: AI & Automation, Investment & Valuation
+- Pricing: Quote-based, from Contact for pricing. Plans: Per firm Contact for pricing
+- For: Investment Professionals, Appraisers, Asset Managers
+- Property types: Commercial Real Estate
+- Developer access: Claude connector, ChatGPT connector (Connects to Claude and ChatGPT as a connector; no public API docs found.)
+- Last checked: 2026-12-20
+
+DealDeploy indexes the files an investment firm already stores, including contracts, models, decks, IC memos and appraisals, and links them to the companies and people they mention. Teams then ask questions in Claude or ChatGPT through a connector, and answers cite the documents read. The vendor says an administrator chooses which folders are read, that sensitive items such as social security numbers, bank details and passwords are redacted, and that compensation and HR records are held back. It lists SharePoint, Box, Google Drive, Affinity, HubSpot, Granola and email as sources, and says access can be restricted by team and each search is logged. The marketing examples mostly come from private equity, with some real estate appraisal and lease questions. The vendor does not publish prices; it says pricing is per firm and there is no implementation fee.
+
+Pros: Works inside Claude and ChatGPT, so little new software to learn; Admin picks the folders it can read and can restrict access by team; Original files stay in the source system, according to the vendor; Has a public trust center page for security details
+Cons: No published pricing and no free trial; Examples are mostly private equity; real estate fit is less clearly shown; No independent coverage or reviews turned up, and the site does not name its team; Benchmark claims against SharePoint search are the vendor's own and the full data is only available on request
 
 ### Deco Base
 - Listing: https://cresoftware.tech/products/Deco-Base/
@@ -3191,9 +3252,9 @@ Cons: Data credits are consumed by contact reveals and exports, so heavy list wo
 - Pricing: Subscription, from $59/month, free trial. Plans: Basic $59/month or $600/year; Pro $99/month or $999/year; Enterprise Custom
 - For: Acquisitions Teams, Brokers, Developers, Real Estate Investors
 - Property types: Commercial, Land, Residential
-- Integrations: Gmail, Outlook, ChatGPT, Claude
-- Developer access: Public API, AI assistant connection (ChatGPT, Claude) (Included on every plan; docs URL not found)
-- Last checked: 2026-11-29
+- Integrations: Gmail, Outlook, ChatGPT, Claude, Perplexity, Grok, Claude Code, Codex, Cursor
+- Developer access: Public API, AI assistant connection (ChatGPT, Claude) (Included on every plan; setup guide at the docs_url covers chat apps, developer tools and the API.)
+- Last checked: 2026-12-20
 
 DealNav is a web-based, map-based CRM for real estate acquisitions and brokerage teams, including developers, brokers and deal teams. Deals, contacts and follow-ups appear as pins on one map, and status, priority, tags and reminders can be updated from a deal's pin. Turning on parcel lines lets a user click a lot to see its county record, such as owner, mailing address, acreage, zoning and last sale, then create a tracked deal with the owner added as a contact. Deals can be viewed as a list, Kanban board or pipeline report, data can be imported from spreadsheets and exported to Excel, and Gmail and Outlook email can be synced. ChatGPT, Claude or another AI agent can be connected to query deals and contacts, log calls and notes and set reminders, and a public API is available, on every plan. Plans are Basic at $59 a month or $600 a year with 25 parcel lookups a month, Pro at $99 a month or $999 a year with unlimited lookups under fair use, and a custom Enterprise plan, each starting with a 14-day free trial.
 
@@ -5790,7 +5851,7 @@ Pros: Transparent published pricing with a 14-day free trial on all plans; Visua
 Cons: Low team-member caps per tier; larger teams need Enterprise or custom plans; SkySlope integration and phone support reserved for higher tiers; Residential agent/TC focus rather than commercial transaction workflows
 
 
-## Construction & Development (66 listings)
+## Construction & Development (67 listings)
 
 ### ALICE Technologies
 - Listing: https://cresoftware.tech/products/alice-technologies/
@@ -5959,6 +6020,22 @@ Built Technologies is a real estate and construction finance platform serving le
 
 Pros: Covers the full construction finance workflow from origination through draws and payments; Serves banks, private credit firms, developers, and contractors on one platform; AI automation for draw processing and risk monitoring
 Cons: No published pricing; sales process required; Enterprise-oriented scope can exceed the needs of small lenders or developers; Deep value depends on integrating with existing accounting and core systems
+
+### Cellect Fi
+- Listing: https://cresoftware.tech/products/cellect-fi/
+- Website: https://www.cellect.ai/products/fi
+- Categories: Construction & Development, Accounting & Finance, Investment & Valuation
+- Pricing: Subscription, from $125/month for up to 3 LLCs. Plans: Up to 3 LLCs $125/month; Up to 10 LLCs $350/month; Up to 25 LLCs $750/month; More than 25 LLCs Custom; Done-for-you review From $499/month
+- For: Real Estate Developers, Owner-Operators, Development Finance Teams, Controllers
+- Property types: Multifamily, Mixed-Use, Development
+- Integrations: QuickBooks Online, AppFolio, Microsoft 365, Google Workspace, Slack
+- Developer access: REST API, MCP server (The vendor says Open API access and OAuth-scoped MCP access are included in all plans.)
+- Last checked: 2026-12-20
+
+Cellect Fi is software for real estate developers and owner-operators who run many project entities. The vendor describes it as covering three areas: funding (underwriting models, investor onboarding and LP reporting), building (budgets by cost code, draws, RFIs and change orders) and booking (invoice intake, bank reconciliation, statements and cash forecasting). The vendor says it syncs with QuickBooks Online and connects to AppFolio, Microsoft 365, Google Workspace and Slack, and that it offers an open API and OAuth-scoped MCP access. Pricing is per firm by number of LLCs, published at $125 per month for up to 3 LLCs, with an optional done-for-you review add-on. The company behind it is CellectAI Inc., whose site terms date from July 2025. The vendor publishes one customer case study, a small multifamily developer in Jersey City, with figures reported by that customer's management.
+
+Pros: Published per-firm pricing tied to the number of LLCs; Covers underwriting, construction budgets, draws and accounting in one system; QuickBooks Online sync and API access included in the stated price; Public trust center and a published cost-to-complete benchmark
+Cons: New company: its domain and site terms date from mid-2025, so the track record is short; Only one customer case study, with figures reported by that customer; The site shows no self-serve sign-up or free trial; getting started goes through a contact form; SOC 2 Type I is listed as pending on the trust center
 
 ### CMiC
 - Listing: https://cresoftware.tech/products/cmic/

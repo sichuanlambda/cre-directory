@@ -3,7 +3,7 @@
     "name": "Property Management",
     "slug": "property-management",
     "description": "End-to-end platforms for managing commercial properties, from lease administration and rent collection to maintenance coordination and tenant communications. Compare tools built for portfolios of every size.",
-    "product_count": 154,
+    "product_count": 156,
     "products": [
       "archibus",
       "buildium",
@@ -158,7 +158,9 @@
       "storable",
       "stratis-iot",
       "yardi-breeze",
-      "proprietio"
+      "proprietio",
+      "dash-process-street",
+      "rentsera"
     ],
     "seo_title": "Best Property Management Software for CRE (2027) | CRE Software Directory",
     "seo_description": "Compare the top property management software for commercial real estate. Find platforms for lease administration, maintenance tracking, tenant management, and portfolio oversight.",
@@ -383,7 +385,7 @@
     "name": "Investment & Valuation",
     "slug": "investment-valuation",
     "description": "Underwriting, financial modeling, and deal analysis tools for acquisitions, dispositions, and fund management. Build pro formas, stress-test assumptions, and present to investors with confidence.",
-    "product_count": 118,
+    "product_count": 120,
     "products": [
       "altus-group",
       "argus",
@@ -502,7 +504,9 @@
       "gresb",
       "realinsight",
       "altrio",
-      "realai"
+      "realai",
+      "cellect-fi",
+      "dealdeploy"
     ],
     "seo_title": "Best Investment & Valuation Software for CRE (2027) | CRE Software Directory",
     "seo_description": "Compare investment analysis and property valuation software for commercial real estate. Tools for DCF modeling, portfolio analytics, underwriting, and asset management.",
@@ -551,7 +555,7 @@
     "name": "Construction & Development",
     "slug": "construction-development",
     "description": "Project management, budgeting, and coordination tools for ground-up development and major renovations. Track timelines, manage contractors, and keep builds on budget.",
-    "product_count": 94,
+    "product_count": 95,
     "products": [
       "architecture-helper",
       "citybldr",
@@ -646,7 +650,8 @@
       "trustlayer",
       "upcodes",
       "illumend",
-      "retrolux"
+      "retrolux",
+      "cellect-fi"
     ],
     "seo_title": "Best Construction & Development Software for CRE (2027) | CRE Software Directory",
     "seo_description": "Compare construction management and real estate development software. Find platforms for project management, budgeting, scheduling, and development planning.",
@@ -933,7 +938,7 @@
     "name": "Broker Tools",
     "slug": "broker-tools",
     "description": "Deal management, commission tracking, and workflow tools designed for commercial brokers and brokerage firms. Streamline listings, proposals, and transaction coordination.",
-    "product_count": 108,
+    "product_count": 109,
     "products": [
       "apto",
       "avison-young",
@@ -1042,7 +1047,8 @@
       "docusign",
       "intellisite",
       "propensa",
-      "pepperlot"
+      "pepperlot",
+      "cognicrew"
     ],
     "seo_title": "Best Broker Tools & Software for CRE (2027) | CRE Software Directory",
     "seo_description": "Compare software tools built for commercial real estate brokers. Find platforms for deal management, comp analysis, prospecting, and commission tracking.",
@@ -1294,7 +1300,7 @@
     "name": "Accounting & Finance",
     "slug": "accounting-finance",
     "description": "Accounting, budgeting, and financial reporting platforms tailored for commercial real estate. Handle complex fund structures, property-level P&L, and investor distributions.",
-    "product_count": 110,
+    "product_count": 112,
     "products": [
       "buildium",
       "fuel",
@@ -1405,7 +1411,9 @@
       "leasecake",
       "yardi-breeze",
       "allocations",
-      "proprietio"
+      "proprietio",
+      "cellect-fi",
+      "rentsera"
     ],
     "seo_title": "Best Accounting & Finance Software for CRE (2027) | CRE Software Directory",
     "seo_description": "Compare accounting and financial management software for commercial real estate. Find tools for property accounting, budgeting, AP/AR, and financial reporting.",
@@ -1454,7 +1462,7 @@
     "name": "AI & Automation",
     "slug": "ai-automation",
     "description": "AI-powered tools transforming CRE workflows, from automated document extraction and lease abstraction to predictive analytics and intelligent property matching.",
-    "product_count": 131,
+    "product_count": 135,
     "products": [
       "alteryx",
       "capital-brain",
@@ -1586,7 +1594,11 @@
       "willow",
       "zuma",
       "altrio",
-      "realai"
+      "realai",
+      "cognicrew",
+      "dash-process-street",
+      "dealdeploy",
+      "rentsera"
     ],
     "seo_title": "Best AI & Automation Tools for CRE (2027) | CRE Software Directory",
     "seo_description": "Compare AI and automation tools for commercial real estate. Find platforms using artificial intelligence for property analysis, document processing, market prediction, and workflow automation.",

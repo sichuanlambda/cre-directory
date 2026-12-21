@@ -11,7 +11,8 @@
   "screenshot_urls": "",
   "submitted_at": "2026-12-11T00:26:58.852Z",
   "source": "web-form",
-  "status": "rejected",
-  "rejected_reason": "CRE-focused, but only its own profiles vouch for it.",
-  "processed_at": "2026-12-21"
+  "status": "processed",
+  "product_slug": "cognicrew",
+  "processed_at": "2026-12-21",
+  "processed_note": "New listing added."
 }

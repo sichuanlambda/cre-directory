@@ -11,7 +11,8 @@
   "screenshot_urls": "https://rentsera.com/og/en/home.png",
   "submitted_at": "2026-12-14T05:49:42.803Z",
   "source": "web-form",
-  "status": "rejected",
-  "rejected_reason": "Canada, small landlords, no independent coverage.",
-  "processed_at": "2026-12-21"
+  "status": "processed",
+  "product_slug": "rentsera",
+  "processed_at": "2026-12-21",
+  "processed_note": "New listing added."
 }

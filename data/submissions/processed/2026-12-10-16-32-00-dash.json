@@ -11,7 +11,8 @@
   "screenshot_urls": "https://dashpup.ai/brand/dash-og-card.png",
   "submitted_at": "2026-12-10T16:32:00.283Z",
   "source": "web-form",
-  "status": "rejected",
-  "rejected_reason": "From Process Street, but a general AI assistant.",
-  "processed_at": "2026-12-21"
+  "status": "processed",
+  "product_slug": "dash-process-street",
+  "processed_at": "2026-12-21",
+  "processed_note": "New listing added."
 }
