@@ -1,0 +1,15 @@
+{
+  "tool_name": "Cyango",
+  "website": "https://cyango.com",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "CRM & Marketing",
+  "description": "No-code platform for 360 virtual tours, 3D scenes, Gaussian splat experiences and WebXR apps; imports from Matterport, 3DVista and krpano.",
+  "pricing": "Freemium. Free plan; Pro €29.99/month or €251.88/year; Enterprise €199/month",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "Company: Cyango (Portugal). Contact: João Melo Rodrigues.\r\n\r\nCyango is a no-code platform for building and publishing 360 virtual tours, 3D scenes, Gaussian splat experiences and WebXR apps. In xr/studio you place panoramas, 3D models, Gaussian splats, hotspots, media and actions with drag and drop. The result is published from one link that opens on phones, desktops and VR headsets such as Meta Quest and Pico, with mobile AR on iOS and Android.\r\n\r\nIf you already have tours in another tool, xr/migrator imports projects from 3DVista, krpano, Pannellum, Pano2VR, CloudPano and Panotour, with their panoramas, hotspots and scene links. From Matterport it reads the MatterPak or E57 you download from your own account and rebuilds the space with the textured mesh and a dollhouse view, the point cloud as a Gaussian splat, floor plans and 360 photos.\r\n\r\nCyango also works with AI assistants. The hosted Cyango MCP server connects ChatGPT, Claude, Cursor or Grok to the story you have open in xr/studio, so you can describe a scene and the assistant adds or edits it.\r\n\r\nOn Pro you can export a story as a static build and host it on your own server or CDN. There is a free plan for building, and a desktop app for macOS and Windows.",
+  "screenshot_urls": "",
+  "submitted_at": "2026-12-16T09:05:59.783Z",
+  "source": "web-form",
+  "status": "pending"
+}

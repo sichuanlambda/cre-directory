@@ -1,0 +1,15 @@
+{
+  "tool_name": "Menlo Insurance MCP",
+  "website": "https://www.menloinsurance.com/ai-assistants",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "Construction & Development, AI & Automation",
+  "description": "An insurance connector for ChatGPT, Claude and other MCP clients that lets property operators and developers work through a commercial property, vacant commercial property or builders risk quote reque",
+  "pricing": "",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "The live MCP catalog lists commercial property, vacant commercial property and builders risk options in 17 states. Product browsing and links to applications are public. Users connect with consent to work on one quote, answer its application questions and check status. Menlo is a licensed independent insurance brokerage and reviews requests before seeking carrier quotes. The linked docs explain how to connect and include the public remote MCP address.",
+  "screenshot_urls": "",
+  "submitted_at": "2026-12-02T06:10:58.196Z",
+  "source": "web-form",
+  "status": "pending"
+}

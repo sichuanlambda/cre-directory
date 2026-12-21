@@ -1,0 +1,15 @@
+{
+  "tool_name": "CarHistory.cc",
+  "website": "https://carhistory.cc",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "Data & Analytics, AI & Automation",
+  "description": "Instant UK MOT history and vehicle specification lookup by registration.",
+  "pricing": "Free",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "CarHistory.cc is a free UK vehicle lookup tool powered by official DVSA MOT records. Enter any UK registration plate to review past MOT pass/fail history, mileage timelines, advisories, and key car details before buying a used vehicle.",
+  "screenshot_urls": "",
+  "submitted_at": "2026-12-02T11:34:05.132Z",
+  "source": "web-form",
+  "status": "pending"
+}

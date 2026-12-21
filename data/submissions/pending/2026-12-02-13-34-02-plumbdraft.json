@@ -1,0 +1,15 @@
+{
+  "tool_name": "PlumbDraft",
+  "website": "https://www.plumbdraft.com",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "Construction & Development, AI & Automation",
+  "description": "US imperial 2D/3D floor plan CAD, AI sketch-to-CAD, Blueprint PDF, AutoCAD DXF & framing takeoffs for humans and AI agents.",
+  "pricing": "Freemium — Free Studio ($0), Single Blueprint Pack ($14 one-time), Builder 5-Project Pack ($39 one-time), Studio Pro ($29/mo)",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "PlumbDraft is a browser-based US imperial architectural floor plan CAD studio and construction material takeoff platform for homeowners, remodelers, residential builders, real estate developers, and AI agents. Start from 36 US imperial residential templates (kitchens, bathrooms, ADUs, garages, barndominiums, cabins, basements) or upload a hand-drawn sketch/photo to trace walls into calibrated feet-and-inches CAD geometry. Every edit updates a live 3D model, runs an automated IRC/NKBA clearance audit, and computes real-time 16\" OC framing studs, 4x8 drywall sheets, flooring area, and material budgets. Free to draft and view in 3D with no account; clean 2-sheet 1/4\"=1'-0\" Blueprint PDF, 3000px PNG, 6-layer AutoCAD R12 DXF (A-WALL, A-DOOR, A-WIND, A-FURN, A-DIMS, A-ANNO), and CSV takeoff unlock for $14 one-time per project, $39 for 5 projects, or $29/mo Studio Pro. Also provides a hosted Streamable HTTP MCP server at https://www.plumbdraft.com/mcp (Official MCP Registry: com.plumbdraft/cad) and REST API.",
+  "screenshot_urls": "",
+  "submitted_at": "2026-12-02T13:34:02.734Z",
+  "source": "web-form",
+  "status": "pending"
+}

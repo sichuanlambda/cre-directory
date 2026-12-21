@@ -1,0 +1,453 @@
+{
+  "kind": "explainer",
+  "short": "What Changes in 2027",
+  "category": "legal-compliance",
+  "photo": "legal-compliance",
+  "seo_title": "What Changes for CRE in 2027: Rules, Filings and Deadlines",
+  "seo_description": "The rules, filing changes and deadlines that start or bite in 2027 for U.S. CRE owners, managers, brokers and lenders, and what your software has to handle.",
+  "h1": "What Changes for Commercial Real Estate in 2027: Rules, Filings and Deadlines",
+  "published": "2026-12-05",
+  "tldr": "Five things change in 2027. The IRS takes information returns for 2026 only through IRIS, at a $2,000 threshold that rises to $2,100 for payments made in 2027.[^1,2] New Opportunity Zones take effect on January 1.[^4] Colorado's automated decision law and California's ADMT rules reach residential leasing decisions on January 1.[^24,27] Building performance filings cluster between May 1 and July 1, and Denver dropped its 2027 interim target for most large buildings.[^13] Two burdens eased: FinCEN residential real estate reports are not required while a court order stands, and U.S. companies no longer file beneficial ownership reports.[^21,22]",
+  "intro": [
+    "This page lists the rules, filing changes and deadlines that take effect or fall due in calendar 2027 for U.S. commercial real estate owners, operators, property managers, brokers and lenders. For each one it says what your software has to handle, so you can ask vendors the right questions before the year starts. Every date was read at the regulator, the statute or the city program page in early December 2026.",
+    "It is not legal or tax advice. Several items are still moving: rules in rulemaking, cases on appeal and city programs that change their dates. Check the official page before you rely on a date, and see our [CRE deadline calendar](/cre-deadlines/) for the full list of recurring dates."
+  ],
+  "before": [
+    {
+      "h2": "The 2027 Calendar at a Glance",
+      "blocks": [
+        {
+          "table": {
+            "columns": [
+              "Date",
+              "What happens",
+              "Who it hits",
+              "Software has to"
+            ],
+            "rows": [
+              [
+                "January 1",
+                "6,576 new Opportunity Zones take effect for ten years[^4]",
+                "Fund sponsors, developers, investors",
+                "Carry the 2027 tract list beside the 2018 zones"
+              ],
+              [
+                "January 1",
+                "Colorado SB 26-189 applies to consequential decisions, including residential leases in Colorado[^24]",
+                "Landlords and screening vendors",
+                "Show notices, explain adverse outcomes, keep records"
+              ],
+              [
+                "January 1",
+                "California ADMT rules: compliance date for businesses already using ADMT for significant decisions, including housing[^27]",
+                "Landlords and vendors covered by the CCPA",
+                "Pre-use notice, opt-out and access requests"
+              ],
+              [
+                "January 1",
+                "Colorado HB 26-1263 requires conversational AI services to disclose that they are AI[^25]",
+                "Operators of public AI chat",
+                "An AI disclosure in the chat"
+              ],
+              [
+                "February 1",
+                "Form 1099-NEC to the IRS and recipients; 1099-MISC rent statements to recipients (January 31 is a Sunday)[^1]",
+                "Owners and managers",
+                "IRIS e-filing at the $2,000 threshold"
+              ],
+              [
+                "February 16",
+                "Form 1099-S statements to sellers (February 15 is a legal holiday)[^1]",
+                "Closing and settlement agents",
+                "Statements from closing data"
+              ],
+              [
+                "March 31",
+                "Forms 1099-MISC and 1099-S e-filed with the IRS[^1]",
+                "Owners, managers, closing agents",
+                "IRIS file and Transmitter Control Code"
+              ],
+              [
+                "March 31",
+                "NYC Local Law 87 energy reports for the 2026 filers[^11]",
+                "NYC buildings on tax blocks ending in 6",
+                "Track the moved date"
+              ],
+              [
+                "April 1",
+                "DC BEPS delay or exemption requests[^17]",
+                "DC Cycle 1 buildings",
+                "A request deadline per building"
+              ],
+              [
+                "May 1",
+                "NYC Local Law 97 emissions report and Local Law 84 benchmarking for 2026[^8,32]; Boston portfolio and schedule requests[^12]",
+                "NYC and Boston owners",
+                "Portfolio Manager data complete by spring"
+              ],
+              [
+                "May 3",
+                "DC benchmarking with third-party verification; end-of-cycle BEPS reporting[^17]",
+                "DC buildings over 10,000 sq ft",
+                "Verified 2026 data"
+              ],
+              [
+                "May 15",
+                "Boston BERDO reporting for 2026 emissions[^12]",
+                "Boston owners",
+                "City reporting form"
+              ],
+              [
+                "June 1",
+                "Denver benchmarking[^13]; Maryland BEPS benchmarking[^15]; Washington Tier 1 compliance for 90,001 to 220,000 sq ft[^14]",
+                "Owners in those places",
+                "Separate deadline per law"
+              ],
+              [
+                "July 1",
+                "Washington Clean Buildings Tier 2 reports[^14]",
+                "20,001 to 50,000 sq ft, and multifamily over 20,000",
+                "Tier 2 benchmarking and plans"
+              ],
+              [
+                "During 2027",
+                "NYC Local Law 87 audits for buildings on tax blocks ending in 7[^10]",
+                "NYC buildings over 50,000 sq ft",
+                "Cohort by block number"
+              ],
+              [
+                "December 31",
+                "Wind and solar credits end for facilities placed in service after this date, unless construction began before July 5, 2026[^7]",
+                "Owners adding rooftop or site solar",
+                "Start and placed-in-service evidence"
+              ],
+              [
+                "December 31",
+                "Terrorism Risk Insurance Program authorization runs through this date[^30]",
+                "Owners and lenders",
+                "Flag policies that renew across the date"
+              ]
+            ],
+            "note": "Read at official sources in early December 2026. May 1 and May 15, 2027 fall on a Saturday; the city pages we read list those dates without a weekend shift, while DC set May 3."
+          }
+        }
+      ]
+    },
+    {
+      "h2": "Owners and Property Managers: Information Returns",
+      "blocks": [
+        {
+          "p": "The year-end 1099 run changes in two ways. First, IRS Publication 1099 says that beginning with tax year 2026 and filing season 2027, the Information Returns Intake System (IRIS) is the only intake system for information returns, and FIRE will not accept submissions, including prior-year returns and corrections, once it shuts down in 2026.[^1] Anyone filing 10 or more information returns in total must e-file.[^1]"
+        },
+        {
+          "p": "Second, the threshold moved. For payments made after December 31, 2025 the base threshold under section 6041(a) is $2,000, and the Publication 1099 table lists $2,000 or more for Form 1099-NEC and for rents on Form 1099-MISC.[^1,3] For payments made in calendar 2027 the IRS has already set the figure at $2,100.[^2] Royalties stay at $10 or more.[^1] Form 1099-K reporting by payment processors applies only above $20,000 and 200 transactions in a year.[^1]"
+        },
+        {
+          "p": "**What your software has to handle:** an IRIS file or an IRIS-connected filing service, a threshold that depends on the payment year ($2,000 for 2026 payments, $2,100 for 2027 payments), clean vendor tax IDs before January, and corrections filed through IRIS rather than FIRE. Our guide to [year-end 1099 software for property managers](/guides/year-end-1099-software-property-managers.html) compares the tools."
+        }
+      ]
+    },
+    {
+      "h2": "Owners and Operators: Building Performance Standards",
+      "blocks": [
+        {
+          "p": "The spring 2027 reporting season is crowded, and Denver and Maryland changed their rules in 2025 and 2026. The first job is complete 2026 utility data by April, because the first filings fall due on May 1. Our [building performance standards guide](/guides/building-performance-standards-software.html) ranks the software, and the [Energy and Sustainability category](/categories/energy-sustainability/) lists every tool."
+        },
+        {
+          "ul": [
+            "**New York City.** Local Law 97 covers buildings over 25,000 gross square feet and requires a report by May 1 of every year, with stricter limits starting in 2030.[^8] The penalty is $268 for each ton over the limit per year, and $0.50 per square foot of floor area per month for a missing report.[^9] Local Law 84 benchmarking is also due May 1.[^32] Local Law 87 audits are due in the year whose last digit matches the building's tax block, so blocks ending in 7 file in 2027,[^10] and DOB moved the 2026 filers to March 31, 2027.[^11]",
+            "**Boston.** BERDO lists May 1 for portfolio, individual schedule and hardship requests, and May 15 for annual reporting of 2026 emissions. It covers non-residential buildings of 20,000 square feet or more and residential buildings with 15 or more units.[^12]",
+            "**Denver.** Calendar 2026 benchmarking is due June 1, 2027.[^13] The September 2026 technical guidance says 98.5 percent of large buildings earned a timeline extension, which eliminates the 2027 interim target, moves the interim target to 2028 and moves the final target from 2030 to 2032.[^13] Buildings that opted out stay on the 2025, 2027 and 2030 timeline.[^13]",
+            "**Washington State.** Commerce lists June 1, 2027 for Tier 1 buildings of more than 90,000 and less than 220,001 square feet, and July 1, 2027 for Tier 2 buildings and multifamily over 20,000 square feet.[^14] Tier 1 penalties are assessed at a maximum of $5,000 plus $1.50 per square foot, and Commerce says extension applications wait on new rules.[^14]",
+            "**Maryland.** Benchmarking reports are due June 1 each year, and a $100 annual reporting fee, adjusted for inflation, starts in 2027.[^15] A 2025 law bars the state from collecting alternative compliance fees or penalties for missing the standards until 2032, though reporting penalties still apply.[^16]",
+            "**Washington, DC.** BEPS Cycle 1 ends December 31, 2026. Benchmarking for 2026 is due May 3, 2027, and delay or exemption requests close April 1, 2027.[^17]"
+          ]
+        },
+        {
+          "p": "**What your software has to handle:** a different calendar per law, per-building timelines (Denver now has two), Local Law 87 cohorts keyed to the tax block, third-party verification years, and penalty estimates that reflect the 2026 rule changes rather than the original ordinances."
+        }
+      ]
+    },
+    {
+      "h2": "Developers and Investors: Opportunity Zones and Energy Incentives",
+      "blocks": [
+        {
+          "p": "**Opportunity Zones.** On November 5, 2026 Treasury announced that 6,576 census tracts, 2,594 of them rural, are designated as zones effective January 1, 2027, for ten years.[^4] The 2018 zones do not switch off: Notice 2026-40 says their designation period ends December 31, 2028, or December 31, 2027 in Puerto Rico.[^5] Funds now face a reporting penalty: for a return due in 2027 it is $510 a day, capped at $10,000 per return, or $51,000 if gross assets exceed $10,230,000.[^3] Our [Opportunity Zones 2027 guide](/guides/opportunity-zones-2027-software-and-data.html) covers the tract data, the transition rules and the software."
+        },
+        {
+          "p": "**Energy-efficient building deduction (179D).** The IRS says the deduction is terminated for property whose construction begins after June 30, 2026, and the old rules still apply to earlier starts.[^6] For tax years beginning in 2027 the base applicable dollar value runs from $0.61 to $1.23, and the increased amount from $3.07 to $6.13.[^2]"
+        },
+        {
+          "p": "**Solar on buildings.** Notice 2025-42 says the clean electricity production and investment credits end for wind and solar facilities placed in service after December 31, 2027, unless construction began before July 5, 2026.[^7] For a rooftop or carport project that started late, the end of 2027 is the date that matters."
+        },
+        {
+          "p": "**What your software has to handle:** two zone maps on different census tract vintages, zone IDs and rural flags, a five-year deferral clock per investment, construction start evidence for 179D and solar, and placed-in-service dates tracked to the day."
+        }
+      ]
+    },
+    {
+      "h2": "Leasing Teams and Residential Operators: AI and Pricing Rules",
+      "blocks": [
+        {
+          "p": "**Colorado.** SB 26-189, signed May 14, 2026, repealed and re-enacted the 2024 Colorado AI Act.[^23] The act takes effect January 1, 2027 and applies to consequential decisions made on or after that date.[^24] Covered domains include the lease or purchase of residential real estate in Colorado.[^24] Before a deployer uses covered automated decision-making technology to materially influence such a decision, it must give the consumer clear and conspicuous notice.[^24] After an adverse outcome it must explain the technology's role within 30 days, offer correction and human review, and keep records for at least three years.[^23] The attorney general enforces it and must give a 60-day chance to cure before January 1, 2030.[^23] A separate act, HB 26-1263, requires operators of conversational AI services to disclose that the service is AI from January 1, 2027.[^25] Whether a website leasing chat counts is a question for counsel."
+        },
+        {
+          "p": "**California.** The privacy agency's regulations on automated decisionmaking technology were approved on September 22, 2025 and took effect January 1, 2026.[^26] A business that used ADMT for a significant decision before January 1, 2027 must comply no later than that date.[^27] A significant decision includes the provision or denial of housing, but a decision based solely on availability or on receipt of payment is not one.[^27] Tenant screening scores are the obvious case."
+        },
+        {
+          "p": "**Rent-pricing algorithms.** These rules are not new in 2027, but they shape the pricing tools you renew. New York's S7882, signed October 16, 2025 as Chapter 437, took effect on the sixtieth day after signing and bars landlords from setting rents or renewal terms on the recommendation of a coordinating algorithm when they act knowingly or with reckless disregard.[^28] The Justice Department's November 2025 proposed settlement with RealPage limits model training to nonpublic data aged at least 12 months, bars models that set geographic effects narrower than a state, and adds a court-appointed monitor.[^29] See our [AI leasing assistants guide](/guides/ai-leasing-assistants.html) for the leasing side."
+        },
+        {
+          "p": "**What your software has to handle:** a notice at every point where an automated tool screens, ranks or prices an applicant; a plain explanation and human review after a denial; logs kept three years; written documentation from each AI vendor; and pricing models that do not pool current competitor data."
+        }
+      ]
+    },
+    {
+      "h2": "Lenders, Brokers, Title and Large Companies",
+      "blocks": [
+        {
+          "ul": [
+            "**FinCEN residential real estate reports.** On March 19, 2026 the U.S. District Court for the Eastern District of Texas vacated the rule. FinCEN has appealed, and while the order stands reporting persons are not required to file Real Estate Reports.[^21]",
+            "**Beneficial ownership.** FinCEN's final rule took effect August 14, 2026. U.S. companies are exempt and U.S. persons do not have to be reported. Foreign companies registered to do business in a state still report, within 30 days of registering.[^22]",
+            "**Terrorism risk insurance.** The federal program is authorized through December 31, 2027.[^30] Loan covenants that require terrorism coverage will need a plan if Congress does not act.",
+            "**California climate disclosure.** The first Scope 1 and 2 reports under SB 253 were due November 10, 2026, with no Scope 3 that year.[^18] CARB sends fee notices by December 10 and payment is due within 60 calendar days.[^18] CARB says the requirements and deadlines for 2027 and later years are in a second rulemaking,[^19] so no 2027 date is final. SB 261 climate risk reports remain unenforced while a Ninth Circuit injunction stands, and CARB has said it will set an alternate date after the appeal.[^20]"
+          ]
+        },
+        {
+          "p": "**What your software has to handle:** closing data that could feed a FinCEN report if the rule returns on appeal, entity records that flag foreign-formed borrowers, insurance tracking that shows terrorism coverage by renewal date, and emissions data for parent companies large enough to report."
+        }
+      ]
+    },
+    {
+      "h2": "Accounting Standards",
+      "blocks": [
+        {
+          "p": "IFRS 18 replaces IAS 1 for annual periods beginning on or after January 1, 2027, adding defined subtotals to the profit or loss statement and disclosure of management-defined performance measures.[^31] That matters to owners and lenders that report under IFRS. For U.S. GAAP we found no change to lease accounting under ASC 842 that starts in 2027, but FASB's website could not be read, so confirm with your auditor. Our [lease accounting guide](/guides/lease-accounting-software.html) covers ASC 842 tools."
+        }
+      ]
+    }
+  ],
+  "after": [
+    {
+      "h2": "The Recurring Dates Still Apply",
+      "blocks": [
+        {
+          "p": "The changes above sit on top of the usual calendar: partnership returns and K-1s, property tax appeal windows that open and close all year, and facade, parking structure and gas piping inspections in New York City. The [deadline calendar](/cre-deadlines/) lists them with official sources, and our [property tax appeal software guide](/guides/property-tax-appeal-software.html) covers the tools for tracking appeals across counties."
+        }
+      ]
+    },
+    {
+      "h2": "Questions to Ask Your Vendors Before January",
+      "blocks": [
+        {
+          "ol": [
+            "Do you file 1099s through IRIS, or produce an IRIS file, and do you apply the threshold by payment year?",
+            "Which building performance laws does the product track for our buildings, and has it loaded Denver's extended timeline and the 2027 Local Law 87 cohort?",
+            "Has the 2027 Opportunity Zone tract list been loaded, with zone IDs and rural flags, alongside the 2018 zones?",
+            "Where does an automated tool screen, rank or price an applicant, and how do we show the Colorado and California notices?",
+            "Can we export a log of automated decisions and the human reviews that followed?",
+            "What written documentation will you give us as a developer under Colorado SB 26-189?",
+            "If the FinCEN rule is reinstated on appeal, how quickly can you produce a Real Estate Report?"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "What We Could Not Confirm",
+      "blocks": [
+        {
+          "p": "California's legislative site could not be read, so the state's AB 325 on common pricing algorithms is not summarized here, and we could not confirm any other state rent-pricing law with a 2027 start date. FASB's site could not be read, so we did not confirm the effective date of its expense disaggregation standard. NYC had not published its 2027 Local Law 97 grace period when we checked. St. Louis, Seattle, Chicago, Oregon and the Colorado state building performance program could not be read, so their dates are left out. We did not find a 2026 Ninth Circuit ruling on SB 261."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I still file 1099s through FIRE in 2027?",
+      "a": "No. IRS Publication 1099 says IRIS is the only intake system for information returns starting with tax year 2026 and filing season 2027, and FIRE accepts no submissions, including corrections and prior-year returns, after it shuts down in 2026."
+    },
+    {
+      "q": "What is the 1099 threshold for 2026 and 2027 payments?",
+      "a": "For payments made in 2026, the threshold for Form 1099-NEC and for rents on Form 1099-MISC is $2,000. For payments made in 2027, Rev. Proc. 2026-35 sets the inflation-adjusted figure at $2,100. Royalties stay at $10."
+    },
+    {
+      "q": "When do the new Opportunity Zones take effect?",
+      "a": "January 1, 2027, for ten years. Treasury designated 6,576 tracts on November 5, 2026, 2,594 of them rural. The 2018 zones run through December 31, 2028, or December 31, 2027 in Puerto Rico."
+    },
+    {
+      "q": "Does Colorado's AI law apply to apartment leasing?",
+      "a": "It can. SB 26-189 takes effect January 1, 2027 and covers consequential decisions about the lease or purchase of residential real estate in Colorado. A tool that materially influences an approval or denial needs a notice, an explanation after an adverse outcome and records kept three years. A chat that only answers questions may fall outside it, but Colorado's separate HB 26-1263 requires conversational AI services to disclose that they are AI."
+    },
+    {
+      "q": "Do title and escrow companies have to file FinCEN residential real estate reports in 2027?",
+      "a": "Not while the court order stands. A federal court in Texas vacated the rule on March 19, 2026. FinCEN appealed, and its page says reporting persons are not required to file while the order remains in force. Watch the appeal."
+    },
+    {
+      "q": "Is Denver's 2027 performance target still in place?",
+      "a": "For most large buildings, no. Denver's September 2026 technical guidance says 98.5 percent of large buildings earned a timeline extension that eliminates the 2027 interim target and sets targets in 2028 and 2032. Buildings that opted out keep the 2025, 2027 and 2030 timeline. Benchmarking is still due June 1, 2027."
+    }
+  ],
+  "method": "Researched December 1 to 5, 2026. We read the primary sources: IRS Publication 1099 (2026), Rev. Procs. 2025-32 and 2026-35, Notices 2025-42 and 2026-40, the IRS 179D page, Treasury's November 5, 2026 Opportunity Zone release, FinCEN's residential real estate and beneficial ownership pages, Colorado's bill pages and the final act text of SB 26-189, the California privacy agency's approved regulation text, CARB's regulation order, guidance and SB 261 advisory, New York's S7882, the Justice Department's RealPage release, Treasury's terrorism risk insurance page, the IFRS 18 page, and the program pages of New York City, Boston, Denver, Washington State, Maryland and Washington DC. We compared every date with our deadline calendar. California's legislative site, FASB, and the St. Louis, Seattle, Chicago, Oregon and Colorado energy office sites could not be read, so items that depend on them are left out. This is desk research, not legal or tax advice.",
+  "sources": [
+    {
+      "title": "Publication 1099 (2026), General Instructions for Certain Information Returns",
+      "url": "https://www.irs.gov/publications/p1099",
+      "detail": "IRS, read December 2026"
+    },
+    {
+      "title": "Rev. Proc. 2026-35, inflation-adjusted items for 2027",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+      "detail": "IRS, sections 3.27 (179D) and 3.52 (payment reporting threshold)"
+    },
+    {
+      "title": "Rev. Proc. 2025-32, inflation-adjusted items for 2026",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+      "detail": "IRS, section 2.15 (6041 threshold) and the section 6726 penalty for returns due in 2027"
+    },
+    {
+      "title": "Treasury, IRS Announce Opportunity Zones Designations for Over 6,500 Communities",
+      "url": "https://home.treasury.gov/news/press-releases/sb0682",
+      "detail": "US Treasury, November 5, 2026"
+    },
+    {
+      "title": "Notice 2026-40, Transitional Guidance on Qualified Opportunity Zones",
+      "url": "https://www.irs.gov/pub/irs-drop/n-26-40.pdf",
+      "detail": "IRS, section 2"
+    },
+    {
+      "title": "Energy efficient commercial buildings deduction",
+      "url": "https://www.irs.gov/credits-deductions/energy-efficient-commercial-buildings-deduction",
+      "detail": "IRS, last reviewed November 25, 2026"
+    },
+    {
+      "title": "Notice 2025-42, Beginning of Construction Requirements for the Termination of Clean Electricity Credits for Wind and Solar",
+      "url": "https://www.irs.gov/pub/irs-drop/n-25-42.pdf",
+      "detail": "IRS, 2025"
+    },
+    {
+      "title": "Local Law 97: Greenhouse Gas Emissions Reductions",
+      "url": "https://www.nyc.gov/site/buildings/codes/ll97-greenhouse-gas-emissions-reductions.page",
+      "detail": "NYC Department of Buildings"
+    },
+    {
+      "title": "Greenhouse Gas Emissions Reductions: Violations and Penalties",
+      "url": "https://www.nyc.gov/site/buildings/codes/greenhouse-gas-emissions-reductions-violations.page",
+      "detail": "NYC Department of Buildings"
+    },
+    {
+      "title": "LL87: Energy Audits and Retro-Commissioning",
+      "url": "https://www.nyc.gov/site/buildings/codes/ll87-energy-audits-retro-commissioning.page",
+      "detail": "NYC Department of Buildings"
+    },
+    {
+      "title": "Service notice: LL87 Energy Efficiency Report deadline moved to March 31, 2027",
+      "url": "https://www.nyc.gov/assets/buildings/pdf/eerdeadline_26-sn.pdf",
+      "detail": "NYC Department of Buildings, November 2026"
+    },
+    {
+      "title": "Building Emissions Reduction and Disclosure (BERDO)",
+      "url": "https://www.boston.gov/departments/environment/building-emissions-reduction-and-disclosure",
+      "detail": "City of Boston, 2027 deadlines"
+    },
+    {
+      "title": "Energize Denver Technical Guidance for Large Buildings, Version 4.0",
+      "url": "https://www.denvergov.org/files/assets/public/v/3/climate-action/documents/buildings-and-homes/energize-denver/rules-and-tg/technical-guidance-for-large-buildings.pdf",
+      "detail": "City and County of Denver, September 1, 2026"
+    },
+    {
+      "title": "Clean Buildings Performance Standard",
+      "url": "https://www.commerce.wa.gov/cbps/",
+      "detail": "Washington State Department of Commerce"
+    },
+    {
+      "title": "COMAR 26.28.02.02, Building Energy Performance Standards reporting",
+      "url": "https://regs.maryland.gov/us/md/exec/comar/26.28.02.02",
+      "detail": "Maryland Department of the Environment regulations"
+    },
+    {
+      "title": "Chapter 844 of 2025 (House Bill 49), Building Energy Performance Standards: Compliance and Reporting Alterations",
+      "url": "https://mgaleg.maryland.gov/2025RS/Chapters_noln/CH_844_hb0049e.pdf",
+      "detail": "Maryland General Assembly, enacted May 25, 2025"
+    },
+    {
+      "title": "BEPS Cycle 1 timeline",
+      "url": "https://dc.beam-portal.org/helpdesk/kb/BEPS/130/",
+      "detail": "DC Department of Energy and Environment knowledge base"
+    },
+    {
+      "title": "Final Regulation Order, Climate Disclosure (SB 253 and SB 261) regulation",
+      "url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2025/sb253-261/Final%20Regulatory%20Order_Final_100826.pdf",
+      "detail": "California Air Resources Board, sections 96074 and 96076"
+    },
+    {
+      "title": "2026 SB 253 Reporting Guidance",
+      "url": "https://ww2.arb.ca.gov/sites/default/files/2026-09/2026_SB253_Reporting_Guidance.pdf",
+      "detail": "California Air Resources Board, September 2026"
+    },
+    {
+      "title": "Enforcement Advisory: Climate-Related Financial Risk Reporting (SB 261)",
+      "url": "https://ww2.arb.ca.gov/sites/default/files/2025-12/Dec%201%20SB%20261%20Enforcement%20Advisory.pdf",
+      "detail": "California Air Resources Board, December 1, 2025"
+    },
+    {
+      "title": "Residential Real Estate Rule",
+      "url": "https://www.fincen.gov/rre",
+      "detail": "FinCEN, notice of the March 19, 2026 court order"
+    },
+    {
+      "title": "Beneficial Ownership Information Reporting",
+      "url": "https://www.fincen.gov/boi",
+      "detail": "FinCEN, updated August 11, 2026"
+    },
+    {
+      "title": "SB26-189 Automated Decision-Making Technology",
+      "url": "https://leg.colorado.gov/bills/sb26-189",
+      "detail": "Colorado General Assembly, signed May 14, 2026"
+    },
+    {
+      "title": "SB26-189, final act text",
+      "url": "https://leg.colorado.gov/bill_files/116432/download",
+      "detail": "Colorado General Assembly, sections 6-1-1701 definitions and section 5 effective date"
+    },
+    {
+      "title": "HB26-1263 Conversational Artificial Intelligence Service Operator Requirements",
+      "url": "https://leg.colorado.gov/bills/hb26-1263",
+      "detail": "Colorado General Assembly, signed May 29, 2026"
+    },
+    {
+      "title": "CCPA Updates, Cybersecurity Audits, Risk Assessments, Automated Decisionmaking Technology and Insurance Regulations",
+      "url": "https://cppa.ca.gov/regulations/ccpa_updates.html",
+      "detail": "California Privacy Protection Agency"
+    },
+    {
+      "title": "Approved regulations text, CCPA updates, risk assessments and ADMT",
+      "url": "https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf",
+      "detail": "California Privacy Protection Agency, sections 7001(ddd) and 7200"
+    },
+    {
+      "title": "S7882, algorithmic pricing in residential rents",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S7882",
+      "detail": "New York State Senate, signed October 16, 2025, Chapter 437"
+    },
+    {
+      "title": "Justice Department Requires RealPage to End Sharing of Competitively Sensitive Information",
+      "url": "https://www.justice.gov/opa/pr/justice-department-requires-realpage-end-sharing-competitively-sensitive-information-and",
+      "detail": "US Department of Justice, November 24, 2025"
+    },
+    {
+      "title": "Terrorism Risk Insurance Program",
+      "url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/federal-insurance-office/terrorism-risk-insurance-program",
+      "detail": "US Treasury, Federal Insurance Office"
+    },
+    {
+      "title": "IFRS 18 Presentation and Disclosure in Financial Statements",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/",
+      "detail": "IFRS Foundation"
+    },
+    {
+      "title": "Benchmarking (Local Law 84)",
+      "url": "https://www.nyc.gov/site/buildings/codes/benchmarking.page",
+      "detail": "NYC Department of Buildings"
+    }
+  ]
+}

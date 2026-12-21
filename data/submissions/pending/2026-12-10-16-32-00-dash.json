@@ -1,0 +1,15 @@
+{
+  "tool_name": "Dash",
+  "website": "https://dashpup.ai/",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "AI & Automation",
+  "description": "Dash is an AI teammate for property management teams in Microsoft Teams, Slack and text. It connects to AppFolio, Buildium and 3,000+ tools, and by default asks before it sends or changes anything.",
+  "pricing": "Free plan with free credits and no credit card. Paid plans are one shared credit plan per workspace, with no per-seat fees and no long-term contract. Current prices: https://dashpup.ai/pricing/",
+  "submitter_name": "",
+  "relationship": "Just suggesting",
+  "notes": "I'm Josh Pigford and I work with Dash's team at Process Street (Process Street, Inc). Dash is an AI teammate that property managers message in Microsoft Teams, Slack, text or web chat. It has live connectors for AppFolio, Buildium, Rentvine, DoorLoop, LeadSimple, Innago, TenantCloud, zInspector, Hospitable and Lodgify, which your directory already lists. Teams ask it for owner reports, open work order lists, tenant follow-ups and vendor updates. Reads run directly; anything it sends or changes waits for a person on the team to approve it, unless someone with authority sets that action to run on its own. Property management page: https://dashpup.ai/use-cases/property-management/",
+  "screenshot_urls": "https://dashpup.ai/brand/dash-og-card.png",
+  "submitted_at": "2026-12-10T16:32:00.283Z",
+  "source": "web-form",
+  "status": "pending"
+}

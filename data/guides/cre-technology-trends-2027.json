@@ -1,0 +1,374 @@
+{
+  "kind": "explainer",
+  "short": "CRE Tech Trends 2027",
+  "category": "ai-automation",
+  "photo": "ai-automation",
+  "seo_title": "CRE Technology Trends for 2027: What the Evidence Shows",
+  "seo_description": "Seven changes in commercial real estate software going into 2027, each backed by surveys, vendor filings, deal announcements and our own listing data.",
+  "h1": "CRE Technology Trends for 2027: What the Evidence Shows",
+  "published": "2026-12-05",
+  "tldr": "Most CRE firms are still piloting AI, not running it everywhere: Deloitte found 8 percent have integrated AI solutions, while almost half run agentic AI in some live workflow.[^1] The changes buyers will feel in 2027 are more concrete. Core systems now open to outside assistants such as Claude and ChatGPT through connectors.[^4,5,7] AI is moving into the base price or onto usage credits.[^5,15,25] The big 2026 deals bought data, not workflow software.[^17,18,19] And a few hard dates force migrations, including the end of ARGUS Enterprise version 13 on ARGUS Cloud on January 1, 2027.[^24] About one listing in ten in this directory records an API.[^27]",
+  "intro": [
+    "Every year brings a list of proptech trends. This one sticks to what we could check: published surveys with stated samples, public company filings, vendor announcements and deal releases, and the data in our own directory of CRE software. Each trend says what is happening, the evidence, and what it means if you are buying software in 2027.",
+    "Two limits. Surveys of large firms describe large firms; a 20-person owner will see less of this. And vendor announcements describe what vendors say they ship, not what we measured. We read the pages in late 2026 and did not test the products."
+  ],
+  "before": [
+    {
+      "h2": "1. AI Is Past the Pilot Stage Only in Narrow Spots",
+      "blocks": [
+        {
+          "p": "**What is happening.** Nearly every large CRE firm has an AI project, few have scaled one, and spending is still going up."
+        },
+        {
+          "ul": [
+            "Deloitte's 2027 outlook, a survey of 950 executives at owners and investors with at least US$250 million under management taken in June and July 2026, found 92 percent in the piloting or research phase and only 8 percent with integrated AI solutions. Almost half already run agentic AI in some live production workflows, and more than 90 percent plan to spend more on data and technology next year.[^1]",
+            "JLL's 2025 technology survey of more than 1,500 decision-makers found 88 percent of investors, owners and landlords piloting AI, and only 5 percent of occupiers reporting they had achieved all their program goals. 87 percent said AI had increased their real estate technology budgets.[^2]",
+            "JLL's 2026 investor survey found 83 percent had advanced at least one AI initiative, but only 15 percent had custom agentic workflows across all deployment areas. Among investors whose data is not AI-ready, 59 percent struggle to realize benefits, against 21 percent of those whose data is.[^3]"
+          ]
+        },
+        {
+          "p": "**What it means for buyers.** Buy AI attached to a specific job, such as lease abstraction or invoice entry, rather than a general platform promise. The JLL data says the bottleneck is your data, so budget for cleanup before the AI line item. Our [AI and automation guide](/guides/ai-automation.html) and the [AI and Automation category](/categories/ai-automation/) list tools by job."
+        }
+      ]
+    },
+    {
+      "h2": "2. Systems of Record Open a Door for Outside AI Assistants",
+      "blocks": [
+        {
+          "p": "**What is happening.** In 2026 the large property and deal systems started letting general assistants such as Claude, ChatGPT and Copilot read and act on their data, mostly through the Model Context Protocol (MCP), an open standard for connecting AI assistants to software."
+        },
+        {
+          "ul": [
+            "RealPage launched Lumina Connect in August 2026, opening its platform to third-party AI models through MCP, with the first connector live with OpenAI.[^4]",
+            "AppFolio's Realm-X Connector for Anthropic's Claude, introduced in June 2026, is included with all AppFolio plans.[^5]",
+            "Yardi Virtuoso is listed in Claude's connector directory as made by Yardi and added in February 2026, with tools for work orders and portfolio data.[^7]",
+            "Dealpath's MCP works with Claude, ChatGPT and Microsoft Copilot and follows each user's existing permissions.[^8] CompStak's Agent Connect returns comp statistics inside ChatGPT, Claude, Gemini and Copilot.[^9] Placer.ai documents an MCP server for its location analytics.[^10] Buildout says it supports MCP connectivity for compatible external assistants.[^13]",
+            "Data vendors moved first: ATTOM announced an MCP server in January 2026,[^12] and Green Street's August 2026 server covers market data, sales comps, forecasts and valuations.[^11]"
+          ]
+        },
+        {
+          "p": "**The directory's own data.** Of 602 software listings in this directory, 64 record an API and 34 record an MCP server, most of them data providers (December 5, 2026).[^27] The [API and MCP directory](/api-directory/) lists them, including the 2026 launches from Dealpath, CompStak and Buildout above."
+        },
+        {
+          "p": "**What it means for buyers.** Ask three questions. Which plan includes the connector? Dealpath includes its MCP at no extra cost only on the Enterprise plan,[^8] and CompStak bundles Agent Connect into a higher tier.[^9] Who pays for usage? Placer.ai analyses run through MCP consume credits.[^10] And can the assistant write as well as read? Yardi's listing includes creating and completing work orders,[^7] so permissions matter. See our guide to [agent-ready CRE data](/guides/agent-ready-cre-data.html)."
+        }
+      ]
+    },
+    {
+      "h2": "3. AI Moves Into the Base Price or Onto Usage Credits",
+      "blocks": [
+        {
+          "p": "**What is happening.** Vendors are settling on two ways to charge for AI: bundle it into every plan, or meter it with credits."
+        },
+        {
+          "ul": [
+            "**Bundled.** AppFolio says the new Realm-X is available with all plans, and that Realm-X AI actions are up sevenfold year over year.[^5]",
+            "**Metered.** Procore's AI plans include a flat-fee six-month starter pack and 12-month plans priced on credit usage. It says it does not charge by the seat.[^15]",
+            "**Both.** ARGUS Intelligence uses tiered asset-based pricing with unlimited seats and a shared pool of ARGUS Assist credits, with add-on credit packs if usage runs high. Brokers can keep seat-based pricing with credits per seat.[^25]"
+          ]
+        },
+        {
+          "p": "**The directory's own data.** 182 of 602 listings show a dollar price in our records, about 30 percent. The rest are quote-only.[^27]"
+        },
+        {
+          "p": "**What it means for buyers.** Seat counts matter less and usage matters more. Ask for the credit price, what one credit buys, what happens when the pool runs out mid-year, and whether unused credits roll over. Put a cap in the order form. Our [contract terms comparison](/guides/cre-software-contract-terms.html) and [published contract prices](/guides/cre-software-public-contract-prices.html) help with the paperwork."
+        }
+      ]
+    },
+    {
+      "h2": "4. AI Agents in Leasing and Operations Reach Real Scale",
+      "blocks": [
+        {
+          "p": "**What is happening.** Multifamily leasing is where AI agents are most widely deployed, and the numbers are now large."
+        },
+        {
+          "ul": [
+            "RealPage says its AI Leasing Agent works across more than 175 management companies and can resolve roughly nine in ten routine prospect inquiries.[^4]",
+            "EliseAI says it covers 6.5 million units, 1 in 5 multifamily apartments in the U.S., has passed $200 million in annual recurring revenue, and raised $350 million at a $4 billion valuation in September 2026.[^14]",
+            "Procore made its AI digital coworkers generally available in the third quarter of 2026.[^16]"
+          ]
+        },
+        {
+          "p": "**What it means for buyers.** The agent is no longer the hard part; the rules around it are. Colorado's SB 26-189 takes effect January 1, 2027 and covers decisions about the lease of residential real estate in Colorado.[^28] Ask vendors how the agent discloses that it is AI, logs its decisions and hands off to a person. Our [AI leasing assistants guide](/guides/ai-leasing-assistants.html) compares the agents, and [What Changes in 2027](/guides/what-changes-for-cre-in-2027.html) covers the rules."
+        }
+      ]
+    },
+    {
+      "h2": "5. The Big Deals Bought Data, Not Workflow Software",
+      "blocks": [
+        {
+          "p": "**What is happening.** The largest CRE software deals of 2026 were for data and imagery, framed as fuel for AI."
+        },
+        {
+          "ul": [
+            "RealPage completed its acquisition of Cherre on July 14, 2026, saying that AI is only as reliable as the data beneath it. No price was disclosed.[^18]",
+            "Procore agreed in July 2026 to buy DroneDeploy, which captures aerial and ground imagery of job sites, for about $845 million in cash.[^17]",
+            "CoStar agreed in October 2026 to buy Vexcel, an aerial imagery program, for about $730 million in cash, expected to close in the first quarter of 2027.[^19]",
+            "Altus Group, owner of ARGUS, reviewed offers and decided in November 2025 to stay independent.[^21] It then sold its Development Advisory business to Newmark, which expanded its ARGUS Intelligence agreement to add ARGUS Assist.[^22]"
+          ]
+        },
+        {
+          "p": "**What it means for buyers.** When a vendor you use is bought, pricing and roadmaps can change at the next renewal. Read the renewal, price increase and data export clauses before you sign, and check who owns your vendors on our [ownership page](/who-owns-cre-software/)."
+        }
+      ]
+    },
+    {
+      "h2": "6. Hard Dates Force Migrations in Early 2027",
+      "blocks": [
+        {
+          "p": "**What is happening.** Some changes are not optional. Altus says that from January 1, 2027 all access to ARGUS Enterprise version 13 on ARGUS Cloud is permanently discontinued, and Citrix access ends in early January 2027 in favor of browser access through the ARGUS Intelligence Platform.[^24] Tax software has a similar cliff: the IRS takes 2026 information returns only through IRIS."
+        },
+        {
+          "p": "**What it means for buyers.** Check versions and access methods before year end, not after. If you share ARGUS files with lenders or appraisers on older versions, agree on a version now. Our [investment and valuation guide](/guides/investment-valuation.html) covers alternatives, and [What Changes in 2027](/guides/what-changes-for-cre-in-2027.html) covers the IRS change."
+        }
+      ]
+    },
+    {
+      "h2": "7. Vertical Software Keeps Growing in the Teens",
+      "blocks": [
+        {
+          "p": "**What is happening.** Public CRE software vendors grew revenue at double-digit rates through 2026, while Deloitte's sentiment index for the industry fell.[^1]"
+        },
+        {
+          "table": {
+            "columns": [
+              "Company",
+              "Quarter",
+              "Revenue",
+              "Growth"
+            ],
+            "rows": [
+              [
+                "AppFolio",
+                "Q3 2026",
+                "$296 million",
+                "19 percent; units under management 9.8 million[^6]"
+              ],
+              [
+                "Procore",
+                "Q3 2026",
+                "$402 million",
+                "19 percent[^16]"
+              ],
+              [
+                "CoStar Group",
+                "Q3 2026",
+                "$952 million",
+                "14 percent[^20]"
+              ],
+              [
+                "Altus Group",
+                "Q3 2026",
+                "C$116.9 million",
+                "6.8 percent; software revenue up 14.6 percent[^23]"
+              ]
+            ],
+            "note": "From each company's earnings release. Altus growth is in constant currency."
+          }
+        },
+        {
+          "p": "**What it means for buyers.** Vendors growing this fast have pricing power, and AI gives them a reason to re-price at renewal. Ask for a cap on renewal increases and get the AI price in writing."
+        }
+      ]
+    },
+    {
+      "h2": "Regulation Is Now Writing Product Requirements",
+      "blocks": [
+        {
+          "p": "Pricing software has its own design rules. The Justice Department's November 2025 proposed settlement with RealPage limits model training to nonpublic data aged at least 12 months and bars models that set geographic effects narrower than a state.[^26] Expect revenue management vendors to describe their data sources in more detail in 2027 contracts, and ask them to."
+        }
+      ]
+    }
+  ],
+  "after": [
+    {
+      "h2": "What Did Not Show Up in the Evidence",
+      "blocks": [
+        {
+          "p": "Tokenization of property, a staple of trend lists, does not appear in Deloitte's 2027 outlook text.[^1] The leasing agent figures above are all multifamily; we found no comparable published figures for office or industrial leasing. And we could not read the 2027 Emerging Trends in Real Estate report, MSCI, NAIOP or NMHC research, so they are not used here."
+        }
+      ]
+    },
+    {
+      "h2": "A Short Checklist for 2027 Renewals",
+      "blocks": [
+        {
+          "ol": [
+            "Is AI included in our plan, or metered, and at what price per unit?",
+            "Is there a connector for the assistant we already use, and which plan includes it?",
+            "Does the connector follow our user permissions, and can it write?",
+            "What data trains your models, and is any of ours used?",
+            "What changes if you are acquired, and how do we export our data?",
+            "Are there version or access changes coming in 2027 that need work from us?",
+            "What is the cap on the renewal increase?"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many CRE firms actually use AI in production?",
+      "a": "Fewer than the headlines suggest. Deloitte's 2027 outlook found 8 percent of surveyed firms have integrated AI solutions and 92 percent are piloting or researching, though almost half run agentic AI in some live workflow. JLL's 2026 investor survey found 15 percent have custom agentic workflows across all deployment areas."
+    },
+    {
+      "q": "Which CRE software works with Claude or ChatGPT?",
+      "a": "Several, by their own pages: AppFolio's Realm-X connector for Claude, RealPage's Lumina Connect with OpenAI as its first connector, Yardi Virtuoso in Claude's connector directory, and MCP access from Dealpath, CompStak, Placer.ai and Buildout. Check which plan includes it before you count on it."
+    },
+    {
+      "q": "Is AI making CRE software more expensive?",
+      "a": "It is changing how it is priced. AppFolio bundles its AI into every plan. Procore and ARGUS use credits. Ask for the credit price and a cap on renewal increases, since public vendors grew revenue 14 to 19 percent in the third quarter of 2026."
+    },
+    {
+      "q": "What were the biggest CRE software deals of 2026?",
+      "a": "Procore's agreement to buy DroneDeploy for about $845 million, CoStar's agreement to buy Vexcel for about $730 million, and RealPage's completed purchase of Cherre, at an undisclosed price. All three were data or imagery deals."
+    },
+    {
+      "q": "What changes for ARGUS users in 2027?",
+      "a": "Altus says access to ARGUS Enterprise version 13 on ARGUS Cloud is permanently discontinued from January 1, 2027, and Citrix access ends in early January 2027 in favor of browser access through the ARGUS Intelligence Platform."
+    }
+  ],
+  "method": "Researched in early December 2026. We read Deloitte's 2027 Commercial Real Estate Outlook, JLL's 2025 technology survey release and 2026 investor AI survey release, the third-quarter 2026 earnings releases of AppFolio and Procore (SEC filings), CoStar (Business Wire text) and Altus Group, and the vendor and deal pages cited. Directory figures come from our listing data on December 5, 2026, counting software listings not marked unverifiable or defunct; a listing shows a price when its record has a dollar figure. The 2027 Emerging Trends in Real Estate report, MSCI, NAIOP and NMHC pages could not be read and are not used. These are desk findings, not product tests.",
+  "sources": [
+    {
+      "title": "2027 Commercial Real Estate Outlook",
+      "url": "https://www.deloitte.com/us/en/insights/industry/financial-services/commercial-real-estate-outlook",
+      "detail": "Deloitte Center for Financial Services, September 24, 2026"
+    },
+    {
+      "title": "Real estate's AI reality check: 90% of companies piloting, only 5% achieved all AI goals",
+      "url": "https://www.jll.com/en-ca/newsroom/real-estates-ai-reality-check-companies-piloting-only-achieved-all-ai-goals",
+      "detail": "JLL, October 28, 2025"
+    },
+    {
+      "title": "AI's blind spot: CRE investors' top priorities aren't delivering the biggest returns",
+      "url": "https://www.jll.com/en-ae/newsroom/ai-blind-spot-cre-investors-top-priorities-arent-delivering-the-biggest-returns",
+      "detail": "JLL, November 11, 2026"
+    },
+    {
+      "title": "RealPage Introduces the Lumina AI Suite",
+      "url": "https://www.realpage.com/news/realpage-introduces-lumina-ai-suite/",
+      "detail": "RealPage, August 10, 2026"
+    },
+    {
+      "title": "AppFolio's most powerful AI yet now standard for every customer",
+      "url": "https://www.appfolio.com/newsroom/appfolios-most-powerful-ai-yet-now-standard-for-every-customer",
+      "detail": "AppFolio, September 29, 2026"
+    },
+    {
+      "title": "AppFolio third quarter 2026 results, Exhibit 99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001433195/000143319526000062/appfq32026exhibit991.htm",
+      "detail": "SEC filing, October 22, 2026"
+    },
+    {
+      "title": "Yardi Virtuoso connector",
+      "url": "https://claude.com/connectors/yardi-virtuoso",
+      "detail": "Claude connector directory, added February 2026"
+    },
+    {
+      "title": "Dealpath MCP",
+      "url": "https://www.dealpath.com/ai/mcp/",
+      "detail": "Dealpath, read December 2026"
+    },
+    {
+      "title": "Agent Connect MCP",
+      "url": "https://www.compstak.com/agent-connect-mcp",
+      "detail": "CompStak, read December 2026"
+    },
+    {
+      "title": "Placer Intelligence MCP server",
+      "url": "https://docs.placer.ai/page/placer-mcp",
+      "detail": "Placer.ai documentation, read December 2026"
+    },
+    {
+      "title": "GreenStreetAI MCP server for commercial real estate",
+      "url": "https://eu.greenstreet.com/greenstreetai-mcp-server-commercial-real-estate/",
+      "detail": "Green Street, August 19, 2026"
+    },
+    {
+      "title": "ATTOM introduces MCP server and Databricks delivery",
+      "url": "https://www.attomdata.com/news/most-recent/attom-introduces-mcp-server-and-databricks-delivery/",
+      "detail": "ATTOM, January 27, 2026"
+    },
+    {
+      "title": "Otto AI",
+      "url": "https://www.buildout.com/platform/otto-ai",
+      "detail": "Buildout, read December 2026"
+    },
+    {
+      "title": "Intelligence is getting cheaper. Life should too.",
+      "url": "https://eliseai.com/blog/intelligence-is-getting-cheaper-life-should-too",
+      "detail": "EliseAI, September 29, 2026"
+    },
+    {
+      "title": "Procore AI plans",
+      "url": "https://www.procore.com/ai/plans",
+      "detail": "Procore, read December 2026"
+    },
+    {
+      "title": "Procore third quarter 2026 results, Exhibit 99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001611052/000161105226000002/pcor-q326x8xkxexx991.htm",
+      "detail": "SEC filing, November 3, 2026"
+    },
+    {
+      "title": "Procore to acquire DroneDeploy",
+      "url": "https://www.procore.com/press/procore-to-acquire-dronedeploy-creating-next-generation-platform-that-sees-understands-and-acts-on-the-jobsite",
+      "detail": "Procore, July 29, 2026"
+    },
+    {
+      "title": "RealPage acquires Cherre",
+      "url": "https://www.realpage.com/news/realpage-acquires-cherre/",
+      "detail": "RealPage, July 14, 2026"
+    },
+    {
+      "title": "CoStar Group to acquire Vexcel",
+      "url": "https://finviz.com/news/409319/costar-group-to-acquire-vexcel-adding-the-worlds-largest-survey-grade-high-resolution-aerial-imagery-program-to-power-richer-search-and-discovery-across-costar-with-tens-of-billions-of-new-ai-derived-data-fields",
+      "detail": "CoStar Group release via Business Wire, October 27, 2026"
+    },
+    {
+      "title": "CoStar Group reports third quarter 2026 results",
+      "url": "https://finviz.com/news/409300/costar-group-reports-record-third-quarter-revenue-of-952-million-profitability-surges-with-net-income-of-74-million-highest-ever-adjusted-ebitda-of-229-million-doubling-year-over-year-raises-full-year-2026-adjusted-ebitda-guidance",
+      "detail": "CoStar Group release via Business Wire, October 27, 2026"
+    },
+    {
+      "title": "Altus Group announces leadership transition",
+      "url": "https://www.altusgroup.com/press-releases/altus-group-announces-leadership-transition/",
+      "detail": "Altus Group, November 6, 2025"
+    },
+    {
+      "title": "Altus Group announces sale of its Development Advisory business to Newmark",
+      "url": "https://www.altusgroup.com/press-releases/altus-group-announces-sale-of-its-development-advisory-business-to-newmark/",
+      "detail": "Altus Group, August 4, 2026"
+    },
+    {
+      "title": "Altus Group reports Q3 2026 financial results",
+      "url": "https://www.altusgroup.com/press-releases/altus-group-reports-q3-2026-financial-results-and-quarterly-dividend/",
+      "detail": "Altus Group, November 5, 2026"
+    },
+    {
+      "title": "ARGUS Enterprise platform updates",
+      "url": "https://www.altusgroup.com/support/argus-enterprise-platform-updates/",
+      "detail": "Altus Group, read December 2026"
+    },
+    {
+      "title": "ARGUS Intelligence",
+      "url": "https://www.altusgroup.com/solutions/argus-intelligence/",
+      "detail": "Altus Group, pricing model, read December 2026"
+    },
+    {
+      "title": "Justice Department requires RealPage to end sharing of competitively sensitive information",
+      "url": "https://www.justice.gov/opa/pr/justice-department-requires-realpage-end-sharing-competitively-sensitive-information-and",
+      "detail": "US Department of Justice, November 24, 2025"
+    },
+    {
+      "title": "CRE Software Directory: API and MCP directory",
+      "url": "https://cresoftware.tech/api-directory/",
+      "detail": "Our listing data, counted December 5, 2026"
+    },
+    {
+      "title": "SB26-189 Automated Decision-Making Technology",
+      "url": "https://leg.colorado.gov/bills/sb26-189",
+      "detail": "Colorado General Assembly, signed May 14, 2026"
+    }
+  ]
+}

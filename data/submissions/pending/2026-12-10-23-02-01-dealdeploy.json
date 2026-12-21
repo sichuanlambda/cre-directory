@@ -1,0 +1,15 @@
+{
+  "tool_name": "DealDeploy",
+  "website": "https://dealdeploy.com",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "Investment & Valuation, AI & Automation",
+  "description": "Reads every file a real estate investment firm has saved, so Claude and ChatGPT answer from all of them.",
+  "pricing": "Priced per firm, not per seat. Contact for pricing. No implementation fee.",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "DealDeploy connects SharePoint, Box, Google Drive, Affinity, HubSpot, Granola and email, among others. It reads every file once ahead of time and links each one to the companies and people it mentions. The team asks questions in Claude or ChatGPT. Every search is logged and access can be restricted by team. Used for real estate investment and commercial appraisal work.",
+  "screenshot_urls": "",
+  "submitted_at": "2026-12-10T23:02:01.977Z",
+  "source": "web-form",
+  "status": "pending"
+}

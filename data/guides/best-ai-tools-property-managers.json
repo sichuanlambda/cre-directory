@@ -1,0 +1,546 @@
+{
+ "kind": "buyers",
+ "short": "AI Tools for Property Managers",
+ "category": "property-management",
+ "photo": "property-management",
+ "seo_title": "Best AI Tools for Property Managers: Commercial & Multifamily",
+ "seo_description": "AI tools for property managers by task: leasing, resident messages, maintenance, AP, lease abstraction and reporting, and which suit commercial or multifamily.",
+ "h1": "Best AI Tools for Property Managers, Commercial and Multifamily",
+ "published": "2026-12-05",
+ "tldr": "Most AI for property managers was built for apartments. For residential and mixed portfolios, AppFolio documents the widest spread of AI at a published price: agents for leasing, maintenance, bill entry, financial close and budgeting, from $1.49 per unit per month. RealPage's seven Lumina agents and Entrata's ELI+ cover leasing, residents and maintenance for multifamily on their own systems. For commercial portfolios, Re-Leased turns emails into work orders and answers lease questions with the source clause, and Prophia abstracts leases with expert review. EliseAI, Latchel and HappyCo add AI leasing and maintenance on top of whatever system you run. Only AppFolio publishes a price.",
+ "intro": [
+  "A property manager's day is a stream of small tasks: answer the prospect, answer the resident, triage the leak, code the invoice, find the clause in the lease, and send the owner a report. AI is now sold for every one of them, either built into a property management suite or as an add-on agent.",
+  "This guide covers the whole job, task by task, and says which tools were built for commercial property and which for multifamily, because the answer changes the shortlist. It ranks eight tools on what each vendor's own pages say its AI does, read in December 2026. It links to the deeper guides on leasing agents and lease abstraction rather than repeating them, and ends with a practical section on ChatGPT, Claude and Microsoft Copilot."
+ ],
+ "before": [
+  {
+   "h2": "Commercial or Multifamily: Pick Your Side First",
+   "blocks": [
+    {
+     "p": "The AI on offer splits cleanly by property type."
+    },
+    {
+     "ul": [
+      "**Built for multifamily.** RealPage says its AI workforce is purpose-built for multifamily [^8]. EliseAI lists conventional, student, affordable and single-family housing [^9]. HappyCo says it is built for multifamily operators [^16]. Latchel names single-family and multifamily customers and does not mention commercial [^15].",
+      "**Built for commercial.** Re-Leased names industrial, office and retail [^11]. Prophia's AI works on commercial leases, and its customer story describes a life sciences and office portfolio [^13].",
+      "**Suites that list both.** AppFolio lists commercial as a market, with CAM tracking and reconciliation, but its commercial page does not describe AI features for commercial properties [^5]. Entrata lists a commercial solution for offices, retail and mixed-use [^6], while its AI products are described in residential terms. MRI Software serves residential, office, industrial and retail, and says its MRI Agora AI agents handle follow-through while your team stays in control [^18]."
+     ]
+    },
+    {
+     "note": "If you manage offices, retail or industrial, expect a shorter list and ask every vendor to show the AI working on a commercial lease or building, not an apartment."
+    }
+   ]
+  },
+  {
+   "h2": "The Property Manager's Job, Task by Task",
+   "blocks": [
+    {
+     "h3": "Leasing and Resident Communication"
+    },
+    {
+     "p": "AppFolio's Leasing Performer replies to leads within minutes, around the clock [^4]. Entrata's Leasing AI qualifies leads and schedules tours over chat, text, voice and email, and its Renewals AI reaches out to residents [^6]. RealPage sells separate Leasing and Resident agents [^8]. EliseAI's VoiceAI handles payment, renewal, maintenance and concierge calls [^10]. The [AI leasing assistants guide](/guides/ai-leasing-assistants.html) compares these in detail and covers the FCC and state rules on AI voice and disclosure. On the commercial side, tenant communication is less automated; Re-Leased's Credia Advise answers questions about any lease with references to the source [^11]."
+    },
+    {
+     "h3": "Maintenance Triage"
+    },
+    {
+     "p": "This is where AI is most mature. AppFolio's Maintenance Performer replies to residents, analyzes images, troubleshoots, prioritizes emergencies and dispatches work [^3]. Entrata's Maintenance AI categorizes issues, detects emergencies, suggests troubleshooting and escalates complex problems to onsite teams [^7]. RealPage's Facilities Agent triages work orders and schedules vendors [^8]. Latchel troubleshoots with the resident before anyone is dispatched, with humans on standby [^15]. In commercial buildings, Re-Leased's Credia Action reads emails and creates work orders with your approval [^11]. For preventive maintenance and building systems, see [building operations and CMMS software](/guides/building-operations-cmms-software.html)."
+    },
+    {
+     "h3": "Accounting and Accounts Payable"
+    },
+    {
+     "p": "AppFolio sells an Accounting Performer for bill entry and financial close on its Plus plan, and for budgeting on Max [^2]. RealPage's Finance Agent helps review invoices, scan contracts and flag variances, and its Spend Agent targets rogue spend [^8]. Re-Leased's Credia Extract pulls key information from invoices, insurance records and leases [^11]. Property Meld checks each maintenance invoice against market rates for that repair [^17]. Entrata's AI page does not describe AI for invoices or payables [^6]. For commercial recoveries, see [CAM reconciliation software](/guides/cam-reconciliation-software.html)."
+    },
+    {
+     "h3": "Lease Abstraction"
+    },
+    {
+     "p": "This matters most for commercial portfolios, where every lease is different. Prophia's Essentials plan pairs AI with CRE expert review and extracts 215 fields [^14]. Re-Leased's Credia Extract reads leases among other documents [^11]. The [AI lease abstraction guide](/guides/ai-lease-abstraction-software.html) ranks six tools for this job alone."
+    },
+    {
+     "h3": "Reporting and Portfolio Questions"
+    },
+    {
+     "p": "RealPage's Analytics Agent turns portfolio data into plain-language answers, summaries and visual insights [^8]. AppFolio says you can ask Realm-X about your portfolio and it builds the plan behind your next move [^1]. HappyCo's JoyAI surfaces performance insights and compares properties [^16]. Prophia's AI Assistant answers natural-language questions across leases, assets and portfolios [^13]. Ask each vendor whether answers show the underlying records, so an owner report can be checked."
+    }
+   ]
+  },
+  {
+   "h2": "What to Check Before You Buy",
+   "blocks": [
+    {
+     "ul": [
+      "**Approval rules.** Re-Leased says Credia Action acts with your approval [^11]. AppFolio's AI page does not describe an approval step [^1]. Decide which actions, such as paying a bill or dispatching a vendor, need a person.",
+      "**A way to reach a human.** Latchel says its experts are on standby to take over resident conversations [^15], and HappyCo's JoyAI escalates calls to humans when needed [^16].",
+      "**Which plan includes which agent.** AppFolio maps AI features to plans on its pricing page [^2]. Re-Leased puts Credia Extract and Advise in an add-on [^12]. Entrata includes an AI assistant across its system but sells end-to-end automation as a paid suite [^6].",
+      "**Voice and disclosure rules.** AI voice calls and texts carry consent duties. The [leasing assistants guide](/guides/ai-leasing-assistants.html) summarizes them.",
+      "**Your property type.** Ask for a reference customer with buildings like yours."
+     ]
+    }
+   ]
+  }
+ ],
+ "table": {
+  "columns": [
+   "Tool",
+   "Tasks covered",
+   "AI features stated",
+   "Published pricing"
+  ],
+  "rows": [
+   [
+    "[AppFolio](/products/appfolio/) (residential; lists commercial)",
+    "Leasing, maintenance, bill entry, financial close, budgeting, portfolio questions",
+    "Realm-X Assistant and Flows; Leasing, Maintenance and Accounting Performers",
+    "Core $1.49, Plus $3.20, Max $5.00 per unit per month, with minimums"
+   ],
+   [
+    "[RealPage](/products/realpage/) (multifamily)",
+    "Leasing, resident, operations, facilities, finance, spend, analytics",
+    "Seven Lumina AI agents",
+    "Quote"
+   ],
+   [
+    "[Entrata](/products/entrata/) (multifamily, student, affordable, military; lists commercial)",
+    "Leasing, payments, renewals, maintenance",
+    "ELI+ agents; AI assistant across the system",
+    "Quote"
+   ],
+   [
+    "[Re-Leased](/products/re-leased/) (commercial)",
+    "Tasks and work orders from email, document extraction, lease questions",
+    "Credia Action, Extract and Advise",
+    "Quote; Extract and Advise are an add-on"
+   ],
+   [
+    "[Prophia](/products/prophia/) (commercial)",
+    "Lease abstraction, critical dates, CAM review, portfolio questions",
+    "AI abstraction with expert review, AI Assistant, agents, MCP",
+    "Quote, per tenant per year"
+   ],
+   [
+    "[EliseAI](/products/eliseai/) (multifamily, student, affordable, single-family)",
+    "Leasing, maintenance, renewals, delinquency",
+    "Text, email, chat and VoiceAI",
+    "Quote"
+   ],
+   [
+    "[Latchel](/products/latchel/) (single-family, multifamily)",
+    "Maintenance triage, dispatch, invoices, call center",
+    "AI troubleshooting, Autopilot dispatch, AI call center",
+    "Quote"
+   ],
+   [
+    "[HappyCo](/products/happyco/) (multifamily)",
+    "Work orders, calls, vendor sourcing, insights",
+    "JoyAI",
+    "Not published"
+   ]
+  ],
+  "note": "Based on vendor pages read in December 2026. Quote means the vendor does not publish a price."
+ },
+ "picks_h2": "The 8 Best AI Tools for Property Managers",
+ "picks_intro": "Ranked by how much of the property manager's job the vendor's own pages show AI doing: leasing and residents, maintenance, accounting, leases and reporting. Each entry says which property types it was built for. See also [AppFolio vs Entrata](/compare/appfolio-vs-entrata/) and [Entrata vs RealPage](/compare/entrata-vs-realpage/).",
+ "picks": [
+  {
+   "slug": "appfolio",
+   "name": "AppFolio (Realm-X)",
+   "best_for": "Residential and mixed-portfolio managers who want AI across leasing, maintenance and accounting at a published price",
+   "paras": [
+    "AppFolio's AI is called Realm-X. You ask it about your portfolio, build your processes into Realm-X Flows that run automatically, and add Performers, agents that act on data signals even after hours [^1]. The Leasing Performer replies to leads within minutes and supports onsite and offsite leasing teams [^4]. The Maintenance Performer replies to residents, analyzes images, troubleshoots, prioritizes emergencies and can dispatch from the Lula vendor network [^3].",
+    "It is the only suite here whose pricing page maps AI to plans. Core includes Realm-X Assistant and Messages; Plus adds Realm-X Flows and an Accounting Performer for bill entry and financial close; Max adds an Accounting Performer for budgeting [^2]. The pricing page does not say which plan includes the Leasing or Maintenance Performer [^2].",
+    "AppFolio lists commercial as a market, with CAM tracking and reconciliation, but its commercial page does not describe AI for commercial properties [^5]. Its AI page does not describe a human approval step for agent actions [^1]."
+   ],
+   "good": [
+    "Published per-unit prices, with AI mapped to plans[^2]",
+    "Agents for leasing, maintenance and accounting[^2,3,4]",
+    "Maintenance agent analyzes photos and prioritizes emergencies[^3]",
+    "Residential and commercial in one system[^5]"
+   ],
+   "bad": [
+    "Minimum spend applies on every plan[^2]",
+    "Leasing and Maintenance Performer plans not stated[^2]",
+    "No AI described for commercial properties[^5]",
+    "No approval step described on the AI page[^1]"
+   ],
+   "pricing": "Core from $1.49, Plus from $3.20 and Max from $5.00 per unit per month, with minimum spend; Core has a 50-unit minimum.[^2]"
+  },
+  {
+   "slug": "realpage",
+   "name": "RealPage (Lumina AI Workforce)",
+   "best_for": "Multifamily operators on RealPage who want agents beyond leasing, including finance and analytics",
+   "paras": [
+    "RealPage's Lumina AI Workforce lists seven agents and says it is purpose-built for multifamily [^8]. The Leasing Agent responds to prospects and schedules tours. The Resident Agent handles resident questions, payment reminders and service requests. The Operations Agent supports lease audits, move-ins, renewals, transfers and notices. The Facilities Agent triages work orders and schedules vendors [^8].",
+    "The back-office agents set it apart. The Finance Agent helps review invoices, scan contracts and flag variances, the Spend Agent targets rogue spend and contract compliance, and the Analytics Agent turns portfolio data into plain-language answers [^8].",
+    "There is no published price. Ask for each agent as its own line, since you may not need all seven."
+   ],
+   "good": [
+    "Seven agents across leasing, residents, operations, facilities, finance, spend and analytics[^8]",
+    "Invoice review and variance flags[^8]",
+    "Plain-language portfolio answers[^8]",
+    "One vendor for the system and the agents"
+   ],
+   "bad": [
+    "Multifamily only[^8]",
+    "No published pricing[^8]",
+    "Best inside the RealPage family",
+    "One-line agent descriptions; ask for a demo of each"
+   ],
+   "pricing": "Quote on request. None published.[^8]"
+  },
+  {
+   "slug": "entrata",
+   "name": "Entrata (ELI+)",
+   "best_for": "Multifamily, student, affordable and military housing operators on Entrata",
+   "paras": [
+    "Entrata's paid ELI+ suite includes Leasing AI over chat, text, voice and email, Payments AI for rent collection, Renewals AI that reaches out to residents, and Maintenance AI for work orders [^6]. Entrata's announcement of Maintenance AI says it categorizes issues, detects emergencies, suggests troubleshooting, creates and closes tickets, and escalates complex problems to onsite teams [^7]. An AI assistant is included across the operating system, while the end-to-end automation is a paid suite [^6].",
+    "Entrata lists multifamily, student, affordable, military, manufactured housing and commercial solutions [^6]. Its AI products are described in residential terms, so ask for a commercial reference if you manage offices or retail.",
+    "The AI page does not describe AI for invoices or payables [^6]. Pricing is not published."
+   ],
+   "good": [
+    "Leasing, payments, renewals and maintenance agents[^6]",
+    "Maintenance AI detects emergencies and escalates[^7]",
+    "AI assistant included across the system[^6]",
+    "Covers student, affordable and military housing[^6]"
+   ],
+   "bad": [
+    "No published pricing",
+    "End-to-end agents are a paid suite[^6]",
+    "No AP or invoice AI described[^6]",
+    "Commercial use of the AI not described"
+   ],
+   "pricing": "Quote on request. The AI assistant is included; the ELI+ automation suite is paid. No figures published.[^6]"
+  },
+  {
+   "slug": "re-leased",
+   "name": "Re-Leased (Credia)",
+   "best_for": "Commercial property managers with industrial, office and retail portfolios",
+   "paras": [
+    "Re-Leased is commercial property management software with three AI features under the Credia name [^11]. Credia Action reads emails and creates maintenance tasks, reminders, notes and work orders with your approval. Credia Extract pulls key information from insurance records, invoices, leases and compliance documents. Credia Advise answers questions about any lease with direct references to the source [^11].",
+    "It names industrial, office and retail as its commercial market, and also lists build-to-rent and affordable housing [^11]. Its Insights reporting and automated credit control are not described as AI [^11].",
+    "Prices are not published. Credia Action is in the Core plan, while Credia Extract and Advise are part of Credia Plus, an add-on [^12]."
+   ],
+   "good": [
+    "Built for commercial: industrial, office and retail[^11]",
+    "Turns emails into tasks and work orders, with approval[^11]",
+    "Lease answers cite the source[^11]",
+    "Extracts data from invoices and leases[^11]"
+   ],
+   "bad": [
+    "No published prices[^12]",
+    "Extract and Advise are an add-on[^12]",
+    "Reporting and arrears tools are not AI[^11]",
+    "No tenant-facing AI agent described"
+   ],
+   "pricing": "Core, Pro and Enterprise plans on request. Credia Action is in Core; Credia Extract and Advise are in the Credia Plus add-on.[^12]"
+  },
+  {
+   "slug": "prophia",
+   "name": "Prophia",
+   "best_for": "Commercial owners and managers who need lease data they can query",
+   "paras": [
+    "Prophia sells AI-powered lease abstraction and an AI Assistant that queries leases, assets and portfolios in natural language, with answers grounded in structured CRE data [^13]. Its Essentials plan pairs AI with CRE expert review and extracts 215 fields [^14]. The homepage also lists critical dates, CAM review, portfolio and due diligence agents, and a Prophia Labs agent that checks a rent roll against your leases [^13].",
+    "Prophia says it can bring its data into AI tools through MCP [^13]. Pricing is a quote, per tenant on an annual subscription, with a Portfolio add-on for dashboards and reporting [^14].",
+    "It is not a full property management system, with no resident or maintenance work. Pair it with your accounting system. See [Prophia vs Abstria](/compare/prophia-vs-abstria/)."
+   ],
+   "good": [
+    "AI abstraction with expert review, 215 fields[^14]",
+    "Natural-language questions across leases and portfolio[^13]",
+    "CAM review and critical dates[^13]",
+    "MCP access for AI tools[^13]"
+   ],
+   "bad": [
+    "Quote only, priced per tenant[^14]",
+    "Not a full property management system",
+    "MCP not listed as part of Essentials[^14]",
+    "Property types not listed beyond an office and life sciences example[^13]"
+   ],
+   "pricing": "Quote on request. Essentials is priced per tenant on an annual subscription; Portfolio is an annual add-on.[^14]"
+  },
+  {
+   "slug": "eliseai",
+   "name": "EliseAI",
+   "best_for": "Multifamily, student, affordable and single-family operators who want an independent AI for leasing and resident calls",
+   "paras": [
+    "EliseAI works across text, email, chat and voice [^9]. It lists leasing products and resident products for maintenance, renewals and delinquency, for conventional, student, affordable and single-family housing [^9]. Its VoiceAI handles payment, renewal, maintenance and concierge conversations, books tours into your calendar, escalates complex conversations to onsite staff and logs transcripts in EliseCRM [^10].",
+    "It does not describe accounting, payables or lease audit work [^9]. The [AI leasing assistants guide](/guides/ai-leasing-assistants.html) covers its leasing side and the calling rules for AI voice.",
+    "Pricing is not published."
+   ],
+   "good": [
+    "Works alongside the system you already run",
+    "Leasing plus maintenance, renewals and delinquency[^9]",
+    "Voice with escalation to staff[^10]",
+    "Covers student, affordable and single-family[^9]"
+   ],
+   "bad": [
+    "No published pricing[^9]",
+    "No accounting or payables work[^9]",
+    "Commercial property not listed[^9]",
+    "AI voice calls carry consent duties"
+   ],
+   "pricing": "Quote on request. None published.[^9]"
+  },
+  {
+   "slug": "latchel",
+   "name": "Latchel",
+   "best_for": "Single-family and multifamily managers who want maintenance intake and dispatch handled around the clock",
+   "paras": [
+    "Latchel calls itself an AI front office for maintenance. It answers every call, troubleshoots with the resident before anyone is dispatched, and its Autopilot AI coordinates maintenance from dispatch to final invoice [^15]. It adds new work to trips already headed to a property, runs reminders, completion checks and invoice requests, and saves every call and message to the work order [^15]. The AI call center also takes leasing, owner, resident, HOA and city calls [^15].",
+    "Latchel says its expert humans are on standby to take over resident conversations, and your own coordinator handles owner approvals and multi-bid jobs [^15]. Its named customers are single-family and multifamily managers, and commercial is not mentioned [^15].",
+    "Pricing is not published. The site offers a free maintenance assessment."
+   ],
+   "good": [
+    "Troubleshoots before dispatch[^15]",
+    "Runs work orders through to the invoice[^15]",
+    "Humans on standby[^15]",
+    "Calls and messages saved to the work order[^15]"
+   ],
+   "bad": [
+    "No published pricing[^15]",
+    "Commercial not mentioned[^15]",
+    "Another vendor between you and residents",
+    "Complex jobs still need your coordinator[^15]"
+   ],
+   "pricing": "Quote on request. None published.[^15]"
+  },
+  {
+   "slug": "happyco",
+   "name": "HappyCo (JoyAI)",
+   "best_for": "Multifamily maintenance teams that want AI on work orders, calls and vendor sourcing",
+   "paras": [
+    "HappyCo says it is built for multifamily operators [^16]. Its JoyAI prioritizes, routes and summarizes work orders, answers and logs calls and escalates to humans when needed, and surfaces performance insights across properties [^16]. Technicians can dictate completion notes, and an AI-assisted sourcing tool connects maintenance work to vendors and competitive bids [^16].",
+    "Inspections and turns appear on the page, but not as AI features [^16]. No price is shown.",
+    "It suits teams that keep their property management system and want a stronger maintenance layer on top."
+   ],
+   "good": [
+    "Work order prioritization and routing[^16]",
+    "Call handling with escalation to humans[^16]",
+    "AI-assisted vendor sourcing and bids[^16]",
+    "Voice completion notes[^16]"
+   ],
+   "bad": [
+    "Multifamily only[^16]",
+    "No published pricing[^16]",
+    "Inspections not described as AI[^16]",
+    "Adds a system beside your property management software"
+   ],
+   "pricing": "Not published on the page read.[^16]"
+  }
+ ],
+ "after": [
+  {
+   "h2": "ChatGPT, Claude and Copilot for Property Managers",
+   "blocks": [
+    {
+     "p": "A general assistant is useful for writing and summarizing. It does not know your rent roll, your leases or your local rules unless you give them to it, and it can be confidently wrong."
+    },
+    {
+     "h3": "Where They Help"
+    },
+    {
+     "ul": [
+      "Drafting resident notices, renewal letters, owner updates and vendor scopes of work.",
+      "Summarizing a long lease or tenant email thread you paste in.",
+      "Translating messages for residents and vendors.",
+      "Writing a spreadsheet formula for a variance report or a CAM estimate check."
+     ]
+    },
+    {
+     "h3": "Where They Fail"
+    },
+    {
+     "ul": [
+      "**Invented facts.** OpenAI lists fabricated citations and references among the hallucinations its models produce, and tells users to verify data [^19]. Asked for a lease clause it has not seen or a vendor's rate, an assistant may make one up. Microsoft says generative AI responses are not guaranteed to be 100% factual [^22].",
+      "**Stale rules.** Training data stops at a point in time [^19]. Notice periods, fee limits and habitability rules change by state and city, so check the statute or your counsel, not the chatbot.",
+      "**Resident data.** Leases and ledgers hold personal data. OpenAI, Anthropic and Microsoft each say business data in their commercial plans is not used to train models by default [^20,21,22]. Copilot shows only data the user already has permission to see, so fix SharePoint and Teams permissions before you turn it on [^22]. Keep resident data out of personal accounts."
+     ]
+    },
+    {
+     "p": "To work on live data, an assistant needs a connection. Prophia says it can bring its lease data into AI tools through MCP [^13]. Separate guides list which CRE tools connect to [ChatGPT](/guides/cre-software-that-works-with-chatgpt.html), [Claude](/guides/cre-software-that-works-with-claude.html) and [Microsoft Copilot](/guides/cre-software-that-works-with-microsoft-copilot.html), and [agent-ready CRE data](/guides/agent-ready-cre-data.html) covers data sources an agent can query."
+    }
+   ]
+  },
+  {
+   "h2": "Also Worth Knowing",
+   "blocks": [
+    {
+     "p": "Property Meld's AI, MAX, matches each job to the best-fit technician or vendor, estimates repair cost at intake, checks invoices against market rates and flags residents whose maintenance experience puts renewal at risk [^17]. The page does not name a property type and shows no price [^17]. MRI Software serves residential and commercial portfolios and describes AI agents under MRI Agora [^18], but its Agora page returned no readable text, so it is not ranked. Browse every tool in [property management](/categories/property-management/), or see the [property management software guide](/guides/property-management.html) for full suites."
+    }
+   ]
+  },
+  {
+   "h2": "How to Choose",
+   "blocks": [
+    {
+     "ul": [
+      "**Multifamily on a suite:** price your suite's AI first: AppFolio, RealPage or Entrata.",
+      "**Multifamily, any system:** EliseAI for leasing and resident calls, plus Latchel or HappyCo for maintenance.",
+      "**Commercial:** Re-Leased for day-to-day management and Prophia for lease data. If you run MRI, Yardi or VTS, ask for a demo of their AI on your own leases.",
+      "**Mixed portfolio:** AppFolio and Entrata list both, but their AI is described in residential terms. Test it on a commercial building before signing.",
+      "**Accounting first:** AppFolio's Accounting Performer or RealPage's Finance Agent. Run the demo on your own invoices.",
+      "**Switching systems anyway:** read [how to switch property management software](/guides/switch-property-management-software.html) before you sign."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Questions to Ask in a Demo",
+   "blocks": [
+    {
+     "ol": [
+      "Which AI agents are in the plan you are quoting, and which are add-ons?",
+      "Which actions can the AI take without approval, and can we change that?",
+      "How does a resident or tenant reach a person, and how fast?",
+      "Has the AI been used on commercial leases and buildings like ours?",
+      "Is resident and tenant data used to train any model?",
+      "What does the AI log, and can we audit every action it took?"
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What We Could Not Check",
+   "blocks": [
+    {
+     "p": "Yardi, VTS and Building Engines blocked automated access, so they are not ranked, though all three serve commercial property. MRI's Agora page returned no readable text. Entrata's ELI+ product page returned an error, so its AI suite page and Maintenance AI announcement were used. Vendor claims about speed and savings were not checked."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which AI tools work for commercial property management?",
+   "a": "Re-Leased is built for industrial, office and retail, with AI that turns emails into work orders, extracts data from leases and invoices, and answers lease questions with the source. Prophia abstracts commercial leases with expert review. AppFolio and Entrata list commercial markets, but their AI is described in residential terms. Yardi, MRI and VTS could not be verified."
+  },
+  {
+   "q": "Can AI triage maintenance requests?",
+   "a": "Yes. AppFolio, Entrata and RealPage each sell a maintenance agent that categorizes requests, flags emergencies and dispatches or schedules vendors. Latchel and HappyCo do the same on top of any system, and Latchel keeps humans on standby. Set clear rules for when a person takes over."
+  },
+  {
+   "q": "Can AI handle accounts payable for property managers?",
+   "a": "Partly. AppFolio sells an Accounting Performer for bill entry and financial close on its Plus plan. RealPage's Finance Agent helps review invoices and flag variances. Re-Leased extracts invoice data, and Property Meld checks maintenance invoices against market rates. Keep a person approving payments."
+  },
+  {
+   "q": "Which property management AI publishes its price?",
+   "a": "AppFolio is the only one here. Its plans start at $1.49, $3.20 and $5.00 per unit per month, with minimum spend, and its pricing page shows which AI features each plan includes. The others quote."
+  },
+  {
+   "q": "Is it safe to put tenant data into ChatGPT or Copilot?",
+   "a": "Only on a business plan, and only with care. OpenAI, Anthropic and Microsoft each say business data on their commercial plans is not used for model training by default. Copilot shows users only what they can already access, so fix permissions first. Do not use personal accounts for resident data."
+  }
+ ],
+ "method": "Desk research in December 2026 from each vendor's own homepage, product, AI and pricing pages, an Entrata press release on Maintenance AI, and the help, privacy and documentation pages of OpenAI, Anthropic and Microsoft. No product was tested. Features are what vendors state. Yardi, VTS and Building Engines blocked automated access, MRI's Agora page had no readable text, and Entrata's ELI+ product page returned an error, so those details are not covered. Only AppFolio publishes prices; the others are marked as quotes. Prices are as published that month.",
+ "sources": [
+  {
+   "title": "AppFolio Realm-X AI",
+   "url": "https://www.appfolio.com/ai",
+   "detail": "Vendor AI page, read December 2026"
+  },
+  {
+   "title": "AppFolio pricing",
+   "url": "https://www.appfolio.com/pricing",
+   "detail": "Vendor pricing page, read December 2026"
+  },
+  {
+   "title": "AppFolio maintenance",
+   "url": "https://www.appfolio.com/property-manager/maintenance",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "AppFolio marketing and leasing",
+   "url": "https://www.appfolio.com/property-manager/marketing-leasing",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "AppFolio for commercial property",
+   "url": "https://www.appfolio.com/markets/commercial",
+   "detail": "Vendor market page, read December 2026"
+  },
+  {
+   "title": "Entrata AI and Automation",
+   "url": "https://entrata.com/suites/ai-and-automation",
+   "detail": "Vendor product suite page, read December 2026"
+  },
+  {
+   "title": "Entrata introduces AI-powered maintenance",
+   "url": "https://www.entrata.com/press/ai-powered-maintenance",
+   "detail": "Entrata press release, June 11, 2025"
+  },
+  {
+   "title": "RealPage Lumina AI Workforce",
+   "url": "https://www.realpage.com/solutions/lumina-ai-workforce/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "EliseAI",
+   "url": "https://eliseai.com",
+   "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "EliseAI VoiceAI",
+   "url": "https://eliseai.com/voiceai",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Re-Leased",
+   "url": "https://www.re-leased.com",
+   "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "Re-Leased pricing",
+   "url": "https://www.re-leased.com/pricing",
+   "detail": "Vendor pricing page, read December 2026"
+  },
+  {
+   "title": "Prophia",
+   "url": "https://www.prophia.com",
+   "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "Prophia pricing",
+   "url": "https://www.prophia.com/pricing",
+   "detail": "Vendor pricing page, read December 2026"
+  },
+  {
+   "title": "Latchel",
+   "url": "https://latchel.com",
+   "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "HappyCo",
+   "url": "https://www.happy.co",
+   "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "Property Meld",
+   "url": "https://www.propertymeld.com",
+   "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "MRI Software",
+   "url": "https://www.mrisoftware.com",
+   "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "Does ChatGPT tell the truth?",
+   "url": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+   "detail": "OpenAI Help Center, read December 2026"
+  },
+  {
+   "title": "Enterprise privacy at OpenAI",
+   "url": "https://openai.com/enterprise-privacy/",
+   "detail": "OpenAI, read December 2026"
+  },
+  {
+   "title": "Is my data used for model training?",
+   "url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
+   "detail": "Anthropic Privacy Center, updated August 18, 2026"
+  },
+  {
+   "title": "Data, Privacy, and Security for Microsoft Copilot",
+   "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+   "detail": "Microsoft Learn, read December 2026"
+  }
+ ]
+}

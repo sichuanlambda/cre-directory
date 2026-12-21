@@ -230,7 +230,7 @@ try {
     const p = await fetch(t.base + '/privacy'); assert.equal(p.status, 200); assert.match(p.headers.get('content-security-policy'), /default-src 'none'/); assert.equal(await (await fetch(t.base + '/healthz')).text(), 'ok');
   });
   await test('site: off means no portal links; on adds them; badges never break; browser data is made safe', () => {
-    const page = f => fs.readFileSync(path.join(t.site, f), 'utf8'); t.build(); for (const f of ['products/spacebase/index.html', 'submit.html', 'badges/index.html']) assert.ok(!/vendors\.example\.test|Vendor sign-in|listing-stats/.test(page(f)), f);
+    const page = f => fs.readFileSync(path.join(t.site, f), 'utf8'); fs.writeFileSync(path.join(t.site, 'data/site.json'), '{}'); t.build(); for (const f of ['products/spacebase/index.html', 'submit.html', 'badges/index.html']) assert.ok(!/vendors\.example\.test|Vendor sign-in|listing-stats/.test(page(f)), f);
     fs.writeFileSync(path.join(t.site, 'data/site.json'), '{"portal_url":"https://vendors.example.test/"}'); const iss = path.join(t.site, 'data/badges-issued.json'); fs.writeFileSync(iss, JSON.stringify([...JSON.parse(fs.readFileSync(iss, 'utf8')), 'ceviche-top.svg', 'ceviche-top-old-guide.svg'])); t.build();
     assert.ok(page('products/spacebase/index.html').includes('https://vendors.example.test/?claim=spacebase') && !page('products/spacebase/index.html').includes('Submit a correction or claim')); assert.match(page('submit.html'), /Sign in to the vendor portal/); assert.match(page('products/tactic/index.html'), /<template id="listing" data-slug="tactic" data-hosts="gettactic\.com">/); for (const f of ['products/tactic/index.html', 'categories/site-selection/index.html', 'guides/site-selection.html', 'index.html']) assert.equal((page(f).match(/listing-stats\.js\?v=[^"]*" data-to="https:\/\/vendors\.example\.test\/t"/g) || []).length, 1, f); assert.match(page('about.html'), /Vendor sign-in/);
     for (const f of ['ceviche-top', 'ceviche-top-old-guide']) assert.equal(page(`badges/${f}.svg`), page('badges/ceviche.svg')); assert.ok(page('badges/procore-top.svg') !== page('badges/procore.svg'));
@@ -286,6 +286,33 @@ try {
     const im = (await E.call('GET', '/listings/tactic/stats?weeks=4')).d; assert.equal(im.total.impressions, 4); assert.equal(im.total.views, 2); assert.equal(im.pages, on.length); assert.equal(im.places[0].path, cat); assert.equal(t.sql("SELECT COUNT(*) AS n FROM stats_pages WHERE path = '/made/up/'")[0].n, 0);
     const X = new Client(t.base); await X.signIn('w@stranger.test'); is(await X.call('GET', '/listings/tactic/stats?weeks=4'), 403); is(await anon.call('GET', '/listings/tactic/stats'), 401);
     const raw = JSON.stringify(t.sql('SELECT * FROM stats_seen')) + JSON.stringify(t.sql('SELECT * FROM stats_daily')); assert.ok(!/127\.0\.0\.1|Mozilla|gettactic/.test(raw)); assert.equal(t.sql("SELECT COUNT(*) AS n FROM stats_daily WHERE slug = 'tactic'")[0].n, 1);
+  });
+  await test('insights: people against automated, where people came from, what else they opened, and the market tab', async () => {
+    const S = 'http://127.0.0.1:8763', UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15) AppleWebKit/537.36 Chrome/142 Safari/537.36 Insights', hit = (b, who, h = {}) => fetch(t.base + '/t', { method: 'POST', headers: { Origin: S, 'User-Agent': who, 'Content-Type': 'text/plain', ...h }, body: JSON.stringify(b) });
+    const refs = JSON.parse(fs.readFileSync(path.join(t.site, 'data/portal/refs.json'), 'utf8')), on = refs.by.ceviche.map(i => refs.pages[i]), cat = on.find(p => p.startsWith('/categories/')), guide = refs.pages.find(p => p.startsWith('/guides/'));
+    assert.ok(cat && guide);
+    const dom = JSON.parse(fs.readFileSync(path.join(t.site, 'data/portal/index.json'), 'utf8')).find(x => x.slug === 'ceviche').domain;
+    const E = new Client(t.base); await E.signIn(`ins@${dom}`); is(await E.call('POST', '/claims', { slug: 'ceviche' }), 200);
+    const before = (await E.call('GET', '/listings/ceviche/stats?weeks=4')).d, v0 = before.visits || { loads: 0, people: 0, auto: 0, quick: 0 }, s0 = Object.fromEntries(before.sources.map(x => [x.src, x.n])), a0 = Object.fromEntries([...before.also.products.map(x => [x.slug, x.n]), ...before.also.pages.map(x => [x.path, x.n])]);
+    // A reads ceviche after arriving from a category page, opens a guide, then reads karmen after an AI answer.
+    await hit({ k: 'l', s: 'ceviche', a: 0 }, UA + ' A'); await hit({ k: 'l', s: 'ceviche', a: 0 }, UA + ' A'); await hit({ k: 'v', s: 'ceviche', r: '127.0.0.1', f: cat }, UA + ' A');
+    await hit({ k: 'p', p: guide }, UA + ' A'); await hit({ k: 'l', s: 'karmen' }, UA + ' A'); await hit({ k: 'v', s: 'karmen', r: 'chatgpt.com' }, UA + ' A');
+    // B is a driven browser, a crawler only ever counts as a load, C leaves at once, E has an old page with no load ping.
+    await hit({ k: 'l', s: 'ceviche', a: 1 }, UA + ' B'); await hit({ k: 'l', s: 'ceviche' }, 'Googlebot/2.1 (+http://www.google.com/bot.html)'); await hit({ k: 'v', s: 'ceviche' }, 'Googlebot/2.1 (+http://www.google.com/bot.html)');
+    await hit({ k: 'l', s: 'ceviche' }, UA + ' C'); await hit({ k: 'v', s: 'ceviche', r: '' }, UA + ' E');
+    // F looked automated at first (a VPN, say) and then read the page like a person.
+    await hit({ k: 'l', s: 'ceviche', a: 1 }, UA + ' F'); await hit({ k: 'v', s: 'ceviche', r: 'www.google.com' }, UA + ' F');
+    const r = (await E.call('GET', '/listings/ceviche/stats?weeks=4')).d;
+    const v = r.visits; assert.deepEqual([v.loads - v0.loads, v.people - v0.people, v.auto - v0.auto, v.quick - v0.quick], [6, 3, 2, 1]);
+    const s1 = Object.fromEntries(r.sources.map(x => [x.src, x.n])); for (const k of [cat, 'direct', 'search:Google']) assert.equal(s1[k] - (s0[k] || 0), 1, k);
+    const a1 = Object.fromEntries([...r.also.products.map(x => [x.slug, x.n]), ...r.also.pages.map(x => [x.path, x.n])]); for (const k of ['karmen', guide]) assert.equal(a1[k] - (a0[k] || 0), 1, k);
+    assert.equal(t.sql("SELECT src FROM stats_from WHERE slug = 'karmen'")[0].src, 'ai:ChatGPT'); assert.equal(t.sql("SELECT n FROM stats_also WHERE slug = 'karmen' AND ref = 'ceviche'")[0].n, 1);
+    const m = (await E.call('GET', '/listings/ceviche/market')).d; assert.ok(m.competitors.some(c => c.slug === 'karmen' && c.co === 1), JSON.stringify(m.competitors.slice(0, 3))); assert.equal(m.lists.length, on.length); assert.ok(Array.isArray(m.fresh));
+    assert.ok(!m.competitors.some(c => 'views' in c || 'n' in c), 'no other vendor numbers');
+    const X = new Client(t.base); await X.signIn('m@stranger.test'); is(await X.call('GET', '/listings/ceviche/market'), 403); is(await anon.call('GET', '/listings/ceviche/market'), 401);
+    const raw = ['stats_trail', 'stats_from', 'stats_also', 'stats_geo'].map(x => JSON.stringify(t.sql(`SELECT * FROM ${x}`))).join(''); assert.ok(!/127\.0\.0\.1|Mozilla|Googlebot/.test(raw));
+    // Trails go after two days.
+    t.sql(`UPDATE stats_trail SET at = ${Date.now() - 3 * 864e5}`); const d = new Date(); d.setUTCHours(14, 2, 0, 0); const out = await (await fetch(`${t.base}/cdn-cgi/local/scheduled?cron=*/10+*+*+*+*&time=${d.getTime()}`)).text(); assert.equal(t.sql('SELECT COUNT(*) AS n FROM stats_trail')[0].n, 0, out);
   });
   await test('badge: finds it on the vendor\'s own homepage, never on an address someone typed', async () => {
     const E = new Client(t.base); await E.signIn('badge@gettactic.com'); await E.call('POST', '/claims', { slug: 'tactic' }); const f = path.join(t.site, 'data/portal/listings/tactic.json'), l = JSON.parse(fs.readFileSync(f, 'utf8')), set = u => fs.writeFileSync(f, JSON.stringify({ ...l, data: { ...l.data, url: u } }));

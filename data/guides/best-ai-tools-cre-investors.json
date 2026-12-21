@@ -1,0 +1,534 @@
+{
+ "kind": "buyers",
+ "short": "AI Tools for CRE Investors",
+ "category": "investment-valuation",
+ "photo": "investment-valuation",
+ "seo_title": "Best AI Tools for CRE Investors: Sourcing to Investor Reports",
+ "seo_description": "AI tools for commercial real estate investors by task: sourcing, underwriting, rent roll and T-12 extraction, market data, asset management, investor reports.",
+ "h1": "Best AI Tools for Commercial Real Estate Investors, by Task",
+ "published": "2026-12-05",
+ "tldr": "For an institutional pipeline, Dealpath documents the widest AI coverage: tear sheets from OMs, rent rolls and T-12s, AI comps, portfolio summaries and an MCP connection to Claude and Copilot. Multifamily buyers should look at Archer for parsing, underwriting and pipeline in one place, and Radix for AI parsing and benchmarks. Fifth Dimension sells one AI agent for screening, IC memos and fund reports at a published price. Juniper Square's agents handle investor relations and fund admin checks. HelloData is the multifamily market data pick, Cactus the pay-per-deal underwriting pick, and Cherre the platform for building agents on your own data. Most vendors quote; Cactus, Fifth Dimension and HelloData publish prices.",
+ "intro": [
+  "An investor's work runs from the first look at a deal to the last distribution: source it, screen it, pull the rent roll and T-12 into a model, check the market, take it to committee, then manage the asset and report to investors. AI tools now claim a piece of each step. Few cover more than two or three.",
+  "This guide walks through the job task by task, then ranks eight tools by how much of it their documented AI covers. Every feature is what the vendor's own page says, read in December 2026, and accuracy figures are the vendors' claims. For underwriting alone, the [AI underwriting software guide](/guides/ai-underwriting-software.html) goes deeper. The guide ends with a practical section on ChatGPT, Claude and Microsoft Copilot."
+ ],
+ "before": [
+  {
+   "h2": "The Investor's Job, Task by Task",
+   "blocks": [
+    {
+     "h3": "Sourcing and Screening"
+    },
+    {
+     "p": "Dealpath's AI Deal Screening turns uploaded OMs, rent rolls, T-12s, BOVs and pro formas into a tear sheet, and AI Extract pulls data from OMs and flyers [^2]. Archer offers market analysis and models to find markets and deals, plus tracking from sourcing through pipeline [^5]. Fifth Dimension says its customers screen 4,000 deals instead of 2,000 [^7]. Cherre lists an OM thesis screener among its example agents [^16]."
+    },
+    {
+     "h3": "Underwriting"
+    },
+    {
+     "p": "Archer loads your own model in about a minute [^5]. Radix fills projections from millions of units and uses machine learning to complete incomplete financials [^4]. Cactus takes a different line: values, cash flows and returns come from fixed financial formulas, and AI only prepares and explains the inputs [^13]. That split is worth asking every vendor about. The [AI underwriting guide](/guides/ai-underwriting-software.html) ranks nine tools on this job alone."
+    },
+    {
+     "h3": "Rent Roll and T-12 Extraction"
+    },
+    {
+     "p": "Archer says it parses rent rolls and T-12s in under 10 seconds [^5]. Radix says its ML and AI parsing is trained on millions of real rent rolls and operating statements, with anomaly detection for unusual rents and bad lease dates [^4]. Cactus reconciles the numbers across the rent roll, T-12 and OM [^13]. Clik.ai, built mostly for lenders, spreads T-12s, rent rolls and operating statements into models and claims 99% accuracy [^17]. Whatever you use, tie extracted totals back to the source document before the model goes to committee."
+    },
+    {
+     "h3": "Market Data and Comps"
+    },
+    {
+     "p": "HelloData surveys 38.5M+ multifamily units daily and uses AI for concession extraction, comp recommendations and written market reports [^11]. Dealpath's AI Comps draws on your own database, MSCI's RCA and third parties [^2]. For office and industrial rents, CompStak's One Connect tier adds a Rent Predictor and Agent Connect, an MCP server [^18]. For data sources an AI agent can query directly, see [agent-ready CRE data](/guides/agent-ready-cre-data.html)."
+    },
+    {
+     "h3": "Asset Management"
+    },
+    {
+     "p": "Dealpath says AI can help inform hold, sell and refinance decisions [^2]. Cherre's example agents include an NOI delta explainer, a capex flagger, a rent roll validator and variance analysis [^16]. Fifth Dimension cites board decks in 2 hours instead of 40 [^7]. Archer sells asset management as an optional module [^6]. For lease-level data on commercial holdings, see [AI lease abstraction software](/guides/ai-lease-abstraction-software.html)."
+    },
+    {
+     "h3": "Investor Reporting"
+    },
+    {
+     "p": "Juniper Square's agents generate investor tear sheets before an LP meeting, draft personalized investor emails and review fund admin deliverables for errors [^10]. Fifth Dimension generates fund insights and reports [^7]. Dealpath creates portfolio summaries for board decks and investor updates [^2]. For portals, distributions and K-1s, see [investor portal software](/guides/investor-portal-software.html)."
+    }
+   ]
+  },
+  {
+   "h2": "What to Check Before You Buy",
+   "blocks": [
+    {
+     "ul": [
+      "**Formula or model.** Ask which numbers come from fixed formulas and which from an AI model. Cactus states its split plainly [^13]. A cap rate an IC can audit beats one it cannot.",
+      "**Traceability.** Every extracted figure should link back to the page it came from. Ask to see this on one of your own messy rent rolls.",
+      "**Accuracy claims are claims.** Clik.ai cites 99% accuracy and Fifth Dimension 98% for modeling and extraction [^17,7]. Neither is independently audited. Test on a closed deal you know well.",
+      "**Data use.** Dealpath says firm data is never used to train LLMs [^2], and Cherre says data stays in your environment [^16]. Get the same in writing from every vendor, since OMs arrive under NDA.",
+      "**Property type.** Archer, Radix and HelloData focus on multifamily [^4,5,11]. Cactus covers commercial and multifamily today, with other types in development [^13]."
+     ]
+    }
+   ]
+  }
+ ],
+ "table": {
+  "columns": [
+   "Tool",
+   "Tasks covered",
+   "AI features stated",
+   "Published pricing"
+  ],
+  "rows": [
+   [
+    "[Dealpath](/products/dealpath/)",
+    "Sourcing, screening, comps, pipeline, portfolio, investor updates",
+    "AI Deal Screening, AI Extract, AI Comps, MCP, Excel assistant",
+    "Quote; five-user minimum typical"
+   ],
+   [
+    "[Archer](/products/archer/)",
+    "Parsing, underwriting, comps, pipeline; asset management and sourcing optional",
+    "Rent roll and T-12 parsing, automated underwriting, market models",
+    "Page title says from $500/mo; custom proposal"
+   ],
+   [
+    "[Radix Underwriting](/products/radix-underwriting/)",
+    "Parsing, underwriting, comps, benchmarks (multifamily)",
+    "ML parsing, anomaly detection, AI projections, MCP connector",
+    "Quote"
+   ],
+   [
+    "[Fifth Dimension](/products/fifth-dimension/)",
+    "Screening, IC memos, fund reports, lease abstraction",
+    "Real estate AI agent with custom skills",
+    "From $139/user/mo billed annually, $20,000 minimum"
+   ],
+   [
+    "[Juniper Square](/products/juniper-square/)",
+    "Investor relations, fundraising, fund admin oversight, compliance",
+    "JunieAI agents; Headless GPX for AI assistants",
+    "Quote"
+   ],
+   [
+    "[HelloData](/products/hellodata/)",
+    "Multifamily rents, comps, expenses, feasibility",
+    "AI reports, AI comp recommendations, AI underwriting add-on",
+    "Standard $300/user/mo; Portfolio per unit"
+   ],
+   [
+    "[Cactus](/products/cactus/)",
+    "Extraction, underwriting, valuation",
+    "Reads rent roll, T-12 and OM; fixed-formula models",
+    "From $35 per credit; $250/mo for 10 credits"
+   ],
+   [
+    "[Cherre](/products/cherre/)",
+    "Data connection, asset management analysis",
+    "Agent Studio with example agents",
+    "Quote"
+   ]
+  ],
+  "note": "Based on vendor pages read in December 2026. Quote means the vendor does not publish a price."
+ },
+ "picks_h2": "The 8 Best AI Tools for CRE Investors",
+ "picks_intro": "Ranked by how much of the investor's job, from sourcing to investor reporting, the vendor's own pages show AI doing. A specialist can still be the right buy for one task. See also [Dealpath vs Juniper Square](/compare/dealpath-vs-juniper-square/) and [Radix vs Clik.ai](/compare/radix-underwriting-vs-clik-ai/).",
+ "picks": [
+  {
+   "slug": "dealpath",
+   "name": "Dealpath",
+   "best_for": "Institutional investment managers running a pipeline from sourcing to hold",
+   "paras": [
+    "Dealpath says it is trusted by 300+ firms [^1]. Its AI Deal Screening turns uploaded OMs, rent rolls, T-12s, BOVs and pro formas into a tear sheet, AI Extract pulls data from OMs and flyers, and AI Comps recommends comps from your own database, MSCI's RCA and third parties [^2]. Dealpath Connect adds listings with AI insights on market trends, tenants and major employers [^2].",
+    "It reaches past acquisitions. Dealpath says AI can help inform hold, sell and refinance decisions and create portfolio summaries for board decks and investor updates [^2]. Dealpath MCP brings your pipeline, comps and portfolio into apps like Claude and Copilot, and its AI Excel Assistant lets Claude's and ChatGPT's Excel add-ins use your validated assumptions [^2]. Dealpath says its AI is SOC 2 Type 2 compliant and your data is never used to train LLMs [^2]. Agents for deal scoring and underwriting scenarios are listed as coming, not current [^2].",
+    "Prices are not published. Plans typically include at least five users, and AI-powered data ingestion is listed in the Professional plan [^3]."
+   ],
+   "good": [
+    "Covers sourcing, screening, comps, pipeline and portfolio[^2]",
+    "MCP access for Claude and Copilot[^2]",
+    "States data is never used to train LLMs[^2]",
+    "Comps from your database plus MSCI RCA[^2]"
+   ],
+   "bad": [
+    "No published prices[^3]",
+    "Five-user minimum is typical[^3]",
+    "Underwriting agents are planned, not shipped[^2]",
+    "Built for institutions; heavy for a small sponsor"
+   ],
+   "pricing": "Quote on request. Professional and Enterprise plans, typically with a five-user minimum.[^3]"
+  },
+  {
+   "slug": "archer",
+   "name": "Archer",
+   "best_for": "Multifamily investors who want parsing, underwriting and pipeline in one place",
+   "paras": [
+    "Archer says it parses rent rolls and T-12s in under 10 seconds and loads your own model in about a minute [^5]. It offers tracking for deal sourcing, underwriting and pipeline management, and market analysis and models to find markets and deals [^5]. An Excel integration saves parsing and underwriting details to your own cloud [^5].",
+    "The core contract covers data parsing, underwriting, comps analysis and the deal pipeline; asset management, loan servicing and deal sourcing are optional modules [^6]. Archer also names brokers, lenders and property managers as users [^5]. The homepage places parsing under AI-powered deal analysis, though the pricing page does not call it AI [^5,6].",
+    "The pricing page title reads multifamily underwriting from $500 a month, while the body describes a custom proposal: an annual platform fee plus usage-based, deal-based or unlimited pricing, with unlimited users [^6]."
+   ],
+   "good": [
+    "Fast rent roll and T-12 parsing[^5]",
+    "Runs your own model[^5]",
+    "Pipeline, comps and optional asset management[^6]",
+    "Unlimited users in the contract[^6]"
+   ],
+   "bad": [
+    "Multifamily focus[^5]",
+    "Final price is a custom proposal beyond the $500 headline[^6]",
+    "Asset management and sourcing are extra modules[^6]",
+    "Comps not described in detail on the homepage"
+   ],
+   "pricing": "Page title says from $500 a month; contracts are an annual platform fee plus usage, deal or unlimited pricing, with unlimited users.[^6]"
+  },
+  {
+   "slug": "radix-underwriting",
+   "name": "Radix Underwriting",
+   "best_for": "Multifamily acquisitions teams that want AI parsing and benchmarks on a large data set",
+   "paras": [
+    "Radix Underwriting reads rent rolls and operating statements in Excel and PDF with ML and AI parsing that Radix says is trained on millions of real documents [^4]. Built-in anomaly detection flags unusual rents and bad lease dates, machine learning fills gaps in incomplete financials, and projections are auto-populated from millions of units [^4].",
+    "You can ask an AI assistant to set up the deal, with property details filled in from the OM, and Radix says Claude, ChatGPT and Copilot can connect through an MCP connector [^4]. Rent, expense and sales comp analysis and asset benchmarking sit under its market intelligence [^4].",
+    "No price is published. The AI underwriting guide ranks it first for underwriting alone; it ranks third here because its pages say less about sourcing, asset management and investor reporting."
+   ],
+   "good": [
+    "Parsing trained on millions of documents, per the vendor[^4]",
+    "Anomaly detection on rents and lease dates[^4]",
+    "MCP connector for Claude, ChatGPT and Copilot[^4]",
+    "Comps and benchmarks in the same tool[^4]"
+   ],
+   "bad": [
+    "Multifamily only[^4]",
+    "No published price[^4]",
+    "Little on sourcing or investor reporting",
+    "AI projections need checking against your own thesis"
+   ],
+   "pricing": "Quote on request. None published.[^4]"
+  },
+  {
+   "slug": "fifth-dimension",
+   "name": "Fifth Dimension",
+   "best_for": "Deal teams and asset managers who want one AI agent for screening, memos and fund reports, at a published price",
+   "paras": [
+    "Fifth Dimension sells an AI agent built for real estate, aimed at deal teams, asset managers and portfolio managers [^7]. Its page says to go from VDR to IC memo in hours, generate fund insights and reports in hours, and screen 4,000 deals instead of 2,000 [^7]. It claims 98% accuracy for financial modeling and data extraction, and mentions lease abstraction [^7].",
+    "It is one of few here with a published price. Base starts at $139 per user per month, billed annually, with a $20,000 annual minimum, and includes unlimited document analysis and custom skills built around your processes [^8]. Enterprise starts at $50,000 a year [^8].",
+    "The page states outcomes more than mechanics. It does not detail how extraction or a memo is checked, so run it on a closed deal you know well before you buy."
+   ],
+   "good": [
+    "Published price[^8]",
+    "Screening, IC memos and fund reports in one agent[^7]",
+    "Custom skills around your process[^8]",
+    "No token limits or throttling, per the pricing page[^8]"
+   ],
+   "bad": [
+    "$20,000 annual minimum[^8]",
+    "Accuracy figure is the vendor's claim[^7]",
+    "Little detail on how outputs are checked",
+    "Not a pipeline or data platform"
+   ],
+   "pricing": "Base from $139 per user per month, billed annually, with a $20,000 annual minimum. Enterprise from $50,000 a year.[^8]"
+  },
+  {
+   "slug": "juniper-square",
+   "name": "Juniper Square (JunieAI)",
+   "best_for": "GPs and sponsors whose investor relations and fund operations run on Juniper Square",
+   "paras": [
+    "Juniper Square says it serves 2,300+ GPs and 750,000+ LPs [^9]. Its AI, JunieAI, drives a family of agents inside fund workflows [^9]. For investor relations, agents generate investor tear sheets before an LP meeting, draft personalized investor emails and surface talking points [^10]. For fund admin oversight, they review PCAPs, financial statements and workbooks and catch tick-and-tie breaks and missing disclosures [^10]. Compliance agents flag stale AML and KYC documents and check cash balances before distributions [^10].",
+    "Headless GPX makes the same fund operating system available to Claude, Microsoft Copilot, ChatGPT and any MCP-compatible client, with the same data, permissions and audit trail [^9,10].",
+    "It is not an acquisitions or underwriting tool. Pricing is not published."
+   ],
+   "good": [
+    "Agents for investor relations, fundraising and fund admin[^10]",
+    "Checks fund admin deliverables for errors[^10]",
+    "Access from Claude, Copilot and ChatGPT stated[^9]",
+    "Large installed base[^9]"
+   ],
+   "bad": [
+    "No published pricing[^9]",
+    "No acquisitions or underwriting work",
+    "Investor reporting AI shown as examples, not full product detail[^10]",
+    "Heavy for a small sponsor"
+   ],
+   "pricing": "Quote on request. None published.[^9]"
+  },
+  {
+   "slug": "hellodata",
+   "name": "HelloData",
+   "best_for": "Multifamily investors who need daily rent comps and a fast market read",
+   "paras": [
+    "HelloData surveys 38.5M+ units daily from public data and says its rents match actual rent rolls 97% of the time [^11]. It uses AI to extract concessions, recommend comps for market surveys, turn market data into reports, and underwrite multifamily deals [^11]. A development tool uses AI to suggest a unit mix and amenity package [^11].",
+    "Standard is $300 per user per month and covers automated rent comps, unit-level rent and amenity data, rent trends and exports [^12]. Financial analysis and the rent roll parser are add-ons with no published price, Portfolio is priced per unit, and the pricing page does not say which plan includes AI reports or comp recommendations [^12]. The homepage offers a free trial [^11].",
+    "It is multifamily only. For office and industrial rents, see CompStak's One Connect tier [^18]."
+   ],
+   "good": [
+    "Daily rents on 38.5M+ units[^11]",
+    "Published per-user price[^12]",
+    "AI concession extraction and comp recommendations[^11]",
+    "Free trial offered[^11]"
+   ],
+   "bad": [
+    "Multifamily only[^11]",
+    "AI underwriting is an add-on[^12]",
+    "Plan placement of AI reports not stated[^12]",
+    "Vendor accuracy figures are not audited"
+   ],
+   "pricing": "Standard $300 per user per month. Portfolio priced per unit. Add-ons, including financial analysis and the rent roll parser, not priced on the page.[^12]"
+  },
+  {
+   "slug": "cactus",
+   "name": "Cactus",
+   "best_for": "Smaller investors who want to pay per deal for extraction and underwriting",
+   "paras": [
+    "Drop in a rent roll, T-12 and OM, and Cactus says it reads the files, extracts the financials and reconciles the numbers across documents [^13]. Values, cash flows and returns come from fixed financial formulas; AI prepares and explains the inputs, and the model does the math [^13]. Rental comps, operating benchmarks, demographics and development activity feed the analysis [^13].",
+    "It covers commercial and multifamily now, with self-storage, industrial, retail, office, hospitality and land listed as in development [^13].",
+    "Pricing is published per credit. Pay as you go starts at $35 a credit, monthly subscriptions start at $250 for 10 credits, and annual plans run as low as $17.50 a credit. A Screen costs 1 credit and a Deep Dive 3 [^14]."
+   ],
+   "good": [
+    "Published per-deal pricing[^14]",
+    "Reconciles rent roll, T-12 and OM[^13]",
+    "Fixed formulas, with AI on inputs only[^13]",
+    "No monthly commitment on pay as you go[^14]"
+   ],
+   "bad": [
+    "Several property types still in development[^13]",
+    "Credit costs add up at high deal volume",
+    "No pipeline or asset management",
+    "Comp depth not detailed on the page"
+   ],
+   "pricing": "Pay as you go from $35 per credit. Monthly from $250 for 10 credits. Annual from $17.50 per credit. Screen 1 credit, Deep Dive 3.[^14]"
+  },
+  {
+   "slug": "cherre",
+   "name": "Cherre (Agent Studio)",
+   "best_for": "Large owners and asset managers who want AI agents on their own connected data",
+   "paras": [
+    "Cherre serves asset and investment managers and cites 10K+ data pipelines and 150+ data and application partnerships [^15]. Agent Studio lets you build and deploy AI agents on your internal and external data, choose and switch AI models, and connect to 1,000+ business tools [^16]. Cherre says your data stays in your environment and is never used for model training [^16].",
+    "Example agents include an OM thesis screener, a rent roll validator, an NOI delta explainer, a concession impact analyzer, a capex flagger and variance analysis [^16]. A Humans in the Loop service provides experts to design and deploy custom agents [^16].",
+    "It is a platform you build on, not a finished app. Pricing is not published."
+   ],
+   "good": [
+    "Agents on your own connected data[^16]",
+    "Asset management examples: NOI deltas, capex and variances[^16]",
+    "Model choice, with data kept in your environment[^16]",
+    "Expert help to build agents[^16]"
+   ],
+   "bad": [
+    "No published pricing[^16]",
+    "Needs data and setup work first",
+    "Example agents, not packaged products[^16]",
+    "Too much for a small portfolio"
+   ],
+   "pricing": "Quote on request. None published.[^16]"
+  }
+ ],
+ "after": [
+  {
+   "h2": "ChatGPT, Claude and Copilot for Investors",
+   "blocks": [
+    {
+     "p": "A general assistant is a capable analyst's helper and a poor source of market facts. Treat it that way."
+    },
+    {
+     "h3": "Where They Help"
+    },
+    {
+     "ul": [
+      "A first read of an OM or PSA you are permitted to share, with a list of questions for the broker or counsel.",
+      "Building, explaining or auditing Excel formulas in your own model.",
+      "Comparing two term sheets or loan quotes side by side.",
+      "Drafting investor update language from numbers you supply."
+     ]
+    },
+    {
+     "h3": "Where They Fail"
+    },
+    {
+     "ul": [
+      "**Made-up comps and cap rates.** OpenAI lists fabricated citations, studies and references among the hallucinations its models produce, and says to always verify data [^19]. Microsoft says generative AI responses are not guaranteed to be 100% factual [^22]. A cap rate or sale comp with no source does not belong in an IC memo.",
+      "**Stale data.** OpenAI says training data stops at a point in time and answers miss later events unless search or tools are used [^19]. Rates, rents and spreads move faster than that.",
+      "**Confidentiality.** OMs come under NDA, and LP data is sensitive. OpenAI, Anthropic and Microsoft each say business data on their commercial plans is not used to train models by default [^20,21,22]. Copilot only shows what each user can already access, so set permissions first [^22]. Keep deal files out of personal accounts."
+     ]
+    },
+    {
+     "p": "The better route is to connect the assistant to a source you trust. Dealpath, Radix and Juniper Square each describe connections to Claude, ChatGPT or Copilot [^2,4,9], and CompStak's Agent Connect is an MCP server [^18]. Separate guides list which CRE tools connect to [ChatGPT](/guides/cre-software-that-works-with-chatgpt.html), [Claude](/guides/cre-software-that-works-with-claude.html) and [Microsoft Copilot](/guides/cre-software-that-works-with-microsoft-copilot.html)."
+    }
+   ]
+  },
+  {
+   "h2": "Also Worth Knowing",
+   "blocks": [
+    {
+     "p": "Clik.ai spreads T-12s, rent rolls and operating statements into financial models, populates Fannie Mae and Freddie Mac workbooks with expert oversight, and extracts lease data with expert review [^17]. It claims 99% accuracy and lists mostly lenders and banks as clients, and no price is published [^17]. It is a strong option for credit teams; see the [AI underwriting guide](/guides/ai-underwriting-software.html). For broader valuation software, see the [investment and valuation guide](/guides/investment-valuation.html) or browse [investment and valuation tools](/categories/investment-valuation/)."
+    }
+   ]
+  },
+  {
+   "h2": "How to Choose",
+   "blocks": [
+    {
+     "ul": [
+      "**Institutional pipeline:** Dealpath, with an underwriting tool beside it.",
+      "**Multifamily acquisitions:** Archer or Radix for parsing and underwriting, HelloData for rents.",
+      "**Occasional deals or a small team:** Cactus per deal, or Fifth Dimension if memos and fund reports matter too.",
+      "**Investor reporting:** Juniper Square's agents if you already run it.",
+      "**Large portfolio with many data sources:** Cherre.",
+      "**Office and industrial market data:** ask CompStak about One Connect."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Questions to Ask in a Demo",
+   "blocks": [
+    {
+     "ol": [
+      "Which numbers come from fixed formulas and which from an AI model?",
+      "Can we trace every extracted figure back to the page it came from?",
+      "Is our deal data used to train any model, and where is it stored?",
+      "Which property types work today, not in beta?",
+      "Does it connect to ChatGPT, Claude or Copilot, and with what permissions?",
+      "What will a year cost at our deal volume, in writing?"
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What We Could Not Check",
+   "blocks": [
+    {
+     "p": "Crexi and Yardi blocked automated access, so Crexi Intelligence and Yardi Matrix are not ranked. CoStar and MSCI were not checked. Clik.ai's pricing page did not load. Archer's pricing page body does not explain the $500 figure in its title."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the best AI tool for commercial real estate investors?",
+   "a": "For an institutional pipeline, Dealpath covers the most of the job, from tear sheets and comps to portfolio summaries. For multifamily, Archer and Radix handle parsing and underwriting and HelloData supplies rents. Juniper Square covers investor relations and fund admin. Cactus suits small teams that want to pay per deal."
+  },
+  {
+   "q": "Can AI extract rent rolls and T-12s accurately?",
+   "a": "Vendors say so: Archer parses in under 10 seconds, Radix flags anomalies such as bad lease dates, and Clik.ai claims 99% accuracy. None of these figures is independently audited. Tie extracted totals back to the source before a model goes to committee."
+  },
+  {
+   "q": "Can I underwrite a deal with ChatGPT or Claude?",
+   "a": "You can use them to build and check formulas and to read documents you are allowed to share. Do not rely on them for comps, rents or cap rates, because OpenAI says its models can fabricate data and may miss recent events. Use a sourced data tool for market inputs."
+  },
+  {
+   "q": "Which AI investment tools publish prices?",
+   "a": "Cactus starts at $35 a credit or $250 a month for 10 credits. Fifth Dimension starts at $139 per user per month billed annually, with a $20,000 minimum. HelloData Standard is $300 per user per month. Archer's pricing page title says from $500 a month. Dealpath, Radix, Juniper Square and Cherre quote."
+  },
+  {
+   "q": "Which AI tools help with investor reporting?",
+   "a": "Juniper Square's agents generate investor tear sheets, draft investor emails and review fund admin deliverables. Fifth Dimension generates fund reports, and Dealpath creates portfolio summaries for investor updates. Check every figure before it goes to an LP."
+  }
+ ],
+ "method": "Desk research in December 2026 from each vendor's own homepage, product, AI and pricing pages, plus the help, privacy and documentation pages of OpenAI, Anthropic and Microsoft. No product was tested. Features and accuracy figures are what vendors state and were not independently checked. Crexi and Yardi blocked automated access, CoStar and MSCI were not checked, and Clik.ai's pricing page did not load, so those details are left out. Prices are as published that month.",
+ "sources": [
+  {
+   "title": "Dealpath",
+   "url": "https://www.dealpath.com",
+   "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "Dealpath AI",
+   "url": "https://www.dealpath.com/ai",
+   "detail": "Vendor AI page, read December 2026"
+  },
+  {
+   "title": "Dealpath plans",
+   "url": "https://www.dealpath.com/plans",
+   "detail": "Vendor plans page, read December 2026"
+  },
+  {
+   "title": "Radix Underwriting",
+   "url": "https://radix.com/radix-underwriting/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Archer",
+   "url": "https://archer.re",
+   "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "Archer pricing",
+   "url": "https://archer.re/pricing",
+   "detail": "Vendor pricing page, read December 2026"
+  },
+  {
+   "title": "Fifth Dimension",
+   "url": "https://www.fifthdimensionai.com",
+   "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "Fifth Dimension pricing",
+   "url": "https://www.fifthdimensionai.com/pricing",
+   "detail": "Vendor pricing page, read December 2026"
+  },
+  {
+   "title": "Juniper Square",
+   "url": "https://www.junipersquare.com",
+   "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "JunieAI",
+   "url": "https://www.junipersquare.com/junieai",
+   "detail": "Vendor AI page, read December 2026"
+  },
+  {
+   "title": "HelloData",
+   "url": "https://www.hellodata.ai",
+   "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "HelloData pricing",
+   "url": "https://www.hellodata.ai/pricing",
+   "detail": "Vendor pricing page, read December 2026"
+  },
+  {
+   "title": "Cactus",
+   "url": "https://www.trycactus.com",
+   "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "Cactus pricing",
+   "url": "https://www.trycactus.com/pricing",
+   "detail": "Vendor pricing page, read December 2026"
+  },
+  {
+   "title": "Cherre",
+   "url": "https://www.cherre.com",
+   "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "Cherre Agent Studio",
+   "url": "https://www.cherre.com/products/agent-studio/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Clik.ai",
+   "url": "https://clik.ai",
+   "detail": "Vendor homepage, read December 2026"
+  },
+  {
+   "title": "CompStak Enterprise",
+   "url": "https://www.compstak.com/enterprise",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Does ChatGPT tell the truth?",
+   "url": "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth",
+   "detail": "OpenAI Help Center, read December 2026"
+  },
+  {
+   "title": "Enterprise privacy at OpenAI",
+   "url": "https://openai.com/enterprise-privacy/",
+   "detail": "OpenAI, read December 2026"
+  },
+  {
+   "title": "Is my data used for model training?",
+   "url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
+   "detail": "Anthropic Privacy Center, updated August 18, 2026"
+  },
+  {
+   "title": "Data, Privacy, and Security for Microsoft Copilot",
+   "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+   "detail": "Microsoft Learn, read December 2026"
+  }
+ ]
+}

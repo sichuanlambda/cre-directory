@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01",
+ "checked": "2026-12-05",
  "deadlines": [
   {
    "id": "cook-bor-group-4-2026-12-08",
@@ -126,7 +126,7 @@
    "group": "tax",
    "place": "US",
    "who": "Anyone e-filing 1099s, 1098s and similar returns for tax year 2026.",
-   "what": "Starting with tax year 2026 and filing season 2027, IRIS is the only IRS intake system for information returns. FIRE accepts no submissions once it shuts down at the end of 2026. Apply for an IRIS Transmitter Control Code early.",
+   "what": "Starting with tax year 2026 and filing season 2027, IRIS is the only IRS intake system for information returns. Publication 1099 says FIRE shuts down in 2026 but names no day, so this calendar shows December 31. Apply for an IRIS Transmitter Control Code early.",
    "penalty": null,
    "recurs": "once",
    "weekend_rule": null,
@@ -197,6 +197,48 @@
    "source_title": "IRS Notice 2026-67",
    "guides": [
     "/guides/opportunity-zones-2027-software-and-data.html"
+   ]
+  },
+  {
+   "id": "ca-ccpa-admt-2027-01-01",
+   "date": "2027-01-01",
+   "title": "California ADMT rules: compliance date",
+   "group": "leasing",
+   "place": "California",
+   "who": "Businesses covered by the CCPA that already use automated decisionmaking technology for significant decisions, which include housing.",
+   "what": "The California Privacy Protection Agency's ADMT regulations must be met by this date for existing uses, including pre-use notices and opt-out or access rights for significant decisions such as housing.",
+   "penalty": null,
+   "recurs": "once",
+   "weekend_rule": null,
+   "source": "https://cppa.ca.gov/regulations/ccpa_updates.html",
+   "source_title": "California Privacy Protection Agency, CCPA updates and ADMT regulations",
+   "guides": [
+    "/guides/what-changes-for-cre-in-2027.html"
+   ],
+   "software_categories": [
+    "property-management",
+    "ai-automation"
+   ]
+  },
+  {
+   "id": "co-sb26-189-adm-2027-01-01",
+   "date": "2027-01-01",
+   "title": "Colorado automated decision law takes effect",
+   "group": "leasing",
+   "place": "Colorado",
+   "who": "Landlords, property managers and screening vendors that use automated tools in residential leasing decisions in Colorado.",
+   "what": "SB 26-189 applies to consequential decisions made with automated decision-making technology, including residential leases. Expect to give notices, explain adverse outcomes and keep records.",
+   "penalty": null,
+   "recurs": "once",
+   "weekend_rule": null,
+   "source": "https://leg.colorado.gov/bills/sb26-189",
+   "source_title": "Colorado General Assembly, SB26-189 Automated Decision-Making Technology",
+   "guides": [
+    "/guides/what-changes-for-cre-in-2027.html"
+   ],
+   "software_categories": [
+    "property-management",
+    "ai-automation"
    ]
   },
   {
@@ -638,7 +680,7 @@
    "group": "energy",
    "place": "New York City, NY",
    "who": "Owners of buildings over 25,000 gross square feet covered by Local Law 97.",
-   "what": "File the calendar year 2026 greenhouse gas emissions report with the Department of Buildings. A registered design professional must certify it. DOB's April 2026 release also lists a 60 day grace period to June 30.",
+   "what": "File the calendar year 2026 greenhouse gas emissions report with the Department of Buildings. A registered design professional must certify it. For 2026 reports DOB allowed a grace period to June 30 and extensions to August 29. It has not yet published the terms for 2027.",
    "penalty": "The city release says the penalty for missing the emissions limits is $268 per ton of carbon, the same as an AHRF offset certificate.",
    "recurs": "Annual, every May 1",
    "weekend_rule": "May 1, 2027 is a Saturday. The source does not say the date moves.",
@@ -858,14 +900,35 @@
    "group": "energy",
    "place": "Washington State",
    "who": "Owners of Tier 1 buildings over 90,000 and under 220,001 gross square feet.",
-   "what": "Submit documentation of compliance with the energy use intensity target. Owners can request a two year extension through Commerce.",
+   "what": "Submit documentation of compliance with the energy use intensity target. Commerce says it will not accept extension applications until new extension rules are codified.",
    "penalty": "Up to $5,000 plus a continuing amount of up to $1 per year per gross square foot, per RCW 19.27A.210.",
    "recurs": "Once per cycle",
    "weekend_rule": null,
-   "source": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.27A.210",
-   "source_title": "RCW 19.27A.210",
+   "source": "https://www.commerce.wa.gov/cbps/",
+   "source_title": "Washington State Department of Commerce, Clean Buildings Performance Standard",
    "guides": [
     "/guides/building-performance-standards-software.html"
+   ],
+   "software_categories": [
+    "energy-sustainability"
+   ]
+  },
+  {
+   "id": "md-beps-benchmarking-2027-06-01",
+   "date": "2027-06-01",
+   "title": "Maryland BEPS benchmarking report due",
+   "group": "energy",
+   "place": "Maryland",
+   "who": "Owners of covered buildings under Maryland's Building Energy Performance Standards.",
+   "what": "Submit the annual benchmarking report for calendar year 2026 under COMAR 26.28.02.02.",
+   "penalty": null,
+   "recurs": "Annual, every June 1",
+   "weekend_rule": null,
+   "source": "https://regs.maryland.gov/us/md/exec/comar/26.28.02.02",
+   "source_title": "COMAR 26.28.02.02, Building Energy Performance Standards reporting",
+   "guides": [
+    "/guides/building-performance-standards-software.html",
+    "/guides/what-changes-for-cre-in-2027.html"
    ],
    "software_categories": [
     "energy-sustainability"
@@ -1131,6 +1194,26 @@
    "guides": [],
    "software_categories": [
     "legal-compliance"
+   ]
+  },
+  {
+   "id": "solar-wind-placed-in-service-2027-12-31",
+   "date": "2027-12-31",
+   "title": "Wind and solar credits: last placed-in-service date",
+   "group": "tax",
+   "place": "US",
+   "who": "Owners adding rooftop, carport or site solar or wind whose construction began on or after July 5, 2026.",
+   "what": "Notice 2025-42 says the clean electricity production and investment credits end for wind and solar facilities placed in service after December 31, 2027, unless construction began before July 5, 2026.",
+   "penalty": null,
+   "recurs": "once",
+   "weekend_rule": null,
+   "source": "https://www.irs.gov/pub/irs-drop/n-25-42.pdf",
+   "source_title": "IRS Notice 2025-42",
+   "guides": [
+    "/guides/what-changes-for-cre-in-2027.html"
+   ],
+   "software_categories": [
+    "energy-sustainability"
    ]
   }
  ],

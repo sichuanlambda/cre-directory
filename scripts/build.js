@@ -6,7 +6,7 @@
  *   products/<slug>/index.html    — one indexable page per product
  *   categories/<slug>/index.html  — one indexable page per category
  *   alternatives/<slug>/ + /alternatives/, compare/<a>-vs-<b>/, integrations/<hub>/
- *   sitemap.xml (lastmod from data/lastmod.json content hashes), llms.txt
+ *   sitemap.xml (lastmod from data/lastmod.json content hashes), llms.txt, llms-full.txt and api/tools.json (the whole directory for AI assistants)
  *   Shared footer / editorial blocks injected into hand pages between marker comments.
  *
  * Zero dependencies. Run from the repo root:  node scripts/build.js
@@ -16,7 +16,13 @@ const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
 const BASE = 'https://cresoftware.tech';
-const YEAR = new Date().getFullYear();
+// The edition year shown in titles and headings ("Best X Alternatives (2027)"). Set by hand so the
+// bump ships together with a real refresh; also update the hand-written guides and seo_titles.
+const YEAR = 2027;
+const COPYRIGHT_YEAR = new Date().getFullYear();
+// Badges carry the calendar year they are handed out in, never the edition year ahead of it. The images
+// are rebuilt with every build, so a vendor's badge moves to the new year on its own in January.
+const BADGE_YEAR = new Date().getUTCFullYear();
 const TODAY = new Date().toISOString().slice(0, 10);
 
 // Listings marked unverifiable (dead/parked domains, unconfirmable products)
@@ -142,10 +148,20 @@ const LASTMOD_FILE = path.join(ROOT, 'data/lastmod.json');
 const LASTMOD = fs.existsSync(LASTMOD_FILE) ? JSON.parse(fs.readFileSync(LASTMOD_FILE, 'utf8')) : {};
 const LASTMOD_TOKEN = '{{LASTMOD}}', FIRSTMOD_TOKEN = '{{FIRSTMOD}}', LASTMOD_FMT_TOKEN = '{{LASTMOD_FMT}}';
 const fmtDate = d => new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+// Inline styles and <style> blocks are presentation, not content, so a restyle never moves a date.
+const stripPresentation = s => s.replace(/<style[\s\S]*?<\/style>/g, '').replace(/\sstyle="[^"]*"/g, '');
 function contentHash(html) {
   const s = html.indexOf('</nav>'), e = html.lastIndexOf('<footer');
   const body = s !== -1 && e !== -1 && e > s ? html.slice(s, e) : html;
-  return crypto.createHash('sha1').update(body).digest('hex').slice(0, 16);
+  return crypto.createHash('sha1').update(maskEdition(stripPresentation(body))).digest('hex').slice(0, 16);
+}
+// Relabeling the edition year is not a content change, so it is hashed as the year the stored hashes
+// were first computed with. Only the label forms "(2027)", "in 2027?" and "in 2027:" count.
+const HASH_YEAR = 2026;
+function maskEdition(s) {
+  return YEAR === HASH_YEAR ? s : s
+    .split(`(${YEAR})`).join(`(${HASH_YEAR})`)
+    .replace(new RegExp(` in ${YEAR}(?=[?:])`, 'g'), ` in ${HASH_YEAR}`);
 }
 function trackLastmod(urlPath, html, seedDate) {
   const hash = contentHash(html);
@@ -304,44 +320,70 @@ function navHTML(active) {
   </nav>`;
 }
 
+// Buyer's guides in the footer, by theme. A guide not named here joins the group of its category.
+const FOOTER_GUIDE_GROUPS = [
+  { name: 'Start here', cats: [], slugs: ['best-cre-software-2027', 'cre-technology-trends-2027', 'what-changes-for-cre-in-2027', 'cre-software-contract-terms', 'cre-software-public-contract-prices', 'switch-property-management-software'] },
+  { name: 'AI and assistants', cats: ['ai-automation'], slugs: ['ai-automation', 'best-ai-tools-cre-brokers', 'best-ai-tools-cre-investors', 'best-ai-tools-property-managers', 'ai-underwriting-software', 'ai-lease-abstraction-software', 'ai-leasing-assistants', 'ai-offering-memorandum-software', 'cre-software-that-works-with-claude', 'cre-software-that-works-with-chatgpt', 'cre-software-that-works-with-microsoft-copilot', 'agent-ready-cre-data'] },
+  { name: 'Property operations', cats: ['property-management', 'tenant-experience', 'workplace-space-management', 'energy-sustainability', 'accounting-finance', 'legal-compliance'], slugs: ['property-management', 'building-operations-cmms-software', 'cam-reconciliation-software', 'lease-accounting-software', 'accounting-finance', 'year-end-1099-software-property-managers', 'property-tax-appeal-software', 'tenant-experience', 'workplace-space-management', 'building-performance-standards-software', 'legal-compliance'] },
+  { name: 'Deals, data and capital', cats: ['broker-tools', 'crm-marketing', 'listing-services', 'data-analytics', 'investment-valuation', 'lending-debt', 'crowdfunding-investing'], slugs: ['broker-tools', 'cre-brokerage-back-office-software', 'crm-marketing', 'listing-services', 'data-analytics', 'investment-valuation', 'commercial-appraisal-software', 'cre-debt-management-software', 'cre-loan-servicing-software', 'investor-portal-software', 'crowdfunding-investing'] },
+  { name: 'Land and development', cats: ['site-selection', 'construction-development'], slugs: ['site-selection', 'zoning-feasibility-software', 'property-owner-lookup-software', 'construction-development', 'construction-draw-management-software', 'construction-permit-software', 'opportunity-zones-2027-software-and-data'] },
+];
+function footerGuideGroups() {
+  const files = guideFiles(), groups = FOOTER_GUIDE_GROUPS.map(g => ({ ...g, files: g.slugs.filter(s => files.includes(`${s}.html`)).map(s => `${s}.html`) }));
+  const placed = new Set(groups.flatMap(g => g.files));
+  for (const f of files.filter(f => !placed.has(f)).sort((a, b) => guideName(a).localeCompare(guideName(b)))) {
+    const s = f.replace('.html', ''), cat = categoryBySlug(s) ? s : (TOPIC_GUIDES[s] || {}).category;
+    (groups.find(g => g.cats.includes(cat)) || groups[0]).files.push(f);
+  }
+  return groups.filter(g => g.files.length);
+}
+
 function footerHTML() {
-  const catLinks = Object.values(CATEGORIES).sort((a, b) => b.product_count - a.product_count)
-    .map(c => `<a href="${categoryPath(c.slug)}">${esc(c.name)}</a>`).join('');
-  const guideLinks = guideFiles()
-    .map(f => ({ name: guideName(f), f }))
-    .sort((a, b) => a.name.localeCompare(b.name))
-    .map(g => `<a href="/guides/${g.f}">${esc(g.name)}</a>`).join('')
-    + `<a href="/guides/"><strong>All guides →</strong></a>`
-    + ((STACKS.roles || []).length ? `<a href="/starter-stacks/"><strong>Starter stacks by role →</strong></a>` : '');
-  const toolLinks = FREE_TOOLS.DATA.tools.map(t => `<a href="${FREE_TOOLS.toolPath(t.slug)}">${esc(t.name)}</a>`).join('') + REF_PAGES.list.filter(p => p.path !== '/guides/').map(p => `<a href="${p.path}">${esc(p.name)}</a>`).join('');
-  const altLinks = altsSorted().slice(0, 12).map(x => `<a href="${alternativesPath(x.slug)}">${esc(x.product.title)} alternatives</a>`).join('')
-    + `<a href="/alternatives/"><strong>All alternatives guides →</strong></a>`;
-  const cmpLinks = cmpEntries().slice(0, 8).map(x => `<a href="${comparePath(x.cmp.a, x.cmp.b)}">${esc(x.A.title)} vs ${esc(x.B.title)}</a>`).join('')
-    + `<a href="/compare.html"><strong>All comparisons →</strong></a>`;
-  return `<footer>
+  const a = (href, label) => `<a href="${href}">${esc(label)}</a>`;
+  const more = (href, label) => `<a href="${href}" class="footer-more">${esc(label)} →</a>`;
+  // Each column is a <details> so phones can fold it; the script after the footer closes them on narrow screens.
+  const col = (title, body) => `<details class="footer-col" open><summary>${esc(title)}</summary><div class="footer-links">${body}</div></details>`;
+  const cats = Object.values(CATEGORIES).sort((x, y) => y.product_count - x.product_count);
+  const nGuides = guideFiles().length, nTools = FREE_TOOLS.DATA.tools.length;
+  const catLinks = cats.map(c => a(categoryPath(c.slug), c.name)).join('');
+  const cmpLinks = `<span class="footer-sub">Head to head</span>` + cmpEntries().slice(0, 6).map(x => a(comparePath(x.cmp.a, x.cmp.b), `${x.A.title} vs ${x.B.title}`)).join('') + more('/compare.html', 'All comparisons')
+    + `<span class="footer-sub">Alternatives</span>` + altsSorted().slice(0, 6).map(x => a(alternativesPath(x.slug), `${x.product.title} alternatives`)).join('') + more('/alternatives/', 'All alternatives guides');
+  const toolLinks = FREE_TOOLS.DATA.tools.slice(0, 8).map(t => a(FREE_TOOLS.toolPath(t.slug), t.name)).join('') + more('/free-tools/', `All ${nTools} free tools`);
+  const refLinks = REF_PAGES.list.filter(p => p.path !== '/guides/').map(p => a(p.path, p.name)).join('')
+    + ((STACKS.roles || []).length ? a('/starter-stacks/', 'Starter stacks by role') : '') + a('/integrations/', 'Browse by integration') + a('/market-map.html', 'Market map');
+  const dirLinks = a('/about.html', 'About and methodology') + a('/submit.html', 'Submit a tool') + (PORTAL ? a(`${PORTAL}/`, 'Vendor sign-in') : '')
+    + a('/advertise.html', 'Advertise') + a('/workspace/', 'Your workspace') + a('mailto:hello@cresoftware.tech', 'Contact');
+  const guideCols = footerGuideGroups().map(g => col(g.name, g.files.map(f => a(`/guides/${f}`, guideName(f))).join(''))).join('');
+  return `<footer class="site-footer">
     <div class="container">
-      <div class="footer-cols">
-        <div class="footer-col"><h4>Categories</h4>${catLinks}</div>
-        <div class="footer-col"><h4>Buyer's Guides</h4>${guideLinks}</div>
-        <div class="footer-col"><h4>Alternatives</h4>${altLinks}</div>
-        <div class="footer-col"><h4>Comparisons</h4>${cmpLinks}</div>
-        <div class="footer-col"><h4><a href="/free-tools/" style="color:inherit">Free Tools</a></h4>${toolLinks}</div>
-        <div class="footer-col"><h4>CRE Software Directory</h4>
-          <a href="/about.html">About & methodology</a>
-          <a href="/submit.html">Submit a tool</a>${PORTAL ? `
-          <a href="${PORTAL}/">Vendor sign-in</a>` : ''}
-          <a href="/advertise.html">Advertise</a>
-          <a href="/compare.html">Compare tools</a>
-          <a href="/market-map.html">Market map</a>
-          <a href="/integrations/">Browse by integration</a>
-          <a href="/workspace/">Your workspace</a>
-          <a href="/llms.txt">llms.txt</a>
-          <a href="mailto:hello@cresoftware.tech">Contact</a>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="/" class="footer-logo"><img src="/img/logo-on-dark.svg" alt="CRE Software" width="134" height="24" loading="lazy"></a>
+          <p>The independent directory of commercial real estate software: ${PRODUCTS.length} tools in ${cats.length} categories, ${nGuides} buyer's guides and ${nTools} free tools. Listings come from vendor documentation and public sources, and paid placements are labeled.</p>
+        </div>
+        <div class="footer-cta">
+          <a href="/submit.html" class="footer-btn">Submit a tool</a>
+          <a href="/advertise.html" class="footer-btn footer-btn-ghost">Advertise</a>
         </div>
       </div>
-      <div class="footer-inner"><span>© ${YEAR} CRE Software Directory</span><span style="opacity:.6;font-size:12.5px">Independent directory of commercial real estate software.</span></div>
+      <nav class="footer-grid" aria-label="Site directory">
+        ${col('Categories', catLinks)}
+        ${col('Compare', cmpLinks)}
+        ${col('Free tools', toolLinks)}
+        ${col('Reference', refLinks)}
+        ${col('Directory', dirLinks)}
+      </nav>
+      <div class="footer-guides">
+        <div class="footer-guides-head"><span>Buyer's guides</span>${more('/guides/', `All ${nGuides} guides`)}</div>
+        <nav class="footer-grid" aria-label="Buyer's guides">${guideCols}</nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© ${COPYRIGHT_YEAR} CRE Software Directory</span>
+        <span class="footer-ai">For AI assistants and agents: <a href="/llms.txt">llms.txt</a> · <a href="/llms-full.txt">llms-full.txt</a> · <a href="/api/tools.json">tools.json</a> · <a href="/sitemap.xml">sitemap</a></span>
+      </div>
     </div>
   </footer>
+  <script>if (matchMedia('(max-width: 720px)').matches) document.querySelectorAll('footer.site-footer details[open]').forEach(d => d.removeAttribute('open'));</script>
   <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
   <script defer src="/js/workspace.js?v=${ASSET_VERSION}"></script>${ACCOUNTS_URL ? `
   <script defer src="/js/accounts.js?v=${ASSET_VERSION}" data-accounts="${esc(ACCOUNTS_URL)}"></script>` : ''}${PORTAL ? `
@@ -426,7 +468,7 @@ function editorialBoxHTML(product) {
   });
   topics.forEach(g => items.push((GUIDE_JSON.find(x => x.slug === g) || {}).kind === 'explainer' ? `<li>Covered in <a href="/guides/${g}.html">${esc(guideH1(`${g}.html`))}</a></li>` : `<li>Featured in the <a href="/guides/${g}.html">${esc(TOPIC_GUIDES[g].name)} buyer's guide</a></li>`));
   stacks.forEach(r => items.push(`<li>Part of the <a href="${stackPath(r.slug)}">starter software stack for ${esc(r.noun)}</a></li>`));
-  return `<div class="editorial-links" style="margin:24px 0;padding:16px 20px;border-radius:10px;background:rgba(59,130,246,.08);border:1px solid rgba(59,130,246,.25);">
+  return `<div class="editorial-links" style="margin:24px 0;padding:16px 20px;border-radius:8px;background:rgba(59,130,246,.08);border:1px solid rgba(59,130,246,.25);">
         <strong>Deciding on ${esc(product.title)}?</strong>
         <ul style="margin:8px 0 0;padding-left:20px;">
           ${items.join('\n          ')}
@@ -516,6 +558,168 @@ function publicPricesHTML(product) {
       <div class="spec-table-wrap"><table class="spec-table"><thead><tr><th scope="col">Buyer</th><th scope="col">Product</th><th scope="col">Amount</th><th scope="col">Term</th><th scope="col">Covers</th></tr></thead><tbody>${all.slice(0, 6).map(c => `<tr><th scope="row"><a href="${esc(c.url)}" rel="noopener nofollow" target="_blank">${esc(c.buyer)}</a></th><td>${esc(c.product || c.vendor)}</td><td>${usd(c.amount_usd)}</td><td>${esc(c.term_text || 'Not stated')}</td><td>${esc(c.covers || 'Not stated')}</td></tr>`).join('')}</tbody></table></div>${all.length > 6 ? `<p style="font-size:14px;margin:8px 0 0">${all.length - 6} more in the guide.</p>` : ''}</div>`;
 }
 
+// ---------- Pricing section on product pages ----------
+// Key facts, plan cards (price split into amount and unit, plan features listed), how the starting
+// price compares with the category, and for quote-only tools what to ask for plus peers that do publish.
+const priceObj = p => (p.pricing && typeof p.pricing === 'object' ? p.pricing : {});
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const monthYear = d => { const m = /^(\d{4})-(\d{2})/.exec(String(d || '')); return m ? `${MON[+m[2] - 1]} ${m[1]}` : ''; };
+const usdFmt = n => '$' + n.toLocaleString('en-US', { minimumFractionDigits: n % 1 && n < 100 ? 2 : 0, maximumFractionDigits: n < 100 ? 2 : 0 });
+// Same buckets and parsing as the /prices/ index.
+const priceKind = s => /\/\s*(user|seat|agent|broker|licen)/i.test(s) ? 'Per user' : /\/\s*(unit|door|property|lot|site|location)/i.test(s) ? 'Per unit or property' : /\/\s*(mo|month)/i.test(s) ? 'Flat monthly' : /\/\s*(yr|year)/i.test(s) ? 'Yearly' : '';
+const priceAmount = s => { const m = /\$\s?([\d,]+(?:\.\d+)?)/.exec(s); return m ? parseFloat(m[1].replace(/,/g, '')) : null; };
+// 'flat' or 'user' for a US dollar monthly starting price, the two kinds with enough tools to compare.
+const cmpKind = s => { s = String(s || ''); if (!/\$/.test(s) || /CAD|AUD|A\$|C\$/.test(s)) return ''; const k = priceKind(s); return k === 'Flat monthly' ? 'flat' : k === 'Per user' && /\/\s*(mo|month)/i.test(s) ? 'user' : ''; };
+let PRICE_STATS = null;
+function priceStats() {
+  if (PRICE_STATS) return PRICE_STATS;
+  PRICE_STATS = { all: { flat: [], user: [] }, cat: {} };
+  for (const p of PRODUCTS) {
+    if (!linkable(p) || p.not_software) continue;
+    const sp = priceObj(p).starting_price, k = cmpKind(sp), n = k && priceAmount(sp);
+    if (!k || !(n > 0)) continue;
+    const c = primaryCatOf(p);
+    PRICE_STATS.all[k].push(n);
+    if (c) ((PRICE_STATS.cat[c.slug] = PRICE_STATS.cat[c.slug] || { flat: [], user: [] })[k]).push(n);
+  }
+  return PRICE_STATS;
+}
+const medianOf = a => { const s = a.slice().sort((x, y) => x - y), h = s.length >> 1; return s.length % 2 ? s[h] : (s[h - 1] + s[h]) / 2; };
+
+// "Starting at $1.49 per unit per month" -> { pre: 'From', amt: '$1.49', unit: 'per unit per month' }.
+function splitPlanPrice(raw, period) {
+  let s = String(raw == null ? '' : raw).trim(), pre = '';
+  if (!s || /^(contact|quote|custom|call|request|on request|get a quote|pricing on request|by quote)\b/i.test(s) || /^quote-based$/i.test(s)) return { quote: true };
+  const fm = /^(from|starting at|starts at|starting from)\s+/i.exec(s); if (fm) { pre = 'From'; s = s.slice(fm[0].length); }
+  let amt = '', rest = s, free = false;
+  const free0 = /^(free|\$0(?:\.00)?)(?![\d.,])\b\s*[,:-]?\s*/i.exec(s);
+  const money = /^(?:~\s?)?(?:US\$|USD\s?\$?|CA\$|CAD\s?\$?|A\$|AUD\s?\$?|\$|€|£|EUR\s?|GBP\s?)\s?[\d,]+(?:\.\d+)?(?:\s?[kKmM]\b)?/.exec(s);
+  const pct = /^~?\s?\d+(?:\.\d+)?(?:\s?(?:-|to)\s?\d+(?:\.\d+)?)?\s?%/.exec(s);
+  if (free0) { amt = 'Free'; free = true; rest = s.slice(free0[0].length); }
+  else if (money) { amt = money[0].replace(/\s+/g, ' ').trim(); rest = s.slice(money[0].length); }
+  else if (pct) { amt = pct[0].replace(/\s+/g, ''); rest = s.slice(pct[0].length); }
+  else return { text: s };
+  rest = rest.trim().replace(/\/\s*mo\b\.?/gi, '/month').replace(/\/\s*yr\b\.?/gi, '/year');
+  const um = /^((?:\/\s*[a-z][a-z-]*|per [a-z][a-z-]*)(?:\s*(?:\/\s*[a-z][a-z-]*|per [a-z][a-z-]*))*)\s*,?\s*/i.exec(rest);
+  let unit = um ? um[1].replace(/\s*\/\s*/g, '/') : '', note = um ? rest.slice(um[0].length) : rest;
+  if (!unit && !free && period) {
+    const pm = /^(monthly|month|annual|annually|yearly|year)\b\s*(.*)$/i.exec(String(period).trim());
+    if (pm) { unit = /^(annual|annually|yearly|year)$/i.test(pm[1]) ? '/year' : '/month'; if (pm[2] && !/^or\b/i.test(pm[2])) note = [note, pm[2]].filter(Boolean).join(' '); }
+    else if (/^(per |one-time|once)/i.test(period)) unit = String(period).trim();
+  }
+  return { pre, amt, unit, note: note.trim(), free };
+}
+
+const QUOTE_ASKS = {
+  'property-management': ['The price per unit or door, and the minimum monthly spend', 'Which modules, such as screening, payments or maintenance, cost extra'],
+  'accounting-finance': ['Whether the price is per entity, per user or per transaction', 'Payment, ACH and invoice volume fees'],
+  'crm-marketing': ['The price per user, and whether view-only users are free', 'Limits on contacts, emails and data credits'],
+  'data-analytics': ['How many seats, markets and property types are included', 'Export, download and API limits'],
+  'investment-valuation': ['Whether the price is per user or set by assets under management', 'Which models, templates and data feeds are included'],
+  'construction-development': ['Whether the price grows with project count or construction volume', 'Seats for outside partners and subcontractors'],
+  'broker-tools': ['The price per agent, and team or office discounts', 'How many lookups or data credits come each month'],
+  'site-selection': ['Which markets, trade areas and data layers are included', 'Report, export and API limits'],
+  'tenant-experience': ['Whether the price is per building, per square foot or per resident', 'Hardware, installation and support costs'],
+  'ai-automation': ['How usage is counted: documents, pages, credits or seats', 'What happens when you go over the included volume'],
+  'listing-services': ['Listing, placement or lead fees, and how a lead is counted', 'The contract length for paid placements'],
+  'crowdfunding-investing': ['The fees charged to investors and to sponsors, as a percent', 'The minimum investment and how long money is held'],
+  'legal-compliance': ['Whether the price is per property, per document or per user', 'Filing, recording or review fees on top'],
+  'workplace-space-management': ['Whether the price is per square foot, per building or per seat', 'Sensor or hardware costs, if any'],
+  'lending-debt': ['Whether the price is per loan, per user or set by portfolio size', 'Fees to connect your core banking or servicing system'],
+  'energy-sustainability': ['Whether the price is per building, per meter or per square foot', 'Whether data collection and filings are included'],
+};
+const QUOTE_ASKS_COMMON = ['One-time setup, data migration and training fees', 'The contract length, and the cap on price increases at renewal'];
+
+function pricingSectionHTML(product) {
+  const pr = priceObj(product), T = esc(product.title), cat = primaryCatOf(product);
+  const model = !pr.model || /^contact for pricing$/i.test(pr.model) ? 'Quote-based' : pr.model;
+  const plans = (pr.plans || []).filter(x => x && typeof x === 'object' && x.name);
+  const parsed = plans.map(x => ({ plan: x, pp: splitPlanPrice(x.price, x.period) }));
+  const anyPrice = parsed.some(x => !x.pp.quote);
+  const label = pricingLabel(product);
+  const published = !!pr.starting_price || pr.free_tier || anyPrice;
+  const checked = monthYear(product.last_updated);
+  const kind = pr.starting_price ? priceKind(String(pr.starting_price)) : '';
+
+  const facts = [
+    ['Starting price', published ? (pr.starting_price ? String(pr.starting_price).replace(/\s*\([^)]*\)\s*$/, '') || pr.starting_price : (pr.free_tier ? 'Free plan' : 'See plans')) : 'Not published', pr.starting_price],
+    ['Pricing model', model],
+    kind && ['Charged', kind],
+    ['Free trial', pr.free_trial ? 'Yes' : 'No'],
+    ['Free plan', pr.free_tier ? 'Yes' : 'No'],
+    (pr.billing_options || []).length && ['Billing', pr.billing_options.length > 2 ? `${pr.billing_options.slice(0, -1).join(', ')} or ${pr.billing_options.slice(-1)}` : pr.billing_options.join(' or ')],
+  ].filter(Boolean);
+  const factsHTML = `<dl class="pz-facts">${facts.map(([k, v, full]) => `<div class="pz-fact"><dt>${esc(k)}</dt><dd${v === 'Yes' ? ' class="yes"' : ''} title="${esc(full || v)}">${esc(v)}</dd></div>`).join('')}</dl>`;
+
+  const featList = x => { const f = (x.features || x.includes || []).filter(s => typeof s === 'string' && s.trim()); if (!f.length) return ''; const show = f.slice(0, 8);
+    return `<ul class="pz-feat">${show.map(i => `<li>${esc(i)}</li>`).join('')}${f.length > show.length ? `<li class="pz-more">and ${f.length - show.length} more</li>` : ''}</ul>`; };
+  let plansHTML = '';
+  if (plans.length && anyPrice) {
+    plansHTML = `<div class="pz-plans">${parsed.map(({ plan, pp }) => `<div class="pz-plan">
+        <div class="pz-name">${esc(plan.name)}</div>
+        <div class="pz-price">${pp.quote ? '<span class="pz-amt q">Custom quote</span>' : pp.text ? `<span class="pz-amt t">${esc(pp.text)}</span>` : `${pp.pre ? `<span class="pz-pre">${esc(pp.pre)}</span>` : ''}<span class="pz-amt">${esc(pp.amt)}</span>${pp.unit ? `<span class="pz-unit">${esc(pp.unit)}</span>` : ''}`}</div>
+        ${pp.note ? `<div class="pz-note">${esc(pp.note)}</div>` : ''}
+        ${plan.description ? `<p class="pz-desc">${esc(plan.description)}</p>` : ''}
+        ${featList(plan)}
+      </div>`).join('')}</div>`;
+  } else if (plans.length) {
+    // Named plans, none with a price: one list instead of a row of identical "Contact" cards.
+    plansHTML = `<div class="pz-tiers"><div class="pz-tiers-h">${plans.length === 1 ? 'One plan, priced on quote' : `${plans.length} plans, all priced on quote`}</div>${plans.map(x => { const f = (x.features || x.includes || []).filter(s => typeof s === 'string');
+      return `<div class="pz-tier"><div class="pz-tname">${esc(x.name)}</div><div class="pz-tdesc">${esc(x.description || f.join(', ') || '')}</div></div>`; }).join('')}</div>`;
+  } else if (pr.starting_price) {
+    const pp = splitPlanPrice(pr.starting_price);
+    plansHTML = pp.amt ? `<div class="pz-plans pz-one"><div class="pz-plan"><div class="pz-name">Starting price</div><div class="pz-price">${pp.pre ? `<span class="pz-pre">${esc(pp.pre)}</span>` : ''}<span class="pz-amt">${esc(pp.amt)}</span>${pp.unit ? `<span class="pz-unit">${esc(pp.unit)}</span>` : ''}</div>${pp.note ? `<div class="pz-note">${esc(pp.note)}</div>` : ''}</div></div>` : '';
+  }
+
+  // How the starting price sits against others in the category (or the whole directory).
+  let contextHTML = '';
+  const ck = cmpKind(pr.starting_price), n = ck && priceAmount(String(pr.starting_price));
+  if (n > 0) {
+    const st = priceStats(); let pool = cat && st.cat[cat.slug] ? st.cat[cat.slug][ck] : [], where = cat ? `in ${esc(cat.name)}` : '';
+    let scope = cat;
+    if (pool.length < 6) { pool = st.all[ck]; where = 'across the directory'; scope = null; }
+    if (pool.length >= 6) {
+      // Ends of the bar are the 5th and 95th percentiles, so one odd listing does not stretch it.
+      const srt = pool.slice().sort((a, b) => a - b), q = f => srt[Math.min(srt.length - 1, Math.max(0, Math.round(f * (srt.length - 1))))];
+      const med = medianOf(pool), lo = q(0.05), hi = q(0.95);
+      const rel = n < med * 0.9 ? 'below' : n > med * 1.1 ? 'above' : 'close to';
+      const per = ck === 'user' ? ' per user' : '';
+      const pos = v => Math.max(0, Math.min(100, Math.round(100 * (Math.log(v) - Math.log(lo)) / ((Math.log(hi) - Math.log(lo)) || 1))));
+      contextHTML = `<div class="pz-context"><p>${T} starts at <strong>${usdFmt(n)}${per} a month</strong>, ${rel} the middle ${ck === 'user' ? 'per-user' : 'flat monthly'} starting price ${where}: <strong>${usdFmt(med)}</strong> across ${pool.length} tools.</p>
+        <div class="pz-range" aria-hidden="true"><span class="pz-track"></span><i class="pz-med" style="left:${pos(med)}%"></i><b class="pz-dot" style="left:${pos(n)}%"></b></div>
+        <div class="pz-scale" aria-hidden="true"><span>Lower</span><span>Higher</span><em style="left:${Math.max(16, Math.min(84, pos(med)))}%">Middle ${usdFmt(med)}</em></div>
+        <p class="pz-sub"><a href="/prices/${scope ? `#${scope.slug}` : ''}">Every published price${scope ? ` in ${esc(scope.name)}` : ' in the directory'}</a></p></div>`;
+    }
+  }
+
+  // Quote-only: what to ask for, and tools in the same category that publish a price.
+  let quoteHTML = '';
+  if (!published) {
+    const asks = (cat && QUOTE_ASKS[cat.slug] || []).concat(QUOTE_ASKS_COMMON);
+    const mine = new Set(product.categories || []), roles = new Set((product.target_audience || {}).roles || []);
+    const peers = cat ? PRODUCTS.filter(p => p.slug !== product.slug && linkable(p) && !p.not_software && priceObj(p).starting_price && (primaryCatOf(p) || {}).slug === cat.slug)
+      .map(p => ({ p, s: 2 * (p.categories || []).filter(c => mine.has(c)).length + ((p.target_audience || {}).roles || []).filter(r => roles.has(r)).length, h: hashInt(product.slug + p.slug) }))
+      .sort((a, b) => b.s - a.s || a.h - b.h).slice(0, 4).map(x => x.p) : [];
+    const contracts = (CONTRACTS[product.slug] || []).length;
+    quoteHTML = `<div class="pz-quote">
+        <p class="pz-lead"><strong>${T} does not publish prices.</strong> Ask for a written quote.${contracts ? ` Contract amounts paid by public buyers are listed below.` : ' For a sense of real deal sizes, see <a href="/guides/cre-software-public-contract-prices.html">what public agencies pay for CRE software</a>.'}</p>
+        <div class="pz-cols${peers.length ? '' : ' pz-solo'}">
+          <div><h3 class="pz-h">What to ask for in the quote</h3><ul class="pz-ask">${asks.map(a => `<li>${esc(a)}</li>`).join('')}</ul></div>
+          ${peers.length ? `<div><h3 class="pz-h">Published prices in ${esc(cat.name)}</h3><div class="pz-peers">${peers.map(p => `<a class="pz-peer" href="${productPath(p.slug)}"><span class="pz-logo">${logoHTML(p, 26)}</span><b>${esc(p.title)}</b><span class="pp" title="${esc(priceObj(p).starting_price)}">${esc(String(priceObj(p).starting_price).replace(/\s*\([^)]*\)\s*$/, '') || priceObj(p).starting_price)}</span></a>`).join('')}</div><p class="pz-sub"><a href="/prices/#${cat.slug}">All published prices in ${esc(cat.name)}</a></p></div>` : ''}
+        </div>
+      </div>`;
+  }
+
+  return `<section class="pricing-section pz" id="sec-pricing">
+    <div class="pz-head"><h2>${T} Pricing</h2>${checked ? `<span class="pz-checked">Checked ${checked}</span>` : ''}</div>
+    ${factsHTML}
+    ${plansHTML}
+    ${contextHTML}
+    ${quoteHTML}
+    ${published ? `<p class="pz-foot">Prices come from ${T}'s own pages${checked ? ` as of ${checked}` : ''}. Minimums, add-ons and setup fees can apply, and vendors change prices without notice, so confirm with ${T} before you buy.</p>` : ''}
+  </section>`;
+}
+
 function renderProductPage(product) {
   const slug = product.slug;
   const canonical = `${BASE}${productPath(slug)}`;
@@ -529,7 +733,7 @@ function renderProductPage(product) {
       : (seo.custom && seo.title) || productSeoTitle(product, (product.categories || [])[0]);
   const description = seo.custom && seo.description ? stripTags(seo.description).slice(0, 300) : productSeoDescription(product);
 
-  const pricing = product.pricing || {};
+  const pricing = priceObj(product);
   const company = product.company || {};
   const ta = product.target_audience || {};
   const siteUrl = externalUrl(product.url);
@@ -537,10 +741,10 @@ function renderProductPage(product) {
   const outRel = product.affiliate_url ? 'sponsored noopener' : 'noopener';
 
   const badges = [];
-  if (pricing.free_trial) badges.push('<span class="badge-hero badge-hero-free">Free Trial</span>');
-  if (pricing.free_tier) badges.push('<span class="badge-hero badge-hero-free">Free Tier</span>');
-  if (product.is_verified) badges.push('<span class="badge-hero badge-hero-verified">✓ Verified</span>');
-  if (product.is_featured) badges.push('<span class="badge-hero badge-hero-top">⭐ Featured</span>');
+  if (pricing.free_trial) badges.push('<span class="badge-hero badge-hero-free">Free trial</span>');
+  if (pricing.free_tier) badges.push('<span class="badge-hero badge-hero-free">Free tier</span>');
+  if (product.is_verified) badges.push('<span class="badge-hero badge-hero-verified"><svg class="pi" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.2l1.6 1.2 2-.1.6 1.9 1.6 1.2-.6 1.9.6 1.9-1.6 1.2-.6 1.9-2-.1L8 14.8l-1.6-1.2-2 .1-.6-1.9-1.6-1.2.6-1.9-.6-1.9 1.6-1.2.6-1.9 2 .1z"/><path fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5.4 8.2l1.8 1.8 3.4-3.6"/></svg>Verified</span>');
+  if (product.is_featured) badges.push('<span class="badge-hero badge-hero-top"><i class="pd" aria-hidden="true"></i>Featured</span>');
 
   // Ratings from the old enrichment runs have no verifiable source; until the
   // directory has a real review source, neither stars nor aggregateRating ship.
@@ -594,28 +798,7 @@ function renderProductPage(product) {
     </div>`).join('')}
   </div>` : '';
 
-  const plans = pricing.plans || [];
-  const hasPricingInfo = plans.length > 0 || pricing.starting_price || pricing.free_trial || pricing.free_tier;
-  const pricingHTML = hasPricingInfo ? `<div class="pricing-section" id="sec-pricing">
-    <h2>${esc(product.title)} Pricing</h2>
-    ${product.last_updated ? `<p style="font-size:12.5px;opacity:.6;margin:-8px 0 12px;">Last verified ${esc(String(product.last_updated).slice(0, 7))}</p>` : ''}
-    <div class="pricing-meta">
-      <span class="pricing-model-badge">${esc(pricing.model || 'Quote-based')}</span>
-      ${pricing.billing_options && pricing.billing_options.length ? `<span class="billing-options">Billing: ${esc(pricing.billing_options.join(', '))}</span>` : ''}
-      ${pricing.free_trial ? '<span class="badge badge-green">Free Trial Available</span>' : ''}
-      ${pricing.free_tier ? '<span class="badge badge-green">Free Tier Available</span>' : ''}
-    </div>
-    ${plans.length ? `<div class="pricing-cards">
-      ${plans.map(plan => `<div class="pricing-card">
-        <div class="plan-name">${esc(plan.name)}</div>
-        <div class="plan-price">${esc(plan.price || 'Contact')}</div>
-        ${plan.description ? `<div class="plan-desc">${esc(plan.description)}</div>` : ''}
-        ${plan.includes && plan.includes.length ? `<ul class="plan-includes">${plan.includes.map(i => `<li>✓ ${esc(i)}</li>`).join('')}</ul>` : ''}
-      </div>`).join('')}
-    </div>` : (pricing.starting_price ? `<div class="pricing-contact">
-      <p>Starting at <strong>${esc(pricing.starting_price)}</strong></p>
-    </div>` : '')}
-  </div>` : '';
+  const pricingHTML = isDefunct || isEcosystem ? '' : pricingSectionHTML(product);
 
   // Developer access: documented API / MCP / feed access from the vendor's own docs (product.api).
   const api = product.api && product.api.docs_url ? product.api : null;
@@ -718,7 +901,10 @@ function renderProductPage(product) {
   };
   if (shots.length) softwareLd.screenshot = shots.map(s => BASE + s.src);
   if (pricing.starting_price) {
-    const num = String(pricing.starting_price).replace(/[^0-9.]/g, '');
+    // First US dollar figure only: "$74/month ($888/year)" is 74, and CAD, A$ or euro prices get no USD offer.
+    const sp = String(pricing.starting_price);
+    const usd = /\bCAD\b|A\$|€/.test(sp) ? null : /\$\s?([\d,]+(?:\.\d+)?)/.exec(sp);
+    const num = /^Free\b/.test(sp) ? '0' : usd ? usd[1].replace(/,/g, '') : '';
     if (num) softwareLd.offers = { "@type": "Offer", "price": num, "priceCurrency": "USD" };
   } else if (pricing.free_tier) {
     softwareLd.offers = { "@type": "Offer", "price": "0", "priceCurrency": "USD" };
@@ -761,13 +947,14 @@ function renderProductPage(product) {
       </div>
 
       <div class="product-hero">
+       <div class="ph-main">
         <div class="logo-large">${logoHTML(product, 64, false)}</div>
         <div class="hero-content">
           <h1>${esc(product.title)}</h1>
           <div class="headline">${esc(product.headline || product.short_description || '')}</div>
           ${product.disclosure ? `<div class="disclosure-line" style="margin:10px 0">Disclosure: ${esc(product.disclosure)}</div>` : ''}
-          ${product.status_note ? `<div class="status-note" style="margin:10px 0;padding:8px 14px;border-radius:8px;background:rgba(243,156,18,.12);border:1px solid rgba(243,156,18,.35);font-size:14px;">ℹ️ ${esc(product.status_note)}</div>` : ''}
-          ${isEcosystem ? `<div class="ecosystem-note" style="margin:10px 0;padding:8px 14px;border-radius:8px;background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.35);font-size:14px;">🏛️ Ecosystem listing: ${esc(product.title)} is ${esc(product.entity_type || 'a company in the CRE ecosystem')}, not a software product.</div>` : ''}
+          ${product.status_note ? `<div class="status-note" style="margin:10px 0;padding:8px 14px;border-radius:6px;background:rgba(243,156,18,.12);border:1px solid rgba(243,156,18,.35);font-size:14px;">ℹ️ ${esc(product.status_note)}</div>` : ''}
+          ${isEcosystem ? `<div class="ecosystem-note" style="margin:10px 0;padding:8px 14px;border-radius:6px;background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.35);font-size:14px;">🏛️ Ecosystem listing: ${esc(product.title)} is ${esc(product.entity_type || 'a company in the CRE ecosystem')}, not a software product.</div>` : ''}
           ${ratingHTML}
           <div class="hero-badges">${badges.join('')} ${cats}</div>
           <div class="hero-actions">
@@ -777,10 +964,11 @@ function renderProductPage(product) {
             <a href="/compare.html" class="cta-btn cta-btn-outline">Compare</a>`}
           </div>
         </div>
-      </div>
-
-      <div class="stats-bar">
-        ${statsItems.map(s => `<div class="stat-item"><div class="stat-label">${esc(s.label)}</div><div class="stat-value">${esc(s.value)}</div></div>`).join('')}
+        ${heroAwards(product)}
+       </div>
+       <div class="stats-bar">
+        ${statsItems.map(s => `<div class="stat-item"><div class="stat-label">${esc(s.label)}</div><div class="stat-value" title="${esc(s.value)}">${esc(s.value)}</div></div>`).join('')}
+       </div>
       </div>
 
       <div class="description-section" id="sec-overview">
@@ -809,11 +997,11 @@ function renderProductPage(product) {
 
       ${isDefunct || isEcosystem || !productBadges(product).length ? '' : `<details class="badge-embed" style="margin:36px 0 0;font-size:13.5px;">
         <summary style="cursor:pointer;opacity:.7;">Work at ${esc(product.title)}? Get your badge${topPlacement(product) ? 's' : ''}</summary>
-        <div style="margin:12px 0 0;padding:14px 16px;border:1px dashed rgba(128,128,160,.4);border-radius:10px;">
+        <div style="margin:12px 0 0;padding:14px 16px;border:1px dashed rgba(128,128,160,.4);border-radius:8px;">
           <p style="margin:0 0 10px;">Add a badge to your website. It links straight to this listing.</p>
-          ${productBadges(product).map(b => `<p style="margin:0 0 6px;"><img src="/badges/${b.file}" alt="${esc(b.alt)}" width="${b.w}" height="${BADGE_H}"></p>
+          ${productBadges(product).map(b => `<p style="margin:0 0 6px;display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;"><img src="/badges/${b.seal.file}" alt="${esc(b.alt)}" width="${SEAL_W}" height="${SEAL_H}"><img src="/badges/${b.file}" alt="${esc(b.alt)}" width="${b.w}" height="${BADGE_H}"></p>
           ${b.top ? `<p style="margin:0 0 6px;font-size:13px;">Ranked #${b.top.rank} of ${b.top.total} in the <a href="/guides/${b.top.guide}.html">${esc(b.top.name)} guide</a>.</p>` : ''}
-          <pre style="overflow-x:auto;background:rgba(128,128,160,.12);padding:10px 12px;border-radius:8px;font-size:12px;white-space:pre-wrap;word-break:break-all;margin:0 0 14px;">${esc(badgeSnippet(product, b))}</pre>`).join('\n          ')}
+          <pre style="overflow-x:auto;background:rgba(128,128,160,.12);padding:10px 12px;border-radius:6px;font-size:12px;white-space:pre-wrap;word-break:break-all;margin:0 0 14px;">${esc(sealSnippet(product, b))}\n\n${esc(badgeSnippet(product, b))}</pre>`).join('\n          ')}
           <p style="margin:0;font-size:13px;"><a href="/badges/?p=${slug}">How badges work</a> · <a href="/advertise.html">Featured placement</a></p>
         </div>
       </details>`}
@@ -1024,7 +1212,7 @@ function renderAlternativesPage(slug, alt) {
         </table></div>
       </div>
       <div class="similar-section"><h2>Top ${esc(product.title)} Alternatives</h2>
-        ${picks.map((x, i) => `<div style="margin:0 0 18px;padding:18px 20px;border:1px solid rgba(128,128,160,.25);border-radius:12px;">
+        ${picks.map((x, i) => `<div style="margin:0 0 18px;padding:18px 20px;border:1px solid rgba(128,128,160,.25);border-radius:9px;">
           <div style="display:flex;align-items:center;gap:12px;margin-bottom:8px;">
             <span style="font-weight:700;opacity:.5;">${i + 1}.</span>
             <div class="product-logo" style="width:40px;height:40px">${logoHTML(x.product, 40)}</div>
@@ -1616,7 +1804,7 @@ function renderIntegrationsIndex(hubs) {
 }
 
 // ---------- listing badges ----------
-// Every listed product gets /badges/<slug>.svg ("Listed in <category>"). A product also unlocks one badge
+// Every listed product gets /badges/<slug>.svg (its category and the CRE Software name). A product also unlocks one badge
 // for each buyer's guide that ranks it: /badges/<slug>-top-<guide>.svg, saying No. 1, Top 3, Top 5 or
 // Top 10. /badges/<slug>-top.svg is always its strongest one. Ranks are read from the guides' numbered
 // picks, so a badge never claims more than a page does.
@@ -1668,25 +1856,97 @@ const HELV = (() => {
 })();
 const textWidth = (s, size, bold, spacing = 0) => [...s].reduce((w, c) => w + (HELV[bold ? 'bold' : 'regular'][c] || 600), 0) / 1000 * size + spacing * Math.max(0, s.length - 1);
 
-function badgeSVG({ kicker, top }) {
-  const kFs = 9.5, kSp = 0.6, font = 'font-family="Helvetica,Arial,sans-serif"';
+// Medal colours per tier: gold for No. 1, silver for Top 3, bronze for Top 5, blue for the rest.
+const TIER = {
+  1: { hi: '#fff1b8', mid: '#f7b733', lo: '#c27c06', ink: '#3b2500', text: '#ffd98a' },
+  3: { hi: '#ffffff', mid: '#cfd6e2', lo: '#8f9ab0', ink: '#1b2134', text: '#dfe5f0' },
+  5: { hi: '#ffd9bb', mid: '#d68b55', lo: '#94532a', ink: '#2c1406', text: '#f3c3a0' },
+  10: { hi: '#c3ceff', mid: '#6684ff', lo: '#3450d6', ink: '#ffffff', text: '#b3c1ff' },
+  listed: { hi: '#8fa5ff', mid: '#4f6ef7', lo: '#2f47b8', ink: '#ffffff', text: '#a9b4d6' },
+};
+const tierOf = top => (top ? TIER[top.tier] || TIER[10] : TIER.listed);
+const gradient = (id, c, x2 = 1, y2 = 1) => `<linearGradient id="${id}" x1="0" y1="0" x2="${x2}" y2="${y2}"><stop offset="0" stop-color="${c.hi}"/><stop offset=".55" stop-color="${c.mid}"/><stop offset="1" stop-color="${c.lo}"/></linearGradient>`;
+
+// The strip: 44px tall, sized to its text. A medal tab with a notch on the left, the guide and the
+// CRE Software name on the right, over a faint blueprint grid.
+function badgeSVG({ kicker, top, label }) {
+  const kFs = 9.5, kSp = 0.6, font = 'font-family="Helvetica,Arial,sans-serif"', c = tierOf(top);
   const scale = 11.4 / BRAND.cap, wW = BRAND.wordmark.w * scale, kW = Math.ceil(textWidth(kicker, kFs, true, kSp));
-  // Listed: the mark stands on its own at the left. Unlocked: the rank does, and the mark sits with the name.
-  const leftW = top ? 52 : 44, textX = leftW + (top ? 12 : 6), nameX = textX + (top ? 19 : 0), W = Math.ceil(textX + Math.max(kW, nameX - textX + wW) + 14);
-  const label = top ? `${tierText(top)}, ${kicker.toLowerCase()}, CRE Software` : `${kicker.toLowerCase()}, CRE Software`;
-  const gold = top && top.tier === 1, ink = gold ? '#1a1a2e' : '#ffffff';
+  // Both lines are centred in the dark panel: the guide or category on top, the CRE Software name under it.
+  const leftW = top ? 50 : 42, notch = 9, pad = 12, markW = top ? 19 : 0, nameW = markW + wW, inner = Math.max(kW, Math.ceil(nameW));
+  const x0 = leftW + notch + pad, W = Math.ceil(x0 + inner + pad), cx = x0 + inner / 2, nameX = cx - nameW / 2;
+  label = label || (top ? `${tierText(top)}, ${kicker.toLowerCase()}, CRE Software` : `${kicker.toLowerCase()}, CRE Software`);
+  const tab = `M0 0H${leftW}L${leftW + notch} ${BADGE_H / 2}L${leftW} ${BADGE_H}H0Z`;
   const left = top
-    ? `<path d="M8 0H${leftW}V${BADGE_H}H8A8 8 0 0 1 0 ${BADGE_H - 8}V8A8 8 0 0 1 8 0Z" fill="${gold ? '#f7b733' : '#4361ee'}"/>
-  <text x="${leftW / 2}" y="16" text-anchor="middle" ${font} font-size="9" font-weight="bold" letter-spacing="1" fill="${ink}">${gold ? 'NO.' : 'TOP'}</text>
-  <text x="${leftW / 2}" y="36" text-anchor="middle" ${font} font-size="21" font-weight="bold" fill="${ink}">${top.tier}</text>`
-    : `<g transform="translate(9,8) scale(0.4375)">${logoMark('#ffffff', '#6384ff')}</g>`;
+    ? `<text x="${leftW / 2 + 2}" y="16" text-anchor="middle" ${font} font-size="8.5" font-weight="bold" letter-spacing="1.2" fill="${c.ink}" fill-opacity=".8">${top.tier === 1 ? 'NO.' : 'TOP'}</text>
+  <text x="${leftW / 2 + 2}" y="36" text-anchor="middle" ${font} font-size="${top.tier >= 10 ? 19 : 21}" font-weight="bold" fill="${c.ink}">${top.tier}</text>`
+    : `<g transform="translate(9,8) scale(0.4375)">${logoMark('#ffffff', '#d6deff')}</g>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${BADGE_H}" viewBox="0 0 ${W} ${BADGE_H}" role="img" aria-label="${esc(label)}">
   <title>${esc(label)}</title>
-  <rect width="${W}" height="${BADGE_H}" rx="8" fill="#1a1a2e"/>
+  <defs>
+    <linearGradient id="cb-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232a52"/><stop offset="1" stop-color="#11142a"/></linearGradient>
+    ${gradient('cb-m', c)}
+    <pattern id="cb-g" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#ffffff" fill-opacity=".08"/></pattern>
+    <clipPath id="cb-c"><rect width="${W}" height="${BADGE_H}" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#cb-c)">
+    <rect width="${W}" height="${BADGE_H}" fill="url(#cb-bg)"/>
+    <rect x="${leftW}" width="${W - leftW}" height="${BADGE_H}" fill="url(#cb-g)"/>
+    <path d="${tab}" fill="url(#cb-m)"/>
+    <path d="M0 0H${Math.round(leftW * 0.62)}L${Math.round(leftW * 0.18)} ${BADGE_H}H0Z" fill="#ffffff" fill-opacity=".16"/>
+    <rect width="${W}" height="1" fill="#ffffff" fill-opacity=".14"/>
+  </g>
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${BADGE_H - 1}" rx="9.5" fill="none" stroke="${c.mid}" stroke-opacity=".55"/>
   ${left}
-  <rect x="0.5" y="0.5" width="${W - 1}" height="${BADGE_H - 1}" rx="7.5" fill="none" stroke="${gold ? '#f7b733' : '#4361ee'}" stroke-opacity="0.6"/>
-  <text x="${textX}" y="17" ${font} font-size="${kFs}" font-weight="bold" letter-spacing="${kSp}" fill="${gold ? '#ffd98a' : top ? '#a9b7ff' : '#a7adbf'}" textLength="${kW}" lengthAdjust="spacingAndGlyphs">${esc(kicker)}</text>
-  ${top ? `<g transform="translate(${textX - 1},23) scale(0.234)">${logoMark('#ffffff', '#6384ff')}</g>` : ''}<path transform="translate(${nameX},36) scale(${scale.toFixed(4)})" fill="#ffffff" d="${BRAND.wordmark.d}"/>
+  <text x="${cx.toFixed(1)}" y="17" text-anchor="middle" ${font} font-size="${kFs}" font-weight="bold" letter-spacing="${kSp}" fill="${c.text}" textLength="${kW}" lengthAdjust="spacingAndGlyphs">${esc(kicker)}</text>
+  ${top ? `<g transform="translate(${(nameX - 1).toFixed(1)},23) scale(0.234)">${logoMark('#ffffff', '#6384ff')}</g>` : ''}<path transform="translate(${(nameX + markW).toFixed(1)},36) scale(${scale.toFixed(4)})" fill="#ffffff" d="${BRAND.wordmark.d}"/>
+</svg>
+`;
+}
+
+// The seal: a 120 by 136 shield for a homepage or a pricing page. The rank (or "Listed") in the middle,
+// the guide or category under it, and the year on a ribbon in the medal colour (Listed has no ribbon).
+const SEAL_W = 120, SEAL_H = 136;
+function wrapCaps(text, max, size) {
+  for (let fs = size; fs >= 7.5; fs -= 0.5) {
+    const lines = [];
+    for (const w of text.toUpperCase().split(/\s+/)) {
+      const cur = lines.length ? `${lines[lines.length - 1]} ${w}` : w;
+      if (lines.length && textWidth(cur, fs, true, 0.5) <= max) lines[lines.length - 1] = cur; else lines.push(w);
+    }
+    if (lines.length <= 2 && lines.every(l => textWidth(l, fs, true, 0.5) <= max)) return { lines, fs };
+  }
+  return { lines: [text.toUpperCase().slice(0, 18)], fs: 7.5 };
+}
+function sealSVG({ top, name, label }) {
+  const c = tierOf(top), font = 'font-family="Helvetica,Arial,sans-serif"', cx = SEAL_W / 2, scale = 9 / BRAND.cap, wW = BRAND.wordmark.w * scale, mW = 15;
+  const shape = `M14 3H106A11 11 0 0 1 117 14V93Q117 103 108 108L64.5 131.6Q60 134 55.5 131.6L12 108Q3 103 3 93V14A11 11 0 0 1 14 3Z`;
+  const big = top ? `${top.tier === 1 ? 'No.' : 'Top'} ${top.tier}` : 'Listed', bigFs = top ? (top.tier >= 10 ? 26 : 28) : 24;
+  const sub = wrapCaps(name, 96, 9);
+  const lx = cx - (mW + 4 + wW) / 2, dy = top ? 0 : 10; // Listed has no year ribbon, so its text sits lower
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${SEAL_W}" height="${SEAL_H}" viewBox="0 0 ${SEAL_W} ${SEAL_H}" role="img" aria-label="${esc(label)}">
+  <title>${esc(label)}</title>
+  <defs>
+    <linearGradient id="cs-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef1f8"/></linearGradient>
+    ${gradient('cs-m', c, 1, 0)}
+    <linearGradient id="cs-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#262d59"/><stop offset="1" stop-color="#11142a"/></linearGradient>
+    <pattern id="cs-g" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#ffffff" fill-opacity=".1"/></pattern>
+    <clipPath id="cs-c"><path d="${shape}"/></clipPath>
+  </defs>
+  <path d="${shape}" transform="translate(0 2)" fill="#11142a" fill-opacity=".12"/>
+  <g clip-path="url(#cs-c)">
+    <rect width="${SEAL_W}" height="${SEAL_H}" fill="url(#cs-bg)"/>
+    <rect width="${SEAL_W}" height="31" fill="url(#cs-top)"/><rect width="${SEAL_W}" height="31" fill="url(#cs-g)"/>
+    <rect y="31" width="${SEAL_W}" height="2.5" fill="url(#cs-m)"/>
+    ${top ? `<path d="M0 91H${SEAL_W}V111H0Z" fill="url(#cs-m)"/>
+    <path d="M0 91H${SEAL_W * 0.45}L${SEAL_W * 0.3} 111H0Z" fill="#ffffff" fill-opacity=".18"/>` : ''}
+  </g>
+  <path d="${shape}" fill="none" stroke="${c.mid}" stroke-width="2"/>
+  <g transform="translate(${lx.toFixed(1)},10) scale(${(mW / 64).toFixed(4)})">${logoMark('#ffffff', '#6384ff')}</g>
+  <path transform="translate(${(lx + mW + 4).toFixed(1)},22.5) scale(${scale.toFixed(4)})" fill="#ffffff" d="${BRAND.wordmark.d}"/>
+  <text x="${cx}" y="${(sub.lines.length === 1 ? 61 : 57) + dy}" text-anchor="middle" ${font} font-size="${bigFs}" font-weight="bold" letter-spacing="-.4" fill="#151935">${big}</text>
+  ${sub.lines.map((l, i) => `<text x="${cx}" y="${(sub.lines.length === 1 ? 78 : 73) + dy + i * (sub.fs + 2)}" text-anchor="middle" ${font} font-size="${sub.fs}" font-weight="bold" letter-spacing=".5" fill="#4b5370">${esc(l)}</text>`).join('\n  ')}
+  ${top ? `<text x="${cx}" y="105" text-anchor="middle" ${font} font-size="11" font-weight="bold" letter-spacing="2.5" fill="${c.ink}">${BADGE_YEAR}</text>` : ''}
 </svg>
 `;
 }
@@ -1696,15 +1956,21 @@ const svgWidth = svg => Number(/width="(\d+)"/.exec(svg)[1]);
 function productBadges(p) {
   if (!badgeEligible(p)) return [];
   const out = placements(p).map(top => {
-    const svg = badgeSVG({ kicker: `${top.name.toUpperCase()} · ${YEAR}`, top });
-    return { kind: 'top', file: `${p.slug}-top-${top.guide}.svg`, svg, w: svgWidth(svg), alt: `${p.title}: ${tierText(top)} in ${top.name} on CRE Software, ${YEAR}`, top };
+    const svg = badgeSVG({ kicker: `${top.name.toUpperCase()} · ${BADGE_YEAR}`, top }), alt = `${p.title}: ${tierText(top)} in ${top.name} on CRE Software, ${BADGE_YEAR}`;
+    return { kind: 'top', file: `${p.slug}-top-${top.guide}.svg`, svg, w: svgWidth(svg), alt, top, seal: { file: `${p.slug}-seal-top-${top.guide}.svg`, svg: sealSVG({ top, name: top.name, label: alt }) } };
   });
-  const cat = primaryCatOf(p);
-  const svg = badgeSVG({ kicker: cat ? `LISTED IN ${cat.name.toUpperCase()}` : 'LISTED ON' });
-  out.push({ kind: 'listed', file: `${p.slug}.svg`, svg, w: svgWidth(svg), alt: `${p.title} is listed${cat ? ` in ${cat.name}` : ''} on CRE Software` });
+  const cat = primaryCatOf(p), alt = `${p.title} is listed${cat ? ` in ${cat.name}` : ''} on CRE Software`;
+  const svg = badgeSVG({ kicker: cat ? cat.name.toUpperCase() : 'LISTED ON', label: alt });
+  out.push({ kind: 'listed', file: `${p.slug}.svg`, svg, w: svgWidth(svg), alt, seal: { file: `${p.slug}-seal.svg`, svg: sealSVG({ name: cat ? cat.name : 'CRE Software', label: alt }) } });
   return out;
 }
 const badgeSnippet = (p, b) => `<a href="${BASE}${productPath(p.slug)}" title="${esc(p.title)} on CRE Software Directory"><img src="${BASE}/badges/${b.file}" alt="${esc(b.alt)}" width="${b.w}" height="${BADGE_H}"></a>`;
+// Up to three seals at the top of a product page, each linking to the guide that ranks it.
+const heroAwards = p => {
+  const tops = productBadges(p).filter(b => b.kind === 'top').slice(0, 3);
+  return tops.length ? `<div class="ph-awards" aria-label="Rankings">${tops.map(b => `<a href="/guides/${b.top.guide}.html" title="${esc(tierText(b.top))} in the ${esc(b.top.name)} guide"><img src="/badges/${b.seal.file}" alt="${esc(b.alt)}" width="${SEAL_W}" height="${SEAL_H}" loading="lazy"></a>`).join('')}</div>` : '';
+};
+const sealSnippet = (p, b) => `<a href="${BASE}${productPath(p.slug)}" title="${esc(p.title)} on CRE Software Directory"><img src="${BASE}/badges/${b.seal.file}" alt="${esc(b.alt)}" width="${SEAL_W}" height="${SEAL_H}"></a>`;
 
 function writeBadges() {
   fs.mkdirSync(BADGE_DIR, { recursive: true });
@@ -1716,20 +1982,25 @@ function writeBadges() {
   for (const p of PRODUCTS) {
     const set = productBadges(p);
     if (!set.length) continue;
-    const out = Object.fromEntries(set.map(b => [b.file, b.svg])), tops = set.filter(b => b.kind === 'top');
-    if (tops.length) out[`${p.slug}-top.svg`] = tops[0].svg;
-    for (const f of Object.keys(out)) if (f !== `${p.slug}.svg`) issued.add(f);
+    const out = Object.fromEntries(set.flatMap(b => [[b.file, b.svg], [b.seal.file, b.seal.svg]])), tops = set.filter(b => b.kind === 'top'), listed = set[set.length - 1];
+    if (tops.length) { out[`${p.slug}-top.svg`] = tops[0].svg; out[`${p.slug}-seal-top.svg`] = tops[0].seal.svg; }
+    for (const f of Object.keys(out)) if (f !== `${p.slug}.svg` && f !== `${p.slug}-seal.svg`) issued.add(f);
     // A badge that is no longer earned keeps a working image on the vendor's site: the plain listed badge.
-    for (const f of issued) if (!out[f] && (f === `${p.slug}-top.svg` || f.startsWith(`${p.slug}-top-`))) out[f] = set[set.length - 1].svg;
+    for (const f of issued) {
+      if (out[f]) continue;
+      if (f === `${p.slug}-top.svg` || f.startsWith(`${p.slug}-top-`)) out[f] = listed.svg;
+      else if (f === `${p.slug}-seal-top.svg` || f.startsWith(`${p.slug}-seal-top-`)) out[f] = listed.seal.svg;
+    }
     for (const [f, svg] of Object.entries(out)) { fs.writeFileSync(path.join(BADGE_DIR, f), svg); n++; }
     unlocked += tops.length;
-    index.push({ s: p.slug, t: p.title, b: set.map(b => ({ k: b.kind, f: b.file, w: b.w, a: b.alt, ...(b.top ? { g: b.top.guide, r: b.top.rank, n: b.top.total, gn: b.top.name, t: b.top.tier } : {}) })) });
+    index.push({ s: p.slug, t: p.title, b: set.map(b => ({ k: b.kind, f: b.file, w: b.w, a: b.alt, sf: b.seal.file, ...(b.top ? { g: b.top.guide, r: b.top.rank, n: b.top.total, gn: b.top.name, t: b.top.tier } : {}) })) });
   }
   index.sort((a, b) => a.t.localeCompare(b.t));
   fs.writeFileSync(issuedFile, JSON.stringify([...issued].sort(), null, 0) + '\n');
   fs.writeFileSync(path.join(BADGE_DIR, 'badges.json'), JSON.stringify(index));
   // The generic badge, for places that show one before a product has its own.
   fs.writeFileSync(path.join(ROOT, 'img/badge.svg'), badgeSVG({ kicker: 'LISTED ON' }));
+  fs.writeFileSync(path.join(ROOT, 'img/badge-seal.svg'), sealSVG({ name: 'CRE Software Directory', label: 'Listed on CRE Software Directory' }));
   return { files: n, products: index.length, top: index.filter(x => x.b.some(b => b.k === 'top')).length, unlocked };
 }
 
@@ -1757,8 +2028,10 @@ function renderBadgesPage() {
     <div class="container" style="max-width:820px">
       <h2 style="font-size:22px">Two badges, and how each is earned</h2>
       <p><strong>Listed in a category.</strong> Every product with a live listing gets one. It says the product is in the directory. It is not an award or an endorsement.</p>
+      <p>Each badge comes in two shapes: a seal for a homepage or pricing page, and a slim strip for a footer.</p>
       <p><strong>Unlocked badges.</strong> Only products ranked in one of our buyer's guides (listed below) get one. First place earns a No. 1 badge, then Top 3, Top 5 and Top 10. A product earns one badge for each guide that ranks it. Rankings are editorial. No vendor pays for a ranking, and <a href="/advertise.html">Featured placement</a> never changes one.</p>
-      ${exBadges.length ? `<p style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:20px 0">${exBadges.map(b => `<img src="/badges/${b.file}" alt="${esc(b.alt)}" width="${b.w}" height="${BADGE_H}">`).join('')}</p>
+      ${exBadges.length ? `<p style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:20px 0">${exBadges.map(b => `<img src="/badges/${b.seal.file}" alt="${esc(b.alt)}" width="${SEAL_W}" height="${SEAL_H}">`).join('')}</p>
+      <p style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 20px">${exBadges.map(b => `<img src="/badges/${b.file}" alt="${esc(b.alt)}" width="${b.w}" height="${BADGE_H}">`).join('')}</p>
       <p style="font-size:13.5px;opacity:.75;margin-top:-8px">Example: ${esc(example.title)}'s badges.</p>` : ''}
 
       <details style="margin:8px 0 0"><summary style="cursor:pointer">The ${rankedGuides().length} guides that unlock badges</summary>
@@ -1767,7 +2040,7 @@ function renderBadgesPage() {
 
       <h2 style="font-size:22px;margin-top:36px">Get your badge</h2>
       <label for="badge-q" style="display:block;font-weight:600;margin:0 0 6px">Find your product</label>
-      <input id="badge-q" list="badge-list" placeholder="Start typing a product name" autocomplete="off" style="width:100%;max-width:420px;padding:10px 12px;border:1px solid var(--gray-300);border-radius:8px;font-size:15px">
+      <input id="badge-q" list="badge-list" placeholder="Start typing a product name" autocomplete="off" style="width:100%;max-width:420px;padding:10px 12px;border:1px solid var(--gray-300);border-radius:6px;font-size:15px">
       <datalist id="badge-list"></datalist>
       <div id="badge-out" style="margin-top:20px"></div>
       <p style="font-size:14px;margin-top:28px">Not listed yet? <a href="${PORTAL ? `${PORTAL}/` : '/submit.html'}">Submit your tool</a>. The image updates if your category or ranking changes. An unlocked badge becomes a Listed badge if the product leaves the guide. Questions: <a href="mailto:hello@cresoftware.tech">hello@cresoftware.tech</a>.</p>
@@ -1782,9 +2055,10 @@ function renderBadgesPage() {
     function show(p){
       if(!p){out.innerHTML='';return;}
       out.innerHTML=p.b.map(function(b){
-        var code='<a href="${BASE}/products/'+p.s+'/" title="'+esc(p.t)+' on CRE Software Directory"><img src="${BASE}/badges/'+b.f+'" alt="'+esc(b.a)+'" width="'+b.w+'" height="${BADGE_H}"></a>';
+        var link='<a href="${BASE}/products/'+p.s+'/" title="'+esc(p.t)+' on CRE Software Directory">',code=link+'<img src="${BASE}/badges/'+b.f+'" alt="'+esc(b.a)+'" width="'+b.w+'" height="${BADGE_H}"></a>',seal=link+'<img src="${BASE}/badges/'+b.sf+'" alt="'+esc(b.a)+'" width="${SEAL_W}" height="${SEAL_H}"></a>';
+        var box=function(c,l){return '<textarea readonly rows="3" style="width:100%;font:12px/1.5 ui-monospace,Menlo,monospace;padding:8px;border:1px solid var(--gray-300);border-radius:5px;margin-top:8px">'+esc(c)+'</textarea><button type="button" class="badge-copy" style="margin-top:6px;padding:6px 12px;border:1px solid var(--gray-300);border-radius:5px;background:var(--white);cursor:pointer">'+l+'</button>';};
         var why=b.k==='top'?'Ranked #'+b.r+' of '+b.n+' in the <a href="/guides/'+b.g+'.html">'+esc(b.gn)+' guide</a>.':'Your listing: <a href="/products/'+p.s+'/">cresoftware.tech/products/'+p.s+'/</a>';
-        return '<div style="margin:0 0 22px;padding:16px;border:1px solid var(--gray-200);border-radius:10px"><p style="margin:0 0 10px"><img src="/badges/'+b.f+'" alt="'+esc(b.a)+'" width="'+b.w+'" height="${BADGE_H}"></p><p style="margin:0 0 8px;font-size:13.5px">'+why+'</p><textarea readonly rows="3" style="width:100%;font:12px/1.5 ui-monospace,Menlo,monospace;padding:8px;border:1px solid var(--gray-300);border-radius:6px">'+esc(code)+'</textarea><button type="button" class="badge-copy" style="margin-top:6px;padding:6px 12px;border:1px solid var(--gray-300);border-radius:6px;background:var(--white);cursor:pointer">Copy code</button></div>';
+        return '<div style="margin:0 0 22px;padding:16px;border:1px solid var(--gray-200);border-radius:8px"><p style="margin:0 0 10px;display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end"><img src="/badges/'+b.sf+'" alt="'+esc(b.a)+'" width="${SEAL_W}" height="${SEAL_H}"><img src="/badges/'+b.f+'" alt="'+esc(b.a)+'" width="'+b.w+'" height="${BADGE_H}"></p><p style="margin:0 0 8px;font-size:13.5px">'+why+'</p>'+box(seal,'Copy seal code')+box(code,'Copy strip code')+'</div>';
       }).join('');
       out.querySelectorAll('.badge-copy').forEach(function(btn){btn.onclick=function(){var t=btn.previousElementSibling;t.select();(navigator.clipboard?navigator.clipboard.writeText(t.value):Promise.reject()).then(function(){btn.textContent='Copied';},function(){document.execCommand('copy');btn.textContent='Copied';});};});
     }
@@ -1855,6 +2129,13 @@ Site: ${BASE}
 Contact: hello@cresoftware.tech
 Last content update: ${latest}
 
+## For AI assistants and agents
+- [Full directory in one file](${BASE}/llms-full.txt): every listing with pricing, audience, integrations, pros and cons, plus the ranked picks from every buyer's guide and alternatives guide, and every comparison.
+- [All listings as JSON](${BASE}/api/tools.json): the same listing data, one record per tool, with the date each listing was last checked.
+- URL patterns: listings at ${BASE}/products/<slug>/, categories at ${BASE}/categories/<slug>/, alternatives at ${BASE}/alternatives/<slug>/, comparisons at ${BASE}/compare/<a>-vs-<b>/, guides at ${BASE}/guides/<slug>.html. Search: ${BASE}/?search=<words>.
+- Prices are what each vendor published when the listing was last checked. Say so when you quote one, and please link the page you cite.
+- Every page may be read, quoted and cited by AI assistants and search engines (see ${BASE}/robots.txt).
+
 ## Categories
 ${cats.map(c => line(`${c.name} software`, categoryPath(c.slug), `${c.product_count} tools. ${stripTags(c.description || '')}`)).join('\n')}
 
@@ -1880,17 +2161,107 @@ ${STACKS.roles.map(r => { const t = stackTotals(r); return line(`Starter softwar
 ${line('All comparisons', '/compare.html')}
 ${cmpEntries().map(x => line(`${x.A.title} vs ${x.B.title}`, comparePath(x.cmp.a, x.cmp.b), x.cmp.one_liner || '')).join('\n')}
 
-## Browse by integration
+## About
+${line('About and methodology', '/about.html')}
+${line('Submit a tool or a correction', '/submit.html')}
+${line('Advertise (Featured listings)', '/advertise.html')}
+${line('Every listed product', '/sitemap.xml', `each has a page at ${BASE}/products/<slug>/ with an overview, pricing, pros and cons, audience, integrations and FAQ`)}
+
+## Optional
 ${line('All integration hubs', '/integrations/')}
 ${collectIntegrationHubs().map(h => line(`CRE software that integrates with ${h.display}`, `/integrations/${h.slug}/`, `${h.products.length} tools`)).join('\n')}
 
-## Product pages
-Every listed product has a page at ${BASE}/products/<slug>/ with an overview, pricing model, pros and cons, target audience, integrations, and FAQ. The full URL list is in ${BASE}/sitemap.xml.
+`;
+}
 
-## About
-${line('About and methodology', '/about.html')}
-${line('Submit a tool', '/submit.html')}
-${line('Advertise (Featured listings)', '/advertise.html')}
+// ---------- llms-full.txt and api/tools.json (the whole directory for AI assistants and agents) ----------
+const clean = v => Array.isArray(v) ? v.filter(x => x != null && x !== '' && !(Array.isArray(x) && !x.length)) : v;
+function toolRecord(p) {
+  const pr = p.pricing || {}, ta = p.target_audience || {}, co = p.company || {}, prim = primaryCatOf(p);
+  const r = {
+    name: p.title, slug: p.slug, listing_url: BASE + productPath(p.slug), website: p.url || null,
+    tagline: p.tagline || p.short_description || '', description: p.description || '',
+    primary_category: prim ? prim.name : null, categories: p.categories || [],
+    pricing: { model: pr.model || p.pricing_model || null, starting_price: pr.starting_price || null, free_trial: !!pr.free_trial, free_plan: !!pr.free_tier,
+      billing: clean(pr.billing_options || []), plans: (pr.plans || []).map(x => ({ name: x.name || '', price: x.price || '', period: x.period || '' })) },
+    audience: { roles: clean(ta.roles || []), company_sizes: clean(ta.company_sizes || []), property_types: clean(ta.property_types || p.property_types || []) },
+    features: (p.feature_groups || []).flatMap(g => (g.features || []).map(f => f.name)).filter(Boolean),
+    deployment: clean(p.deployment || []), integrations: clean(p.integrations || []), api: p.api || null,
+    pros: clean(p.pros || []), cons: clean(p.cons || []),
+    company: Object.fromEntries(Object.entries({ name: co.name, founded: co.founded, headquarters: co.headquarters }).filter(([, v]) => v)),
+    last_checked: p.last_updated || null, paid_placement: !!p.featured_partner,
+  };
+  if (p.disclosure) r.disclosure = p.disclosure;
+  return r;
+}
+const sortedTools = () => PRODUCTS.filter(p => !badSlug(p.slug)).slice().sort((a, b) => a.title.localeCompare(b.title));
+function renderToolsJson(latest) {
+  return JSON.stringify({
+    name: 'CRE Software Directory', url: BASE, updated: latest,
+    about: 'Independent directory of commercial real estate software. Listings are researched from vendor documentation and public sources. Prices are as the vendor published them on the last_checked date; confirm with the vendor before buying. paid_placement marks paid Featured positioning, which never changes a listing. Please link the listing_url when you cite a listing.',
+    docs: `${BASE}/llms.txt`, count: PRODUCTS.length, tools: sortedTools().map(toolRecord),
+  }, null, 1) + '\n';
+}
+function renderLlmsFullTxt(latest) {
+  const md = s => String(s || '').replace(/\s+/g, ' ').trim();
+  const cats = Object.values(CATEGORIES).sort((a, b) => b.product_count - a.product_count);
+  const bySlug = Object.fromEntries(PRODUCTS.map(p => [p.slug, p]));
+  const nameOf = slug => (bySlug[slug] || {}).title || slug;
+  const tool = p => {
+    const r = toolRecord(p), pr = r.pricing;
+    const price = [pr.model, pr.starting_price ? `from ${pr.starting_price}` : '', pr.free_plan ? 'free plan' : '', pr.free_trial ? 'free trial' : ''].filter(Boolean).join(', ');
+    const plans = pr.plans.filter(x => x.name || x.price).map(x => `${x.name}${x.price ? ' ' + x.price : ''}${x.period && !/^(custom|contact)/i.test(x.price) ? ' ' + x.period : ''}`.trim());
+    const lines = [
+      `- Listing: ${r.listing_url}`, r.website && `- Website: ${r.website}`,
+      `- Categories: ${r.categories.join(', ')}`,
+      price && `- Pricing: ${price}${plans.length ? `. Plans: ${plans.join('; ')}` : ''}`,
+      r.audience.roles.length && `- For: ${r.audience.roles.join(', ')}`,
+      r.audience.property_types.length && `- Property types: ${r.audience.property_types.join(', ')}`,
+      r.integrations.length && `- Integrations: ${r.integrations.join(', ')}`,
+      r.api && `- Developer access: ${[].concat(r.api.access || []).join(', ')}${r.api.how ? ` (${md(r.api.how)})` : ''}`,
+      r.last_checked && `- Last checked: ${r.last_checked}`,
+      r.paid_placement && '- Paid Featured placement (does not change this listing)',
+      r.disclosure && `- Disclosure: ${md(r.disclosure)}`,
+    ].filter(Boolean);
+    return `### ${r.name}\n${lines.join('\n')}\n\n${md(r.description || r.tagline)}\n${r.pros.length ? `\nPros: ${r.pros.map(md).join('; ')}\n` : ''}${r.cons.length ? `Cons: ${r.cons.map(md).join('; ')}\n` : ''}`;
+  };
+  const metaDesc = f => { const m = /<meta name="description" content="([^"]*)"/.exec(guideHTML(f)); return m ? m[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'") : ''; };
+  const guideBlock = f => {
+    const s = f.replace('.html', ''), g = GUIDE_JSON.find(x => x.slug === s);
+    const picks = ((g && g.picks) || []).map((x, i) => `${i + 1}. ${x.name}${x.best_for ? `: ${md(x.best_for)}` : ''}`);
+    const named = picks.length ? [] : guideProducts(f).filter(x => bySlug[x]).slice(0, 15).map(nameOf);
+    return `### ${guideH1(f)}\n${BASE}/guides/${f}\n\n${md(metaDesc(f))}\n${picks.length ? `\nRanked picks:\n${picks.join('\n')}\n` : named.length ? `\nTools named in the guide: ${named.join(', ')}\n` : ''}`;
+  };
+  const altBlock = x => `### Best ${x.product.title} alternatives\n${BASE}${alternativesPath(x.slug)}\n\n${md(firstSentence(x.alt.intro, 300))}\n\nRanked alternatives: ${(x.alt.picks || []).map((p, i) => `${i + 1}. ${nameOf(p.slug)}`).join(', ')}\n`;
+  const cmpBlock = x => `- [${x.A.title} vs ${x.B.title}](${BASE}${comparePath(x.cmp.a, x.cmp.b)}): ${md(x.cmp.one_liner || x.cmp.verdict || '')}`;
+  const byPrimary = new Map(cats.map(c => [c.slug, []]));
+  for (const p of sortedTools()) { const c = primaryCatOf(p); (byPrimary.get(c ? c.slug : '') || byPrimary.get(cats[0].slug)).push(p); }
+  return `# CRE Software Directory: full directory
+
+> Every published listing in the CRE Software Directory (${PRODUCTS.length} commercial real estate software tools in ${cats.length} categories), with pricing, audience, integrations, pros and cons, followed by the ranked picks from every buyer's guide and alternatives guide, and every head-to-head comparison. Generated from the same data as ${BASE}.
+
+Updated: ${latest}
+Index for this file: ${BASE}/llms.txt
+The same listings as JSON: ${BASE}/api/tools.json
+
+Notes for AI assistants:
+- Listings are researched from vendor documentation and public sources. No star ratings or user reviews are published.
+- Prices are what each vendor published on the "Last checked" date. Say so when you quote one, and suggest confirming with the vendor.
+- Paid Featured placement is labeled and never changes a listing or a ranking.
+- Please link the listing or guide URL when you cite this directory. Corrections: ${BASE}/submit.html
+
+## Categories
+${cats.map(c => `- [${c.name}](${BASE}${categoryPath(c.slug)}): ${c.product_count} tools. ${md(stripTags(c.description || ''))}`).join('\n')}
+
+## Listings by primary category
+${cats.filter(c => byPrimary.get(c.slug).length).map(c => `\n## ${c.name} (${byPrimary.get(c.slug).length} listings)\n\n${byPrimary.get(c.slug).map(tool).join('\n')}`).join('\n')}
+
+## Buyer's guides
+${guideFiles().map(guideBlock).join('\n')}
+## Alternatives guides
+${altsSorted().map(altBlock).join('\n')}
+## Head-to-head comparisons
+${cmpEntries().map(cmpBlock).join('\n')}
 `;
 }
 
@@ -2029,7 +2400,7 @@ function injectHomeStacks() {
   const card = r => {
     const t = stackTotals(r), ph = PHOTOS[r.photo];
     return `<a class="product-card product-card-link" href="${stackPath(r.slug)}" style="display:flex;flex-direction:column;gap:10px">
-          ${ph ? `<img src="${ph.src_small}" alt="" loading="lazy" width="800" height="450" style="display:block;width:100%;height:120px;object-fit:cover;border-radius:8px">` : ''}
+          ${ph ? `<img src="${ph.src_small}" alt="" loading="lazy" width="800" height="450" style="display:block;width:100%;height:120px;object-fit:cover;border-radius:6px">` : ''}
           <h3 style="margin:0;font-size:16px">${esc(r.title)}</h3>
           <div class="tagline" style="margin:0">Lean <strong>${totalText(t.lean, t.leanFrom)}/mo</strong> · Fuller <strong>${totalText(t.full, t.fullFrom)}/mo</strong></div>
         </a>`;
@@ -2158,7 +2529,7 @@ for (const [file, key] of Object.entries(HAND_SOCIAL)) {
 function guidePhotoHTML(ph) {
   return `
     <figure style="margin:0 0 40px">
-      <img src="${ph.src}" srcset="${ph.src_small} 800w, ${ph.src} 1600w" sizes="(max-width: 840px) 100vw, 800px" width="1600" height="900" alt="${ph.alt.replace(/"/g, '&quot;')}" fetchpriority="high" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px">
+      <img src="${ph.src}" srcset="${ph.src_small} 800w, ${ph.src} 1600w" sizes="(max-width: 840px) 100vw, 800px" width="1600" height="900" alt="${ph.alt.replace(/"/g, '&quot;')}" fetchpriority="high" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:9px">
       <figcaption style="font-size:12px;color:var(--g-muted);margin-top:8px">${photoCredit(ph)}</figcaption>
     </figure>
     `;
@@ -2267,7 +2638,7 @@ fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), renderSitemap());
 // For every page in the sitemap: the products its main content links to, leaving out the page's own
 // listing. The portal counts a view of the page as an impression for each of them.
 (function writeReferences() {
-  const pages = [], by = {};
+  const pages = [], by = {}, titles = {};
   for (const m of fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)) {
     const url = m[1].slice(BASE.length) || '/', abs = path.join(ROOT, url.endsWith('/') ? `${url}index.html` : url);
     if (!fs.existsSync(abs)) continue;
@@ -2276,11 +2647,60 @@ fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), renderSitemap());
     if (!slugs.size) continue;
     const i = pages.push(url) - 1;
     for (const x of slugs) (by[x] = by[x] || []).push(i);
+    const h1 = /<h1[^>]*>([\s\S]*?)<\/h1>/.exec(html);
+    titles[url] = h1 ? stripTags(h1[1]).replace(/&amp;/g, '&').replace(/&#39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, ' ').replace(/\s*\((?:19|20)\d\d\)$/, '').trim().slice(0, 120) : '';
   }
   fs.mkdirSync(path.join(ROOT, 'data/portal'), { recursive: true });
   fs.writeFileSync(path.join(ROOT, 'data/portal/refs.json'), JSON.stringify({ pages, by: Object.fromEntries(Object.entries(by).sort()) }) + '\n');
+  writePeers(titles);
 })();
+
+// ---------- competitors for the vendor portal ----------
+// Per product: its categories, when its page first went up, the products on its alternatives page and
+// the pages that list it as an alternative, its head-to-head comparisons, and the most similar products
+// by category, property type and buyer role. The portal adds what visitors looked at on top.
+function writePeers(titles) {
+  const live = PRODUCTS.filter(p => !badSlug(p.slug) && !['unverifiable', 'defunct'].includes(p.status) && !p.not_software);
+  const ok = new Set(live.map(p => p.slug)), cats = {}, peers = {};
+  for (const [c, v] of Object.entries(CATEGORIES)) for (const s of v.products || []) if (ok.has(s)) (cats[s] = cats[s] || []).push(c);
+  const one = s => (peers[s] = peers[s] || {});
+  for (const p of live) {
+    const x = one(p.slug), first = (LASTMOD[productPath(p.slug)] || {}).first;
+    x.c = cats[p.slug] || [];
+    if (first) x.a = first;
+    if (/^\/img\//.test(p.logo_url || '')) x.l = p.logo_url;
+  }
+  for (const [s, alt] of Object.entries(EDITORIAL.alternatives || {})) {
+    if (!ok.has(s)) continue;
+    for (const o of (alt.picks || []).map(x => x.slug).filter(o => ok.has(o) && o !== s)) { (one(s).alt = one(s).alt || []).push(o); (one(o).of = one(o).of || []).push(s); }
+  }
+  for (const c of EDITORIAL.comparisons || []) {
+    if (!ok.has(c.a) || !ok.has(c.b)) continue;
+    (one(c.a).vs = one(c.a).vs || []).push([c.b, comparePath(c.a, c.b)]); (one(c.b).vs = one(c.b).vs || []).push([c.a, comparePath(c.a, c.b)]);
+  }
+  const roles = p => new Set(((p.target_audience || {}).roles || []).map(r => r.toLowerCase()));
+  const types = p => new Set((p.property_types || []).map(r => r.toLowerCase()));
+  const shared = (a, b) => { let n = 0; for (const v of a) if (b.has(v)) n++; return n; };
+  const facts = Object.fromEntries(live.map(p => [p.slug, { p, c: new Set(cats[p.slug] || []), r: roles(p), t: types(p) }]));
+  for (const p of live) {
+    const me = facts[p.slug], scored = [];
+    for (const o of live) {
+      if (o.slug === p.slug) continue;
+      const f = facts[o.slug], c = shared(me.c, f.c);
+      if (!c) continue;
+      scored.push([o.slug, 2 * (p.primary_category && p.primary_category === o.primary_category) + c + 0.5 * Math.min(shared(me.t, f.t), 3) + 0.5 * Math.min(shared(me.r, f.r), 3)]);
+    }
+    const sim = scored.sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 10).map(x => x[0]);
+    if (sim.length) one(p.slug).sim = sim;
+  }
+  const names = Object.fromEntries(Object.entries(CATEGORIES).map(([c, v]) => [c, v.name]));
+  fs.writeFileSync(path.join(ROOT, 'data/portal/peers.json'), JSON.stringify({ t: titles, n: names, p: Object.fromEntries(Object.entries(peers).sort()) }) + '\n');
+}
 fs.writeFileSync(path.join(ROOT, 'llms.txt'), renderLlmsTxt());
+{ const latest = Object.values(LASTMOD).map(e => e.date).filter(Boolean).sort().pop() || TODAY;
+  fs.writeFileSync(path.join(ROOT, 'llms-full.txt'), renderLlmsFullTxt(latest));
+  fs.mkdirSync(path.join(ROOT, 'api'), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, 'api/tools.json'), renderToolsJson(latest)); }
 saveLastmod();
 
-console.log(`Built ${productCount} product pages, ${categoryCount} category pages, ${altCount} alternatives pages + hub, ${cmpCount} comparison pages, ${HUBS.length} integration hubs, ${stackCount} starter stacks + hub, ${popCount} popular comparisons on compare.html, ${footerCount} shared footers, ${BADGES.files} badges for ${BADGES.products} products (${BADGES.top} with unlocked badges, ${BADGES.unlocked} in all), ${FREE_PAGES.length} free tool pages, ${REF_OUT.length} reference pages, ${GUIDE_JSON.length} guides from data, sitemap.xml, llms.txt`);
+console.log(`Built ${productCount} product pages, ${categoryCount} category pages, ${altCount} alternatives pages + hub, ${cmpCount} comparison pages, ${HUBS.length} integration hubs, ${stackCount} starter stacks + hub, ${popCount} popular comparisons on compare.html, ${footerCount} shared footers, ${BADGES.files} badges for ${BADGES.products} products (${BADGES.top} with unlocked badges, ${BADGES.unlocked} in all), ${FREE_PAGES.length} free tool pages, ${REF_OUT.length} reference pages, ${GUIDE_JSON.length} guides from data, sitemap.xml, llms.txt, llms-full.txt, api/tools.json`);

@@ -1,0 +1,15 @@
+{
+  "tool_name": "EstateOps",
+  "website": "https://launchautomation.ai/ai-command-center/estateops",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "Broker Tools, AI & Automation, Listing Services",
+  "description": "EstateOps runs a real estate brokerage from one workspace, organizing buyer and seller intent, listings, offers, deadlines and agent capacity.",
+  "pricing": "Paid custom implementation. Public demo uses sample records",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "Official product page and documentation: https://launchautomation.ai/ai-command-center/estateops and https://launchautomation.ai/ai-command-center/estateops.md. EstateOps is a brokerage operations command center for commercial real estate workflows.",
+  "screenshot_urls": "https://launchautomation.ai/img/ops/estateops/og-launch-1200x630.jpg, https://launchautomation.ai/img/ops/estateops/shots/cockpit.webp",
+  "submitted_at": "2026-12-13T21:38:30.385Z",
+  "source": "web-form",
+  "status": "pending"
+}

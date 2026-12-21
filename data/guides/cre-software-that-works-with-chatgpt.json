@@ -1,0 +1,686 @@
+{
+ "kind": "buyers",
+ "short": "Works With ChatGPT",
+ "category": "ai-automation",
+ "photo": "ai-automation",
+ "seo_title": "CRE Software That Works With ChatGPT (December 2026)",
+ "seo_description": "Which commercial real estate tools connect to ChatGPT, which plans allow custom MCP servers, and what to check before you connect tenant or deal data.",
+ "h1": "CRE Software That Works With ChatGPT",
+ "published": "2026-12-05",
+ "tldr": "Most commercial real estate software reaches ChatGPT through a custom MCP server that a Business or Enterprise admin adds, not through a one-click app. Placer.ai is the clearest work tool with a ChatGPT listing, and Docusign, Dealpath, CARTO, Green Street, INGENIOUS.BUILD and Prophia document a ChatGPT path. On the renter side, RentCafe and Zillow run apps inside ChatGPT, which makes it a listing channel for apartment operators. Custom GPTs retire on December 11, 2026, so do not build new workflows on them [^1].",
+ "intro": [
+  "ChatGPT reaches outside software in two main ways. Apps, which OpenAI now packages with skills as plugins, come from a directory and connect with a sign-in [^2]. Custom MCP servers are connections an admin adds by URL [^3]. For commercial real estate, the second route matters more today. Most CRE vendors with an AI connection publish an MCP server rather than a ChatGPT directory app.",
+  "This guide ranks the CRE tools that document a ChatGPT path, then covers plans, permissions and the data checks to run before anyone connects a rent roll or a pipeline. For the data sources themselves and what each license allows, see our [agent-ready CRE data guide](/guides/agent-ready-cre-data.html). For every vendor with a documented API or MCP server, see the [API directory](/api-directory/). Companion guides cover [Claude](/guides/cre-software-that-works-with-claude.html) and [Microsoft Copilot](/guides/cre-software-that-works-with-microsoft-copilot.html)."
+ ],
+ "before": [
+  {
+   "h2": "How CRE Software Reaches ChatGPT",
+   "blocks": [
+    {
+     "p": "There are four kinds of connection. From strongest to weakest:"
+    },
+    {
+     "ol": [
+      "**An app in ChatGPT's directory.** The vendor built and listed it. Users find it and sign in. Whether it shows up depends on the app, your plan, region, workspace settings, role, model and interface [^4].",
+      "**A vendor-documented MCP server.** The vendor publishes a server address and setup steps. An admin adds it as a custom MCP server [^3].",
+      "**A custom GPT.** These are being retired, so they are no longer a lasting integration [^1].",
+      "**A public API only.** Someone has to build the connection. This is the weakest option, and it is not a ChatGPT integration until someone wraps it in an MCP server."
+     ]
+    },
+    {
+     "h3": "Custom GPTs retire on December 11, 2026"
+    },
+    {
+     "p": "OpenAI says custom GPTs are scheduled to retire on December 11, 2026, on all plans. Enterprise workspaces on FedRAMP, or with an approved deferral, have until February 28, 2027. Custom actions do not move over automatically. OpenAI points people to Projects, which keep related chats, files and instructions together [^1]. If a vendor's AI offer is a GPT, ask what replaces it. PropertyRadar, for example, still describes installing its skill packs as a ChatGPT Custom GPT [^5]."
+    },
+    {
+     "h3": "A verified badge is not a security review"
+    },
+    {
+     "p": "Some plugins carry an OpenAI Verified badge. OpenAI's own help page says the badge does not replace your organization's privacy, security or vendor review. Installing a plugin also cannot bypass the provider's or your workspace's permissions [^2]."
+    }
+   ]
+  },
+  {
+   "h2": "Which ChatGPT Plans Can Connect CRE Tools",
+   "blocks": [
+    {
+     "p": "Plan matters more in ChatGPT than in most assistants, because custom MCP servers are where most CRE vendors sit."
+    },
+    {
+     "table": {
+      "columns": [
+       "Plan",
+       "Directory apps",
+       "Custom MCP servers",
+       "Who adds them",
+       "App data used for training"
+      ],
+      "rows": [
+       [
+        "Free, Go, Plus",
+        "Where the app, region and plan allow [^4]",
+        "Not listed in OpenAI's custom MCP article [^3]",
+        "Each user, for apps",
+        "Possible if Improve the model for everyone is on [^4]"
+       ],
+       [
+        "Pro",
+        "Where available [^4]",
+        "Read and fetch only [^3]",
+        "The user",
+        "Possible if Improve the model for everyone is on [^4]"
+       ],
+       [
+        "Business",
+        "Many on by default; admins can change access [^4]",
+        "Full support, on ChatGPT web [^3]",
+        "Admins and owners publish servers [^3]",
+        "Not by default [^4]"
+       ],
+       [
+        "Enterprise and Edu",
+        "A selected set at first; admins control the rest [^4]",
+        "Full support, on ChatGPT web [^3]",
+        "Admins and owners, or members granted it by role [^3]",
+        "Not by default [^4]"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "In practice, a firm that wants Dealpath, Prophia or Green Street inside ChatGPT needs Business or Enterprise. A broker on Plus can use the directory apps that exist, but not a vendor's MCP server. A Pro user can connect one, but only to read [^3]."
+    },
+    {
+     "h3": "How an admin adds a vendor's MCP server"
+    },
+    {
+     "ol": [
+      "In workspace settings, open Plugins, select the plus button and choose Add custom MCP server [^3].",
+      "Enter the vendor's public HTTPS address, or pick a Secure MCP Tunnel for a server inside your network, then set up sign-in [^3].",
+      "Read the risk warning and confirm it. Developer Mode is not required [^3].",
+      "Test it, then publish it to the workspace. Only admins and owners can publish [^3].",
+      "Each person then signs in with their own account at the vendor. Dealpath describes exactly this pattern: the admin adds it once, then each person connects [^6]."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What ChatGPT Can See and Do",
+   "blocks": [
+    {
+     "p": "A connection does not widen anyone's access. OpenAI states that app permissions do not grant an app new access [^4]. The vendor decides what each signed-in user can reach. Dealpath says the assistant sees only what your Dealpath permissions allow, and only full team members can use it, not outside collaborators [^6]. Placer checks your identity, entitlements and data permissions on every call [^7]."
+    },
+    {
+     "p": "Each user also picks how much an app can do without asking: Always ask, Allow read actions, Allow low-risk actions, or Allow all actions [^4]. For anything that writes to a system of record, such as a deal stage or a signature request, keep it at Always ask."
+    },
+    {
+     "p": "Two less obvious points. If Memory is on, ChatGPT may remember information it got from an app, and app information can shape the web searches ChatGPT runs [^4]. Deep research can use custom apps, but only to read and fetch [^3]."
+    }
+   ]
+  },
+  {
+   "h2": "Tenant and Deal Data: What to Check First",
+   "blocks": [
+    {
+     "ul": [
+      "**Training.** On Business, Enterprise and Edu, OpenAI does not use information from apps to train models by default. On Free, Plus, Go and Pro it may, if Improve the model for everyone is on [^4]. Keep tenant ledgers out of personal accounts.",
+      "**Memory.** Turn Memory off, or review what it keeps, for chats that handle tenant names, rents or deal terms [^4].",
+      "**Data license.** Some data vendors restrict AI use or require training to be off. Regrid requires you to disable model training or data sharing in your AI account before using its data with any AI tool [^8]. Our [contract terms guide](/guides/cre-software-contract-terms.html) covers AI clauses in CRE software contracts.",
+      "**Personal workspaces.** ChatGPT Enterprise can stop staff from connecting a work account on the company's verified email domain to a personal ChatGPT workspace. It covers supported apps only, and you request it from OpenAI Support [^4].",
+      "**Admin controls.** Admins can disable apps in the Admin console under Plugins [^4]."
+     ]
+    }
+   ]
+  }
+ ],
+ "table": {
+  "columns": [
+   "Tool",
+   "Path into ChatGPT",
+   "Type",
+   "Reads or writes",
+   "ChatGPT plan"
+  ],
+  "rows": [
+   [
+    "[Placer.ai](/products/placer/)",
+    "Pi listing in ChatGPT, per Placer",
+    "Directory app",
+    "Reads only",
+    "Where the app is offered"
+   ],
+   [
+    "[Docusign](/products/docusign/)",
+    "Docusign connector on its MCP server",
+    "Vendor MCP",
+    "Reads and sends agreements",
+    "Not stated by Docusign"
+   ],
+   [
+    "[Dealpath](/products/dealpath/)",
+    "Custom connector",
+    "Vendor MCP",
+    "Reads; writes if your firm turns it on",
+    "Business or Enterprise"
+   ],
+   [
+    "[CARTO](/products/carto/)",
+    "CARTO MCP Server",
+    "Vendor MCP",
+    "Reads and builds maps and workflows",
+    "Business or Enterprise for a custom server"
+   ],
+   [
+    "[Green Street](/products/green-street/)",
+    "GreenStreetAI MCP Server",
+    "Vendor MCP",
+    "Reads",
+    "Business or Enterprise for a custom server"
+   ],
+   [
+    "[INGENIOUS.BUILD](/products/ingenious-build/)",
+    "MCP server in Pro",
+    "Vendor MCP",
+    "Reads, drafts RFIs",
+    "Business or Enterprise for a custom server"
+   ],
+   [
+    "[Prophia](/products/prophia/)",
+    "Prophia MCP",
+    "Vendor MCP",
+    "Reads",
+    "Business or Enterprise for a custom server"
+   ],
+   [
+    "[Yardi](/products/yardi/) (RentCafe)",
+    "RentCafe app for renters",
+    "Directory app",
+    "Renter search, tour requests",
+    "Works on free ChatGPT"
+   ],
+   [
+    "[Zillow](/products/zillow/)",
+    "Zillow app for renters and buyers",
+    "Directory app",
+    "Consumer search",
+    "Free, Plus and Pro at launch, US"
+   ]
+  ],
+  "note": "Type follows the strength order above: directory app, then vendor MCP server, then custom GPT, then public API. Where a vendor names ChatGPT but no directory app, plan for a custom MCP server, which needs Business or Enterprise for full use; Pro is read-only [^3]."
+ },
+ "picks_h2": "CRE Tools With a Documented ChatGPT Path",
+ "picks_intro": "Ranked by how direct the connection is and how much CRE work it covers. The first seven are work tools for your team. The last two are renter-facing apps: they put listings in front of people searching in ChatGPT but give your staff no back-office access.",
+ "picks": [
+  {
+   "slug": "placer",
+   "name": "Placer.ai",
+   "best_for": "Retail, site selection and leasing teams that want foot-traffic answers inside ChatGPT",
+   "paras": [
+    "Placer's docs say to install its Pi analyst from ChatGPT's own listing, and to connect with the same email you use for Placer [^7]. Pi answers questions on foot traffic, trade areas, visitor demographics, cross shopping and spend, and links back to the full analysis in Placer [^7].",
+    "It only reads. Placer says neither of its two tools writes to Placer data. Each analysis spends Pi credits, the same as in the Pi app, with three analyses at once per account and a 10 minute limit. You need Pi turned on and the MCP entitlement, which Placer says is included by default [^7]."
+   ],
+   "good": [
+    "Listed in ChatGPT's directory, per Placer",
+    "Read-only, with permission checks on every call",
+    "Answers link back to the full analysis",
+    "Same server works in Claude and Copilot Studio"
+   ],
+   "bad": [
+    "Every analysis spends Pi credits",
+    "Needs a Placer account with Pi enabled",
+    "Three analyses at a time per account",
+    "The ChatGPT listing page itself loads only in a browser, so we confirmed it through Placer's docs"
+   ],
+   "pricing": "Not published on the MCP page. Analyses draw on your Pi credits."
+  },
+  {
+   "slug": "docusign",
+   "name": "Docusign",
+   "best_for": "Leasing and transaction teams that send LOIs, leases and amendments for signature",
+   "paras": [
+    "Docusign made its MCP server generally available in October 2026 and says it powers its AI connectors for Claude, ChatGPT, Gemini and Copilot [^9]. Agents can send, track, search and analyze agreements, and in ChatGPT and Claude an upload widget lets users send local documents for signature without a template [^9].",
+    "Which tools a user gets depends on their Docusign plan, and admins can turn MCP access on or off for each account [^9]. Sending an envelope is a write action, so keep ChatGPT's app permission at Always ask."
+   ],
+   "good": [
+    "Generally available, not a beta",
+    "Upload widget inside ChatGPT",
+    "Admins can switch MCP off per account",
+    "Search agreements by provisions like expiration date on eligible plans"
+   ],
+   "bad": [
+    "Can send documents, so confirmations matter",
+    "Tools vary by Docusign plan",
+    "Not a CRE system; it holds signed paper, not deal data",
+    "Docusign's blog does not name the ChatGPT plans required"
+   ],
+   "pricing": "No separate price stated for the connector. Tools depend on your Docusign plan."
+  },
+  {
+   "slug": "dealpath",
+   "name": "Dealpath",
+   "best_for": "Investment teams that run their pipeline in Dealpath and use ChatGPT Business or Enterprise",
+   "paras": [
+    "Dealpath MCP links ChatGPT, Claude or Copilot to your firm's Dealpath record. You can ask about deals, search your own sale and lease comps, search Dealpath Connect listings if your firm subscribes, and read or download the documents and models saved on a deal [^6].",
+    "In ChatGPT it is a custom connector that your admin adds once. Read access is on by default for eligible teams. Write access, which updates fields, moves deals between stages and creates tasks and notes, stays off until you ask your Customer Success Manager [^6]. Dealpath says more than 300 institutional firms use it [^10]."
+   ],
+   "good": [
+    "Answers stay inside each user's Dealpath permissions",
+    "Write access off by default",
+    "Reads deal documents and models, not just fields",
+    "One server for ChatGPT, Claude and Copilot"
+   ],
+   "bad": [
+    "Needs ChatGPT Business or Enterprise",
+    "Not open to outside collaborators",
+    "No published pricing",
+    "Write access needs a request to Dealpath"
+   ],
+   "pricing": "Quote on request. Dealpath publishes no price."
+  },
+  {
+   "slug": "carto",
+   "name": "CARTO",
+   "best_for": "Site selection and GIS teams that want ChatGPT to query a data warehouse and build maps",
+   "paras": [
+    "CARTO's MCP Server connects Claude, ChatGPT, Gemini Enterprise and Microsoft Copilot Studio to a CARTO account. An agent can explore connected warehouse tables, run spatial SQL, geocode addresses, build and edit maps, and author and run workflows [^11]. Interactive maps render inside the chat in ChatGPT, Claude.ai and Claude Desktop [^11].",
+    "CARTO says the model runs in your assistant and CARTO never sees the conversation, only the tool calls [^11]. It also says data never leaves your warehouse [^12]. Because the agent can create maps and change settings, give write tools only to people who already build in CARTO."
+   ],
+   "good": [
+    "Maps render inside ChatGPT",
+    "Works on your own warehouse data",
+    "Teams can publish workflows as new tools",
+    "Free trial offered"
+   ],
+   "bad": [
+    "Can write maps and workflows, and admins can reach org settings",
+    "Needs CARTO and a connected warehouse",
+    "No ChatGPT-specific plan rules stated",
+    "Pricing not on the pages we read"
+   ],
+   "pricing": "Free trial. Paid pricing not shown on the pages we read."
+  },
+  {
+   "slug": "green-street",
+   "name": "Green Street",
+   "best_for": "Investors who already subscribe to Green Street research",
+   "paras": [
+    "Green Street announced general availability of its GreenStreetAI MCP Server on August 11, 2026. It gives clients Green Street's commercial real estate and real assets intelligence inside Claude, ChatGPT, Gemini and others [^13].",
+    "The announcement gives no ChatGPT setup steps. Without a directory app, it goes in as a custom MCP server, which needs Business or Enterprise [^3]."
+   ],
+   "good": [
+    "Institutional research and data",
+    "Generally available",
+    "Same server for Claude and Gemini",
+    "No new tool for analysts to learn"
+   ],
+   "bad": [
+    "Clients only",
+    "No published pricing",
+    "No public ChatGPT setup guide found",
+    "Research data, not your own portfolio"
+   ],
+   "pricing": "Quote on request. None published."
+  },
+  {
+   "slug": "ingenious-build",
+   "name": "INGENIOUS.BUILD",
+   "best_for": "Owners and owner's reps who run construction projects",
+   "paras": [
+    "INGENIOUS.BUILD includes a native MCP server in its Pro plan. It says Claude, ChatGPT, Gemini and any MCP-compatible AI can draft RFIs, write up meetings and work from live project data you are authorized to see, with permissions intact [^14].",
+    "The platform also has built-in AI that reads invoices, contracts, change orders, budgets and drawings [^14]. Pricing is per user, billed annually, with a minimum of 5 users; the rate comes from an on-page calculator [^15]."
+   ],
+   "good": [
+    "MCP included in Pro",
+    "Permissions carry over",
+    "Budgets, change orders, RFIs and drawings",
+    "Built-in AI for people without ChatGPT"
+   ],
+   "bad": [
+    "Pro plan needed for MCP",
+    "Rate comes from a calculator, so we could not record a figure",
+    "Construction focus only",
+    "No ChatGPT-specific setup page found"
+   ],
+   "pricing": "Per user, billed annually, minimum 5 users. Rate set by an on-page calculator (December 2026)."
+  },
+  {
+   "slug": "prophia",
+   "name": "Prophia",
+   "best_for": "Owners and asset managers who want lease answers from abstracts their team has checked",
+   "paras": [
+    "Prophia's MCP page names ChatGPT, Claude and Gemini. It pitches questions on leases by tenant, insurance and compliance checks and CAM, drawn from data Prophia describes as human-verified [^16].",
+    "Its public setup guide covers Claude Desktop, Claude Code and Cursor, not ChatGPT, so ask Prophia for ChatGPT steps. Sign-in runs through your company's single sign-on, set up once by IT, or an API key, and each customer gets its own server address [^17]."
+   ],
+   "good": [
+    "Lease data checked by people",
+    "Company SSO sign-in",
+    "Separate server per customer",
+    "Guided setup from Prophia"
+   ],
+   "bad": [
+    "No public ChatGPT steps",
+    "No published pricing",
+    "Lease data only",
+    "Needs ChatGPT Business or Enterprise"
+   ],
+   "pricing": "Quote on request. None published."
+  },
+  {
+   "slug": "yardi",
+   "name": "Yardi (RentCafe app)",
+   "best_for": "Apartment operators on Yardi who want RentCafe listings inside ChatGPT",
+   "paras": [
+    "The RentCafe app in ChatGPT lets renters search listings, see them on a map, filter, check availability and floor plans, and request a tour. Listings with offers carry a Rent Specials label, and the app works on free ChatGPT. RentCafe is a Yardi trademark [^18].",
+    "This is a renter channel, not a back-office link. Yardi's staff-side connectors, Virtuoso and Deal Manager, are in Claude's directory instead [^19,20]."
+   ],
+   "good": [
+    "Reaches renters who search in ChatGPT",
+    "Tour requests from the chat",
+    "Works on free ChatGPT",
+    "Specials are labeled"
+   ],
+   "bad": [
+    "Renter-facing only",
+    "Helps only properties listed on RentCafe",
+    "No public detail on how listings are ranked",
+    "Yardi's own pages blocked our reader"
+   ],
+   "pricing": "No price stated for the ChatGPT app."
+  },
+  {
+   "slug": "zillow",
+   "name": "Zillow",
+   "best_for": "Owners and brokers checking how their rentals appear to ChatGPT users",
+   "paras": [
+    "Zillow launched its app in ChatGPT on October 6, 2025. Users start a prompt with Zillow to search homes for sale and rentals; tours, agent contact and financing still run through Zillow. Listings carry photos, core facts and broker and MLS attribution. At launch it was live for logged-in US users on Free, Plus and Pro [^21].",
+    "For commercial teams the use is narrow: quick rental comps and a check on how your units show up. Zillow also has a Claude connector that returns Zestimates and rent Zestimates [^22]."
+   ],
+   "good": [
+    "Free in ChatGPT",
+    "Broker and MLS attribution kept",
+    "Rentals and for-sale homes",
+    "Also in Claude"
+   ],
+   "bad": [
+    "Residential only",
+    "Consumer search, not a data feed",
+    "US only at launch",
+    "Leads route back to Zillow"
+   ],
+   "pricing": "Free for ChatGPT users."
+  }
+ ],
+ "after": [
+  {
+   "h2": "Also Worth Knowing",
+   "blocks": [
+    {
+     "p": "**Workplace tools.** [Robin](/products/robin/) says its MCP connector works with any assistant that supports MCP, including ChatGPT, follows each person's Robin permissions and SSO, and costs nothing extra [^23]. [OfficeSpace](/products/officespace-software/) says its AI agent, in beta for Plus clients since November 17, 2026, connects to ChatGPT through the OfficeSpace MCP [^24]. [Tactic](/products/tactic/) says it works inside ChatGPT but does not say how [^25]. [Verkada](/products/verkada/) has Catalyst, an MCP for its building security platform, in private beta for Claude, ChatGPT and Gemini [^26]."
+    },
+    {
+     "p": "**Data and deal tools.** [Parcl Labs](/products/parcl-labs/) AI Connect brings residential market and investor data into Claude, ChatGPT or Cursor; Parcl Pro is $50 billed every 4 weeks with 15,000 data credits (December 2026) [^27]. [PassBy](/products/passby/) brings retail market intelligence into tools like ChatGPT and Copilot [^28]. [DealRoom](/products/dealroom/), an M&A platform, says its MCP connects ChatGPT [^29]. [DealNav](/products/deal-nav/) lets ChatGPT read deal status and log calls and notes [^30]. [PropertyRadar](/products/propertyradar/) has an MCP server for Claude and ChatGPT [^5]. [Trepp](/products/trepp/) says AI applications like Claude or ChatGPT can connect to its MCP servers [^31]."
+    },
+    {
+     "p": "**Renter apps and pilots.** [Zumper](/products/zumper/) launched an app in ChatGPT in February 2026 with listings and its Rental Trends data, pitched to property managers as a new discovery channel [^32]. Redfin launched a home search app in ChatGPT the same month [^33]. [Funnel](/products/funnel-leasing/) processed a rent payment inside ChatGPT with BH Management and called it a proof of concept, not a rollout [^34]. [Entrata's](/products/entrata/) June 2026 collaboration with OpenAI covers models for Entrata's own agents; it is not a ChatGPT connector [^35]."
+    },
+    {
+     "p": "**Not in ChatGPT yet.** [AppFolio](/products/appfolio/) and [Yardi Matrix](/products/yardi-matrix/) have Claude connectors. Yardi Matrix lists Copilot as planned and does not mention ChatGPT [^36]. [Plotzy](/products/Plotzy/) publishes an API and agent skill files but no ChatGPT app or MCP server [^37]."
+    }
+   ]
+  },
+  {
+   "h2": "No Integration? Export, Then Upload",
+   "blocks": [
+    {
+     "p": "Most property, lease and accounting systems still have no ChatGPT connection. A CSV or Excel export is not an integration, but for a one-off question it works."
+    },
+    {
+     "ol": [
+      "Export only the columns you need. Drop tenant contacts and bank details unless the question needs them.",
+      "Check the vendor's data terms first. Some licenses bar AI use; the [agent-ready data guide](/guides/agent-ready-cre-data.html) notes which.",
+      "Upload to a Project, so the file, the chats and your instructions stay together [^1].",
+      "Use a Business or Enterprise workspace. On personal plans, your choice about whether content may improve models applies to every chat [^4].",
+      "Delete the Project when the deal closes or dies, and re-export rather than keep stale copies."
+     ]
+    },
+    {
+     "p": "If the same export repeats every week, ask the vendor for an MCP server, or check the [API directory](/api-directory/) for one that already exists."
+    }
+   ]
+  },
+  {
+   "h2": "Questions to Ask a Vendor",
+   "blocks": [
+    {
+     "ul": [
+      "Is your ChatGPT connection a directory app, an MCP server we add, or a custom GPT?",
+      "If it is a GPT, what replaces it after December 11, 2026?",
+      "Does each user sign in with their own account, or does one shared key serve everyone?",
+      "Which tools write data, and can we switch them off?",
+      "Do your data terms allow use in ChatGPT, and do they require training to be off?",
+      "Does it work on ChatGPT web only, or on desktop and mobile too?"
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "What We Could Not Check",
+   "blocks": [
+    {
+     "p": "ChatGPT's plugin listing pages load only in a browser, so we confirmed Placer's listing through Placer's docs and the renter apps through their makers' announcements. Apartments.com, CRED iQ and GrowthFactor blocked our reader or returned no text. We did not find a page from CoStar, Procore, Autodesk, RealPage, MRI, VTS, Juniper Square or Matterport documenting a ChatGPT connection, and several of those sites block automated reading, so this is not proof that none exists."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can I connect my property management system to ChatGPT Plus?",
+   "a": "Only if the vendor has an app in ChatGPT's directory. Custom MCP servers, where most CRE vendors sit, get full support on Business and Enterprise; Pro can connect them read-only [^3]."
+  },
+  {
+   "q": "Will OpenAI train on our rent roll if we connect it?",
+   "a": "On Business, Enterprise and Edu, not by default. On Free, Plus, Go and Pro, information from apps may be used if Improve the model for everyone is on [^4]."
+  },
+  {
+   "q": "What happens to our custom GPT after December 11?",
+   "a": "Custom GPTs are scheduled to retire on December 11, 2026, or February 28, 2027 for FedRAMP and approved-deferral Enterprise workspaces. Custom actions do not move automatically, so rebuild the connection as an app or custom MCP server [^1]."
+  },
+  {
+   "q": "Does connecting an app give ChatGPT more access than I have?",
+   "a": "No. App permissions do not grant new access [^4]. Vendors such as Dealpath and Placer check your own account's permissions on each request [^6,7]."
+  },
+  {
+   "q": "Is a CSV export an integration?",
+   "a": "No. It is a fallback for one-off questions. It goes stale, and the vendor's data terms still apply."
+  }
+ ],
+ "method": "Researched in December 2026 from public pages only. We read OpenAI's help articles on connected apps, custom MCP servers, plugins and the custom GPT retirement, and the AI pages, docs or announcements of Placer.ai, Docusign, Dealpath, CARTO, Green Street, INGENIOUS.BUILD, Prophia, RentCafe, Zillow, Zumper, Redfin, Funnel, Entrata, Robin, OfficeSpace, Tactic, Verkada, PassBy, DealRoom, DealNav, PropertyRadar, Parcl Labs, Trepp, Yardi Matrix, Regrid and Plotzy. Nothing was installed or connected and no account was created; this is desk research, not a hands-on review. Our web search allowance ran out partway, so some vendors were checked only through pages we already knew. Prices are as published in December 2026.",
+ "sources": [
+  {
+   "title": "Custom GPT retirement and migration FAQ",
+   "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
+   "detail": "OpenAI Help Center, read December 2026"
+  },
+  {
+   "title": "Plugins in ChatGPT",
+   "url": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt",
+   "detail": "OpenAI Help Center, read December 2026"
+  },
+  {
+   "title": "Connecting custom MCP servers in ChatGPT",
+   "url": "https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt",
+   "detail": "OpenAI Help Center, read December 2026"
+  },
+  {
+   "title": "Connected apps in ChatGPT",
+   "url": "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt",
+   "detail": "OpenAI Help Center, read December 2026"
+  },
+  {
+   "title": "PropertyRadar API",
+   "url": "https://www.propertyradar.com/features/api",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Dealpath MCP Guide: Setup, Security and Troubleshooting",
+   "url": "https://www.dealpath.com/ai/mcp/guide/",
+   "detail": "Vendor setup guide, read December 2026"
+  },
+  {
+   "title": "Placer Intelligence (Pi) MCP",
+   "url": "https://docs.placer.ai/page/placer-mcp",
+   "detail": "Vendor documentation, read December 2026"
+  },
+  {
+   "title": "Regrid MCP Server",
+   "url": "https://support.regrid.com/docs/mcp-server",
+   "detail": "Regrid support documentation, read December 2026"
+  },
+  {
+   "title": "Bring Agreements into the Agentic Enterprise with the Docusign MCP Server",
+   "url": "https://www.docusign.com/blog/docusign-mcp-server-general-availability",
+   "detail": "Docusign blog, October 31, 2026"
+  },
+  {
+   "title": "Dealpath MCP",
+   "url": "https://www.dealpath.com/ai/mcp/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "CARTO MCP Server",
+   "url": "https://docs.carto.com/carto-for-agents/mcp-server",
+   "detail": "CARTO documentation, read December 2026"
+  },
+  {
+   "title": "CARTO for Agents: All of CARTO, wherever you work",
+   "url": "https://carto.com/carto-for-agents/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Access Is Your New Edge: Green Street's MCP Server Puts Institutional-Grade Commercial Real Estate and Real Assets Intelligence Just a Question Away",
+   "url": "https://eu.greenstreet.com/mcp-server-commercial-real-estate/",
+   "detail": "Green Street, August 11, 2026"
+  },
+  {
+   "title": "INGENIOUS.BUILD home page",
+   "url": "https://www.ingenious.build/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "INGENIOUS.BUILD pricing",
+   "url": "https://www.ingenious.build/pricing",
+   "detail": "Vendor pricing page, read December 2026"
+  },
+  {
+   "title": "Prophia MCP integration",
+   "url": "https://www.prophia.com/mcp-integration",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "MCP End User Getting Started Guide",
+   "url": "https://support.prophia.com/kb/guide/en/mcp-end-user-getting-started-guide-IHf6G06L85/Steps/5740004",
+   "detail": "Prophia support guide, read December 2026"
+  },
+  {
+   "title": "RentCafe app in ChatGPT",
+   "url": "https://www.rentcafe.com/blog/renting/rentcafe-app-in-chatgpt/",
+   "detail": "RentCafe blog, April 30, 2026"
+  },
+  {
+   "title": "Yardi Virtuoso connector",
+   "url": "https://claude.com/marketplace/connectors/yardi-virtuoso",
+   "detail": "Claude connector directory listing, added February 2026"
+  },
+  {
+   "title": "Yardi Deal Manager connector",
+   "url": "https://claude.com/marketplace/connectors/yardi-deal-manager",
+   "detail": "Claude connector directory listing, added August 2026"
+  },
+  {
+   "title": "Zillow becomes the only real estate app in ChatGPT",
+   "url": "https://www.zillow.com/news/zillow-becomes-first-real-estate-app-in-chatgpt/",
+   "detail": "Zillow news release, October 6, 2025"
+  },
+  {
+   "title": "Zillow connector",
+   "url": "https://claude.com/marketplace/connectors/zillow",
+   "detail": "Claude connector directory listing, added August 2026"
+  },
+  {
+   "title": "Workplace MCP Connector for AI Assistants",
+   "url": "https://robinpowered.com/platform/mcp",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "OfficeSpace extends agentic AI leadership, expanding AI Canvas with one agent for the entire workplace",
+   "url": "https://www.officespacesoftware.com/news/officespace-ai-agent/",
+   "detail": "OfficeSpace press release, November 17, 2026"
+  },
+  {
+   "title": "Tactic home page",
+   "url": "https://www.gettactic.com/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Expanding Our Open Platform with Additional Integrations",
+   "url": "https://www.verkada.com/blog/open-platform-updates-september-2026/",
+   "detail": "Verkada blog, September 16, 2026"
+  },
+  {
+   "title": "Parcl Labs AI Connect",
+   "url": "https://parcllabs.com/data-vault/ai-connect",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "PassBy Agentic",
+   "url": "https://passby.com/agentic/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "DealRoom home page",
+   "url": "https://dealroom.net/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "DealNav home page",
+   "url": "https://deal-nav.com/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Agent-Optimized MCP Servers, Powered by TreppAI",
+   "url": "https://www.trepp.com/agent-optimized-mcp-servers-treppai",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Zumper launches app in ChatGPT",
+   "url": "https://www.zumper.com/blog/zumper-launches-app-in-chatgpt",
+   "detail": "Zumper blog, February 4, 2026"
+  },
+  {
+   "title": "Redfin Debuts Its Home Search App in ChatGPT",
+   "url": "https://www.redfin.com/news/redfin-debuts-its-home-search-app-in-chatgpt/",
+   "detail": "Redfin news release, February 6, 2026"
+  },
+  {
+   "title": "Funnel processes the world's first rent payment inside ChatGPT",
+   "url": "https://funnelleasing.com/funnel-processes-the-worlds-first-rent-payment-inside-chatgpt/",
+   "detail": "Funnel news release, February 19, 2026"
+  },
+  {
+   "title": "Entrata Collaborates with OpenAI to Define the Future of Autonomous Property Management",
+   "url": "https://www.entrata.com/press/entrata-collaborates-with-openai",
+   "detail": "Entrata press release, June 7, 2026"
+  },
+  {
+   "title": "Yardi Matrix AI Connectors",
+   "url": "https://www.yardimatrix.com/about-us/yardi-matrix-ai-connectors/",
+   "detail": "Vendor product page, read December 2026"
+  },
+  {
+   "title": "Plotzy llms.txt",
+   "url": "https://www.plotzy.ai/llms.txt",
+   "detail": "Vendor site file for AI agents, read December 2026"
+  }
+ ]
+}

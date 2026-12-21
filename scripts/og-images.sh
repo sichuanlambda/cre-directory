@@ -13,6 +13,6 @@ done
 for d in img/screenshots/*/; do
   s=$(basename "$d"); f="$d/1.webp"; [[ -f "$f" ]] || continue
   out="img/og/products/$s.jpg"; [[ -s "$out" && "$out" -nt "$f" ]] && continue
-  magick "$f" -resize 1200x^ -gravity north -extent 1200x630 -strip -quality 66 -interlace Plane "$out"
+  magick "$f" -resize 1200x630^ -gravity north -extent 1200x630 -strip -quality 66 -interlace Plane "$out"
 done
 echo "OG cards: $(ls img/og/*.jpg | wc -l) photos, $(ls img/og/products/*.jpg 2>/dev/null | wc -l) products"

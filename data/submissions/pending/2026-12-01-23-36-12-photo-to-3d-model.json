@@ -1,0 +1,15 @@
+{
+  "tool_name": "Photo to 3D Model",
+  "website": "https://phototo3dmodel.org/",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "Property Management, CRM & Marketing",
+  "description": "Turn a single object photo into an editable 3D model in the browser.",
+  "pricing": "Freemium",
+  "submitter_name": "",
+  "relationship": "I'm a user",
+  "notes": "Photo to 3D Model turns one JPG or PNG photo into an editable 3D GLB in the browser. Free users get one geometry-only model; paid credits add 2048 px textures. Free normal map, GLB to STL and seamless texture tools are included.",
+  "screenshot_urls": "https://phototo3dmodel.org/",
+  "submitted_at": "2026-12-01T23:36:12.815Z",
+  "source": "web-form",
+  "status": "pending"
+}

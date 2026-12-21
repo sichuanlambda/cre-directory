@@ -1,14 +1,24 @@
 /* Counts page views, listing views and clicks to a vendor's site, for the vendor portal.
    No cookies, nothing stored in the browser. A view counts once someone has spent a few seconds here and
-   done something, so automated visits are left out. */
+   done something, so automated visits are left out. A listing page also reports that it loaded, with a
+   hint when the browser is being driven by a program, so vendors can see how many visits were automated. */
 (function () {
   var me = document.currentScript, to = me && me.dataset.to, l = document.getElementById('listing');
-  if (!to || navigator.webdriver || window.creStats) return;
+  if (!to || window.creStats) return;
   window.creStats = 1;
-  var slug = l ? l.dataset.slug : '', hosts = l ? (l.dataset.hosts || '').split(',') : [], from = '';
-  try { from = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) { /* none */ }
+  var slug = l ? l.dataset.slug : '', hosts = l ? (l.dataset.hosts || '').split(',') : [], from = '', path = '';
+  try {
+    if (document.referrer) {
+      var u = new URL(document.referrer);
+      from = u.hostname;
+      if (u.origin === location.origin) path = u.pathname.replace(/index\.html$/, '');
+    }
+  } catch (e) { /* none */ }
   var page = location.pathname.replace(/index\.html$/, '');
-  function send(k) { try { navigator.sendBeacon(to, JSON.stringify({ k: k, s: slug, p: page, r: from })); } catch (e) { /* ignore */ } }
+  var driven = !!navigator.webdriver || !navigator.languages || !navigator.languages.length || (!outerWidth && !outerHeight);
+  function send(k, x) { try { navigator.sendBeacon(to, JSON.stringify({ k: k, s: slug, p: page, r: from, f: path, a: x ? 1 : 0 })); } catch (e) { /* ignore */ } }
+  if (slug) send('l', driven);
+  if (driven) return;
   var seen = 0, acted = false, counted = false, timer = setInterval(function () {
     if (document.visibilityState === 'visible') seen++;
     if (seen >= 4 && acted) view();

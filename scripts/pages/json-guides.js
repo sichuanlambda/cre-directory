@@ -42,30 +42,24 @@ function blockHTML(b) {
   if (b.ul) return `<ul style="color:var(--g-soft);">\n${b.ul.map(x => `      <li>${inline(x)}</li>`).join('\n')}\n    </ul>`;
   if (b.ol) return `<ol style="color:var(--g-soft);">\n${b.ol.map(x => `      <li>${inline(x)}</li>`).join('\n')}\n    </ol>`;
   if (b.table) return tableHTML(b.table);
-  if (b.note) return `<div style="background:var(--g-card);border-radius:12px;padding:20px 24px;margin:0 0 24px;border-left:3px solid var(--g-accent);"><p style="margin:0;">${inline(b.note)}</p></div>`;
+  if (b.note) return `<div style="background:var(--g-card);border-radius:9px;padding:20px 24px;margin:0 0 24px;"><p style="margin:0;">${inline(b.note)}</p></div>`;
   throw new Error(`unknown block ${JSON.stringify(b).slice(0, 120)}`);
 }
 const sectionHTML = s => `${H2(s.h2, s.id)}\n    ${s.blocks.map(blockHTML).join('\n    ')}`;
 
 function pickHTML(p, i, title) {
-  return `<div style="background:var(--g-card);border-radius:12px;padding:28px;margin-bottom:24px;">
+  return `<div style="background:var(--g-card);border-radius:9px;padding:28px;margin-bottom:24px;">
       <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
         <div>
           <h3 style="margin:0;color:var(--g-heading);font-size:20px;">${i + 1}. ${esc(p.name || title)}</h3>
           <p style="margin:4px 0 0;color:var(--g-muted);font-size:14px;">Best for: ${inline(p.best_for)}</p>
         </div>
-        <a href="/products/${p.slug}/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
+        <a href="/products/${p.slug}/" style="background:var(--g-accent-bg);color:#fff;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600;">Full Profile →</a>
       </div>
       ${p.paras.map(x => `<p>${inline(x)}</p>`).join('\n      ')}
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px;">
-        <div>
-          <p style="color:var(--g-good);font-weight:600;font-size:13px;margin:0 0 8px;">What's good</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">${p.good.map(x => `<li>${inline(x)}</li>`).join('')}</ul>
-        </div>
-        <div>
-          <p style="color:var(--g-bad);font-weight:600;font-size:13px;margin:0 0 8px;">What's not</p>
-          <ul style="color:var(--g-soft);font-size:14px;margin:0;padding-left:18px;">${p.bad.map(x => `<li>${inline(x)}</li>`).join('')}</ul>
-        </div>
+      <div class="pc">
+        <div class="pc-pro"><p class="pc-label">Strengths</p><ul class="pc-list">${p.good.map(x => `<li>${inline(x)}</li>`).join('')}</ul></div>
+        <div class="pc-con"><p class="pc-label">Limitations</p><ul class="pc-list">${p.bad.map(x => `<li>${inline(x)}</li>`).join('')}</ul></div>
       </div>
       <div style="margin-top:16px;padding-top:16px;border-top:1px solid var(--g-border);">
         <p style="color:var(--g-muted);font-size:13px;margin:0;"><strong>Pricing:</strong> ${inline(p.pricing)}</p>
@@ -142,7 +136,7 @@ ${guideNav(ctx.ROOT)}
     </header>
     <!-- GUIDE-PHOTO:START --><!-- GUIDE-PHOTO:END -->
 
-    <div style="background:var(--g-card);border-radius:12px;padding:24px;margin-bottom:40px;border-left:3px solid var(--g-accent);">
+    <div style="background:var(--g-card);border-radius:9px;padding:24px;margin-bottom:40px;">
       <p style="font-weight:600;color:var(--g-heading);margin:0 0 12px;">TL;DR</p>
       <p style="margin:0;color:var(--g-soft);">${inline(g.tldr)}</p>
     </div>
@@ -173,10 +167,10 @@ ${g.faq.map(f => `
 
     ${HR}
 
-    <div style="background:var(--g-card);border-radius:12px;padding:28px;text-align:center;margin-top:32px;">
+    <div style="background:var(--g-card);border-radius:9px;padding:28px;text-align:center;margin-top:32px;">
       <h2 style="color:var(--g-heading);font-size:22px;margin:0 0 12px;">Browse All ${esc(cat.name)} Software</h2>
       <p style="color:var(--g-muted);margin:0 0 20px;">See every tool in this category, with features, pricing and comparisons.</p>
-      <a href="/categories/${cat.slug}/" style="background:var(--g-accent-bg);color:#fff;padding:12px 28px;border-radius:8px;text-decoration:none;font-weight:600;display:inline-block;">View All ${esc(cat.name)} Tools →</a>
+      <a href="/categories/${cat.slug}/" style="background:var(--g-accent-bg);color:#fff;padding:12px 28px;border-radius:6px;text-decoration:none;font-weight:600;display:inline-block;">View All ${esc(cat.name)} Tools →</a>
     </div>
 
   </article>

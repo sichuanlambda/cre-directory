@@ -22,6 +22,25 @@ if (process.argv.includes('--seed')) {
   for (let i = 200; i >= 0; i--) { const day = new Date(Date.now() - i * 864e5).toISOString().slice(0, 10), v = Math.max(0, Math.round(2 + 2 * Math.sin(i / 9) + (200 - i) / 45 + (i % 7 < 2 ? -2 : 1))); rows.push(`('spacebase','${day}',${v},${Math.max(0, Math.round(v / 4 + (i % 3) - 1))},${i < 30 && i % 4 === 0 ? 1 : 0})`); pages.forEach((p, k) => seen.push(`('${p}','${day}',${Math.max(0, v * (3 - k) + (i % 5))})`)); }
   t.d1('execute', 'cre-submissions', '--command', `INSERT INTO stats_daily (slug, day, views, clicks, badge) VALUES ${rows.join(',')}`);
   t.d1('execute', 'cre-submissions', '--command', `INSERT INTO stats_pages (path, day, views) VALUES ${seen.join(',')}`);
+  // Plotzy, with the fuller picture: people against automated visits, sources, places and co-views.
+  const P = new Client(t.base); await P.signIn('nathan@plotzy.ai'); await P.call('POST', '/claims', { slug: 'Plotzy' });
+  const refs = JSON.parse(fs.readFileSync(path.join(t.site, 'data/portal/refs.json'), 'utf8')), peers = JSON.parse(fs.readFileSync(path.join(t.site, 'data/portal/peers.json'), 'utf8'));
+  const on = refs.by.Plotzy.map(i => refs.pages[i]), pick = (a, i) => a[i % a.length], q = [], ins = (tb, cols, rows) => rows.length && q.push(`INSERT INTO ${tb} (${cols}) VALUES ${rows.join(',')}`);
+  const dir = ['/categories/site-selection/', ...on.filter(x => /^\/(compare|guides|alternatives)\//.test(x))].slice(0, 6), others = [...(peers.p.Plotzy.sim || []), ...(peers.p.Plotzy.vs || []).map(x => x[0])], pagesSeen = on.filter(x => /^\/(compare|guides)\//.test(x)).slice(0, 5);
+  const daily = [], from = [], geo = [], also = [], seen2 = [];
+  for (let i = 120; i >= 0; i--) {
+    const day = new Date(Date.now() - i * 864e5).toISOString().slice(0, 10), v = Math.max(1, Math.round(3 + 2 * Math.sin(i / 6) + (120 - i) / 30)), auto = Math.round(v * 1.6 + (i % 4)), quick = Math.round(v * 0.5);
+    daily.push(`('Plotzy','${day}',${v},${Math.max(0, Math.round(v / 3 - (i % 2)))},${i % 9 === 0 ? 1 : 0},${v + auto + quick},${auto})`);
+    const split = [['search:Google', 0.3], [pick(dir, i), 0.22], ['ai:ChatGPT', 0.14], [pick(dir, i + 1), 0.1], ['search:Bing', 0.06], ['ai:Perplexity', 0.05], ['social:LinkedIn', 0.04], ['own', 0.03], ['site:biggerpockets.com', 0.02], ['direct', 0.04]];
+    const src = {}; for (const [k, w] of split) src[k] = (src[k] || 0) + Math.round(v * w + ((i + k.length) % 3 === 0 ? 1 : 0)); for (const [k, n] of Object.entries(src)) if (n) from.push(`('Plotzy','${day}','${k}',${n})`);
+    for (const [cc, w] of [['US', 0.78], ['CA', 0.08], ['GB', 0.05], ['AU', 0.04], ['IN', 0.03], ['DE', 0.02]]) { const n = Math.round(v * w + (i % 5 === 0 && cc === 'GB' ? 1 : 0)); if (n) geo.push(`('Plotzy','${day}','${cc}',${n})`); }
+    others.slice(0, 7).forEach((o, k) => { const n = Math.max(0, Math.round(v / (k + 2) - ((i + k) % 3 === 0 ? 1 : 0))); if (n) also.push(`('Plotzy','${day}','${o}',${n})`); });
+    pagesSeen.forEach((pg, k) => { const n = Math.max(0, Math.round(v / (k + 2.5))); if (n) also.push(`('Plotzy','${day}','${pg}',${n})`); });
+    on.slice(0, 40).forEach((pg, k) => seen2.push(`('${pg}','${day}',${Math.max(0, Math.round(v * (k < 3 ? 3 - k : 0.4)) + (i % 3))})`));
+  }
+  ins('stats_daily', 'slug, day, views, clicks, badge, loads, auto', daily); ins('stats_from', 'slug, day, src, views', from); ins('stats_geo', 'slug, day, cc, views', geo); ins('stats_also', 'slug, day, ref, n', also);
+  for (const x of seen2) q.push(`INSERT INTO stats_pages (path, day, views) VALUES ${x} ON CONFLICT(path, day) DO UPDATE SET views = views + excluded.views`);
+  const sqlFile = path.join(t.site, '..', 'seed.sql'); fs.writeFileSync(sqlFile, q.join(';\n') + ';\n'); t.d1('execute', 'cre-submissions', '--file', sqlFile, '--yes');
   const g = new Client(t.base); await g.signIn('jamie@gmail.com'); await g.call('POST', '/claims', { slug: 'iris', note: 'I run marketing for IRIS. My profile is on the team page.' });
   t.d1('execute', 'cre-submissions', '--command', "INSERT INTO submissions (id, tool_name, website, email, category, description, submitted_at) VALUES ('2026-11-30-sample','Sample Tool','https://sample-tool.example','ann@spacebaseapp.com','Property Management','A sample sent through the old form.','2026-11-30T09:00:00Z')");
 }

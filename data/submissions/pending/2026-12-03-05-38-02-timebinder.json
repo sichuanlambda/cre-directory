@@ -1,0 +1,15 @@
+{
+  "tool_name": "TimeBinder",
+  "website": "https://timebinder.io/",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "Legal & Compliance",
+  "description": "Give a lease, survey, plan or report a dated, checkable record that the exact file existed no later than a recorded time. Your files stay on your device; only their fingerprint is sent.",
+  "pricing": "Free plan: 1 Token every month, enough for 1 Pooled TimeBind. No credit card needed. Extra Pooled TimeBinds from US$5; ASAP US$15. A Token is a TimeBinder credit that pays for TimeBinds, not a cryptocurrency.",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "Browser-based file timestamping anchored to Bitcoin; it does not show who made or owns a file. Any later copy can be checked against the record, and checking is free.",
+  "screenshot_urls": "",
+  "submitted_at": "2026-12-03T05:38:02.708Z",
+  "source": "web-form",
+  "status": "pending"
+}

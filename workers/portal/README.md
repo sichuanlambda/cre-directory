@@ -48,6 +48,14 @@ Approve all or some of the fields and images, fix the wording first, ask for cha
 once a person has spent a few seconds on the page and done something, once a day. No cookies, nothing about
 visitors is stored. Numbers start the day the portal goes live.
 
+Listing pages also report each load at once, with a hint when the browser is driven by a program. With
+the user agent and the network (cloud and hosting networks count as automated), that splits visits into
+people, quick exits and automated. Views also record where the person came from (a directory page, a
+search engine, an AI assistant, another site), the country, and other listings and pages the same person
+opened that day (`stats_trail`, keyed by a daily scrambled key and deleted after two days). The Market tab
+combines those co-views with `data/portal/peers.json` from the build: comparisons, alternatives pages,
+similar products and newly listed products. Vendors never see another vendor's numbers.
+
 ## Try it locally
 
     node workers/portal/test/preview.mjs --seed   # portal :8790, site :8792, mail at :8790/dev/outbox

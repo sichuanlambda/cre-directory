@@ -55,8 +55,11 @@ export async function start({ port, aux, siteUrl = 'http://127.0.0.1:8763' } = {
   const work = path.join(tmp, 'worker');
   fs.cpSync(PORTAL, work, { recursive: true, filter: f => !/(\.wrangler|node_modules|\.dev\.vars)/.test(path.relative(PORTAL, f)) });
   fs.writeFileSync(path.join(work, '.dev.vars'), [`AUTH_SECRET=${'x'.repeat(40)}`, 'ADMIN_EMAILS=admin@cresoftware.test', 'DEV=1', 'GITHUB_TOKEN=local', `DATA_BASE=http://127.0.0.1:${aux}/data`, `GITHUB_API=http://127.0.0.1:${aux}/gh`, `SITE=${siteUrl}`].join('\n') + '\n');
-  const env = { ...process.env, CI: '1', WRANGLER_SEND_METRICS: 'false' }, persist = path.join(tmp, 'state');
-  const d1 = (...a) => execFileSync('npx', ['wrangler', 'd1', ...a, '--local', '--persist-to', persist], { cwd: work, env, stdio: ['ignore', 'pipe', 'pipe'], encoding: 'utf8' });
+  // CLOUDFLARE_CF_FETCH_ENABLED=false gives every request the same placeholder network details. Otherwise
+  // wrangler uses the machine's own, and on a cloud test runner every visit would look automated.
+  const env = { ...process.env, CI: '1', WRANGLER_SEND_METRICS: 'false', CLOUDFLARE_CF_FETCH_ENABLED: 'false' }, persist = path.join(tmp, 'state');
+  // The local database is shared with the running dev server; wrangler now and then fails with an internal error, so retry.
+  const d1 = (...a) => { for (let i = 0; ; i++) { try { return execFileSync('npx', ['wrangler', 'd1', ...a, '--local', '--persist-to', persist], { cwd: work, env, stdio: ['ignore', 'pipe', 'pipe'], encoding: 'utf8' }); } catch (e) { if (i >= 2 || !/internal error/i.test(String(e.stderr) + e.message)) throw e; } } };
   d1('execute', 'cre-submissions', '--file', path.join(REPO, 'workers/schema.sql'), '--yes');
   d1('migrations', 'apply', 'cre-submissions');
   const child = spawn('npx', ['wrangler', 'dev', '--local', '--port', String(port), '--persist-to', persist, '--test-scheduled'], { cwd: work, env, stdio: ['ignore', 'pipe', 'pipe'], detached: true });

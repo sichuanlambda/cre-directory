@@ -30,6 +30,7 @@ async function api(request, env, url) {
   if (seg[0] === 'listings' && seg[1]) {
     if (m === 'GET' && seg.length === 2) return vendor.listingPage(env, user, seg[1]);
     if (m === 'GET' && seg[2] === 'stats') return vendor.listingStats(env, user, seg[1], url);
+    if (m === 'GET' && seg[2] === 'market') return vendor.listingMarket(env, user, seg[1]);
     if (m === 'POST' && seg[2] === 'badge-check') { await body(request); return vendor.badgeCheck(env, request, user, seg[1]); }
     if (m === 'POST' && seg[2] === 'invites') return vendor.invite(env, request, user, seg[1], await body(request));
     if (m === 'POST' && seg[2] === 'requests') return vendor.ask(env, request, user, seg[1], await body(request));
@@ -90,9 +91,13 @@ export default {
       return new Response('Not found', { status: 404 });
     } catch (e) { return failure(e, url.pathname); }
   },
-  // Reader emails go out even when the vendor work before them fails, and the failure is still reported.
+  // A failed sync is logged and never holds up the daily tidying. Reader emails go out even when the vendor
+  // work before them fails, and that failure is still reported.
   async scheduled(event, env) {
     const at = new Date(event.scheduledTime);
-    try { await vendor.syncPublished(env, false); await admin.daily(env, at); } finally { await jobs.run(env, false, at); }
+    try {
+      await vendor.syncPublished(env, false).catch(e => console.log('sync', e.message));
+      await admin.daily(env, at);
+    } finally { await jobs.run(env, false, at); }
   },
 };
