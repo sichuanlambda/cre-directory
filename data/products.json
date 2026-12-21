@@ -72210,7 +72210,7 @@
     ],
     "status": "active",
     "enriched": true,
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-12-21",
     "seo": {},
     "title": "GoAccess",
     "slug": "goaccess",
@@ -72319,7 +72319,8 @@
       "Little independent coverage beyond the App Store listing and competitor comparison articles"
     ],
     "company": {
-      "name": "GoAccess LLC"
+      "name": "GoAccess LLC",
+      "headquarters": "St. Petersburg, FL"
     },
     "integrations": [
       "Apple Wallet",
@@ -73314,9 +73315,9 @@
     "screenshots": [
       {
         "src": "/img/screenshots/titleman/1.webp",
-        "caption": "Titleman homepage with the Signals market screen",
-        "source_url": "https://titleman.ai",
-        "captured": "2026-11-29"
+        "caption": "Titleman homepage",
+        "source_url": "https://titleman.ai/",
+        "captured": "2026-12-21"
       }
     ],
     "video_url": null,
@@ -73329,16 +73330,16 @@
     ],
     "status": "active",
     "enriched": true,
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-12-21",
     "seo": {},
     "title": "Titleman",
     "slug": "titleman",
     "url": "https://titleman.ai",
     "domain": "titleman.ai",
-    "headline": "AI platform for commercial real estate teams covering deal sourcing, underwriting and review.",
+    "headline": "AI platform that runs deal sourcing, underwriting and back-office work for real estate companies.",
     "tagline": "AI underwriting and deal workflow for CRE firms.",
     "short_description": "AI platform that sources deals, underwrites and checks models for investors, lenders, brokers and developers, sold by demo.",
-    "description": "Titleman describes itself as an operating system for commercial real estate, with AI that connects to a team's inbox and files and works across acquisitions, capital and debt, development, leasing, asset management, dispositions, market research, legal and finance. Its Signals feature finds and ranks deals and refinancing opportunities, such as loans maturing in a given metro, and its Underwriting feature checks deal models against the property file, public records and market data and recomputes formulas from their inputs. Navigation on the site lists investors, lenders, brokers, developers, owners and asset managers, corporate real estate teams and real estate counsel as audiences. The vendor states that customer files are kept separate and not used to train models, and that outputs are drafts for a licensed professional to review. Pricing is not published; the site offers a light version sign-up and a demo request, and there is an Android app on Google Play with an iOS version listed as coming soon.",
+    "description": "Titleman describes itself as an AI operating system for real estate companies, aimed at investors, lenders, brokers, developers and owners. It connects to a firm's inbox and files, studies how the firm works, and builds AI workflows across acquisitions, debt, development, leasing, asset and property management, dispositions, legal, finance and investor relations. Two parts are described in most detail. Signals finds and ranks deals and refinancing opportunities, such as loans maturing in a given metro, with the balance, maturity date and owner. Underwriting checks a deal model against the property file, public records and market data and recomputes formulas from their inputs; the vendor reports a median of 74 minutes from deal file to finished package across 114 of its own runs. It also states that each firm's files are kept apart and never train a model, and that outputs are drafts for a licensed professional to review and sign. Pricing is not published: the vendor says it is custom, by demo, with no free plan and no on-premise option.",
     "categories": [
       "AI & Automation",
       "Investment & Valuation",
@@ -73415,7 +73416,7 @@
     ],
     "cons": [
       "Young company; the domain dates from 2025, so the track record is thin",
-      "Pricing is not published; access is by demo or a light version sign-up",
+      "Pricing is not published and there is no free plan; the vendor quotes after a demo",
       "Few independent reviews of underwriting accuracy, and specific integrations are not listed on the main page",
       "Broad scope across many CRE functions, and outputs are drafts that need professional review"
     ],
@@ -87096,5 +87097,1301 @@
       "PAYscan"
     ],
     "logo_url": "/img/logos/yardi-breeze.png"
+  },
+  {
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-21",
+    "seo": {},
+    "title": "Altrio",
+    "slug": "altrio",
+    "url": "https://altrio.com",
+    "domain": "altrio.com",
+    "headline": "Deal sourcing, screening and pipeline platform for real estate investors and lenders.",
+    "tagline": "Deal capture, screening and pipeline for CRE investors.",
+    "short_description": "Captures deals from broker emails and listings, scores them against a buy box and runs the pipeline, comps and broker CRM. From $49 per user a month.",
+    "description": "Altrio is a deal platform for commercial real estate investors, lenders and developers, founded in Toronto in 2020 by Raj Singh and Jon Simpson. With Outlook or Gmail connected, it captures deals that brokers send, turns brochures and offering memorandums into deal records that the vendor says its CRE reviewers check, and matches listings from brokerages. Each deal is scored against the firm's buy box on arrival. Teams then track status, tasks and key dates, build a searchable comps database from the deals they see, and export the pipeline to Excel or PDF. Pro costs $49 per user a month with a 30-day free trial that needs no credit card. Enterprise is custom priced and adds configurable workflows, a full CRM, portfolio allocations, model version tracking, SSO, role-based permissions and API integrations. The company raised CAD 8 million in a 2022 Series A led by Whitecap Venture Partners, and states that it completes annual SOC 2 Type 2 audits.",
+    "categories": [
+      "Investment & Valuation",
+      "CRM & Marketing",
+      "AI & Automation"
+    ],
+    "primary_category": "investment-valuation",
+    "target_audience": {
+      "roles": [
+        "Acquisitions Teams",
+        "Real Estate Investors",
+        "Lenders",
+        "Developers"
+      ],
+      "company_sizes": [
+        "Small",
+        "Mid-Market",
+        "Enterprise"
+      ],
+      "property_types": [
+        "Commercial",
+        "Multifamily",
+        "Office",
+        "Industrial",
+        "Retail"
+      ]
+    },
+    "property_types": [
+      "Commercial",
+      "Multifamily",
+      "Office",
+      "Industrial",
+      "Retail"
+    ],
+    "feature_groups": [
+      {
+        "name": "Sourcing and Screening",
+        "features": [
+          {
+            "name": "Email Deal Capture",
+            "description": "Deals from approved senders in Outlook or Gmail become deal records automatically."
+          },
+          {
+            "name": "Brokerage Listings",
+            "description": "Listings from brokerages that fit the buy box are added to the same list."
+          },
+          {
+            "name": "Buy Box Scoring",
+            "description": "Every deal is scored against the buy box when it arrives."
+          }
+        ]
+      },
+      {
+        "name": "Pipeline",
+        "features": [
+          {
+            "name": "Live Pipeline",
+            "description": "Active, closed, passed and lost deals tracked in one view, with Excel and PDF export."
+          },
+          {
+            "name": "Model Version Tracking (Enterprise)",
+            "description": "Imported model versions are kept and compared to show what changed."
+          }
+        ]
+      },
+      {
+        "name": "Market Data and Relationships",
+        "features": [
+          {
+            "name": "Comparables Database",
+            "description": "Data from deals and comps is extracted into a searchable, mapped database."
+          },
+          {
+            "name": "Relationship Management",
+            "description": "Contacts build from the deals people send; the full-featured CRM is an Enterprise item."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Per user/month",
+      "starting_price": "$49/user/month",
+      "free_trial": true,
+      "free_tier": false,
+      "plans": [
+        {
+          "name": "Pro",
+          "price": "$49",
+          "period": "per user/month",
+          "description": "30-day free trial, no credit card required"
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom",
+          "description": "Configurable workflows, full CRM, SSO, API integrations and premium support"
+        }
+      ]
+    },
+    "pricing_model": "Per user/month",
+    "is_free": false,
+    "pros": [
+      "Pro price is published, with a 30-day free trial and no card required",
+      "Captures and scores deals from inbox and brokerage listings in one list",
+      "Builds a comps database from the deals a team already sees",
+      "Funded company with named founders and trade press coverage"
+    ],
+    "cons": [
+      "Full CRM, SSO, API integrations and configurable workflows are Enterprise only",
+      "Enterprise pricing is not published",
+      "Automatic capture depends on connecting Outlook or Gmail",
+      "Accuracy of extracted deal data should be checked against the source documents"
+    ],
+    "company": {
+      "name": "Altrio Inc.",
+      "founded": 2020,
+      "headquarters": "Toronto, ON, Canada",
+      "employees": "",
+      "funding": "CAD 8M Series A (2022)"
+    },
+    "integrations": [
+      "Outlook",
+      "Gmail"
+    ],
+    "logo_url": "/img/logos/altrio.png",
+    "screenshots": [
+      {
+        "src": "/img/screenshots/altrio/1.webp",
+        "caption": "Altrio homepage",
+        "source_url": "https://altrio.com/",
+        "captured": "2026-12-21"
+      }
+    ],
+    "api": {
+      "access": [
+        "API integrations",
+        "MCP connector"
+      ],
+      "how": "API integrations are listed on the Enterprise plan"
+    }
+  },
+  {
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-21",
+    "seo": {},
+    "title": "RealAI",
+    "slug": "realai",
+    "url": "https://realai.com",
+    "domain": "realai.com",
+    "headline": "Real estate analysis platform from the team behind Fundrise, pairing AI agents with its own property and market data.",
+    "tagline": "AI underwriting and market analysis from Fundrise.",
+    "short_description": "AI agents for underwriting, valuation and market analysis, backed by a property and rental database. Free plan, Professional from $50 a month.",
+    "description": "RealAI is a real estate analysis platform run by RealAI Systems, LLC, a subsidiary of Fundrise. Users upload an offering memorandum, T-12 or rent roll, or name a property or market, and AI agents check the figures against RealAI's own data on properties, rents, leasing, households and markets before returning an analysis with sources cited. Workflows cover deal and market discovery, acquisition and development underwriting, valuation with sale and rental comps, and due diligence, with output as Excel models, presentations and reports. A connector brings the same data into Claude and ChatGPT. Its published data tools focus on multifamily and single-family rental. The Free plan includes chat analysis, Excel model generation, file uploads and the assistant connection. Professional costs $50 a month billed annually or $80 billed monthly and adds higher limits, customizable agents and scheduled analysis. Enterprise is custom priced and adds team use, shared agents, and Yardi and SharePoint connections.",
+    "categories": [
+      "AI & Automation",
+      "Investment & Valuation",
+      "Data & Analytics"
+    ],
+    "primary_category": "ai-automation",
+    "target_audience": {
+      "roles": [
+        "Acquisitions Teams",
+        "Real Estate Investors",
+        "Asset Managers",
+        "Analysts"
+      ],
+      "company_sizes": [
+        "Solo",
+        "Small",
+        "Mid-Market",
+        "Enterprise"
+      ],
+      "property_types": [
+        "Multifamily",
+        "Single-Family",
+        "Commercial"
+      ]
+    },
+    "property_types": [
+      "Multifamily",
+      "Single-Family",
+      "Commercial"
+    ],
+    "feature_groups": [
+      {
+        "name": "Underwriting and Valuation",
+        "features": [
+          {
+            "name": "Deal Underwriting",
+            "description": "Analysis of acquisitions, developments and conversions with a populated workbook."
+          },
+          {
+            "name": "Valuation",
+            "description": "Value ranges built from sale and rental comps."
+          },
+          {
+            "name": "Due Diligence",
+            "description": "Reads an OM, T-12, rent roll or appraisal and cross-checks the figures."
+          }
+        ]
+      },
+      {
+        "name": "Market Intelligence",
+        "features": [
+          {
+            "name": "Market Analysis",
+            "description": "Rent trends, demand drivers and entry scorecards for a named market."
+          },
+          {
+            "name": "Discovery",
+            "description": "Ranks properties or markets against chosen criteria."
+          }
+        ]
+      },
+      {
+        "name": "Agents and Connections",
+        "features": [
+          {
+            "name": "Customizable Agents",
+            "description": "Agents can be edited or scheduled on the Professional plan."
+          },
+          {
+            "name": "Claude and ChatGPT Connector",
+            "description": "Brings RealAI data and workflows into either assistant."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Freemium",
+      "starting_price": "$50/month (billed annually)",
+      "free_trial": false,
+      "free_tier": true,
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "period": "per month",
+          "description": "Chat analysis, Excel models, file uploads and Claude and ChatGPT connection"
+        },
+        {
+          "name": "Professional",
+          "price": "$50",
+          "period": "per month",
+          "description": "Billed annually, or $80 billed monthly; higher limits, custom and scheduled agents"
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom",
+          "description": "Team-wide use, shared agents, Yardi and SharePoint connections"
+        }
+      ]
+    },
+    "pricing_model": "Freemium",
+    "is_free": false,
+    "pros": [
+      "Free plan and published Professional price",
+      "Checks uploaded documents against its own data and cites sources",
+      "Outputs Excel models, presentations and reports",
+      "Works inside Claude and ChatGPT, including on the free plan"
+    ],
+    "cons": [
+      "Published data tools focus on multifamily and single-family; office, retail and industrial coverage is less clear",
+      "Yardi and SharePoint connections are Enterprise only",
+      "Owned by Fundrise, an active real estate investor, which some competing buyers may want to weigh",
+      "Usage limits on the Free and Professional plans are not stated in numbers"
+    ],
+    "company": {
+      "name": "RealAI Systems, LLC (Fundrise)"
+    },
+    "integrations": [
+      "Claude",
+      "ChatGPT",
+      "Yardi",
+      "SharePoint"
+    ],
+    "logo_url": "/img/logos/realai.png",
+    "screenshots": [
+      {
+        "src": "/img/screenshots/realai/1.webp",
+        "caption": "RealAI homepage",
+        "source_url": "https://realai.com/",
+        "captured": "2026-12-21"
+      }
+    ],
+    "api": {
+      "access": [
+        "MCP connector (Claude, ChatGPT)"
+      ],
+      "how": "Connector reference at realai.com/connector; usage limits rise by plan"
+    }
+  },
+  {
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-21",
+    "seo": {},
+    "title": "Propensa",
+    "slug": "propensa",
+    "url": "https://www.propensa.com",
+    "domain": "propensa.com",
+    "headline": "CRM and deal management for commercial brokers, covering landlord rep, tenant rep and commission forecasting.",
+    "tagline": "Deal management and CRM for commercial brokers.",
+    "short_description": "Broker CRM for listings, tenant searches, milestones and commission forecasts, with client reports. From $49 a month for one broker.",
+    "description": "Propensa is a CRM and deal management tool for commercial real estate brokers, operated by Swifton Digital. The vendor says the first version dates from 1999 and the product was rebuilt most recently in 2026. It covers landlord rep, with prospects tracked per listing and activity reports for owners, and tenant rep, with client requirements, candidate sites and shareable site packages that clients can mark up. Milestones and critical dates feed a commission forecast by milestone, quarter and year. Maps show trade areas, drive-time rings and points of interest, plus county parcel owners of record. Brokers can share a deal with a co-broker at another firm without buying that person a seat. A Claude and ChatGPT connection is included on every plan. Individual is $49 a month, Team is $149 with five agent seats and Company is $499 with 20, each with a 14-day free trial that needs a card. Propensa says plainly that it has no comps database, listing feed, dialer or email campaigns.",
+    "categories": [
+      "Broker Tools",
+      "CRM & Marketing"
+    ],
+    "primary_category": "broker-tools",
+    "target_audience": {
+      "roles": [
+        "Commercial Brokers",
+        "Tenant Rep Brokers",
+        "Landlord Rep Brokers",
+        "Brokerage Managers"
+      ],
+      "company_sizes": [
+        "Solo",
+        "Small",
+        "Mid-Market"
+      ],
+      "property_types": [
+        "Commercial",
+        "Retail",
+        "Office",
+        "Industrial"
+      ]
+    },
+    "property_types": [
+      "Commercial",
+      "Retail",
+      "Office",
+      "Industrial"
+    ],
+    "feature_groups": [
+      {
+        "name": "Deal Management",
+        "features": [
+          {
+            "name": "Landlord Rep",
+            "description": "Prospects, activity and follow-ups tracked for each listing."
+          },
+          {
+            "name": "Tenant Rep",
+            "description": "Client requirements, candidate sites and site packages clients can mark up."
+          },
+          {
+            "name": "Milestones and Critical Dates",
+            "description": "Deal dates with business-day math and reminders."
+          }
+        ]
+      },
+      {
+        "name": "Commission and Reporting",
+        "features": [
+          {
+            "name": "Commission Forecasting",
+            "description": "Expected commission by milestone, quarter and year."
+          },
+          {
+            "name": "Client Activity Reports",
+            "description": "One-click reports as PDF or email."
+          }
+        ]
+      },
+      {
+        "name": "Maps and AI",
+        "features": [
+          {
+            "name": "Deal Map",
+            "description": "Trade areas, drive-time rings, points of interest and parcel owners of record."
+          },
+          {
+            "name": "Claude and ChatGPT Connection",
+            "description": "Log calls, check follow-ups and update deals from an AI assistant; it cannot delete records."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Subscription",
+      "starting_price": "$49/month",
+      "free_trial": true,
+      "free_tier": false,
+      "plans": [
+        {
+          "name": "Individual",
+          "price": "$49",
+          "period": "per month",
+          "description": "1 agent seat, 2 guest logins, 40 parcel lookups a month"
+        },
+        {
+          "name": "Team",
+          "price": "$149",
+          "period": "per month",
+          "description": "5 agent seats, 10 guest logins"
+        },
+        {
+          "name": "Company",
+          "price": "$499",
+          "period": "per month",
+          "description": "20 agent seats, 40 guest logins, multi-office reporting"
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom",
+          "description": "Custom seat count and a dedicated account manager"
+        }
+      ]
+    },
+    "pricing_model": "Subscription",
+    "is_free": false,
+    "pros": [
+      "All standard plan prices are published, with a 14-day free trial",
+      "Covers landlord rep, tenant rep and commission forecasting in one tool",
+      "Co-brokers at other firms can share a deal without an extra seat",
+      "Data can be exported to Excel or CSV at any time"
+    ],
+    "cons": [
+      "No comps database, listing feed, dialer or email campaigns",
+      "Free trial requires a card",
+      "Parcel lookups are capped at 40 a month per agent on the Individual plan",
+      "Few independent reviews despite the product's age"
+    ],
+    "company": {
+      "name": "Swifton Digital",
+      "founded": 1999,
+      "headquarters": "Draper, UT",
+      "employees": "",
+      "funding": ""
+    },
+    "integrations": [
+      "Gmail",
+      "Outlook",
+      "Google Sheets",
+      "Claude",
+      "ChatGPT"
+    ],
+    "logo_url": "/img/logos/propensa.png",
+    "screenshots": [
+      {
+        "src": "/img/screenshots/propensa/1.webp",
+        "caption": "Propensa homepage",
+        "source_url": "https://www.propensa.com/",
+        "captured": "2026-12-21"
+      }
+    ],
+    "api": {
+      "access": [
+        "MCP server (Claude, ChatGPT)"
+      ],
+      "how": "Included on every plan; guide at propensa.com/connect"
+    }
+  },
+  {
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-21",
+    "seo": {},
+    "title": "Retrolux",
+    "slug": "retrolux",
+    "url": "https://retrolux.com",
+    "domain": "retrolux.com",
+    "headline": "Lighting retrofit software for site audits, product selection, savings estimates and proposals.",
+    "tagline": "Lighting retrofit audits, estimates and proposals.",
+    "short_description": "Takes a lighting retrofit from site audit to branded proposal for contractors and ESCOs. Unlimited users, from $199 a month for five new projects.",
+    "description": "Retrolux is lighting retrofit software for contractors, energy service companies and turnkey providers. Field crews record fixtures, photos, schedules and floor-plan pins on a tablet, online or offline, and the audit data carries through to replacement product selection from manufacturer catalogs, cost and rebate estimates, savings calculations and a branded proposal showing cash flow and payback. The idea dates from 2012, when founder Leif Elgethun wanted to replace paper and Excel on retrofit projects, and the software is now operated by 1333701 BC Ltd. Plans are priced by the number of new projects started rather than by user. Starter is $199 a month for five new projects, Growth is $399 for 15 and Scale is $799 for 50, with two months free on annual billing and a custom Enterprise tier. In November 2026 the company published a statement denying claims that it was shutting down, and updated it on December 1 to say it is operating as normal.",
+    "categories": [
+      "Energy & Sustainability",
+      "Construction & Development"
+    ],
+    "primary_category": "energy-sustainability",
+    "target_audience": {
+      "roles": [
+        "Lighting Contractors",
+        "Energy Service Companies",
+        "Energy Managers",
+        "Manufacturers and Distributors"
+      ],
+      "company_sizes": [
+        "Small",
+        "Mid-Market",
+        "Enterprise"
+      ],
+      "property_types": [
+        "Commercial",
+        "Office",
+        "Industrial",
+        "Retail"
+      ]
+    },
+    "property_types": [
+      "Commercial",
+      "Office",
+      "Industrial",
+      "Retail"
+    ],
+    "feature_groups": [
+      {
+        "name": "Field Audit",
+        "features": [
+          {
+            "name": "Mobile Lighting Audit",
+            "description": "Fixtures, photos, operating hours and floor-plan pins captured online or offline."
+          },
+          {
+            "name": "Retrolux Pro iPad App",
+            "description": "Tablet app for on-site data capture that syncs later."
+          }
+        ]
+      },
+      {
+        "name": "Design and Estimating",
+        "features": [
+          {
+            "name": "Manufacturer Catalogs",
+            "description": "Replacement products selected from manufacturer catalogs."
+          },
+          {
+            "name": "Savings and Rebate Estimates",
+            "description": "Energy savings, rebates, cost and payback calculated per option."
+          }
+        ]
+      },
+      {
+        "name": "Proposals",
+        "features": [
+          {
+            "name": "Branded Proposals",
+            "description": "Costs, rebates, cash flow and payback in a branded document."
+          },
+          {
+            "name": "Roles and Permissions",
+            "description": "Access controls for staff and outside partners, with unlimited users."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Subscription",
+      "starting_price": "$199/month",
+      "free_trial": false,
+      "free_tier": false,
+      "plans": [
+        {
+          "name": "Starter",
+          "price": "$199",
+          "period": "per month",
+          "description": "5 new projects a month; $1,990 a year on annual billing"
+        },
+        {
+          "name": "Growth",
+          "price": "$399",
+          "period": "per month",
+          "description": "15 new projects a month; $3,990 a year on annual billing"
+        },
+        {
+          "name": "Scale",
+          "price": "$799",
+          "period": "per month",
+          "description": "50 new projects a month; $7,990 a year on annual billing"
+        },
+        {
+          "name": "Enterprise",
+          "price": "Custom",
+          "description": "Custom project volume, onboarding and integration support"
+        }
+      ]
+    },
+    "pricing_model": "Subscription",
+    "is_free": false,
+    "pros": [
+      "Published prices with unlimited users on every plan",
+      "Audits work offline and sync later",
+      "Audit data carries through to estimates and proposals without re-entry",
+      "Same workflow on every plan; tiers differ only by project count"
+    ],
+    "cons": [
+      "Covers lighting retrofits only, not whole-building energy work",
+      "Monthly project caps mean busy teams move up a tier quickly",
+      "No free trial is advertised",
+      "The company had to deny shutdown claims in November 2026, so ask about support and data export before a long commitment"
+    ],
+    "company": {
+      "name": "1333701 BC Ltd. (Retrolux)",
+      "founded": 2012
+    },
+    "integrations": [],
+    "logo_url": "/img/logos/retrolux.png",
+    "screenshots": [
+      {
+        "src": "/img/screenshots/retrolux/1.webp",
+        "caption": "Retrolux homepage",
+        "source_url": "https://retrolux.com/",
+        "captured": "2026-12-21"
+      }
+    ],
+    "api": {
+      "access": [
+        "MCP connection for AI assistants"
+      ],
+      "how": "Described at retrolux.com/mcp"
+    }
+  },
+  {
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-21",
+    "seo": {},
+    "title": "Allocations",
+    "slug": "allocations",
+    "url": "https://www.allocations.com",
+    "domain": "allocations.com",
+    "headline": "Entity formation, banking, investor onboarding and tax filing for SPVs and private funds.",
+    "tagline": "SPV and fund setup and administration.",
+    "short_description": "Forms and administers SPVs and funds, including real estate vehicles, with investor onboarding, banking and K-1s. Real estate SPVs are $19,500.",
+    "description": "Allocations sets up and administers special purpose vehicles and private funds. It handles entity formation, EIN and Reg D filings, a bank account, investor identity and accreditation checks, e-signature, capital accounts, distributions, Form 1065 and investor K-1s in one system. Its site is aimed mainly at venture managers and angel syndicates, but real estate sponsors can use it to hold a single property or a small portfolio. The tier matters: the $9,950 Standard SPV is limited to US startup investments, so a real estate deal needs the Premium SPV at a one-time $19,500, which includes up to 50 investors and one asset. A Fund is $19,500 a year for up to 99 investors in non-venture assets. Extra investors are $100 each, distributions start at $5,000, and moving an existing real estate SPV costs $4,950 a year. Allocations Securities, LLC, a wholly owned subsidiary and FINRA member, runs its separate secondary market. The company was founded in 2019 by Kingsley Advani.",
+    "categories": [
+      "Crowdfunding & Investing",
+      "Accounting & Finance",
+      "Legal & Compliance"
+    ],
+    "primary_category": "crowdfunding-investing",
+    "target_audience": {
+      "roles": [
+        "Syndicators",
+        "Fund Managers",
+        "Real Estate Sponsors",
+        "Family Offices"
+      ],
+      "company_sizes": [
+        "Solo",
+        "Small",
+        "Mid-Market"
+      ],
+      "property_types": [
+        "Commercial",
+        "Multifamily"
+      ]
+    },
+    "property_types": [
+      "Commercial",
+      "Multifamily"
+    ],
+    "feature_groups": [
+      {
+        "name": "Setup",
+        "features": [
+          {
+            "name": "Entity Formation",
+            "description": "Delaware entity, EIN, bank account and template documents for each vehicle."
+          },
+          {
+            "name": "Regulatory Filings",
+            "description": "Form D and state notice filings, with state fees passed through at cost."
+          }
+        ]
+      },
+      {
+        "name": "Investors",
+        "features": [
+          {
+            "name": "Investor Onboarding",
+            "description": "Identity checks, accreditation, signing and funding in one flow."
+          },
+          {
+            "name": "Deal Rooms",
+            "description": "Private pages with documents, terms and invite links."
+          }
+        ]
+      },
+      {
+        "name": "Administration",
+        "features": [
+          {
+            "name": "Capital Accounts",
+            "description": "Books, fees, expenses and capital account statements for each vehicle."
+          },
+          {
+            "name": "Distributions",
+            "description": "Proceeds run through the waterfall and paid to investors, for a separate fee."
+          },
+          {
+            "name": "Tax",
+            "description": "Form 1065 for each vehicle and a K-1 for each investor."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Flat fee",
+      "starting_price": "$19,500 per real estate SPV",
+      "free_trial": false,
+      "free_tier": false,
+      "plans": [
+        {
+          "name": "Standard SPV",
+          "price": "$9,950 one time",
+          "description": "US startup investments only; up to 35 investors and one asset"
+        },
+        {
+          "name": "Premium SPV",
+          "price": "$19,500 one time",
+          "description": "Real estate and other custom assets; up to 50 investors and one asset"
+        },
+        {
+          "name": "Fund",
+          "price": "$19,500 per year",
+          "description": "Up to 99 investors for non-venture assets and 30 assets"
+        },
+        {
+          "name": "Offshore SPV",
+          "price": "$29,500 one time",
+          "description": "Offshore fund is $29,500 per year"
+        }
+      ]
+    },
+    "pricing_model": "Flat fee",
+    "is_free": false,
+    "pros": [
+      "Flat fees and add-on prices are published",
+      "Formation, banking, investor checks and tax sit in one system",
+      "Takes over existing vehicles from other administrators",
+      "No platform carry on the Standard SPV, per the vendor"
+    ],
+    "cons": [
+      "The advertised $9,950 tier does not cover real estate; that needs the $19,500 Premium SPV",
+      "Distributions, extra closings, bank account extensions and transfers cost extra",
+      "Aimed mainly at venture deals; its site describes no property-level reporting",
+      "Larger sponsors with many properties may be better served by a real estate investor portal"
+    ],
+    "company": {
+      "name": "Allocations, Inc.",
+      "founded": 2019
+    },
+    "integrations": [],
+    "logo_url": "/img/logos/allocations.png",
+    "screenshots": [
+      {
+        "src": "/img/screenshots/allocations/1.webp",
+        "caption": "Allocations homepage",
+        "source_url": "https://www.allocations.com/",
+        "captured": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-21",
+    "seo": {},
+    "title": "Cyango",
+    "slug": "cyango",
+    "url": "https://cyango.com",
+    "domain": "cyango.com",
+    "headline": "No-code editor for 360-degree property tours, 3D showrooms and browser-based VR.",
+    "tagline": "No-code virtual tours and 3D showrooms.",
+    "short_description": "Builds branded 360-degree tours with floor plans and dollhouse views that can be embedded or self-hosted. Free to build; publishing from EUR 20.99 a month.",
+    "description": "Cyango is a no-code platform from Portugal for 360-degree virtual tours, 3D showrooms and browser-based VR and AR. For property marketing, it links a set of 360 photos into a tour with a floor plan and dollhouse view, adds branding, contact buttons and an agent's voice or video, and can show finishes or 3D models for off-plan and renovation projects. Tours open in a browser on phones, computers and VR headsets with no app. A migration tool imports tours from Matterport, 3DVista, krpano, Pano2VR and others, and paid plans can export a tour to host on your own server. The Free plan allows unlimited drafts, but publishing needs Pro, at EUR 29.99 a month per workspace or EUR 20.99 a month billed annually. Enterprise is EUR 199 a month or EUR 1,990 a year. US customers are charged in dollars at checkout. Real estate is one of several industries it serves, alongside tourism, museums and retail.",
+    "categories": [
+      "CRM & Marketing"
+    ],
+    "primary_category": "crm-marketing",
+    "target_audience": {
+      "roles": [
+        "Property Marketers",
+        "Brokers",
+        "Developers",
+        "Virtual Tour Photographers"
+      ],
+      "company_sizes": [
+        "Solo",
+        "Small",
+        "Mid-Market"
+      ],
+      "property_types": [
+        "Commercial",
+        "Residential",
+        "Retail",
+        "Hospitality"
+      ]
+    },
+    "property_types": [
+      "Commercial",
+      "Residential",
+      "Retail",
+      "Hospitality"
+    ],
+    "feature_groups": [
+      {
+        "name": "Tour Building",
+        "features": [
+          {
+            "name": "xr/studio Editor",
+            "description": "Drag-and-drop editor for 360 photos, 3D models and Gaussian splats."
+          },
+          {
+            "name": "xr/panoconnect",
+            "description": "Links panoramas of one place and builds a dollhouse view."
+          },
+          {
+            "name": "Branding and Contact Buttons",
+            "description": "Logo, colors, agent video and contact links on any scene."
+          }
+        ]
+      },
+      {
+        "name": "Publishing",
+        "features": [
+          {
+            "name": "Browser and VR Viewing",
+            "description": "One link opens on phones, computers and VR headsets with no app."
+          },
+          {
+            "name": "Export and Self-Hosting",
+            "description": "Pro tours can be exported as a ZIP and hosted elsewhere."
+          }
+        ]
+      },
+      {
+        "name": "Migration",
+        "features": [
+          {
+            "name": "Import from Other Platforms",
+            "description": "Brings in tours from Matterport, 3DVista, krpano, Pannellum and Pano2VR."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Freemium",
+      "starting_price": "€20.99/month (billed annually)",
+      "free_trial": false,
+      "free_tier": true,
+      "plans": [
+        {
+          "name": "Free",
+          "price": "€0",
+          "period": "per month",
+          "description": "Unlimited drafts and scenes; no public publishing"
+        },
+        {
+          "name": "Pro",
+          "price": "€29.99",
+          "period": "per month",
+          "description": "Per workspace, or €251.88 a year; publishing, export and self-hosting"
+        },
+        {
+          "name": "Enterprise",
+          "price": "€199",
+          "period": "per month",
+          "description": "Or €1,990 a year; priority support and dedicated onboarding"
+        }
+      ]
+    },
+    "pricing_model": "Freemium",
+    "is_free": false,
+    "pros": [
+      "Free plan for building and previewing before paying",
+      "Tours can be exported and self-hosted, so listings do not depend on the vendor",
+      "Imports existing Matterport and 3DVista tours",
+      "Priced per workspace rather than per tour"
+    ],
+    "cons": [
+      "Publishing is not included in the free plan",
+      "Prices are listed in euros; the dollar amount appears at checkout",
+      "General-purpose tool with no listing, CRM or property data features",
+      "No camera or capture service, so you supply the 360 photos"
+    ],
+    "company": {
+      "name": "Cyango",
+      "headquarters": "Évora, Portugal"
+    },
+    "integrations": [
+      "Matterport",
+      "3DVista",
+      "Shopify",
+      "ChatGPT",
+      "Claude"
+    ],
+    "logo_url": "/img/logos/cyango.png",
+    "screenshots": [
+      {
+        "src": "/img/screenshots/cyango/1.webp",
+        "caption": "Cyango homepage",
+        "source_url": "https://cyango.com/",
+        "captured": "2026-12-21"
+      }
+    ],
+    "api": {
+      "access": [
+        "MCP bridge (Claude, ChatGPT)"
+      ],
+      "how": "Listed on the Pro plan"
+    }
+  },
+  {
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-21",
+    "seo": {},
+    "title": "PepperLot",
+    "slug": "pepperlot",
+    "url": "https://pepperlot.com",
+    "domain": "pepperlot.com",
+    "headline": "Online marketplace for restaurant space, restaurant buildings and restaurant businesses.",
+    "tagline": "Marketplace for restaurant real estate.",
+    "short_description": "Free listings for restaurant space, buildings and businesses, with fields for hoods, grease traps and seating. Launched in April 2026.",
+    "description": "PepperLot is a marketplace for restaurant real estate, launched on April 30, 2026 by founder Alex Rusu and based in Los Angeles. Owners, landlords and brokers can list space for lease, property sales, business sales, lease assignments, subleases and asset sales. Listing fields cover the details restaurant deals turn on, such as hood systems, grease traps, walk-in coolers, seating and license information. Listings are free, with no commission or lead fees, and inquiries go directly to the lister. Addresses can be hidden for confidential sales, and an AI importer builds a listing from an existing web page or brochure. Buyers and tenants can search by city and type, look up a broker directory, use valuation and lease-versus-buy calculators, and run location reports with Census demographics, nearby competitors and health inspection records where available. The company mentions paid premium exposure for brokers but does not publish a price.",
+    "categories": [
+      "Listing Services",
+      "Broker Tools"
+    ],
+    "primary_category": "listing-services",
+    "target_audience": {
+      "roles": [
+        "Restaurant Brokers",
+        "Landlords",
+        "Restaurant Owners",
+        "Restaurant Operators"
+      ],
+      "company_sizes": [
+        "Solo",
+        "Small",
+        "Mid-Market"
+      ],
+      "property_types": [
+        "Retail",
+        "Hospitality",
+        "Commercial"
+      ]
+    },
+    "property_types": [
+      "Retail",
+      "Hospitality",
+      "Commercial"
+    ],
+    "feature_groups": [
+      {
+        "name": "Listings",
+        "features": [
+          {
+            "name": "Six Listing Types",
+            "description": "Leases, property sales, business sales, lease assignments, subleases and asset sales."
+          },
+          {
+            "name": "Restaurant Fields",
+            "description": "Hood systems, grease traps, coolers, seating and license details."
+          },
+          {
+            "name": "Confidential Listings",
+            "description": "Hide the address and choose which photos and details are public."
+          },
+          {
+            "name": "AI Listing Importer",
+            "description": "Creates a listing from an existing web page or brochure."
+          }
+        ]
+      },
+      {
+        "name": "Search and Research",
+        "features": [
+          {
+            "name": "Marketplace Search",
+            "description": "Search by city, sale or lease, and restaurant type."
+          },
+          {
+            "name": "Location Reports",
+            "description": "Census demographics, nearby competitors and available health and property records."
+          },
+          {
+            "name": "Broker Directory",
+            "description": "Profiles of brokers and agents who handle restaurant deals."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Free",
+      "starting_price": "Free",
+      "free_trial": false,
+      "free_tier": true,
+      "plans": [
+        {
+          "name": "Standard listing",
+          "price": "$0",
+          "description": "No listing fee, commission or lead fees"
+        },
+        {
+          "name": "Premium exposure",
+          "price": "Not published",
+          "description": "Optional paid placement mentioned on the broker page"
+        }
+      ]
+    },
+    "pricing_model": "Free",
+    "is_free": true,
+    "pros": [
+      "Free to list, with no commission or lead fees",
+      "Fields for the kitchen and license details general listing sites often miss",
+      "Inquiries go straight to the lister",
+      "Confidential listing options for operating restaurants"
+    ],
+    "cons": [
+      "New: launched in April 2026, with a thin track record",
+      "Press coverage so far mostly repeats company announcements",
+      "No published traffic or inventory figures, so test it alongside an established listing site",
+      "The site does not name a legal entity, and premium pricing is not published"
+    ],
+    "company": {
+      "name": "PepperLot",
+      "founded": 2026,
+      "headquarters": "Los Angeles, CA"
+    },
+    "integrations": [],
+    "logo_url": "/img/logos/pepperlot.png",
+    "screenshots": [
+      {
+        "src": "/img/screenshots/pepperlot/1.webp",
+        "caption": "PepperLot homepage with restaurant search",
+        "source_url": "https://pepperlot.com/en",
+        "captured": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "deployment": [
+      "Cloud"
+    ],
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-21",
+    "seo": {},
+    "title": "Proprietio",
+    "slug": "proprietio",
+    "url": "https://www.proprietio.com",
+    "domain": "proprietio.com",
+    "headline": "Property management software for US and Canadian rentals, associations and commercial buildings.",
+    "tagline": "Property management for US and Canadian portfolios.",
+    "short_description": "Rent, leases, maintenance, accounting and portals for residential, HOA and commercial portfolios. Flat plans from $29 a month for up to 10 units.",
+    "description": "Proprietio is property management software for landlords, management companies, condo and HOA boards and commercial owners in the United States and Canada, in English, French and Spanish. It is operated by Square Working LLC. The core product covers rent collection by card and ACH through Stripe, leases and e-signature, maintenance and work orders, general-ledger accounting, owner statements and resident and owner portals, with mobile apps for staff and residents. Residential plans are flat monthly prices by portfolio size: Lite is $29 for up to 10 units, Standard is $99 for up to 50, Growth is $429 for up to 250 and Pro is $1,699 for up to 1,000. Commercial plans are priced by suite count and quoted on a demo; Commercial Pro adds CAM reconciliation, tenant improvement tracking and lease option reminders, along with WALT, DSCR and cap rate reports. There is no free trial. The vendor says it is not yet SOC 2 audited, with the audit window planned for 2027.",
+    "categories": [
+      "Property Management",
+      "Accounting & Finance"
+    ],
+    "primary_category": "property-management",
+    "target_audience": {
+      "roles": [
+        "Property Managers",
+        "Landlords",
+        "HOA and Condo Boards",
+        "Commercial Owners"
+      ],
+      "company_sizes": [
+        "Solo",
+        "Small",
+        "Mid-Market"
+      ],
+      "property_types": [
+        "Multifamily",
+        "Single-Family",
+        "HOA",
+        "Commercial",
+        "Self-Storage"
+      ]
+    },
+    "property_types": [
+      "Multifamily",
+      "Single-Family",
+      "HOA",
+      "Commercial",
+      "Self-Storage"
+    ],
+    "feature_groups": [
+      {
+        "name": "Operations",
+        "features": [
+          {
+            "name": "Rent Collection",
+            "description": "Card and ACH through Stripe, with reminders and late fees on higher plans."
+          },
+          {
+            "name": "Leases and E-Signature",
+            "description": "Lease tracking, templates and electronic signing."
+          },
+          {
+            "name": "Maintenance",
+            "description": "Work orders that vendors can accept from a link without an account."
+          }
+        ]
+      },
+      {
+        "name": "Commercial",
+        "features": [
+          {
+            "name": "CAM Reconciliation",
+            "description": "Available from the Commercial Pro plan."
+          },
+          {
+            "name": "Lease Options and TI Tracking",
+            "description": "Option reminders and tenant improvement tracking on Commercial Pro."
+          },
+          {
+            "name": "Portfolio Reports",
+            "description": "WALT, DSCR, NOI and cap rate reports."
+          }
+        ]
+      },
+      {
+        "name": "Accounting and Portals",
+        "features": [
+          {
+            "name": "General Ledger",
+            "description": "Accounting and 1099 forms from the Standard plan."
+          },
+          {
+            "name": "Owner and Resident Portals",
+            "description": "Monthly statements for owners; payments and repair requests for residents."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Subscription",
+      "starting_price": "$29/month",
+      "free_trial": false,
+      "free_tier": true,
+      "plans": [
+        {
+          "name": "One",
+          "price": "$0",
+          "description": "One unit, on approval; web app only"
+        },
+        {
+          "name": "Lite",
+          "price": "$29",
+          "period": "per month",
+          "description": "Up to 10 units"
+        },
+        {
+          "name": "Standard",
+          "price": "$99",
+          "period": "per month",
+          "description": "Up to 50 units; $179 for up to 100"
+        },
+        {
+          "name": "Growth",
+          "price": "$279",
+          "period": "per month",
+          "description": "Up to 150 units; $429 for up to 250"
+        },
+        {
+          "name": "Growth Plus",
+          "price": "$799",
+          "period": "per month",
+          "description": "Up to 500 units"
+        },
+        {
+          "name": "Advanced",
+          "price": "$1,199",
+          "period": "per month",
+          "description": "Up to 750 units"
+        },
+        {
+          "name": "Pro",
+          "price": "$1,699",
+          "period": "per month",
+          "description": "Up to 1,000 units"
+        },
+        {
+          "name": "Commercial",
+          "price": "Quoted",
+          "description": "Priced by suite count after a demo"
+        }
+      ]
+    },
+    "pricing_model": "Subscription",
+    "is_free": false,
+    "pros": [
+      "Flat residential prices are published, with no per-unit charge inside a plan",
+      "Handles residential, association and commercial buildings in one product",
+      "Commercial Pro includes CAM reconciliation",
+      "Free migration on annual plans, per the vendor"
+    ],
+    "cons": [
+      "New: the domain was registered in April 2026, and we found no user reviews yet",
+      "Commercial pricing is not published and needs a demo",
+      "No free trial, and not SOC 2 audited as of December 2026",
+      "QuickBooks sync and bank reconciliation start at the $1,699 Pro plan on residential pricing"
+    ],
+    "company": {
+      "name": "Square Working LLC",
+      "founded": 2023
+    },
+    "integrations": [
+      "Stripe",
+      "Plaid",
+      "QuickBooks",
+      "Zillow",
+      "Twilio",
+      "Zapier",
+      "Claude",
+      "ChatGPT"
+    ],
+    "logo_url": "/img/logos/proprietio.png",
+    "screenshots": [
+      {
+        "src": "/img/screenshots/proprietio/1.webp",
+        "caption": "Proprietio homepage",
+        "source_url": "https://www.proprietio.com/",
+        "captured": "2026-12-21"
+      }
+    ],
+    "api": {
+      "access": [
+        "API",
+        "Webhooks",
+        "MCP connector (Claude, ChatGPT)"
+      ],
+      "how": "API access and the connector are included from the Lite plan"
+    }
   }
 ]

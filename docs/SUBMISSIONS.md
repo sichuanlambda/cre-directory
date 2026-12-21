@@ -7,16 +7,16 @@ through a research + review step.
 ## Flow
 
 ```
-submit.html form
-   → Cloudflare Worker (workers/submit-worker.js)
-   → row in the private D1 database cre-submissions (full record, with email)
-   → commits data/submissions/pending/<timestamp>-<slug>.json (email redacted)
-   → research pass (agent): verify the company, draft the full product record
-   → draft lands as a PR adding the record to data/products.json
-     (and moving the submission file to data/submissions/processed/)
-   → merge = the GitHub Action rebuilds and the page deploys
-   → submitter gets their live URL + the listing badge snippet
+submit.html → vendor portal (workers/portal), sign-in by emailed code
+   → row in change_requests in the private D1 database cre-submissions
+   → review: verify the company, check facts, write pros and cons
+   → approved in the portal, or added to data/products.json by PR
+   → the Build workflow rebuilds and the page deploys
 ```
+
+The old open form closed on 2026-12-21. Its worker (`workers/submit-worker.js`)
+now only points callers to the submit page. Files under `data/submissions/` are
+the record of what came through it.
 
 ## Directories
 
@@ -48,7 +48,8 @@ A submission only becomes a listing when research can confirm:
 Default to skeptical when a submission shows any of these signals. One signal
 means look harder; two or more means reject unless the evidence below is strong.
 
-- Domain registered in the last 12 months, or a company founded this year.
+- Domain registered in the last 6 months. A domain between 6 and 12 months old
+  is not a signal on its own: judge it on everything else below.
 - Hosted on a throwaway or builder subdomain (github.io, netlify.app,
   vercel.app, here.now, chatgpt.site, pazi.dev and similar) instead of its own
   domain.
@@ -65,8 +66,12 @@ means look harder; two or more means reject unless the evidence below is strong.
 To pass anyway, a new product needs a working sign-up or checkout on its own
 domain, published pricing or a clear quote path, an identifiable company, and
 at least one independent source. Check the domain age (WHOIS) for every
-submission and record it in the research notes. When a new product is listed,
-its cons must say plainly that it is new and has a thin track record.
+submission and record it in the research notes. When a product less than a year
+old is listed, its cons must say plainly that it is new and has a thin track
+record.
+
+Software that has nothing to do with commercial real estate is declined whatever
+its age.
 
 ## Contact emails and the private database
 

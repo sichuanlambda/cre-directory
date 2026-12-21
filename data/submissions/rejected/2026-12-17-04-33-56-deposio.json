@@ -1,0 +1,17 @@
+{
+  "tool_name": "Deposio",
+  "website": "https://deposio.fr",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "Property Management, Tenant Experience",
+  "description": "Online security deposits via card pre-authorisation (Stripe): guests save their card from a link, nothing is charged unless there is damage. Free up to €500.",
+  "pricing": "Free up to €500 per deposit, then €9 excl. VAT per deposit, no cap and no subscription.",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "Deposio replaces deposit cheques with an online card pre-authorisation. Hosts send a simple link by SMS, WhatsApp or QR code",
+  "screenshot_urls": "",
+  "submitted_at": "2026-12-17T04:33:56.955Z",
+  "source": "web-form",
+  "status": "rejected",
+  "rejected_reason": "French rental deposits.",
+  "processed_at": "2026-12-21"
+}

@@ -1,0 +1,17 @@
+{
+  "tool_name": "VizTutor",
+  "website": "https://viztutor.com/",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "AI & Automation",
+  "description": "Interactive AI Whiteboard Tutor for Math, Physics, Stats & STEM",
+  "pricing": "Freemium (Free structured visual courses + one-time exam pass, zero auto-renewal)",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "VizTutor is an interactive AI whiteboard tutor that draws and verifies STEM concepts step by step across Calculus, Physics, Statistics, Linear Algebra, Chemistry, and Computer Science—with interactive sliders, Socratic check-ins, structured visual courses, drills, and flashcards.",
+  "screenshot_urls": "https://viztutor.com/og-home.jpg",
+  "submitted_at": "2026-12-20T04:26:47.272Z",
+  "source": "web-form",
+  "status": "rejected",
+  "rejected_reason": "Not commercial real estate software.",
+  "processed_at": "2026-12-21"
+}

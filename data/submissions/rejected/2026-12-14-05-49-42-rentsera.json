@@ -1,0 +1,17 @@
+{
+  "tool_name": "Rentsera",
+  "website": "https://rentsera.com",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "Property Management",
+  "description": "Property management software for Canadian landlords: rent collection, leases, maintenance and accounting in one place.",
+  "pricing": "Paid, with a 14-day free trial",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "Tagline: Property management software for Canadian landlords. Location: Canada. Portfolio types: residential, multifamily, single-family, commercial and mixed-use. Contact: Ali Myaz (Co-Founder). X: https://x.com/rentseraapp LinkedIn: https://www.linkedin.com/in/ali-myaz/\r\n\r\nRentsera is property management software built in Canada for landlords and property managers. It covers rent collection (online card or pre-authorized debit via Stripe), digital leases, maintenance work orders and vendors, a tenant portal, workflow automation, and full property accounting (general ledger, bank reconciliation, P&L, balance sheet, rent roll). Free 14-day trial at rentsera.com.",
+  "screenshot_urls": "https://rentsera.com/og/en/home.png",
+  "submitted_at": "2026-12-14T05:49:42.803Z",
+  "source": "web-form",
+  "status": "rejected",
+  "rejected_reason": "Canada, small landlords, no independent coverage.",
+  "processed_at": "2026-12-21"
+}
