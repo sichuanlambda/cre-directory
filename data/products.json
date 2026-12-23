@@ -1203,7 +1203,7 @@
     "url": "https://www.brevitas.com",
     "logo_url": "/img/logos/brevitas.png",
     "headline": "Find off-market commercial real estate deals.",
-    "description": "Brevitas is the world's leading platform for investment real estate, connecting agents, brokers, and investors with commercial and investment property opportunities globally. The platform hosts 200,000+ global members, 350,000+ property listings created, 8,000+ email templates built, and 5,000+ landing pages created. Brevitas offers free property listing for sale or lease, enterprise solutions for brokerages to create branded platforms, a member search directory of professionals, and advanced email marketing campaigns. The platform serves agents and brokers looking to sell or lease, brokerages needing enterprise tools, investors finding exclusive opportunities, and marketing professionals.",
+    "description": "Brevitas is an online marketplace for commercial and investment property, connecting agents, brokers, and investors with commercial and investment property opportunities globally. Brevitas says it has more than 250,000 real estate professionals and more than 85,000 properties listed. Brevitas offers free property listing for sale or lease, enterprise solutions for brokerages to create branded platforms, a member search directory of professionals, and advanced email marketing campaigns. The platform serves agents and brokers looking to sell or lease, brokerages needing enterprise tools, investors finding exclusive opportunities, and marketing professionals.",
     "short_description": "Find off-market commercial real estate deals.",
     "target_audience": {
       "roles": [],
@@ -1241,7 +1241,7 @@
         "features": [
           {
             "name": "Member Search",
-            "description": "Connect with agents, brokers, and investors worldwide from 200K+ members."
+            "description": "Connect with agents, brokers, and investors worldwide from 250,000+ members."
           },
           {
             "name": "Team & Company Search",
@@ -1258,11 +1258,11 @@
         "features": [
           {
             "name": "Email Marketing Campaigns",
-            "description": "Create and send property marketing emails with 8,000+ templates."
+            "description": "Create and send property marketing emails from templates."
           },
           {
             "name": "Landing Pages",
-            "description": "Build custom landing pages for property marketing with 5,000+ created."
+            "description": "Build custom landing pages for property marketing."
           },
           {
             "name": "Enterprise Solutions",
@@ -1273,30 +1273,30 @@
     ],
     "pricing": {
       "model": "Freemium",
-      "starting_price": null,
+      "starting_price": "$45/month (Professional, billed annually)",
       "billing_options": [],
       "free_trial": false,
       "free_tier": true,
       "plans": [
         {
           "name": "Free",
-          "price": "Free",
-          "period": "",
-          "features": [
-            "Property listings",
-            "Member search",
-            "Basic networking"
-          ]
+          "price": "$0",
+          "description": "Unlimited listings and leads, one landing page, dealrooms and search alerts, with lower placement in search."
+        },
+        {
+          "name": "Professional",
+          "price": "$45/month billed annually ($55 billed monthly)",
+          "description": "Top placement in search, unlimited landing pages, higher email limits and 1 featured listing."
+        },
+        {
+          "name": "Premium",
+          "price": "$70/month billed annually ($85 billed monthly)",
+          "description": "Everything in Professional, with 5 featured listings."
         },
         {
           "name": "Enterprise",
-          "price": "Contact for pricing",
-          "period": "",
-          "features": [
-            "Branded platform",
-            "Custom features",
-            "Advanced marketing tools"
-          ]
+          "price": "Custom",
+          "description": "Branded platforms for brokerages."
         }
       ]
     },
@@ -1316,9 +1316,9 @@
     ],
     "video_url": null,
     "pros": [
-      "200,000+ global members create a large network for deal flow",
+      "Brevitas reports 250,000+ real estate professionals on the platform",
       "Free to list properties and join the network",
-      "350,000+ property listings provide extensive investment opportunities",
+      "Takes listings from Buildout, SharpLaunch, RealNex and several MLSs",
       "Enterprise solutions allow brokerages to create branded platforms",
       "Advanced email marketing and landing page tools"
     ],
@@ -1327,7 +1327,11 @@
       "Enterprise pricing not publicly available",
       "Listing quality varies as anyone can list for free"
     ],
-    "integrations": [],
+    "integrations": [
+      "Buildout",
+      "SharpLaunch",
+      "RealNex"
+    ],
     "company": {
       "name": "Brevitas",
       "founded": 2014,
@@ -1346,15 +1350,16 @@
     "rating": null,
     "review_count": 0,
     "seo": {
-      "title": "Brevitas Review 2026: Pricing, Features & Alternatives | CRE Software",
-      "description": "Comprehensive review of Brevitas. Find off-market commercial real estate deals. Compare pricing, features, pros & cons.",
+      "title": "Brevitas: free CRE listings, paid plans from $45 a month",
+      "description": "Brevitas is a marketplace for commercial and investment property. Listing is free. Paid plans are $45 or $70 a month with annual billing.",
       "keywords": [
         "Brevitas review",
         "Brevitas pricing",
         "CRE software"
-      ]
+      ],
+      "custom": true
     },
-    "last_updated": "2026-02-19",
+    "last_updated": "2026-12-22",
     "is_verified": false,
     "is_featured": false,
     "domain": "brevitas.com",
@@ -1367,7 +1372,36 @@
       "Retail"
     ],
     "primary_category": "listing-services",
-    "logo_url_source": "https://logo.clearbit.com/brevitas.com"
+    "logo_url_source": "https://logo.clearbit.com/brevitas.com",
+    "answers": [
+      {
+        "q": "Is Brevitas free?",
+        "a": "Yes, the basic account is free. It includes unlimited listings and leads, one landing page, dealrooms and custom search alerts, with lower placement in search and limited email sending.",
+        "source": "https://brevitas.com/page/pricing"
+      },
+      {
+        "q": "How much do Brevitas paid plans cost?",
+        "a": "Professional is $45 per month and Premium is $70 per month with annual billing. Billed monthly they are $55 and $85.",
+        "source": "https://brevitas.com/page/pricing"
+      },
+      {
+        "q": "What do you get by paying for Brevitas?",
+        "a": "Paid plans add top placement in search, unlimited landing pages, higher email limits and featured listings: 1 on Professional and 5 on Premium.",
+        "source": "https://brevitas.com/page/pricing"
+      },
+      {
+        "q": "Can I send listings to Brevitas from another platform?",
+        "a": "Brevitas lists syndication partners including Buildout, SharpLaunch and RealNex, along with several MLSs. You request the connection through its team.",
+        "source": "https://brevitas.com/page/syndications-partners"
+      },
+      {
+        "q": "Can I cancel a Brevitas membership?",
+        "a": "Yes, at any time from the Billing section of your account.",
+        "source": "https://intercom.help/brevitas/en/articles/3380704-how-to-cancel-my-membership-or-close-my-account"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true
   },
   {
     "title": "BrokerAssist",
@@ -15098,35 +15132,40 @@
       "free_tier": false,
       "plans": [
         {
-          "name": "Land id.",
-          "price": "$7/user/month billed annually",
-          "period": "annual",
+          "name": "Land id",
+          "price": "$7/user/month billed annually ($15 billed monthly)",
           "features": [
             "Parcel and owner info from all 50 states",
             "40+ data layers and 7 basemaps"
           ]
         },
         {
-          "name": "Land id. Premium",
-          "price": "$12/user/month billed annually",
-          "period": "annual",
+          "name": "Premium",
+          "price": "$12/user/month billed annually ($20 billed monthly)",
           "features": [
             "Parcel AI Insights and property mapping",
             "3 maps"
           ]
         },
         {
-          "name": "Land id. Pro",
-          "price": "$33.33/user/month (3 branded maps or tours) or $66.67 (unlimited), billed annually",
-          "period": "annual",
+          "name": "Pro, 3 maps or tours",
+          "price": "$33.33/user/month billed annually ($49.99 billed monthly)",
           "features": [
-            "Branded maps and tours"
+            "Branded maps and tours",
+            "Comparable sales and soil reports",
+            "Owner contact information"
+          ]
+        },
+        {
+          "name": "Pro, unlimited maps or tours",
+          "price": "$66.67/user/month billed annually ($79.99 billed monthly)",
+          "features": [
+            "Everything in Pro, without the map limit"
           ]
         },
         {
           "name": "Organizations",
           "price": "Contact sales",
-          "period": "",
           "features": [
             "Seat-based annual plans with centralized billing and SSO"
           ]
@@ -15156,8 +15195,8 @@
     ],
     "cons": [
       "Best suited for rural and land work, less for urban commercial",
-      "Listed prices are per user and billed annually",
-      "Branded tours and unlimited maps require the Pro plan"
+      "Paying monthly costs more: $15 instead of $7 on the lowest plan",
+      "Branded maps, comparable sales reports and owner contacts require the Pro plan"
     ],
     "integrations": [
       "Matterport",
@@ -15174,20 +15213,22 @@
       "Data & Analytics"
     ],
     "deployment": [
-      "Cloud"
+      "Cloud",
+      "Mobile"
     ],
     "rating": null,
     "review_count": 0,
     "seo": {
-      "title": "LandID Review 2026: Pricing, Features & Alternatives | CRE Software",
-      "description": "Comprehensive review of LandID. Owner info; parcel boundaries. Basic research. Compare pricing, features, pros & cons.",
+      "title": "Land id pricing: from $7 per user a month, 7-day trial",
+      "description": "Land id, formerly MapRight, shows parcel lines and owners in all 50 states. Plans start at $7 per user a month billed annually, or $15 billed monthly.",
       "keywords": [
         "LandID review",
         "LandID pricing",
         "CRE software"
-      ]
+      ],
+      "custom": true
     },
-    "last_updated": "2026-11-02",
+    "last_updated": "2026-12-22",
     "is_verified": false,
     "is_featured": false,
     "domain": "id.land",
@@ -15214,10 +15255,39 @@
       "Document creation and export capabilities",
       "Direct marketing mailing list generation"
     ],
-    "pricing_info": "Multiple tiers available including free maps and premium subscription plans",
+    "pricing_info": null,
     "enriched": true,
     "primary_category": "data-analytics",
-    "logo_url_source": "https://logo.clearbit.com/id.land"
+    "logo_url_source": "https://logo.clearbit.com/id.land",
+    "answers": [
+      {
+        "q": "How much does Land id cost?",
+        "a": "Billed annually, Land id is $7, Premium is $12, and Pro is $33.33 for three maps or $66.67 for unlimited maps, all per user per month. Billed monthly, the same plans are $15, $20, $49.99 and $79.99.",
+        "source": "https://id.land/pricing"
+      },
+      {
+        "q": "Is Land id free?",
+        "a": "No free plan is listed. There is a 7-day free trial with no card required, and saved maps are no longer accessible after the trial unless you upgrade.",
+        "source": "https://id.land/pricing"
+      },
+      {
+        "q": "Is Land id the same as MapRight?",
+        "a": "Yes. Steve Roberson founded the company as MapRight in 2014 and it is now called Land id. Its main offices are in Bozeman, Montana and Austin, Texas.",
+        "source": "https://id.land/about"
+      },
+      {
+        "q": "Which Land id plan do I need for branded maps or comparable sales reports?",
+        "a": "Pro. Premium lets you create and share 3 maps, but without branding, contact details or embeds. Comparable sales reports, soil reports and owner contact information are also Pro features.",
+        "source": "https://id.land/pricing"
+      },
+      {
+        "q": "Does one Land id subscription cover both the app and the website?",
+        "a": "Yes. Every Land id subscription includes web and mobile use.",
+        "source": "https://id.land/pricing"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true
   },
   {
     "title": "Landglide",
@@ -23070,7 +23140,7 @@
     "url": "https://www.hemlane.com",
     "logo_url": "/img/logos/hemlane.png",
     "headline": "Property management software for remote landlords.",
-    "description": "Hemlane is a property management software platform designed for rental owners, real estate agents, and property managers who want flexibility in how they manage rentals. The platform combines software tools with optional human support services including 24/7 repair coordination, tenant placement, and eviction mediation. Hemlane helps landlords find qualified tenants in under 19 days through 15+ listing sites, automates rent collection with 100% of rent (including late fees) going directly to owners, and provides lease management from signing to renewals. The platform reports 70% time savings for landlords and 93% of eviction cases resolved without going to court.",
+    "description": "Hemlane is a property management software platform designed for rental owners, real estate agents, and property managers who want flexibility in how they manage rentals. The platform combines software tools with optional human support services including 24/7 repair coordination, tenant placement, and eviction mediation. Hemlane advertises rentals on listing sites, automates rent collection with 100% of rent (including late fees) going directly to owners, and provides lease management from signing to renewals. Hemlane says it is a technology company, not a property management firm.",
     "short_description": "Property management software for remote landlords.",
     "target_audience": "Rental property owners seeking to self-manage properties, real estate agents offering additional value to clients through leasing services, property managers looking to streamline operations and grow portfolios, and tenants seeking an easy rental experience.",
     "feature_groups": [
@@ -23153,43 +23223,35 @@
     ],
     "pricing": {
       "model": "Per unit/month",
-      "starting_price": "Free; paid plans from $30/month for one unit",
+      "starting_price": "Free; paid plans from $30/month for one unit, billed annually",
       "billing_options": [],
       "free_trial": true,
       "free_tier": true,
       "plans": [
         {
+          "name": "Starter",
+          "price": "$0",
+          "description": "Rental ads, applications, tenant screening and accounting, with no time limit."
+        },
+        {
           "name": "Basic",
-          "price": "$28/month plus $2/unit",
-          "period": "monthly",
-          "features": [
-            "Rent collection",
-            "Tenant screening",
-            "Lease management",
-            "Expense tracking"
-          ]
+          "price": "$2/unit/month plus $28/month",
+          "description": "Billed annually. Billed monthly: $2.50 per unit plus $34. Adds online rent collection."
         },
         {
           "name": "Essential",
-          "price": "$28/month plus $20/unit",
-          "period": "monthly",
-          "features": [
-            "Everything in Basic",
-            "24/7 repair coordination",
-            "Listing syndication",
-            "Tenant placement"
-          ]
+          "price": "$20/unit/month plus $28/month",
+          "description": "Billed annually. Billed monthly: $24 per unit plus $34."
         },
         {
           "name": "Complete",
-          "price": "$28/month plus $58/unit",
-          "period": "monthly",
-          "features": [
-            "Everything in Essential",
-            "Eviction Shield",
-            "Tenant coordinator",
-            "Full-service management"
-          ]
+          "price": "$58/unit/month plus $28/month",
+          "description": "Billed annually. Billed monthly: $65 per unit plus $34."
+        },
+        {
+          "name": "Business",
+          "price": "Custom",
+          "description": "For 50 or more units."
         }
       ]
     },
@@ -23211,13 +23273,13 @@
     "pros": [
       "100% of rent goes to landlord with no hidden deductions",
       "24/7 repair coordination available as add-on for hands-off management",
-      "70% time savings compared to manual property management",
-      "Eviction Shield resolves 93% of cases without court",
-      "Manages properties remotely, landlords report managing from 8,434 miles away"
+      "Free Starter plan with no time limit",
+      "Hemlane says its Eviction Shield add-on settles 95% of cases without court",
+      "Built for landlords who live far from their rentals"
     ],
     "cons": [
       "Higher-tier plans needed for core features like repair coordination",
-      "Complete plan at $68/unit approaches traditional property management costs",
+      "Complete costs $58 to $65 per unit a month, plus a platform fee",
       "Smaller platform compared to major competitors"
     ],
     "integrations": [
@@ -23232,7 +23294,7 @@
       "founded": 2015,
       "headquarters": "San Francisco, CA",
       "employees": "20-50",
-      "funding": "$6M+"
+      "funding": "$2.5M seed (2019) and $9M (2022)"
     },
     "categories": [
       "Property Management"
@@ -23243,15 +23305,16 @@
     "rating": null,
     "review_count": 0,
     "seo": {
-      "title": "Hemlane Review 2026: Pricing, Features & Alternatives | CRE Software",
-      "description": "Comprehensive review of Hemlane. Property management software for remote landlords. Compare pricing, features, pros & cons.",
+      "title": "Hemlane Pricing: Free Plan, Paid From $30 a Month",
+      "description": "Hemlane has a free Starter plan. Basic costs $28 a month plus $2 per unit, billed yearly, so $30 for one unit, and adds online rent collection.",
       "keywords": [
         "Hemlane review",
         "Hemlane pricing",
         "CRE software"
-      ]
+      ],
+      "custom": true
     },
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-22",
     "is_verified": false,
     "is_featured": false,
     "domain": "hemlane.com",
@@ -23259,7 +23322,10 @@
     "is_free": false,
     "tagline": "Property management software for remote landlords.",
     "property_types": [
-      "Commercial"
+      "Single-Family",
+      "Multifamily",
+      "Student Housing",
+      "Affordable Housing"
     ],
     "features": [
       "Qualified tenant placement in under 19 days",
@@ -23278,11 +23344,40 @@
       "Tenant coordinator support when needed",
       "Remote property management capabilities"
     ],
-    "pricing_info": "Transparent pricing model where 100% of rent goes to the property owner with no surprise deductions or hidden cuts. Service fees likely structured around tenant placement and ongoing management services rather than percentage-based cuts of rental income. Contact for specific pricing details.",
+    "pricing_info": null,
     "enriched": true,
     "enrichedAt": "2026-02-17T23:30:55.520359Z",
     "primary_category": "property-management",
-    "logo_url_source": "https://logo.clearbit.com/hemlane.com"
+    "logo_url_source": "https://logo.clearbit.com/hemlane.com",
+    "answers": [
+      {
+        "q": "How much does Hemlane cost?",
+        "a": "Billed monthly, Basic is $2.50, Essential is $24 and Complete is $65 per unit, plus a $34 monthly platform fee. Hemlane's example is $274 per month for 10 units on Essential. Annual billing is lower.",
+        "source": "https://www.hemlane.com/pricing/"
+      },
+      {
+        "q": "Is Hemlane free?",
+        "a": "The Starter plan is free with no time limit and no credit card. It covers rental ads, applications, tenant screening and accounting. Online rent collection starts on the paid Basic plan.",
+        "source": "https://www.hemlane.com/free-landlord-software/"
+      },
+      {
+        "q": "Does Hemlane have a free trial?",
+        "a": "Yes. Paid plans have a 14-day free trial with no credit card needed. If you do not subscribe, the account moves to a limited free account.",
+        "source": "https://www.hemlane.com/pricing/"
+      },
+      {
+        "q": "Is Hemlane a property management company?",
+        "a": "No. Hemlane says it is a technology company and not a property management firm. It sells software, plus services such as repair coordination and tenant placement that you can add.",
+        "source": "https://www.hemlane.com/pricing/"
+      },
+      {
+        "q": "What fees does Hemlane charge on rent payments and screening?",
+        "a": "Bank (ACH) payments have no fee and card payments cost 3%. Tenant screening is $40, paid by the tenant.",
+        "source": "https://www.hemlane.com/pricing/"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true
   },
   {
     "title": "Stessa",
@@ -24250,7 +24345,7 @@
     "url": "https://www.clearcapital.com",
     "logo_url": "/img/logos/clear-capital.png",
     "headline": "Real estate valuation and appraisal technology for professionals.",
-    "description": "Clear Capital is a real estate valuation technology and services company for mortgage origination, home equity, servicing, capital markets, GSEs, insurance and proptech. Its analytics include ClearAVM, a rental AVM, a Property Analytics API and the ClearProp interactive valuation tool, and its PropertyNova data line covers tax assessment, recorder deed and mortgage data plus the Home Data Index of market trends. Services span traditional, hybrid and desktop appraisals, broker price opinions, residential and commercial evaluations, property condition and post-disaster inspections, and an automated property condition report from aerial imagery. Appraisal review tools include Collateral Desktop Analysis and AURA, and the CubiCasa app produces automated floor plans. Pricing is not published.",
+    "description": "Clear Capital is a real estate valuation technology and services company for mortgage origination, home equity, servicing, capital markets, GSEs, insurance and proptech. Its analytics include ClearAVM, a rental AVM, a Property Analytics API and the ClearProp interactive valuation tool, and its PropertyNova data line covers tax assessment, recorder deed and mortgage data plus the Home Data Index of market trends. Services span traditional, hybrid and desktop appraisals, broker price opinions, residential and commercial evaluations, property condition and post-disaster inspections, and an automated property condition report from aerial imagery. Appraisal review tools include Collateral Desktop Analysis and AURA, and the CubiCasa app produces automated floor plans. It acquired Restb.ai, a property photo analysis company, in 2026. Pricing is not published.",
     "short_description": "Valuation, appraisal and property data for lenders, servicers and insurers: AVMs, appraisals, BPOs, evaluations and public-record data.",
     "target_audience": {
       "roles": [
@@ -24351,9 +24446,9 @@
       "Valuation accuracy can vary by market and property type"
     ],
     "integrations": [
-      "Various LOS systems",
-      "Fannie Mae",
-      "Freddie Mac"
+      "Encompass Partner Connect",
+      "Exchange Service Network",
+      "MeridianLink Mortgage"
     ],
     "company": {
       "name": "Clear Capital",
@@ -24372,15 +24467,16 @@
     "rating": null,
     "review_count": 0,
     "seo": {
-      "title": "Clear Capital Review 2026: Pricing, Features & Alternatives | CRE Software",
-      "description": "Comprehensive review of Clear Capital. Real estate valuation and appraisal technology for professionals. Compare pricing, features, pros & cons.",
+      "title": "Clear Capital: ClearAVM, Appraisals, BPOs and Evaluations",
+      "description": "Clear Capital sells ClearAVM, appraisals, broker price opinions and evaluations to lenders and investors. ClearAVM covers 120M+ properties. No list prices.",
       "keywords": [
         "Clear Capital review",
         "Clear Capital pricing",
         "CRE software"
-      ]
+      ],
+      "custom": true
     },
-    "last_updated": "2026-11-02",
+    "last_updated": "2026-12-22",
     "is_verified": false,
     "is_featured": false,
     "domain": "clearcapital.com",
@@ -24388,13 +24484,43 @@
     "is_free": false,
     "tagline": "Real estate valuation and appraisal technology for professionals.",
     "property_types": [
+      "Residential",
+      "Single-Family Rentals",
       "Commercial"
     ],
-    "enrichment_failed": true,
     "failure_reason": "403 Forbidden - Website blocks automated requests",
     "enrichedAt": "2026-02-17T23:32:48.642532Z",
     "primary_category": "investment-valuation",
-    "logo_url_source": "https://logo.clearbit.com/clearcapital.com"
+    "logo_url_source": "https://logo.clearbit.com/clearcapital.com",
+    "answers": [
+      {
+        "q": "Which Clear Capital products are used for property valuation?",
+        "a": "For automated values: ClearAVM, Rental AVM and ClearProp. For valuations by people: traditional, hybrid, desktop and flex appraisals, broker price opinions, and residential and commercial evaluations.",
+        "source": "https://www.clearcapital.com/products/"
+      },
+      {
+        "q": "What is ClearAVM?",
+        "a": "ClearAVM is Clear Capital's automated valuation model. It covers more than 120 million properties, and each result includes a Confidence Score. You can set a score threshold and not pay for results below it.",
+        "source": "https://www.clearcapital.com/products/clearavm/"
+      },
+      {
+        "q": "Does Clear Capital value commercial property?",
+        "a": "Yes. It offers commercial broker price opinions and a commercial evaluation, which it describes as a lower-cost alternative to an appraisal for commercial properties and loans under $500,000.",
+        "source": "https://www.clearcapital.com/products/commercial-evaluation/"
+      },
+      {
+        "q": "What does Clear Capital use to review an appraisal?",
+        "a": "Its products list Collateral Desktop Analysis (CDA), a review of the origination appraisal; AURA, an appraisal risk analyzer; and Value Reconciliation, which reviews multiple valuations.",
+        "source": "https://www.clearcapital.com/products/"
+      },
+      {
+        "q": "How much does Clear Capital cost?",
+        "a": "Clear Capital does not list prices on its product pages. It directs buyers to its sales team or to an online order, where CDA buyers choose a turn time and price.",
+        "source": "https://www.clearcapital.com/products/collateral-desktop-analysis-cda/"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true
   },
   {
     "title": "Cozy",
@@ -25916,7 +26042,7 @@
         {
           "name": "Starter",
           "price": "$1,250/mo ($15,000 billed annually)",
-          "description": "Up to 5 seats; adds watchlists, portfolio uploads and distress alerts."
+          "description": "Up to 5 seats; adds shared lists, watchlists, portfolio uploads, distress alerts, and borrower and ownership data."
         },
         {
           "name": "Professional",
@@ -25929,9 +26055,9 @@
           "description": "Unlimited seats, MCP server, bulk feeds (Snowflake, Databricks, SFTP)."
         },
         {
-          "name": "DCF Valuation add-on",
+          "name": "DCF Valuation Software",
           "price": "$200/mo per seat",
-          "description": "Web-based valuation models with CRED iQ data."
+          "description": "Web-based valuation models with CRED iQ data, on its own or added to any plan."
         }
       ]
     },
@@ -25973,18 +26099,19 @@
     "rating": null,
     "review_count": 0,
     "seo": {
-      "title": "CRED iQ Review 2026: Pricing, Features & Alternatives | CRE Software",
-      "description": "Comprehensive review of CRED iQ. Commercial real estate intelligence and property data platform. Compare pricing, features, pros & cons.",
+      "title": "CRED iQ Pricing: Plans From $625/mo, Billed Annually",
+      "description": "CRED iQ costs $625 a month for one seat, billed annually at $7,500. Team plans are $1,250 and $3,850 a month. Enterprise pricing is custom.",
       "keywords": [
         "CRED iQ review",
         "CRED iQ pricing",
         "CRE software"
-      ]
+      ],
+      "custom": true
     },
-    "last_updated": "2026-11-02",
+    "last_updated": "2026-12-22",
     "is_verified": false,
     "is_featured": false,
-    "domain": "crediq.com",
+    "domain": "cred-iq.com",
     "pricing_model": "Subscription",
     "is_free": false,
     "tagline": "Commercial real estate intelligence and property data platform.",
@@ -26003,9 +26130,38 @@
         "MCP server",
         "Bulk feeds"
       ],
-      "docs_url": "https://cred-iq.com/pricing",
+      "docs_url": "https://cred-iq.com/#pricing",
       "how": "API from the Professional plan; MCP and feeds on Enterprise"
-    }
+    },
+    "answers": [
+      {
+        "q": "How much does a CRED iQ subscription cost?",
+        "a": "The lowest plan, Solo, is $625 a month for one seat, billed annually at $7,500. Starter is $1,250 a month for up to 5 seats and Professional is $3,850 a month for up to 25, both billed annually.",
+        "source": "https://cred-iq.com/"
+      },
+      {
+        "q": "What pricing plans are available for CRED iQ?",
+        "a": "CRED iQ lists four plans: Solo, Starter, Professional and Enterprise. It also sells DCF valuation software at $200 a month per seat, alone or added to any plan.",
+        "source": "https://cred-iq.com/"
+      },
+      {
+        "q": "Does CRED iQ provide custom pricing for enterprise clients?",
+        "a": "Yes. Enterprise pricing is custom and quoted by sales. It includes unlimited seats, custom API call volume, the MCP server and bulk data feeds.",
+        "source": "https://cred-iq.com/"
+      },
+      {
+        "q": "Does CRED iQ have a free trial?",
+        "a": "It offers trial access: a view-only demo account with one seat. It requires a business email and is limited to qualified leads.",
+        "source": "https://cred-iq.com/"
+      },
+      {
+        "q": "Which CRED iQ plan includes API access?",
+        "a": "API access starts on the Professional plan. The MCP server for Claude, ChatGPT and Cursor is part of Enterprise.",
+        "source": "https://cred-iq.com/"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true
   },
   {
     "title": "CoFoundersLab",
@@ -38938,17 +39094,39 @@
       }
     ],
     "pricing": {
-      "model": "Subscription",
+      "model": "Quote-based",
       "free_trial": false,
-      "free_tier": false
+      "free_tier": false,
+      "plans": [
+        {
+          "name": "Standard Living",
+          "price": "By quote",
+          "description": "Resident portal, mobile app, announcements, online payments, maintenance requests, file library and surveys. Most other tools cost extra."
+        },
+        {
+          "name": "Modern Living",
+          "price": "By quote",
+          "description": "Adds amenity booking, package management, task tracking, violation tracking and visitor parking."
+        },
+        {
+          "name": "Premium Living",
+          "price": "By quote",
+          "description": "Adds security tools, rental management, voice and text messages, discussion forum and a public website."
+        },
+        {
+          "name": "Add-ons on every plan",
+          "price": "By quote",
+          "description": "Accounting, e-voting, proxy voting, virtual meetings and Capstan AI are marked as an additional cost."
+        }
+      ]
     },
     "pros": [
-      "Broad functional coverage from accounting through governance and e-voting in one system",
+      "Covers accounting, governance, e-voting and resident services in one system",
       "Serves both self-managed communities and multi-property management portfolios",
       "Strong resident self-service reduces manager workload"
     ],
     "cons": [
-      "Pricing is not published; demos and sales contact required",
+      "Prices are by quote, and e-voting and accounting cost extra on every plan",
       "No free trial advertised",
       "Built for community associations, not commercial or rental portfolio management"
     ],
@@ -38957,7 +39135,8 @@
       "Mobile"
     ],
     "company": {
-      "name": "Condo Control"
+      "name": "Condo Control",
+      "founded": 2008
     },
     "domain": "condocontrol.com",
     "is_verified": false,
@@ -38971,9 +39150,43 @@
       "Residential"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-22",
     "status": "active",
-    "enriched": true
+    "enriched": true,
+    "answers": [
+      {
+        "q": "Does Condo Control handle e-voting?",
+        "a": "Yes. Owners can vote online before an annual or special meeting, and managers can schedule votes, send reminders and track quorum in real time. The pricing page marks e-voting as an additional cost on all three plans.",
+        "source": "https://www.condocontrol.com/record-keeping/e-voting/"
+      },
+      {
+        "q": "Can Condo Control send announcements to residents?",
+        "a": "Yes. Managers can send announcements by email, text, voice and digital bulletin board, to everyone or to specific groups, and can schedule them and track delivery.",
+        "source": "https://www.condocontrol.com/communication/announcements/"
+      },
+      {
+        "q": "Which Condo Control plan includes announcements and text messages?",
+        "a": "Announcements are included in all three plans. Voice and text is an additional cost on Standard Living, not included in Modern Living and included in Premium Living.",
+        "source": "https://www.condocontrol.com/pricing/"
+      },
+      {
+        "q": "How much does Condo Control cost?",
+        "a": "Condo Control does not publish prices. Its pricing page asks for your number of units and whether you are self-managed or a management company, then offers a custom quote.",
+        "source": "https://www.condocontrol.com/pricing/"
+      },
+      {
+        "q": "Does Condo Control support proxy or weighted voting?",
+        "a": "Yes. Owners can complete proxy forms online, and votes can count by unit, by ownership percentage or by number of shares. Proxy voting is an additional cost on every plan.",
+        "source": "https://www.condocontrol.com/record-keeping/proxy-voting/"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true,
+    "seo": {
+      "custom": true,
+      "title": "Condo Control: E-Voting, Announcements and Pricing",
+      "description": "Condo Control handles e-voting and resident announcements by email, text and voice. E-voting costs extra on every plan, and prices are by quote only."
+    }
   },
   {
     "title": "Corefact",
@@ -38993,7 +39206,8 @@
       "roles": [
         "Real Estate Agents",
         "Brokers",
-        "Teams"
+        "Teams",
+        "Mortgage Professionals"
       ],
       "company_sizes": [
         "Small",
@@ -39049,9 +39263,32 @@
       }
     ],
     "pricing": {
-      "model": "Pay-as-you-go orders plus optional campaign subscriptions",
+      "model": "Pay per order",
+      "starting_price": "$1.05 per mailed postcard",
       "free_trial": false,
-      "free_tier": false
+      "free_tier": false,
+      "plans": [
+        {
+          "name": "Jumbo postcards, mailed",
+          "price": "$1.05 per postcard",
+          "description": "For 25 to 124 pieces by Marketing Mail, postage included. Falls to $0.65 at 25,000 or more."
+        },
+        {
+          "name": "Jumbo postcards, First Class",
+          "price": "$1.18 per postcard",
+          "description": "Falls to $0.78 at the highest volume, postage included."
+        },
+        {
+          "name": "EDDM postcards",
+          "price": "$0.76 per postcard",
+          "description": "Every Door Direct Mail. Falls to $0.53 at the highest volume."
+        },
+        {
+          "name": "Corefact Elite",
+          "price": "$499 one-time",
+          "description": "Design fee covering 12 postcards, plus postcards each month at the website prices."
+        }
+      ]
     },
     "pros": [
       "QR codes and unique URLs make print farming campaigns measurable",
@@ -39059,7 +39296,7 @@
       "Automated Elite campaigns keep farming consistent without manual effort"
     ],
     "cons": [
-      "Per-piece print pricing is not displayed on the homepage",
+      "Orders under 125 postcards add a $9.99 handling fee",
       "Built for residential agent farming rather than commercial marketing",
       "Ongoing value requires continued mailing spend, not just software"
     ],
@@ -39072,15 +39309,49 @@
     "domain": "corefact.com",
     "is_verified": false,
     "is_featured": false,
-    "pricing_model": "Subscription or pay-per-use",
+    "pricing_model": "Pay per order",
     "is_free": false,
     "property_types": [
       "Residential"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-22",
     "status": "active",
-    "enriched": true
+    "enriched": true,
+    "answers": [
+      {
+        "q": "What is Corefact?",
+        "a": "Corefact is a marketing services company for the real estate and mortgage industries. Agents use it to design, print and mail postcards, flyers, brochures and signs, with QR codes that track who responds.",
+        "source": "https://www.corefact.com/about"
+      },
+      {
+        "q": "How much does Corefact cost per postcard?",
+        "a": "A Jumbo postcard sent by Marketing Mail costs $1.05 each for 25 to 124 pieces and $1.01 each for 125 to 499. The rate drops to $0.65 at 25,000 or more. Orders under 125 postcards add a $9.99 handling fee.",
+        "source": "https://www.corefact.com/pricing"
+      },
+      {
+        "q": "Is postage included in Corefact prices?",
+        "a": "Yes for mailed orders. Corefact's example is 200 Jumbo postcards for an estimated $202 before tax, with printing and postage included, or $216 if you also buy 200 nearby addresses.",
+        "source": "https://www.corefact.com/academy/articles/howmuchdoescorefactcost-"
+      },
+      {
+        "q": "Do you need a subscription to use Corefact?",
+        "a": "No. An account is free to create and you pay only when you order.",
+        "source": "https://www.corefact.com/pricing"
+      },
+      {
+        "q": "How much does Corefact Elite cost?",
+        "a": "Elite has a one-time $499 design fee that covers 12 postcards. You then pay for the postcards each month at the same prices as the website.",
+        "source": "https://www.corefact.com/academy/articles/elitepricingfaqs"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true,
+    "seo": {
+      "custom": true,
+      "title": "Corefact Pricing: Jumbo Postcards $0.65 to $1.05 Mailed",
+      "description": "Corefact prints and mails real estate postcards. Jumbo cards cost $1.05 each at 25 pieces, $0.65 at 25,000+, postage included. No subscription."
+    }
   },
   {
     "title": "CREBuilder",
@@ -39088,7 +39359,7 @@
     "url": "https://www.crebuilder.com",
     "logo_url": "/img/logos/crebuilder.png",
     "headline": "Create offering memorandums and market CRE listings from one property record.",
-    "description": "CREBuilder is software for creating commercial real estate marketing materials and managing the sales and leasing process from a single property record. Users build offering memorandums from property data - with auto-populated tax data, maps, demographics, rent rolls, pro formas, and cap rate analysis - then generate sales teasers, leasing packages, flyers, and broker opinions of value from the same information. Distribution tools include email blasts, Instagram and Facebook posts, PDF export, and branded property websites on custom listing subdomains. A built-in CRM captures contacts, tracks activity, and manages deal pipelines, while NDA-gated deal rooms with access tiers and e-signing handle confidential sharing. It is aimed at CRE brokers and their teams, from independent shops to agents at national firms.",
+    "description": "CREBuilder is software for creating commercial real estate marketing materials and managing the sales and leasing process from a single property record. Users build offering memorandums from property data - with auto-populated tax data, maps, demographics, rent rolls, pro formas, and cap rate analysis - then generate sales teasers, leasing packages, flyers, and broker opinions of value from the same information. Auto-Build turns an uploaded rent roll, T-12 or earlier OM into an editable draft. Distribution tools include email blasts, Instagram and Facebook posts, PDF export, and branded property websites on custom listing subdomains. A built-in CRM captures contacts, tracks activity, and manages deal pipelines, while NDA-gated deal rooms with access tiers and e-signing handle confidential sharing. It is aimed at CRE brokers and their teams, from independent shops to agents at national firms.",
     "short_description": "Build OMs, teasers, flyers, and listing sites from one property record, with built-in CRM and NDA deal rooms.",
     "tagline": "Build from a property, not a blank page.",
     "categories": [
@@ -39173,7 +39444,7 @@
         {
           "name": "Starter",
           "price": "$0",
-          "description": "3 documents, basic templates, online viewing only."
+          "description": "3 documents with online viewing only, 2 Auto-Build drafts a month, and a CRM for 100 contacts."
         },
         {
           "name": "Pro",
@@ -39198,7 +39469,7 @@
       "Includes CRM, pipelines, and NDA deal rooms alongside document creation"
     ],
     "cons": [
-      "Newer entrant with a shorter track record than incumbent OM tools",
+      "PDF export, share links and property websites need the paid Pro plan",
       "Free tier is limited to 3 documents with online-only viewing",
       "CRM is listing-marketing oriented rather than a full brokerage database"
     ],
@@ -39206,7 +39477,9 @@
       "Cloud"
     ],
     "company": {
-      "name": "CREBuilder"
+      "name": "CREBuilder",
+      "founded": 2016,
+      "headquarters": "Phoenix, AZ"
     },
     "domain": "crebuilder.com",
     "is_verified": false,
@@ -39221,9 +39494,43 @@
       "Industrial"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-22",
     "status": "active",
-    "enriched": true
+    "enriched": true,
+    "answers": [
+      {
+        "q": "How much does CREBuilder cost?",
+        "a": "Pro is $89 per month, or $69 per month billed once a year at $828. Both include one user. Additional broker seats are $49 per month on Monthly or $38 on Annual.",
+        "source": "https://www.crebuilder.com/plans-pricing"
+      },
+      {
+        "q": "Is CREBuilder free?",
+        "a": "The Starter plan is $0, needs no credit card and has no time limit. It covers 3 documents in total with online preview only. PDF export, share links and property websites need Pro.",
+        "source": "https://www.crebuilder.com/plans-pricing"
+      },
+      {
+        "q": "What is CREBuilder used for?",
+        "a": "Brokers use it to make offering memorandums, broker opinions of value, sales teasers, flyers and leasing packages. Pro also covers property websites, email blasts, a CRM and NDA-gated deal rooms.",
+        "source": "https://www.crebuilder.com/plans-pricing"
+      },
+      {
+        "q": "Can CREBuilder make an OM from a rent roll and T-12?",
+        "a": "Yes. Auto-Build turns uploaded files into an editable draft. Starter includes 2 drafts a month and Pro includes 30.",
+        "source": "https://www.crebuilder.com/plans-pricing"
+      },
+      {
+        "q": "Who is behind CREBuilder?",
+        "a": "CREBuilder says it was founded in 2016 by a commercial real estate professional and relaunched in 2022. It describes itself as a bootstrapped, broker-led team based in Phoenix, Arizona.",
+        "source": "https://www.crebuilder.com/about"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true,
+    "seo": {
+      "custom": true,
+      "title": "CREBuilder pricing: free plan, Pro from $69 a month",
+      "description": "CREBuilder makes offering memorandums and CRE marketing. The free plan covers 3 documents. Pro is $89 a month, or $69 a month billed annually."
+    }
   },
   {
     "title": "CREOP",
@@ -39312,7 +39619,7 @@
     ],
     "pricing": {
       "model": "Subscription",
-      "starting_price": "$72/user/month (billed yearly)",
+      "starting_price": "$72/month (billed yearly at $864)",
       "free_trial": false,
       "free_tier": false,
       "plans": [
@@ -39328,8 +39635,8 @@
         },
         {
           "name": "Team",
-          "price": "$57-$72/user/month",
-          "description": "Per-user rate scales down with team size."
+          "price": "$57.08 to $72/user/month",
+          "description": "Billed yearly per user: $864 for 2 users, down to $685 for 20 or more."
         }
       ]
     },
@@ -39341,7 +39648,7 @@
     "cons": [
       "Focused on marketing collateral - not a full CRM or transaction management system",
       "Template-driven output may limit heavily customized design work",
-      "No published free trial"
+      "Free trial only for teams considering the Team plan, and no refunds"
     ],
     "deployment": [
       "Cloud"
@@ -39362,9 +39669,43 @@
       "Industrial"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-22",
     "status": "active",
-    "enriched": true
+    "enriched": true,
+    "answers": [
+      {
+        "q": "What is CREOP?",
+        "a": "CREOP is web software for commercial real estate brokers. You enter property data and images, and it produces branded offering memorandums, BOVs, flyers, property websites and deal rooms.",
+        "source": "https://creop.com/"
+      },
+      {
+        "q": "How much does CREOP cost?",
+        "a": "The monthly plan is $89 a month, with the first 3 months billed together as $267. The yearly plan is $864, which works out to $72 a month.",
+        "source": "https://creop.com/pricing/"
+      },
+      {
+        "q": "How much is CREOP for a team?",
+        "a": "Team pricing is per user, billed yearly: $864 each for 2 users, $795 for 3 or 4, $755 for 5 to 9, $715 for 10 to 19 and $685 for 20 or more.",
+        "source": "https://creop.com/pricing/"
+      },
+      {
+        "q": "Does CREOP have a free trial?",
+        "a": "Only for teams considering the Team plan, according to its pricing page. Everyone else can book a free live demo. CREOP does not give refunds.",
+        "source": "https://creop.com/pricing/"
+      },
+      {
+        "q": "Are there extra costs with CREOP?",
+        "a": "Demographics are included. Custom maps, site plans, floor plans and stacking plans made by CREOP cost $100 to $200, or you can upload your own. Flipbooks are $29 on the monthly plan and free on the yearly plan.",
+        "source": "https://creop.com/pricing/"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true,
+    "seo": {
+      "custom": true,
+      "title": "CREOP Pricing: $89 Monthly or $72/mo Billed Yearly",
+      "description": "CREOP makes offering memorandums, BOVs and flyers for CRE brokers. It costs $89 a month, or $864 a year. Team prices fall as you add users."
+    }
   },
   {
     "title": "Curb Hero",
@@ -42178,7 +42519,7 @@
     "url": "https://hospitable.com",
     "logo_url": "/img/logos/hospitable.png",
     "headline": "Automation-first short-term rental platform with AI messaging and channel sync.",
-    "description": "Hospitable is a cloud-based property management system that positions itself as an operating system for short-term rental professionals, from solo hosts to portfolios of 1,000+ properties. It syncs calendars and listings across Airbnb, Vrbo, Booking.com, Agoda, Google Vacation Rentals, and direct bookings, with AI-powered guest messaging and auto-replies across channels. Operational tools include dynamic pricing, task management with role-based auto-delegation, automated owner statements and payouts, and portfolio analytics with an AI copilot for natural-language questions. Direct booking sites come with damage coverage and chargeback protection. A free Essentials plan covers basic messaging and channel syncing, and paid tiers add AI messaging, dynamic pricing, direct booking sites, and owner portals.",
+    "description": "Hospitable is a cloud-based property management system that positions itself as an operating system for short-term rental professionals, from solo hosts to portfolios of 1,000+ properties. It syncs calendars and listings across Airbnb, Vrbo, Booking.com, Agoda, Google Vacation Rentals, and direct bookings, with AI-powered guest messaging and auto-replies across channels. Operational tools include dynamic pricing, task management with role-based auto-delegation, automated owner statements and payouts, and portfolio analytics with an AI copilot for natural-language questions. Direct booking sites start on the Professional plan, and damage and chargeback protection apply to the Premium direct booking option. A free Essentials plan covers basic messaging and channel syncing, and paid tiers add AI messaging, dynamic pricing, direct booking sites, and owner portals.",
     "short_description": "Short-term rental PMS with AI guest messaging, multi-channel calendar sync, dynamic pricing, and owner payouts.",
     "tagline": "The operating system for serious short-term rental professionals.",
     "categories": [
@@ -42258,19 +42599,46 @@
       }
     ],
     "pricing": {
-      "model": "Subscription (free Essentials tier plus paid Host, Professional, and Mogul tiers)",
+      "model": "Freemium",
+      "starting_price": "$29/month (Host, 1 property included)",
       "free_trial": true,
-      "free_tier": true
+      "free_tier": true,
+      "plans": [
+        {
+          "name": "Essentials",
+          "price": "Free",
+          "description": "Unlimited properties. Calendar sync, unified inbox and scheduled messages. Dynamic Pricing is $15 per property a month after a free trial."
+        },
+        {
+          "name": "Host",
+          "price": "$29/month",
+          "description": "1 property included, $10 for an extra one, 2 properties maximum. Adds automated guest messaging and Dynamic Pricing."
+        },
+        {
+          "name": "Professional",
+          "price": "$59/month",
+          "description": "2 properties included, $15 for each extra. Adds a direct booking website and smart lock and thermostat automations."
+        },
+        {
+          "name": "Mogul",
+          "price": "$99/month",
+          "description": "3 properties included, $30 for each extra. Adds Inbox AI, owner portal and statements, and accounting integration."
+        }
+      ],
+      "billing_options": [
+        "Monthly",
+        "Annual"
+      ]
     },
     "pros": [
       "Free Essentials tier with unified inbox, automated messaging, and channel syncing",
       "Strong automation and AI focus, from guest replies to a portfolio copilot",
-      "Flat-rate pricing with no add-on or revenue fees, plus a 14-day full trial",
+      "Published prices and a 14-day trial with no payment method required",
       "Scales from solo hosts to enterprise portfolios with owner portals and payouts"
     ],
     "cons": [
       "Short-term rental focus only - not built for commercial or long-term leasing",
-      "Specific plan prices require visiting the pricing calculator rather than a simple rate card",
+      "Each extra property adds $10 to $30 a month, and some add-ons and direct bookings carry fees",
       "Advanced needs like owner portals and accounting integration are reserved for top tiers"
     ],
     "deployment": [
@@ -42278,7 +42646,7 @@
       "Mobile"
     ],
     "company": {
-      "name": "Hospitable"
+      "name": "Hospitable, Inc."
     },
     "domain": "hospitable.com",
     "is_verified": false,
@@ -42290,17 +42658,51 @@
       "Residential"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-22",
     "status": "active",
-    "enriched": true
+    "enriched": true,
+    "answers": [
+      {
+        "q": "How much does Hospitable cost?",
+        "a": "Essentials is free. Host is $29 a month with 1 property included, Professional is $59 with 2, and Mogul is $99 with 3. Extra properties cost $10, $15 and $30 each a month, and prices exclude tax.",
+        "source": "https://help.hospitable.com/en/articles/4596748-hospitable-pricing-subscription-costs"
+      },
+      {
+        "q": "Is Hospitable really free?",
+        "a": "The Essentials plan has no monthly fee and no per-property charge, and Hospitable says it is not a trial. Some extras cost money, such as Dynamic Pricing at $15 per property a month and a 10% processing fee on upsells.",
+        "source": "https://help.hospitable.com/en/articles/4596748-hospitable-pricing-subscription-costs"
+      },
+      {
+        "q": "Which Hospitable plan do I need?",
+        "a": "Host is limited to 2 properties. A direct booking website and smart lock automations start at Professional, and owner portals and owner statements are only on Mogul.",
+        "source": "https://hospitable.com/pricing"
+      },
+      {
+        "q": "Does Hospitable have a free trial?",
+        "a": "Yes, 14 days with no payment method required. If you do not subscribe, the trial ends on its own.",
+        "source": "https://help.hospitable.com/en/articles/720094-what-to-expect-with-hospitable-s-free-trial"
+      },
+      {
+        "q": "Is annual billing cheaper on Hospitable?",
+        "a": "Yes, it takes 12% off the standard rate, paid upfront for 12 months. The annual plan is non-refundable once 30 days have passed since your trial started.",
+        "source": "https://help.hospitable.com/en/articles/4596748-hospitable-pricing-subscription-costs"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true,
+    "seo": {
+      "custom": true,
+      "title": "Hospitable Pricing: Free Plan, Then $29, $59 or $99",
+      "description": "Hospitable has a free Essentials plan. Host is $29, Professional $59 and Mogul $99 a month, plus a fee per extra property. 14-day trial, no card needed."
+    }
   },
   {
     "title": "Hostaway",
     "slug": "hostaway",
     "url": "https://www.hostaway.com",
     "logo_url": "",
-    "headline": "All-in-one vacation rental software with 100+ booking channel integrations.",
-    "description": "Hostaway is cloud-based vacation rental management software for hosts and professional short-term rental management companies. Its channel manager connects to 100+ OTA platforms including Airbnb, Vrbo, and Booking.com, layered with a PMS, unified guest messaging, automated task management, review management, and pricing and revenue optimization tools. The recently launched AI CoHost assistant automates guest communication. Hostaway is an Airbnb Preferred Partner, Vrbo Elite Partner, and Booking.com Premier Partner; pricing is tailored to listing count through a demo process rather than published tiers.",
+    "headline": "All-in-one vacation rental software with direct Airbnb, Vrbo and Booking.com connections.",
+    "description": "Hostaway is cloud-based vacation rental management software for hosts and professional short-term rental management companies. Its channel manager has direct two-way connections with Airbnb, Vrbo, Booking.com, Expedia and Google, layered with a PMS, unified guest messaging, automated task management, review management, and pricing and revenue optimization tools. AI Replies drafts and sends guest messages, and AI CoHost reviews live business data and recommends next steps. Hostaway is an Airbnb Preferred Partner, Vrbo Elite Partner, and Booking.com Premier Partner; pricing is tailored to listing count through a demo process rather than published tiers.",
     "short_description": "Vacation rental channel manager and PMS with automation, AI CoHost, and 100+ OTA integrations.",
     "tagline": "Grow a short-term rental business without growing the workload.",
     "categories": [
@@ -42372,16 +42774,28 @@
     "pricing": {
       "model": "Quote-based",
       "free_trial": false,
-      "free_tier": false
+      "free_tier": false,
+      "plans": [
+        {
+          "name": "Hostaway subscription",
+          "price": "By quote",
+          "description": "The pricing form asks for 2 to 14, 15 to 49, or 50 or more listings. The basic Booking Website is included."
+        },
+        {
+          "name": "Booking Website Pro add-on",
+          "price": "$49/month",
+          "description": "Plus a 0.5% reservation fee on non-US bookings made through it. In the US, guests are charged a 1.8% fee."
+        }
+      ]
     },
     "pros": [
-      "Very broad OTA coverage with top-tier partner status on Airbnb, Vrbo, and Booking.com",
+      "Direct connections and partner status with Airbnb, Vrbo, and Booking.com",
       "Strong automation and a large integrations marketplace",
-      "Highly rated on review platforms (4.8 stars on Capterra and G2 per its site)"
+      "A basic direct booking website is included with the subscription"
     ],
     "cons": [
-      "No published pricing; quotes depend on listing count",
-      "Aimed at multi-listing operators, so single-listing hosts are pushed to a separate path",
+      "Subscription price is by quote and depends on listing count",
+      "The pricing form starts at 2 listings, and hosts with 1 listing are sent to a waitlist",
       "Short-term rental focus only"
     ],
     "deployment": [
@@ -42400,7 +42814,7 @@
       "Vacation Rental"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-22",
     "status": "active",
     "enriched": true,
     "screenshots": [
@@ -42416,7 +42830,41 @@
         "source_url": "https://www.hostaway.com/features/property-management-system/",
         "captured": "2026-10-04"
       }
-    ]
+    ],
+    "answers": [
+      {
+        "q": "How much does Hostaway cost?",
+        "a": "Hostaway does not publish its subscription price. The pricing page is a form that starts with how many listings you manage: 2 to 14, 15 to 49, or 50 or more.",
+        "source": "https://www.hostaway.com/pricing/"
+      },
+      {
+        "q": "Are there extra fees with Hostaway?",
+        "a": "A basic booking website is included with the subscription. Booking Website Pro is a $49 a month add-on, plus a 0.5% reservation fee on non-US bookings made through it. In the US, Hostaway charges guests a 1.8% fee.",
+        "source": "https://www.hostaway.com/features/direct-booking/"
+      },
+      {
+        "q": "What does the Hostaway PMS include?",
+        "a": "Hostaway lists a multi-calendar, unified inbox, dynamic pricing, direct booking engine and reporting. It also covers owner statements, tasks and user permissions.",
+        "source": "https://www.hostaway.com/features/property-management-system/"
+      },
+      {
+        "q": "Can I use Hostaway with only one listing?",
+        "a": "The pricing form starts at 2 listings. Its link for people with 1 listing goes to a waitlist page for markets or portfolio sizes Hostaway does not currently serve.",
+        "source": "https://www.hostaway.com/thank-you-waitlist/"
+      },
+      {
+        "q": "Which booking sites does Hostaway connect to?",
+        "a": "Hostaway says it has direct two-way connections with Airbnb, Vrbo, Booking.com, Expedia and Google. It reaches regional and niche sites through its integrations marketplace.",
+        "source": "https://www.hostaway.com/features/channel-manager/"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true,
+    "seo": {
+      "custom": true,
+      "title": "Hostaway Pricing: Quote Only, Plus the Fees It Lists",
+      "description": "Hostaway lists no subscription price and quotes by number of listings, starting at 2. The one add-on price it shows is Booking Website Pro at $49 a month."
+    }
   },
   {
     "title": "IDX Broker",
@@ -45309,35 +45757,69 @@
     ],
     "pricing": {
       "model": "Subscription",
-      "starting_price": "$49/month (annual, up to 25 units)",
+      "starting_price": "$49/month (billed yearly, 1 to 25 units)",
       "free_trial": true,
       "free_tier": false,
       "plans": [
         {
-          "name": "0-25 units",
-          "price": "$49/mo annual ($54 monthly)",
-          "description": "Full platform for communities up to 25 units."
+          "name": "1 to 25 units",
+          "price": "$49/mo billed yearly ($54 billed monthly)",
+          "description": "All features for communities of 1 to 25 units."
         },
         {
-          "name": "26-50 units",
-          "price": "$59/mo annual ($65 monthly)",
-          "description": "Full platform for communities of 26-50 units."
+          "name": "26 to 50 units",
+          "price": "$59/mo billed yearly ($65 billed monthly)",
+          "description": "All features for communities of 26 to 50 units."
         },
         {
-          "name": "51-100 units",
-          "price": "$99/mo annual ($109 monthly)",
-          "description": "Full platform for communities of 51-100 units."
+          "name": "51 to 100 units",
+          "price": "$99/mo billed yearly ($109 billed monthly)",
+          "description": "All features for communities of 51 to 100 units."
         },
         {
-          "name": "101-150 units",
-          "price": "$129/mo annual ($142 monthly)",
-          "description": "Full platform for communities of 101-150 units."
+          "name": "101 to 150 units",
+          "price": "$129/mo billed yearly ($142 billed monthly)",
+          "description": "All features for communities of 101 to 150 units."
         },
         {
-          "name": "500+ units",
-          "price": "$0.55/unit/month (min $275/month)",
-          "description": "Per-unit pricing for large communities; management company plans quoted separately."
+          "name": "151 to 200 units",
+          "price": "$169/mo billed yearly ($186 billed monthly)",
+          "description": "All features for communities of 151 to 200 units."
+        },
+        {
+          "name": "201 to 300 units",
+          "price": "$199/mo billed yearly ($219 billed monthly)",
+          "description": "All features for communities of 201 to 300 units."
+        },
+        {
+          "name": "301 to 400 units",
+          "price": "$229/mo billed yearly ($252 billed monthly)",
+          "description": "All features for communities of 301 to 400 units."
+        },
+        {
+          "name": "401 to 500 units",
+          "price": "$249/mo billed yearly ($275 billed monthly)",
+          "description": "All features for communities of 401 to 500 units."
+        },
+        {
+          "name": "Over 500 units",
+          "price": "$0.55/unit/month",
+          "description": "Same rate for monthly or yearly billing."
+        },
+        {
+          "name": "Management companies",
+          "price": "$0.55/unit/month, $275/month minimum",
+          "description": "A separate account for each community, with one login for all of them."
+        },
+        {
+          "name": "Gable AI add-on",
+          "price": "From $24.50/mo billed yearly ($27 billed monthly)",
+          "description": "AI assistant, switched on by default and free for the first 3 months. It can be turned off. $0.27 per unit over 500 units and for management companies."
         }
+      ],
+      "billing_options": [
+        "Monthly",
+        "Annual"
       ]
     },
     "pros": [
@@ -45346,16 +45828,17 @@
       "Built specifically for volunteer-run, self-managed associations"
     ],
     "cons": [
-      "Payment processing, USPS mailings, and bookkeeping services carry separate fees",
+      "Online payments, mailed letters and bookkeeping cost extra",
       "Lighter than enterprise platforms used by large management companies",
-      "Management company pricing is not published"
+      "The Gable AI assistant is on by default and costs from $24.50 a month after 3 free months unless turned off"
     ],
     "deployment": [
       "Cloud",
       "Mobile"
     ],
     "company": {
-      "name": "PayHOA, LLC"
+      "name": "PayHOA, LLC",
+      "founded": 2018
     },
     "domain": "payhoa.com",
     "is_verified": false,
@@ -45368,9 +45851,43 @@
       "Residential"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-22",
     "status": "active",
-    "enriched": true
+    "enriched": true,
+    "answers": [
+      {
+        "q": "How much does PayHOA cost?",
+        "a": "PayHOA has one plan, priced by community size. It runs from $49 a month billed yearly for 1 to 25 units to $249 a month billed yearly for 401 to 500 units, then $0.55 per unit a month above 500 units. Month to month prices run from $54 to $275.",
+        "source": "https://www.payhoa.com/pricing/"
+      },
+      {
+        "q": "What costs extra with PayHOA?",
+        "a": "The Gable AI assistant is on by default, free for 3 months, then from $24.50 a month unless you turn it off. Online payments cost $2.45 per bank transfer or 3.5% plus $0.50 per card payment, and the board can absorb those fees or pass them to homeowners. Mailed letters and bookkeeping are also extra.",
+        "source": "https://www.payhoa.com/pricing/"
+      },
+      {
+        "q": "Does PayHOA have a free trial?",
+        "a": "Yes, 30 days with no credit card required. There are no setup fees or long-term contracts, but prepaid time is not refunded if you cancel.",
+        "source": "https://www.payhoa.com/pricing/"
+      },
+      {
+        "q": "What does PayHOA charge management companies?",
+        "a": "$0.55 per unit a month, with a $275 monthly minimum. Each community gets its own account, and the team uses one login for all of them.",
+        "source": "https://www.payhoa.com/pricing/"
+      },
+      {
+        "q": "Who runs PayHOA?",
+        "a": "Mike Bollinger founded PayHOA in 2018 and is its CEO. The company says it built the product for self-managed HOAs.",
+        "source": "https://www.payhoa.com/about/"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true,
+    "seo": {
+      "custom": true,
+      "title": "PayHOA Pricing: From $49 a Month, Every Size Listed",
+      "description": "PayHOA costs $49 a month billed yearly for up to 25 units and $249 for 401 to 500 units. All features included, with a 30-day free trial and no card."
+    }
   },
   {
     "title": "PayRent",
@@ -48926,7 +49443,7 @@
     "url": "https://www.roomvu.com",
     "logo_url": "/img/logos/roomvu.png",
     "headline": "AI-made localized videos and automated daily social posting for agents.",
-    "description": "Roomvu is an AI content creation and social media management platform that produces personalized, localized videos and auto-posts them daily to an agent's channels, including Facebook, Instagram, LinkedIn, TikTok, and YouTube. It generates AI avatars from a photo and can use the agent's own voice and branding, creates listing and market-update videos tied to the agent's city, and runs weekly email campaigns. The platform also includes a lite CRM with SMS and email plus AI-powered lead follow-up. Published plans run from $89.99/month (Omni-Presence) to $399.99/month (Lead Magnet, which bundles Meta ad spend and managed lead generation), each with a 7-day money-back guarantee.",
+    "description": "Roomvu is an AI content creation and social media management platform that produces personalized, localized videos and auto-posts them daily to an agent's channels, including Facebook, Instagram, LinkedIn, TikTok, and YouTube. It generates AI avatars from a photo and can use the agent's own voice and branding, creates listing and market-update videos tied to the agent's city, and runs weekly email campaigns. The platform also includes a lite CRM with SMS and email plus AI-powered lead follow-up. Published plans run from $89.99/month (Omni-Presence) to $399.99/month (Territory, which gives one agent an exclusive neighborhood page). The first payment is refundable for 7 days.",
     "short_description": "Done-for-you localized video content, AI avatars, and automated daily social posting for real estate agents.",
     "tagline": "Personalized Videos With Your Voice & Brand",
     "categories": [
@@ -48985,27 +49502,28 @@
       }
     ],
     "pricing": {
-      "model": "Subscription",
-      "starting_price": "$89.99/month",
+      "model": "Freemium",
+      "starting_price": "$89.99/month (billed yearly)",
       "free_trial": false,
-      "free_tier": false,
+      "free_tier": true,
       "plans": [
         {
           "name": "Omni-Presence",
-          "price": "$89.99/month",
-          "description": "200 AI credits, daily auto-post videos across major social channels, AI portraits, lite CRM, weekly newsletter."
+          "price": "$89.99/month billed yearly ($114.99 billed monthly)",
+          "description": "The lowest paid plan."
         },
         {
           "name": "Brand Builder",
           "price": "$199.99/month",
-          "description": "1,500 AI credits, more channels, AI twin and talking avatars, voice cloning, multilingual content, AI caller."
+          "description": "The middle plan."
         },
         {
-          "name": "Lead Magnet",
+          "name": "Territory",
           "price": "$399.99/month",
-          "description": "5,000 AI credits, guaranteed 100 leads, $2K/year Meta ad spend included, dedicated ad expert, AI lead receptionist."
+          "description": "5,000 AI credits, one exclusive neighborhood with its own domain, 3 press releases and an AI lead receptionist."
         }
-      ]
+      ],
+      "currency": "unclear"
     },
     "pros": [
       "Hands-off daily content pipeline across all major social channels",
@@ -49013,15 +49531,15 @@
       "Published pricing with a 7-day money-back guarantee"
     ],
     "cons": [
-      "No free tier, and plans are metered by AI credits",
-      "Top-tier lead generation pricing approaches $400/month",
+      "AI tools are metered by credits, and the pricing page does not say what the Free plan includes",
+      "The top plan is $399.99 a month and covers one neighborhood",
       "Built for individual agents and loan officers more than brokerages or commercial teams"
     ],
     "deployment": [
       "Cloud"
     ],
     "company": {
-      "name": "Roomvu"
+      "name": "Roomvu (Roomview Technologies Inc.)"
     },
     "domain": "roomvu.com",
     "is_verified": false,
@@ -49032,9 +49550,43 @@
       "Residential"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-22",
     "status": "active",
-    "enriched": true
+    "enriched": true,
+    "answers": [
+      {
+        "q": "How much does Roomvu cost?",
+        "a": "Omni-Presence is $89.99 per month billed yearly, or $114.99 billed monthly. Brand Builder is $199.99 and Territory is $399.99 per month. Roomvu lists no setup fees.",
+        "source": "https://www.roomvu.com/pricing"
+      },
+      {
+        "q": "Is there a free version of Roomvu?",
+        "a": "Roomvu has a Free plan, and paid accounts move to it when a subscription ends. The pricing page does not say what the Free plan includes.",
+        "source": "https://help.roomvu.com/en/articles/13846528-roomvu-refund-policy-explained"
+      },
+      {
+        "q": "What are Roomvu AI credits?",
+        "a": "Credits pay for the AI tools. A portrait, a post or an AI call uses 20 credits, a talking avatar uses 100 and an immersive tour uses 250. Listing videos, slideshows and the video library use none.",
+        "source": "https://www.roomvu.com/pricing"
+      },
+      {
+        "q": "Can I get a refund from Roomvu?",
+        "a": "The first subscription payment is fully refundable within 7 days. Renewals and later requests are decided case by case, and money already spent on ads is not refunded.",
+        "source": "https://help.roomvu.com/en/articles/13846528-roomvu-refund-policy-explained"
+      },
+      {
+        "q": "How do I cancel Roomvu?",
+        "a": "Open Settings, then Payment & Billing, and choose Cancel / Manage Subscription. You keep access until the end of the billing period.",
+        "source": "https://help.roomvu.com/en/articles/9841338-how-to-cancel-or-manage-your-roomvu-subscription"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true,
+    "seo": {
+      "custom": true,
+      "title": "Roomvu pricing: plans from $89.99 a month",
+      "description": "Roomvu posts local real estate videos for agents. Plans run from $89.99 a month, billed yearly, to $399.99, with a 7-day refund on the first payment."
+    }
   },
   {
     "title": "Second Nature",
@@ -52158,7 +52710,7 @@
     "url": "https://www.gozego.com",
     "logo_url": "/img/logos/zego.png",
     "headline": "Payments, utility billing, and resident engagement for property managers.",
-    "description": "Zego (formerly PayLease) is property management software focused on payments and utilities for management companies and community associations. Zego Pay automates rent and HOA dues collection with flexible payment options, check scanning, payouts, and credit reporting. Zego Utility handles utility billing and expense recovery, including RUBS and submeter methodologies, plus vacant unit cost analysis. A resident engagement app, Zego Mobile Doorman, adds self-service tasks, work orders, and community communications. The company states its platform is used by more than 7,000 management companies across multifamily, single-family, HOA, student, and other residential portfolios.",
+    "description": "Zego, a Global Payments company that was called PayLease until 2020, is property management software focused on payments and utilities for management companies and community associations. Zego Pay automates rent and HOA dues collection with flexible payment options, check scanning, payouts, and credit reporting. Zego Utility handles utility billing and expense recovery, including RUBS and submeter methodologies, plus vacant unit cost analysis, utility accounts payable and bill auditing. A resident engagement app, Zego Mobile Doorman, adds self-service tasks, work orders, and community communications. The company states its platform is used by more than 7,000 management companies across multifamily, single-family, HOA, student, and other residential portfolios.",
     "short_description": "Payments and utility billing platform for property managers and HOAs, with a resident engagement app.",
     "tagline": "Property management software for payments and utilities.",
     "categories": [
@@ -52249,7 +52801,7 @@
       "Mobile"
     ],
     "company": {
-      "name": "Zego (PayLease, LLC)"
+      "name": "PayLease, LLC, doing business as Zego (a Global Payments company)"
     },
     "domain": "gozego.com",
     "is_verified": false,
@@ -52263,9 +52815,43 @@
       "Student Housing"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-22",
     "status": "active",
-    "enriched": true
+    "enriched": true,
+    "answers": [
+      {
+        "q": "Is Zego the same as PayLease?",
+        "a": "Yes. The company started as PayLease in 2003 and rebranded as Zego in 2020. Its legal name is still PayLease, LLC, doing business as Zego.",
+        "source": "https://www.gozego.com/company/"
+      },
+      {
+        "q": "Who owns Zego?",
+        "a": "Zego is a Global Payments company. Its privacy notice names Global Payments as the parent company.",
+        "source": "https://www.gozego.com/company/"
+      },
+      {
+        "q": "Where do residents log in to pay rent or HOA dues with Zego?",
+        "a": "Residents and homeowners use the Zego payment login at payments.gozego.com/login/resident, which is linked from the top of gozego.com. Property managers have a separate login page.",
+        "source": "https://payments.gozego.com/login/resident"
+      },
+      {
+        "q": "How can residents pay through Zego?",
+        "a": "Zego lists ACH, credit card, debit card, PayPal, AutoPay and phone payments. With CashPay, residents can also pay cash at CheckFreePay retail locations.",
+        "source": "https://www.gozego.com/company/zego-product-pricing/"
+      },
+      {
+        "q": "How much does Zego cost for property managers?",
+        "a": "Zego does not list prices. Its pricing page shows the features in each product and asks property managers to request a quote.",
+        "source": "https://www.gozego.com/company/zego-product-pricing/"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true,
+    "seo": {
+      "custom": true,
+      "title": "Zego (formerly PayLease): Owner, Payments and Pricing",
+      "description": "Zego, formerly PayLease, handles rent and HOA payments and utility billing. It is owned by Global Payments and does not list prices."
+    }
   },
   {
     "title": "zInspector",
@@ -53519,10 +54105,10 @@
   {
     "title": "Aurigo Masterworks",
     "slug": "aurigo-masterworks",
-    "url": "https://www.aurigo.com",
+    "url": "https://www.aurigo.com/products/masterworks/",
     "logo_url": "",
     "headline": "AI-native capital program management for government agencies and large owners.",
-    "description": "Aurigo Masterworks is an AI-native capital program management platform for planning, building, and maintaining capital infrastructure programs. It connects teams, data, and workflows across the full lifecycle, with modules for capital planning and portfolio management, federal aid reimbursement, construction project management, estimation and e-bidding, right-of-way acquisition, materials management, real property management, and asset condition management. The Lumina AI platform, an advanced workflow engine, analytics and reporting, document management, and mobile-native apps round out the suite. Masterworks is aimed at federal, state, and local government agencies, metropolitan planning organizations, and large owners running multiyear capital programs that require governance, project controls, and transparency. It is delivered as a cloud platform with enterprise-grade security.",
+    "description": "Aurigo Masterworks is an AI-native capital program management platform for planning, building, and maintaining capital infrastructure programs. It connects teams, data, and workflows across the full lifecycle, with modules for capital planning and portfolio management, federal aid reimbursement, construction project management, estimation and e-bidding, right-of-way acquisition, materials management, real property management, and asset condition management. The Lumina AI platform, an advanced workflow engine, analytics and reporting, document management, and mobile-native apps round out the suite. Masterworks is aimed at federal, state, and local government agencies, including state DOTs and transit agencies, that run multiyear capital programs. A separate product, Masterworks Primus, serves facility owners. It is delivered as a cloud platform with enterprise-grade security.",
     "short_description": "AI-native capital planning and construction management suite for government agencies and infrastructure owners.",
     "tagline": "AI-native capital program management for federal and large government agencies",
     "categories": [
@@ -53599,7 +54185,8 @@
     "pricing": {
       "model": "Quote-based",
       "free_trial": false,
-      "free_tier": false
+      "free_tier": false,
+      "plans": []
     },
     "pros": [
       "Purpose-built for public-sector capital programs, including federal aid workflows",
@@ -53608,7 +54195,7 @@
     ],
     "cons": [
       "Government and infrastructure focus makes it a poor fit for typical private CRE portfolios",
-      "No published pricing; long enterprise procurement cycles",
+      "No published pricing",
       "No free trial or self-serve option"
     ],
     "deployment": [
@@ -53629,9 +54216,43 @@
       "Public Works"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-22",
     "status": "active",
-    "enriched": true
+    "enriched": true,
+    "answers": [
+      {
+        "q": "What capital planning features does Masterworks have for state DOTs?",
+        "a": "Agencies can score and rank projects, assign several funding sources, compare scenarios and build multiyear CIP and STIP programs. It also forecasts multiyear spending with cash-flow and S-curves and keeps an audit trail of planning decisions.",
+        "source": "https://www.aurigo.com/products/masterworks-plan/capital-planning/"
+      },
+      {
+        "q": "What project controls does Masterworks include?",
+        "a": "It covers schedules, contracts, daily field reports, pay estimates, change orders, risk management and closeout. Contract payments can be linked to the funding source for reimbursement and audits.",
+        "source": "https://www.aurigo.com/products/masterworks-build/construction-project-management/"
+      },
+      {
+        "q": "Does Masterworks support real estate acquisition and utility coordination?",
+        "a": "Yes. The Right of Way product tracks parcels, appraisals, negotiations, acquisitions and condemnation. Aurigo says it also coordinates tenant and utility relocations, permits and approvals.",
+        "source": "https://www.aurigo.com/products/masterworks-build/right-of-way/"
+      },
+      {
+        "q": "Does Masterworks handle environmental compliance?",
+        "a": "In part. Aurigo says the Right of Way product automates environmental clearance notifications, connects with environmental compliance systems and simplifies reporting on clearance requirements.",
+        "source": "https://www.aurigo.com/resources/guides/what-is-a-right-of-way-row-management-solution/"
+      },
+      {
+        "q": "Do transit agencies use Masterworks?",
+        "a": "Yes. King County Metro Transit moved 780 projects and 2,300 contracts into Masterworks, according to Aurigo. Its setup covers planning, budgets, risk, schedules and assets across six departments.",
+        "source": "https://www.aurigo.com/resources/case-studies/king-county-metro-transit/"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true,
+    "seo": {
+      "custom": true,
+      "title": "Aurigo Masterworks: Capital Planning for DOTs and Transit",
+      "description": "Aurigo Masterworks covers capital planning, project controls, right of way and utility relocations for DOTs and transit agencies. Aurigo lists no price."
+    }
   },
   {
     "title": "Autodesk Construction Cloud",
@@ -53878,7 +54499,25 @@
     "aliases": [
       "Autodesk Forma"
     ],
-    "status_note": "Autodesk renamed Autodesk Forma to Forma Site Design in March 2026. Autodesk's product and pricing pages blocked our checks in October 2026, so confirm current prices on autodesk.com."
+    "status_note": "Autodesk renamed Autodesk Forma to Forma Site Design in March 2026. Autodesk's product and pricing pages blocked our checks in October 2026, so confirm current prices on autodesk.com.",
+    "answers": [
+      {
+        "q": "Which Autodesk Forma product is which?",
+        "a": "Forma Site Design is the early site planning tool once called Autodesk Forma. Autodesk Construction Cloud became Autodesk Forma on March 24, 2026, so Autodesk Build is now Forma Build, Autodesk Takeoff is Forma Takeoff and Autodesk Docs is Forma Data Management.",
+        "source": "https://adsknews.autodesk.com/en/news/autodesk-construction-cloud-to-join-forma/"
+      },
+      {
+        "q": "How do you get Forma Building Design?",
+        "a": "Autodesk says Forma Building Design is available to all Revit and AEC Collection subscribers.",
+        "source": "https://adsknews.autodesk.com/en/news/autodesk-design-and-make-intelligence/"
+      },
+      {
+        "q": "What is Forma Street Design?",
+        "a": "It is a tool for civil engineers and transportation planners to shape urban streets in early design. Autodesk announced it in September 2026 with a waitlist for a planned beta.",
+        "source": "https://adsknews.autodesk.com/en/news/autodesk-forma-ai-aec-connected-workflows-2026/"
+      }
+    ],
+    "answers_checked": "2026-12-22"
   },
   {
     "title": "Avestor",
@@ -54673,8 +55312,8 @@
       }
     ],
     "pricing": {
-      "model": "Subscription",
-      "free_trial": false,
+      "model": "Subscription, priced by annual credits",
+      "free_trial": true,
       "free_tier": false
     },
     "pros": [
@@ -54683,7 +55322,7 @@
       "Backed by Bisnow's industry reach, with major-brand customers"
     ],
     "cons": [
-      "No published pricing; demo-led sales process",
+      "No published pricing, and the 2-week trial requires an onboarding call",
       "Aimed at vendors and teams selling into CRE rather than deal analysis itself",
       "US-centric metro coverage"
     ],
@@ -54691,7 +55330,9 @@
       "Cloud"
     ],
     "company": {
-      "name": "Biscred"
+      "name": "Biscred, LLC (a Bisnow company)",
+      "founded": 2020,
+      "headquarters": "New York, NY"
     },
     "domain": "biscred.com",
     "is_verified": false,
@@ -54702,9 +55343,48 @@
       "Commercial"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-22",
     "status": "active",
-    "enriched": true
+    "enriched": true,
+    "answers": [
+      {
+        "q": "How much does Biscred cost?",
+        "a": "Biscred does not list a price. It says pricing is based on annual credits, with plans for individuals and teams, and asks you to schedule a demo for a quote.",
+        "source": "https://www.biscred.com/product"
+      },
+      {
+        "q": "Does Biscred have a free trial?",
+        "a": "Yes. Biscred describes a free 2-week trial with 500 credits for new users who attend a 30-minute onboarding call. It says the offer can change.",
+        "source": "https://www.biscred.com/product"
+      },
+      {
+        "q": "What is Biscred?",
+        "a": "A database of US commercial real estate companies, professionals and buildings that you can filter by asset class, job function, seniority and location. Biscred lists 5.6 million professionals and 699,000 companies.",
+        "source": "https://www.biscred.com/"
+      },
+      {
+        "q": "Who owns Biscred?",
+        "a": "Biscred describes itself as a Bisnow company. It was founded in 2020 and launched publicly in July 2022.",
+        "source": "https://www.biscred.com/about"
+      },
+      {
+        "q": "How is Biscred different from a general B2B contact database?",
+        "a": "It covers only commercial real estate, so contacts are sorted by asset class and by roles such as acquisitions or asset management. It pushes contacts to Salesforce, HubSpot and Microsoft Dynamics.",
+        "source": "https://www.biscred.com/about"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true,
+    "seo": {
+      "custom": true,
+      "title": "Biscred: CRE contact database, pricing and free trial",
+      "description": "Biscred is a commercial real estate contact database from Bisnow. No price is listed; plans use annual credits. A 2-week trial includes 500 credits."
+    },
+    "integrations": [
+      "Salesforce",
+      "HubSpot",
+      "Microsoft Dynamics"
+    ]
   },
   {
     "title": "Bluebeam Revu",
@@ -57591,12 +58271,12 @@
     "enriched": true
   },
   {
-    "title": "EagleView",
+    "title": "Eagleview",
     "slug": "eagleview",
     "url": "https://www.eagleview.com/",
     "logo_url": "/img/logos/eagleview.png",
     "headline": "Aerial imagery and AI property data with 98%+ accurate measurements.",
-    "description": "EagleView is a geospatial intelligence company whose Eagleview One platform combines high-resolution aerial imagery and property data inside visualization tools, drawing on a library of more than 3.5 billion aerial images. Its 1-inch GSD imagery is promoted as 140x higher resolution than satellite, and property measurements are stated at 98%+ accuracy, scaling from a single property to entire portfolios. Products include roof reports, Bid Perfect, Full House, and Walls & Windows reports, plus Eagleview Horizon, an agentic-AI property intelligence workspace. Access comes via Eagleview One, Eagleview Cloud, ConnectExplorer, MyEagleview, and developer APIs, serving roofing, solar, insurance, government, utilities, telecom, real estate, and AEC customers.",
+    "description": "Eagleview is a geospatial intelligence company whose Eagleview One platform combines high-resolution aerial imagery and property data inside visualization tools, drawing on a library of more than 3.5 billion aerial images. Its 1-inch GSD imagery is promoted as 140x higher resolution than satellite, and property measurements are stated at 98%+ accuracy, scaling from a single property to entire portfolios. Products include Bid Perfect, Premium roof, Full House, walls, windows and gutter reports sold one at a time, plus Eagleview Horizon, an agentic-AI property intelligence workspace. Access comes via Eagleview One, Eagleview Cloud, ConnectExplorer, MyEagleview, and developer APIs, serving roofing, solar, insurance, government, utilities, telecom, real estate, and AEC customers.",
     "short_description": "Aerial imagery, property measurements, and AI reports - from single roofs to full portfolios - via apps and APIs.",
     "tagline": "Scalable intelligence, from a single property to entire portfolios",
     "categories": [
@@ -57664,17 +58344,60 @@
       }
     ],
     "pricing": {
-      "model": "Subscription",
+      "model": "Per report, plus quote-based subscriptions",
+      "starting_price": "$18 per roof report (Bid Perfect)",
       "free_trial": false,
-      "free_tier": false
+      "free_tier": false,
+      "plans": [
+        {
+          "name": "Bid Perfect",
+          "price": "$18 residential, $49 commercial, per report",
+          "description": "Preliminary roof data for bids, including total roof area and pitch distribution. Same price at Bronze, Silver and Gold."
+        },
+        {
+          "name": "Premium roof report",
+          "price": "$32.75 small (20 sq), $60 medium (40 sq), $87 large (40+ sq), $89.50 commercial, per report",
+          "description": "Bronze prices. Gold prices are $24.25, $49, $75.50 and $79. Platinum is by quote."
+        },
+        {
+          "name": "Walls (formerly WallsLite)",
+          "price": "$40 residential, per report",
+          "description": "Exterior wall measurements and diagrams. Same price at Bronze, Silver and Gold."
+        },
+        {
+          "name": "Walls, commercial",
+          "price": "$221.25 per report",
+          "description": "Same price at Bronze, Silver and Gold."
+        },
+        {
+          "name": "Walls, Windows & Doors",
+          "price": "$78 residential, per report",
+          "description": "Bronze price. Silver is $72.25 and Gold is $67.50."
+        },
+        {
+          "name": "Full House",
+          "price": "$105 residential, per report",
+          "description": "Roof, walls, windows and doors in one report. Bronze price. Silver is $98 and Gold is $91."
+        },
+        {
+          "name": "Gutter",
+          "price": "$13.75 residential, $23.25 commercial, per report",
+          "description": "Gutter report. Same price at Bronze, Silver and Gold."
+        },
+        {
+          "name": "Eagleview One",
+          "price": "No price listed",
+          "description": "Subscription that combines aerial imagery and property data. The vendor asks buyers to contact sales."
+        }
+      ]
     },
     "pros": [
       "Deep aerial image library with high-accuracy measurement data",
-      "Report products (roof, walls & windows) map directly to bidding and inspection workflows",
+      "Published per-report prices, from $18 for a residential Bid Perfect roof report",
       "Available as both end-user platforms and developer APIs"
     ],
     "cons": [
-      "No published pricing - contact sales or early-access model",
+      "Eagleview One subscriptions and Platinum report prices need a quote",
       "Strongest fit is roofing, solar, and insurance rather than core CRE asset management",
       "Multiple overlapping apps and portals can make packaging confusing"
     ],
@@ -57682,7 +58405,7 @@
       "Cloud"
     ],
     "company": {
-      "name": "EagleView"
+      "name": "Eagleview Technologies"
     },
     "domain": "eagleview.com",
     "is_verified": false,
@@ -57694,9 +58417,43 @@
       "Residential"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-22",
     "status": "active",
-    "enriched": true
+    "enriched": true,
+    "answers": [
+      {
+        "q": "How much does an Eagleview report cost?",
+        "a": "At the entry Bronze level, a Premium roof report is $32.75 for a small roof, $60 for a medium roof, $87 for a large roof and $89.50 for a commercial roof. A Bid Perfect report is $18 residential or $49 commercial, and a Full House report is $105.",
+        "source": "https://www.eagleview.com/pricing/"
+      },
+      {
+        "q": "Can you get Eagleview reports for less?",
+        "a": "Yes. Silver and Gold prices are lower on most report types, and Eagleview offers savings to buyers who prepay a monthly or yearly amount. It says reduced prices may also be available through integration partners, distributors or purchase volume.",
+        "source": "https://www.eagleview.com/pricing/"
+      },
+      {
+        "q": "What does Eagleview do?",
+        "a": "Eagleview sells high-resolution aerial imagery, property data and 3D measurement reports. Its customers include roofers, insurers, solar installers, utilities, government agencies and real estate firms.",
+        "source": "https://www.eagleview.com/"
+      },
+      {
+        "q": "Who owns Eagleview Technologies?",
+        "a": "Eagleview's investor page names two private investment firms. Vista Equity Partners backed the company in 2015, and Clearlake Capital joined as an investor alongside Vista in 2018.",
+        "source": "https://www.eagleview.com/tl/investors/"
+      },
+      {
+        "q": "How is Eagleview used in commercial real estate?",
+        "a": "Eagleview says appraisers use its 360-degree views to look at commercial buildings before a site visit, and property managers use them to plan maintenance and assess storm damage. It states coverage of 96% of the US population.",
+        "source": "https://www.eagleview.com/industry/real-estate/"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true,
+    "seo": {
+      "custom": true,
+      "title": "Eagleview: Roof Report Prices From $18 and What It Does",
+      "description": "Eagleview sells aerial imagery and property measurement reports. Bid Perfect roof reports are $18 and Premium roof reports start at $32.75 at Bronze level."
+    }
   },
   {
     "title": "Echo Analytics",
@@ -64532,7 +65289,7 @@
     "url": "https://www.qualia.com",
     "logo_url": "/img/logos/qualia.png",
     "headline": "Digital real estate closing platform for title, escrow, lenders, and agents.",
-    "description": "Qualia is a cloud-based real estate closing platform that connects title and escrow companies, lenders, real estate agents, and consumers on shared closing workflows. Its product family includes Core (title and escrow production), Qualia Clear (AI-powered automation), Connect (a secure closing portal for agents and clients), Shield (wire fraud detection), Atlas and Resware (enterprise title production), Marketplace (vendor management), and Assure (underwriter management). The company says the platform serves over one million title, escrow, mortgage, and real estate professionals. Its positioning and products center on residential closings, with pricing available by demo request.",
+    "description": "Qualia is a cloud-based real estate closing platform that connects title and escrow companies, lenders, real estate agents, and consumers on shared closing workflows. Its product family includes Core (title and escrow production), Qualia Clear (AI-powered automation), Connect (a secure closing portal for agents and clients), Shield (wire fraud detection), Atlas and Resware (enterprise title production), Marketplace (vendor management), and Assure (underwriter management). Qualia Closer, an AI worker for title and escrow files announced in November 2026, is in an invitation-only pilot. The company says the platform serves over one million title, escrow, mortgage, and real estate professionals. Its positioning and products center on residential closings, with pricing available by demo request.",
     "short_description": "Cloud closing platform connecting title, escrow, lenders, and agents on shared workflows.",
     "tagline": "One platform for digital real estate closings.",
     "categories": [
@@ -64624,9 +65381,43 @@
       "Residential"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-22",
     "status": "active",
-    "enriched": true
+    "enriched": true,
+    "answers": [
+      {
+        "q": "What is Qualia used for?",
+        "a": "Title and escrow companies and real estate law firms use Qualia Core to produce title work, handle escrow and coordinate closings. Other products cover the client portal, wire fraud, vendor orders and reconciliations.",
+        "source": "https://www.qualia.com/pricing"
+      },
+      {
+        "q": "What is Qualia Closer?",
+        "a": "Qualia Closer is an AI worker, announced November 12, 2026, that works a title and escrow file from open to close. Staff at the firm still record documents, disburse funds and issue final policies.",
+        "source": "https://blog.qualia.com/introducing-closer/"
+      },
+      {
+        "q": "Can any title company use Qualia Closer?",
+        "a": "Not yet. Closer is in an invitation-only pilot and is not generally available. Qualia says it will add firms starting with its own customers, and there is a waitlist.",
+        "source": "https://blog.qualia.com/introducing-closer/"
+      },
+      {
+        "q": "What is Qualia Connect for home buyers and sellers?",
+        "a": "Connect is the portal your title company uses to share your closing with you. You can follow progress, send information, review documents and eSign non-notarized ones, on a computer or phone.",
+        "source": "https://www.qualia.com/connect-for-homebuyers"
+      },
+      {
+        "q": "How much does Qualia cost?",
+        "a": "Qualia does not list prices. Its pricing page describes each product and asks title companies and underwriters to contact it for pricing.",
+        "source": "https://www.qualia.com/pricing"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true,
+    "seo": {
+      "custom": true,
+      "title": "Qualia: Title and Escrow Software, Connect and Closer",
+      "description": "Qualia is title and escrow software for closings. Buyers and sellers use its Connect portal. Qualia Closer is in an invitation-only pilot. No list prices."
+    }
   },
   {
     "title": "Rabbet",
@@ -65806,7 +66597,7 @@
     "url": "https://www.rentcast.io/",
     "logo_url": "/img/logos/rentcast.png",
     "headline": "Rent estimates, rental comps, and market data for any US property.",
-    "description": "RentCast provides rent estimates, rental comps, and market analytics for properties across the United States, drawing on a database of more than 150 million property records with roughly 500,000 updated daily. Users can look up rent prices for any address, pull up to 20 nearby rental comps, track market trends and statistics across 38,000+ zip codes, and monitor a portfolio with automated rent alerts and market updates. Reports can be exported and shared as PDFs, with white-label branding on the Pro tier. A separate self-serve property and rental data API, with a free developer plan and an official MCP server for AI assistants, serves developers and proptech companies. Coverage spans houses, condos, townhomes, apartments, multifamily, and some commercial properties.",
+    "description": "RentCast provides rent estimates, rental comps, and market analytics for properties across the United States, drawing on a database of more than 150 million property records with roughly 500,000 updated daily. Users can look up rent prices for any address, pull up to 20 nearby rental comps, track market trends and statistics across 36,000+ zip codes, and monitor a portfolio with automated rent alerts and market updates. Reports can be exported and shared as PDFs, with white-label branding on the Pro tier. A separate self-serve property and rental data API, with a free developer plan and an official MCP server for AI assistants, serves developers and proptech companies. Coverage spans houses, condos, townhomes, apartments, multifamily, and some commercial properties.",
     "short_description": "Rent estimates, comps, market trends, and portfolio tracking for US rental properties, free to start.",
     "tagline": "Real-time rental property data and market insights",
     "categories": [
@@ -65857,7 +66648,7 @@
         "features": [
           {
             "name": "Market Statistics",
-            "description": "Rental market trends and statistics covering 38,000+ zip codes."
+            "description": "Rental market trends and statistics covering 36,000+ zip codes."
           },
           {
             "name": "Portfolio Tracking",
@@ -65888,12 +66679,12 @@
         {
           "name": "Free",
           "price": "$0",
-          "description": "Nationwide rent prices, 5 nearby comps, up to 5 portfolio properties, rent alerts and market insights."
+          "description": "Nationwide rent prices, 5 nearby comps, up to 5 portfolio properties and rent alerts."
         },
         {
           "name": "Pro",
           "price": "$12/mo annual ($19 monthly)",
-          "description": "20 nearby comps, 50+ portfolio properties, custom PDF report branding; 14-day free trial."
+          "description": "Adds rental market insights, historical rent trends, 20 nearby comps, 50+ portfolio properties and custom PDF report branding; 14-day free trial."
         },
         {
           "name": "API Developer",
@@ -65930,7 +66721,8 @@
       "Cloud"
     ],
     "company": {
-      "name": "RentCast"
+      "name": "RentCast",
+      "founded": 2020
     },
     "domain": "rentcast.io",
     "is_verified": false,
@@ -65943,7 +66735,7 @@
       "Multifamily"
     ],
     "review_count": 0,
-    "last_updated": "2026-10-22",
+    "last_updated": "2026-12-22",
     "status": "active",
     "enriched": true,
     "api": {
@@ -65954,6 +66746,40 @@
       "docs_url": "https://www.rentcast.io/api",
       "mcp_docs_url": "https://developers.rentcast.io/reference/ai-tools",
       "how": "Self-serve key; free plan with 50 calls a month, MCP on paid plans"
+    },
+    "answers": [
+      {
+        "q": "How much does RentCast cost?",
+        "a": "RentCast has a free plan. Pro costs $12 a month billed annually, or $19 billed monthly, and starts with a 14-day free trial.",
+        "source": "https://www.rentcast.io/pricing"
+      },
+      {
+        "q": "How much does the RentCast API cost?",
+        "a": "The API is free for 50 calls a month. Paid plans are $74 for 1,000 calls, $199 for 5,000 and $449 for 25,000 a month. Extra calls cost $0.20 on the free plan and $0.06 to $0.015 on paid plans.",
+        "source": "https://www.rentcast.io/api"
+      },
+      {
+        "q": "Does RentCast Pro include the API?",
+        "a": "No. They are two separate subscriptions: Pro unlocks features on the website, and an API plan covers calls to the REST API.",
+        "source": "https://help.rentcast.io/en/articles/5535784-upgrading-your-account-to-rentcast-pro"
+      },
+      {
+        "q": "What do you get on the free RentCast plan?",
+        "a": "The free plan includes nationwide rent prices, 5 nearby comps, 5 properties in a portfolio, and rent alerts. Rental market insights, historical rent trends and custom comp criteria are Pro features.",
+        "source": "https://www.rentcast.io/pricing"
+      },
+      {
+        "q": "What does RentCast cover?",
+        "a": "RentCast covers more than 150 million US properties, most residential and some commercial. It says about 500,000 records are updated each day.",
+        "source": "https://help.rentcast.io/en/articles/7992900-rentcast-property-data-api"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true,
+    "seo": {
+      "custom": true,
+      "title": "RentCast Pricing: Free, Pro From $12/mo, API From $74/mo",
+      "description": "RentCast is free to start. Pro costs $12 a month billed annually or $19 monthly. The API has 50 free calls a month, then plans from $74 a month."
     }
   },
   {
@@ -66073,7 +66899,7 @@
     "url": "https://www.retailsonar.com/",
     "logo_url": "/img/logos/retailsonar.png",
     "headline": "Geomarketing platform forecasting store revenue and optimizing retail networks.",
-    "description": "RetailSonar is a European location planning and geomarketing platform that combines location data with predictive AI models to guide store network decisions. Its location planning tools forecast revenue for new sites and compare scenarios for openings, closures, and relocations, with the company claiming up to 90% accurate revenue forecasts. Performance management benchmarks each store's actual versus theoretical revenue to surface optimization opportunities, and marketing tools support customer targeting and campaign activation. The underlying data layer covers footfall analytics, retail locations, points of interest, visitor profiles, market potential, and catchment areas. RetailSonar operates in 16+ European countries and serves 200+ customers across retail, supermarkets, banking, fast food, EV charging, and retail real estate, supported by a team of geomarketing specialists.",
+    "description": "RetailSonar is a European location planning and geomarketing platform that combines location data with predictive AI models to guide store network decisions. Its location planning tools forecast revenue for new sites and compare scenarios for openings, closures, and relocations, with the company claiming up to 90% accurate revenue forecasts. Performance management benchmarks each store's actual versus theoretical revenue to surface optimization opportunities, and marketing tools support customer targeting and campaign activation. The underlying data layer covers footfall analytics, retail locations, points of interest, visitor profiles, market potential, and catchment areas. RetailSonar operates in 16+ European countries and serves 200+ customers across retail, supermarkets, banking, fast food, EV charging, and retail real estate, supported by a team of geomarketing specialists. ChargePlanner, its tool for EV charging operators, forecasts usage for car and truck charging sites.",
     "short_description": "European location planning platform with AI revenue forecasts, network optimization, and geomarketing tools.",
     "tagline": "Smart location decisions. Maximum ROI.",
     "categories": [
@@ -66158,7 +66984,8 @@
       "Cloud"
     ],
     "company": {
-      "name": "RetailSonar"
+      "name": "RetailSonar NV",
+      "headquarters": "Ghent, Belgium"
     },
     "domain": "retailsonar.com",
     "is_verified": false,
@@ -66170,9 +66997,43 @@
       "Commercial"
     ],
     "review_count": 0,
-    "last_updated": "2026-08-30",
+    "last_updated": "2026-12-22",
     "status": "active",
-    "enriched": true
+    "enriched": true,
+    "answers": [
+      {
+        "q": "What is RetailSonar?",
+        "a": "RetailSonar is location analysis and planning software for companies with physical networks, such as retailers, banks, fast food chains and EV charging operators. It forecasts revenue for a site and compares opening, closing or moving locations.",
+        "source": "https://www.retailsonar.com/en/"
+      },
+      {
+        "q": "Which countries does RetailSonar cover?",
+        "a": "RetailSonar says it is active in more than 16 countries, all described as European, and that its retail data is available in more than 20. Its EV charging product, ChargePlanner, is available in more than 12 European countries.",
+        "source": "https://www.retailsonar.com/en/platform/retail-data"
+      },
+      {
+        "q": "Who runs RetailSonar and where is it based?",
+        "a": "RetailSonar NV has its headquarters in Ghent, Belgium, and is led by founder and CEO Dieter Debels. It also lists offices in Nivelles, Utrecht, Paris and Hamburg.",
+        "source": "https://www.retailsonar.com/en/contact"
+      },
+      {
+        "q": "Does RetailSonar work for EV charging sites?",
+        "a": "Yes. ChargePlanner is its planning tool for car and truck charging, including usage forecasts and location-based pricing. RetailSonar also acquired the German company ladeplan, which works in the same field.",
+        "source": "https://www.retailsonar.com/en/solutions/ev-charging"
+      },
+      {
+        "q": "How much does RetailSonar cost?",
+        "a": "RetailSonar does not list prices on its site. It asks companies to book a meeting, which includes a demo.",
+        "source": "https://www.retailsonar.com/en/book-meeting"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true,
+    "seo": {
+      "custom": true,
+      "title": "RetailSonar: Location Planning in 16+ European Countries",
+      "description": "RetailSonar is location planning software from Ghent, Belgium, active in 16+ countries. It forecasts store and EV charger revenue. No list prices."
+    }
   },
   {
     "title": "Retailsphere",
@@ -75235,8 +76096,12 @@
     ],
     "status": "active",
     "enriched": true,
-    "last_updated": "2026-12-05",
-    "seo": {},
+    "last_updated": "2026-12-22",
+    "seo": {
+      "custom": true,
+      "title": "BuildingConnected: Cost, Subcontractor Tools and Owner",
+      "description": "BuildingConnected is Autodesk's construction bidding software. Autodesk lists no price and quotes each product. It bought the company in January 2019."
+    },
     "title": "BuildingConnected",
     "slug": "buildingconnected",
     "url": "https://www.buildingconnected.com",
@@ -75325,10 +76190,25 @@
     ],
     "pricing": {
       "model": "Quote-based",
-      "starting_price": null,
       "free_trial": false,
       "free_tier": false,
-      "plans": []
+      "plans": [
+        {
+          "name": "BuildingConnected Pro",
+          "price": "Request a quote",
+          "description": "For general contractors and owners: unlimited bid invites and projects, bid leveling and historical bid data."
+        },
+        {
+          "name": "Bid Board Pro",
+          "price": "Request a quote",
+          "description": "For subcontractors: bid tracking, bid forwarding, company-wide views, calendar sync and reporting."
+        },
+        {
+          "name": "TradeTapp",
+          "price": "Request a quote",
+          "description": "Subcontractor qualification: custom questionnaires, risk assessment and financial calculations."
+        }
+      ]
     },
     "pricing_model": "Quote-based",
     "is_free": false,
@@ -75340,7 +76220,7 @@
     ],
     "cons": [
       "No published prices; all three products are quote-based",
-      "Branding is in transition between Autodesk Construction Cloud and Forma",
+      "Now sold under Autodesk Forma, so product and bundle names differ from older guides",
       "Most useful for teams already working in Autodesk's construction products",
       "The product page makes no specific security claims and points to Autodesk's Trust Center"
     ],
@@ -75349,13 +76229,42 @@
       "founded": 2012,
       "headquarters": "San Francisco, CA",
       "employees": "",
-      "funding": "Acquired by Autodesk (NASDAQ: ADSK) in 2019 for $275M"
+      "funding": "Acquired by Autodesk (NASDAQ: ADSK) in January 2019 for $275 million net of cash acquired"
     },
     "integrations": [
       "Autodesk Build",
       "Autodesk Docs"
     ],
-    "logo_url": "/img/logos/buildingconnected.png"
+    "logo_url": "/img/logos/buildingconnected.png",
+    "answers": [
+      {
+        "q": "How much does BuildingConnected cost?",
+        "a": "Autodesk does not publish a price. Its pricing page asks buyers to request a quote for each product and describes user, project and account-based pricing with a 30-day money-back guarantee.",
+        "source": "https://construction.autodesk.com/pricing/buildingconnected/"
+      },
+      {
+        "q": "What do subcontractors use in BuildingConnected?",
+        "a": "Autodesk says subcontractors can sign up for an account, complete a company profile and view an online bid board. Bid Board Pro is the subcontractor product, sold by quote, with bid tracking, bid forwarding and reporting.",
+        "source": "https://construction.autodesk.com/products/buildingconnected/"
+      },
+      {
+        "q": "Does Autodesk own BuildingConnected?",
+        "a": "Yes. Autodesk completed the purchase on January 23, 2019 for $275 million net of cash acquired.",
+        "source": "https://adsknews.autodesk.com/en/pressrelease/autodesk-completes-buildingconnected-acquisition/"
+      },
+      {
+        "q": "Is BuildingConnected part of Autodesk Forma?",
+        "a": "Yes. Autodesk Construction Cloud became Autodesk Forma on March 24, 2026, and BuildingConnected Pro, Bid Board Pro and TradeTapp are listed under Forma for Preconstruction. They keep their own names.",
+        "source": "https://construction.autodesk.com/pricing/"
+      },
+      {
+        "q": "What is Forma Bid?",
+        "a": "Forma Bid brings BuildingConnected bidding workflows into Autodesk Forma. In September 2026 Autodesk said it was in beta for customers with a Forma for Preconstruction or BuildingConnected Pro subscription.",
+        "source": "https://adsknews.autodesk.com/en/news/autodesk-forma-ai-aec-connected-workflows-2026/"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true
   },
   {
     "video_url": null,
@@ -81151,8 +82060,12 @@
     ],
     "status": "active",
     "enriched": true,
-    "last_updated": "2026-12-05",
-    "seo": {},
+    "last_updated": "2026-12-22",
+    "seo": {
+      "custom": true,
+      "title": "MaintainX pricing: free plan, then $20 per user a month",
+      "description": "MaintainX has a free plan. Paid plans are $20 or $65 per user per month billed annually. Autodesk completed its purchase of MaintainX in August 2026."
+    },
     "title": "MaintainX",
     "slug": "maintainx",
     "url": "https://www.getmaintainx.com",
@@ -81160,7 +82073,7 @@
     "headline": "Mobile-first CMMS and EAM for work orders, preventive maintenance, assets and parts inventory.",
     "tagline": "Maintenance work orders and asset care from a phone.",
     "short_description": "CMMS and EAM platform for work orders, preventive maintenance, inspections and parts, used by facility and property maintenance teams.",
-    "description": "MaintainX is a computerized maintenance management system (CMMS) and enterprise asset management (EAM) platform for frontline maintenance teams. Technicians create and complete work orders, run digital checklists and inspections, and log parts from iOS and Android apps, while managers schedule preventive maintenance, track asset histories and manage parts inventory with low-stock alerts and purchasing. Its property management page pitches the product for maintenance requests, recurring inspections and multi-property reporting, and the site shows Cushman & Wakefield, Marriott and Hilton among customer logos. MaintainX AI adds work order suggestions, summaries and natural-language reporting. Documented integrations include SAP, Oracle NetSuite, Microsoft Dynamics 365, Infor, Microsoft Power BI, Samsara and Slack, plus Zapier and a REST API. The vendor states it is SOC 2 Type 2 compliant and ISO 27001:2022 certified. Autodesk agreed in May 2026 to acquire MaintainX for about $3.6 billion, and MaintainX now says it is part of Autodesk. Pricing is published: a free Basic plan, Essential at $20 and Premium at $65 per user per month billed annually (higher if billed monthly), and custom Enterprise pricing.",
+    "description": "MaintainX is a computerized maintenance management system (CMMS) and enterprise asset management (EAM) platform for frontline maintenance teams. Technicians create and complete work orders, run digital checklists and inspections, and log parts from iOS and Android apps, while managers schedule preventive maintenance, track asset histories and manage parts inventory with low-stock alerts and purchasing. Its property management page pitches the product for maintenance requests, recurring inspections and multi-property reporting, and the site shows Cushman & Wakefield, Marriott and Hilton among customer logos. MaintainX AI adds work order suggestions, summaries and natural-language reporting. Documented integrations include SAP, Oracle NetSuite, Microsoft Dynamics 365, Infor, Microsoft Power BI, Samsara and Slack, plus Zapier and a REST API. The vendor states it is SOC 2 Type 2 compliant and ISO 27001:2022 certified. Autodesk completed its purchase of MaintainX, announced at about $3.6 billion, on August 3, 2026. Pricing is published: a free Basic plan, Essential at $20 and Premium at $65 per user per month billed annually (higher if billed monthly), and custom Enterprise pricing.",
     "categories": [
       "Property Management",
       "Workplace & Space Management"
@@ -81287,7 +82200,7 @@
       "Built mainly for manufacturing and industrial maintenance; property management is one of many industries",
       "Not a property management system: no leasing, rent or accounting features",
       "Trial length for paid plans is not stated",
-      "The 2026 Autodesk acquisition may bring product or pricing changes"
+      "Parts inventory, purchase orders and API access start on the Premium plan"
     ],
     "company": {
       "name": "MaintainX",
@@ -81318,8 +82231,37 @@
         "Zapier"
       ],
       "docs_url": "https://api.getmaintainx.com/v1/docs",
-      "how": "Customers; plan eligibility for API access is not stated on the pages read"
-    }
+      "how": "API access is listed from the Premium plan up"
+    },
+    "answers": [
+      {
+        "q": "How much does MaintainX cost?",
+        "a": "Essential is $20 per user per month billed annually or $25 billed monthly. Premium is $65 billed annually or $75 billed monthly, and Enterprise is a custom quote. Requester accounts are free.",
+        "source": "https://www.getmaintainx.com/pricing"
+      },
+      {
+        "q": "Is MaintainX free?",
+        "a": "There is a free Basic plan with unlimited work orders. It is limited to 2 work orders with attached procedures and 2 repeating work orders per month, and 1 month of analytics.",
+        "source": "https://www.getmaintainx.com/pricing"
+      },
+      {
+        "q": "Who owns MaintainX?",
+        "a": "Autodesk. It announced on August 3, 2026 that it had completed the acquisition, and MaintainX is now part of Autodesk Operations Solutions.",
+        "source": "https://adsknews.autodesk.com/en/news/welcoming-maintainx/"
+      },
+      {
+        "q": "Which MaintainX plan includes parts inventory and the API?",
+        "a": "Premium is the first plan listed with parts inventory management, purchase orders and open REST API access. ERP and business integrations are listed under Enterprise.",
+        "source": "https://www.getmaintainx.com/pricing"
+      },
+      {
+        "q": "Can property managers use MaintainX?",
+        "a": "Yes. MaintainX has a property management page covering tenant or staff maintenance requests, repeating inspections, parts inventory and reports across properties.",
+        "source": "https://www.getmaintainx.com/industries/property-management"
+      }
+    ],
+    "answers_checked": "2026-12-22",
+    "rechecked": true
   },
   {
     "video_url": null,

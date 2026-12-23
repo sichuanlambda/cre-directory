@@ -3731,9 +3731,9 @@
    "name": "Aurigo Masterworks",
    "slug": "aurigo-masterworks",
    "listing_url": "https://cresoftware.tech/products/aurigo-masterworks/",
-   "website": "https://www.aurigo.com",
+   "website": "https://www.aurigo.com/products/masterworks/",
    "tagline": "AI-native capital program management for federal and large government agencies",
-   "description": "Aurigo Masterworks is an AI-native capital program management platform for planning, building, and maintaining capital infrastructure programs. It connects teams, data, and workflows across the full lifecycle, with modules for capital planning and portfolio management, federal aid reimbursement, construction project management, estimation and e-bidding, right-of-way acquisition, materials management, real property management, and asset condition management. The Lumina AI platform, an advanced workflow engine, analytics and reporting, document management, and mobile-native apps round out the suite. Masterworks is aimed at federal, state, and local government agencies, metropolitan planning organizations, and large owners running multiyear capital programs that require governance, project controls, and transparency. It is delivered as a cloud platform with enterprise-grade security.",
+   "description": "Aurigo Masterworks is an AI-native capital program management platform for planning, building, and maintaining capital infrastructure programs. It connects teams, data, and workflows across the full lifecycle, with modules for capital planning and portfolio management, federal aid reimbursement, construction project management, estimation and e-bidding, right-of-way acquisition, materials management, real property management, and asset condition management. The Lumina AI platform, an advanced workflow engine, analytics and reporting, document management, and mobile-native apps round out the suite. Masterworks is aimed at federal, state, and local government agencies, including state DOTs and transit agencies, that run multiyear capital programs. A separate product, Masterworks Primus, serves facility owners. It is delivered as a cloud platform with enterprise-grade security.",
    "primary_category": "Construction & Development",
    "categories": [
     "Construction & Development",
@@ -3787,13 +3787,13 @@
    ],
    "cons": [
     "Government and infrastructure focus makes it a poor fit for typical private CRE portfolios",
-    "No published pricing; long enterprise procurement cycles",
+    "No published pricing",
     "No free trial or self-serve option"
    ],
    "company": {
     "name": "Aurigo Software Technologies Inc."
    },
-   "last_checked": "2026-08-30",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -5301,9 +5301,9 @@
     "CRM & Marketing"
    ],
    "pricing": {
-    "model": "Subscription",
+    "model": "Subscription, priced by annual credits",
     "starting_price": null,
-    "free_trial": false,
+    "free_trial": true,
     "free_plan": false,
     "billing": [],
     "plans": []
@@ -5335,7 +5335,11 @@
    "deployment": [
     "Cloud"
    ],
-   "integrations": [],
+   "integrations": [
+    "Salesforce",
+    "HubSpot",
+    "Microsoft Dynamics"
+   ],
    "api": null,
    "pros": [
     "Built exclusively for CRE, unlike generic B2B contact databases",
@@ -5343,14 +5347,16 @@
     "Backed by Bisnow's industry reach, with major-brand customers"
    ],
    "cons": [
-    "No published pricing; demo-led sales process",
+    "No published pricing, and the 2-week trial requires an onboarding call",
     "Aimed at vendors and teams selling into CRE rather than deal analysis itself",
     "US-centric metro coverage"
    ],
    "company": {
-    "name": "Biscred"
+    "name": "Biscred, LLC (a Bisnow company)",
+    "founded": 2020,
+    "headquarters": "New York, NY"
    },
-   "last_checked": "2026-08-30",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -6089,7 +6095,7 @@
    "listing_url": "https://cresoftware.tech/products/brevitas/",
    "website": "https://www.brevitas.com",
    "tagline": "Find off-market commercial real estate deals.",
-   "description": "Brevitas is the world's leading platform for investment real estate, connecting agents, brokers, and investors with commercial and investment property opportunities globally. The platform hosts 200,000+ global members, 350,000+ property listings created, 8,000+ email templates built, and 5,000+ landing pages created. Brevitas offers free property listing for sale or lease, enterprise solutions for brokerages to create branded platforms, a member search directory of professionals, and advanced email marketing campaigns. The platform serves agents and brokers looking to sell or lease, brokerages needing enterprise tools, investors finding exclusive opportunities, and marketing professionals.",
+   "description": "Brevitas is an online marketplace for commercial and investment property, connecting agents, brokers, and investors with commercial and investment property opportunities globally. Brevitas says it has more than 250,000 real estate professionals and more than 85,000 properties listed. Brevitas offers free property listing for sale or lease, enterprise solutions for brokerages to create branded platforms, a member search directory of professionals, and advanced email marketing campaigns. The platform serves agents and brokers looking to sell or lease, brokerages needing enterprise tools, investors finding exclusive opportunities, and marketing professionals.",
    "primary_category": "Listing Services",
    "categories": [
     "Listing Services",
@@ -6098,19 +6104,29 @@
    ],
    "pricing": {
     "model": "Freemium",
-    "starting_price": null,
+    "starting_price": "$45/month (Professional, billed annually)",
     "free_trial": false,
     "free_plan": true,
     "billing": [],
     "plans": [
      {
       "name": "Free",
-      "price": "Free",
+      "price": "$0",
+      "period": ""
+     },
+     {
+      "name": "Professional",
+      "price": "$45/month billed annually ($55 billed monthly)",
+      "period": ""
+     },
+     {
+      "name": "Premium",
+      "price": "$70/month billed annually ($85 billed monthly)",
       "period": ""
      },
      {
       "name": "Enterprise",
-      "price": "Contact for pricing",
+      "price": "Custom",
       "period": ""
      }
     ]
@@ -6139,12 +6155,16 @@
    "deployment": [
     "Cloud"
    ],
-   "integrations": [],
+   "integrations": [
+    "Buildout",
+    "SharpLaunch",
+    "RealNex"
+   ],
    "api": null,
    "pros": [
-    "200,000+ global members create a large network for deal flow",
+    "Brevitas reports 250,000+ real estate professionals on the platform",
     "Free to list properties and join the network",
-    "350,000+ property listings provide extensive investment opportunities",
+    "Takes listings from Buildout, SharpLaunch, RealNex and several MLSs",
     "Enterprise solutions allow brokerages to create branded platforms",
     "Advanced email marketing and landing page tools"
    ],
@@ -6158,7 +6178,7 @@
     "founded": 2014,
     "headquarters": "San Francisco, CA"
    },
-   "last_checked": "2026-02-19",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -6797,7 +6817,23 @@
     "free_trial": false,
     "free_plan": false,
     "billing": [],
-    "plans": []
+    "plans": [
+     {
+      "name": "BuildingConnected Pro",
+      "price": "Request a quote",
+      "period": ""
+     },
+     {
+      "name": "Bid Board Pro",
+      "price": "Request a quote",
+      "period": ""
+     },
+     {
+      "name": "TradeTapp",
+      "price": "Request a quote",
+      "period": ""
+     }
+    ]
    },
    "audience": {
     "roles": [
@@ -6844,7 +6880,7 @@
    ],
    "cons": [
     "No published prices; all three products are quote-based",
-    "Branding is in transition between Autodesk Construction Cloud and Forma",
+    "Now sold under Autodesk Forma, so product and bundle names differ from older guides",
     "Most useful for teams already working in Autodesk's construction products",
     "The product page makes no specific security claims and points to Autodesk's Trust Center"
    ],
@@ -6853,7 +6889,7 @@
     "founded": 2012,
     "headquarters": "San Francisco, CA"
    },
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -8941,7 +8977,7 @@
    "listing_url": "https://cresoftware.tech/products/clear-capital/",
    "website": "https://www.clearcapital.com",
    "tagline": "Real estate valuation and appraisal technology for professionals.",
-   "description": "Clear Capital is a real estate valuation technology and services company for mortgage origination, home equity, servicing, capital markets, GSEs, insurance and proptech. Its analytics include ClearAVM, a rental AVM, a Property Analytics API and the ClearProp interactive valuation tool, and its PropertyNova data line covers tax assessment, recorder deed and mortgage data plus the Home Data Index of market trends. Services span traditional, hybrid and desktop appraisals, broker price opinions, residential and commercial evaluations, property condition and post-disaster inspections, and an automated property condition report from aerial imagery. Appraisal review tools include Collateral Desktop Analysis and AURA, and the CubiCasa app produces automated floor plans. Pricing is not published.",
+   "description": "Clear Capital is a real estate valuation technology and services company for mortgage origination, home equity, servicing, capital markets, GSEs, insurance and proptech. Its analytics include ClearAVM, a rental AVM, a Property Analytics API and the ClearProp interactive valuation tool, and its PropertyNova data line covers tax assessment, recorder deed and mortgage data plus the Home Data Index of market trends. Services span traditional, hybrid and desktop appraisals, broker price opinions, residential and commercial evaluations, property condition and post-disaster inspections, and an automated property condition report from aerial imagery. Appraisal review tools include Collateral Desktop Analysis and AURA, and the CubiCasa app produces automated floor plans. It acquired Restb.ai, a property photo analysis company, in 2026. Pricing is not published.",
    "primary_category": "Investment & Valuation",
    "categories": [
     "Investment & Valuation"
@@ -8990,9 +9026,9 @@
     "Mobile"
    ],
    "integrations": [
-    "Various LOS systems",
-    "Fannie Mae",
-    "Freddie Mac"
+    "Encompass Partner Connect",
+    "Exchange Service Network",
+    "MeridianLink Mortgage"
    ],
    "api": null,
    "pros": [
@@ -9012,7 +9048,7 @@
     "founded": 2001,
     "headquarters": "Reno, NV"
    },
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -10142,12 +10178,33 @@
     "Tenant Experience"
    ],
    "pricing": {
-    "model": "Subscription",
+    "model": "Quote-based",
     "starting_price": null,
     "free_trial": false,
     "free_plan": false,
     "billing": [],
-    "plans": []
+    "plans": [
+     {
+      "name": "Standard Living",
+      "price": "By quote",
+      "period": ""
+     },
+     {
+      "name": "Modern Living",
+      "price": "By quote",
+      "period": ""
+     },
+     {
+      "name": "Premium Living",
+      "price": "By quote",
+      "period": ""
+     },
+     {
+      "name": "Add-ons on every plan",
+      "price": "By quote",
+      "period": ""
+     }
+    ]
    },
    "audience": {
     "roles": [
@@ -10184,19 +10241,20 @@
    "integrations": [],
    "api": null,
    "pros": [
-    "Broad functional coverage from accounting through governance and e-voting in one system",
+    "Covers accounting, governance, e-voting and resident services in one system",
     "Serves both self-managed communities and multi-property management portfolios",
     "Strong resident self-service reduces manager workload"
    ],
    "cons": [
-    "Pricing is not published; demos and sales contact required",
+    "Prices are by quote, and e-voting and accounting cost extra on every plan",
     "No free trial advertised",
     "Built for community associations, not commercial or rental portfolio management"
    ],
    "company": {
-    "name": "Condo Control"
+    "name": "Condo Control",
+    "founded": 2008
    },
-   "last_checked": "2026-08-30",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -10558,18 +10616,40 @@
     "Broker Tools"
    ],
    "pricing": {
-    "model": "Pay-as-you-go orders plus optional campaign subscriptions",
-    "starting_price": null,
+    "model": "Pay per order",
+    "starting_price": "$1.05 per mailed postcard",
     "free_trial": false,
     "free_plan": false,
     "billing": [],
-    "plans": []
+    "plans": [
+     {
+      "name": "Jumbo postcards, mailed",
+      "price": "$1.05 per postcard",
+      "period": ""
+     },
+     {
+      "name": "Jumbo postcards, First Class",
+      "price": "$1.18 per postcard",
+      "period": ""
+     },
+     {
+      "name": "EDDM postcards",
+      "price": "$0.76 per postcard",
+      "period": ""
+     },
+     {
+      "name": "Corefact Elite",
+      "price": "$499 one-time",
+      "period": ""
+     }
+    ]
    },
    "audience": {
     "roles": [
      "Real Estate Agents",
      "Brokers",
-     "Teams"
+     "Teams",
+     "Mortgage Professionals"
     ],
     "company_sizes": [
      "Small",
@@ -10599,14 +10679,14 @@
     "Automated Elite campaigns keep farming consistent without manual effort"
    ],
    "cons": [
-    "Per-piece print pricing is not displayed on the homepage",
+    "Orders under 125 postcards add a $9.99 handling fee",
     "Built for residential agent farming rather than commercial marketing",
     "Ongoing value requires continued mailing spend, not just software"
    ],
    "company": {
     "name": "Corefact Corporation"
    },
-   "last_checked": "2026-08-30",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -11307,7 +11387,7 @@
    "listing_url": "https://cresoftware.tech/products/crebuilder/",
    "website": "https://www.crebuilder.com",
    "tagline": "Build from a property, not a blank page.",
-   "description": "CREBuilder is software for creating commercial real estate marketing materials and managing the sales and leasing process from a single property record. Users build offering memorandums from property data - with auto-populated tax data, maps, demographics, rent rolls, pro formas, and cap rate analysis - then generate sales teasers, leasing packages, flyers, and broker opinions of value from the same information. Distribution tools include email blasts, Instagram and Facebook posts, PDF export, and branded property websites on custom listing subdomains. A built-in CRM captures contacts, tracks activity, and manages deal pipelines, while NDA-gated deal rooms with access tiers and e-signing handle confidential sharing. It is aimed at CRE brokers and their teams, from independent shops to agents at national firms.",
+   "description": "CREBuilder is software for creating commercial real estate marketing materials and managing the sales and leasing process from a single property record. Users build offering memorandums from property data - with auto-populated tax data, maps, demographics, rent rolls, pro formas, and cap rate analysis - then generate sales teasers, leasing packages, flyers, and broker opinions of value from the same information. Auto-Build turns an uploaded rent roll, T-12 or earlier OM into an editable draft. Distribution tools include email blasts, Instagram and Facebook posts, PDF export, and branded property websites on custom listing subdomains. A built-in CRM captures contacts, tracks activity, and manages deal pipelines, while NDA-gated deal rooms with access tiers and e-signing handle confidential sharing. It is aimed at CRE brokers and their teams, from independent shops to agents at national firms.",
    "primary_category": "CRM & Marketing",
    "categories": [
     "CRM & Marketing",
@@ -11385,14 +11465,16 @@
     "Includes CRM, pipelines, and NDA deal rooms alongside document creation"
    ],
    "cons": [
-    "Newer entrant with a shorter track record than incumbent OM tools",
+    "PDF export, share links and property websites need the paid Pro plan",
     "Free tier is limited to 3 documents with online-only viewing",
     "CRM is listing-marketing oriented rather than a full brokerage database"
    ],
    "company": {
-    "name": "CREBuilder"
+    "name": "CREBuilder",
+    "founded": 2016,
+    "headquarters": "Phoenix, AZ"
    },
-   "last_checked": "2026-08-30",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -11443,7 +11525,7 @@
       "period": ""
      },
      {
-      "name": "DCF Valuation add-on",
+      "name": "DCF Valuation Software",
       "price": "$200/mo per seat",
       "period": ""
      }
@@ -11487,7 +11569,7 @@
      "MCP server",
      "Bulk feeds"
     ],
-    "docs_url": "https://cred-iq.com/pricing",
+    "docs_url": "https://cred-iq.com/#pricing",
     "how": "API from the Professional plan; MCP and feeds on Enterprise"
    },
    "pros": [
@@ -11505,7 +11587,7 @@
     "name": "CRED iQ",
     "founded": 2020
    },
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -11596,7 +11678,7 @@
    ],
    "pricing": {
     "model": "Subscription",
-    "starting_price": "$72/user/month (billed yearly)",
+    "starting_price": "$72/month (billed yearly at $864)",
     "free_trial": false,
     "free_plan": false,
     "billing": [],
@@ -11613,7 +11695,7 @@
      },
      {
       "name": "Team",
-      "price": "$57-$72/user/month",
+      "price": "$57.08 to $72/user/month",
       "period": ""
      }
     ]
@@ -11663,12 +11745,12 @@
    "cons": [
     "Focused on marketing collateral - not a full CRM or transaction management system",
     "Template-driven output may limit heavily customized design work",
-    "No published free trial"
+    "Free trial only for teams considering the Team plan, and no refunds"
    ],
    "company": {
     "name": "CREOP, LLC"
    },
-   "last_checked": "2026-08-30",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -15029,24 +15111,65 @@
    "paid_placement": false
   },
   {
-   "name": "EagleView",
+   "name": "Eagleview",
    "slug": "eagleview",
    "listing_url": "https://cresoftware.tech/products/eagleview/",
    "website": "https://www.eagleview.com/",
    "tagline": "Scalable intelligence, from a single property to entire portfolios",
-   "description": "EagleView is a geospatial intelligence company whose Eagleview One platform combines high-resolution aerial imagery and property data inside visualization tools, drawing on a library of more than 3.5 billion aerial images. Its 1-inch GSD imagery is promoted as 140x higher resolution than satellite, and property measurements are stated at 98%+ accuracy, scaling from a single property to entire portfolios. Products include roof reports, Bid Perfect, Full House, and Walls & Windows reports, plus Eagleview Horizon, an agentic-AI property intelligence workspace. Access comes via Eagleview One, Eagleview Cloud, ConnectExplorer, MyEagleview, and developer APIs, serving roofing, solar, insurance, government, utilities, telecom, real estate, and AEC customers.",
+   "description": "Eagleview is a geospatial intelligence company whose Eagleview One platform combines high-resolution aerial imagery and property data inside visualization tools, drawing on a library of more than 3.5 billion aerial images. Its 1-inch GSD imagery is promoted as 140x higher resolution than satellite, and property measurements are stated at 98%+ accuracy, scaling from a single property to entire portfolios. Products include Bid Perfect, Premium roof, Full House, walls, windows and gutter reports sold one at a time, plus Eagleview Horizon, an agentic-AI property intelligence workspace. Access comes via Eagleview One, Eagleview Cloud, ConnectExplorer, MyEagleview, and developer APIs, serving roofing, solar, insurance, government, utilities, telecom, real estate, and AEC customers.",
    "primary_category": "Data & Analytics",
    "categories": [
     "Data & Analytics",
     "Construction & Development"
    ],
    "pricing": {
-    "model": "Subscription",
-    "starting_price": null,
+    "model": "Per report, plus quote-based subscriptions",
+    "starting_price": "$18 per roof report (Bid Perfect)",
     "free_trial": false,
     "free_plan": false,
     "billing": [],
-    "plans": []
+    "plans": [
+     {
+      "name": "Bid Perfect",
+      "price": "$18 residential, $49 commercial, per report",
+      "period": ""
+     },
+     {
+      "name": "Premium roof report",
+      "price": "$32.75 small (20 sq), $60 medium (40 sq), $87 large (40+ sq), $89.50 commercial, per report",
+      "period": ""
+     },
+     {
+      "name": "Walls (formerly WallsLite)",
+      "price": "$40 residential, per report",
+      "period": ""
+     },
+     {
+      "name": "Walls, commercial",
+      "price": "$221.25 per report",
+      "period": ""
+     },
+     {
+      "name": "Walls, Windows & Doors",
+      "price": "$78 residential, per report",
+      "period": ""
+     },
+     {
+      "name": "Full House",
+      "price": "$105 residential, per report",
+      "period": ""
+     },
+     {
+      "name": "Gutter",
+      "price": "$13.75 residential, $23.25 commercial, per report",
+      "period": ""
+     },
+     {
+      "name": "Eagleview One",
+      "price": "No price listed",
+      "period": ""
+     }
+    ]
    },
    "audience": {
     "roles": [
@@ -15081,18 +15204,18 @@
    "api": null,
    "pros": [
     "Deep aerial image library with high-accuracy measurement data",
-    "Report products (roof, walls & windows) map directly to bidding and inspection workflows",
+    "Published per-report prices, from $18 for a residential Bid Perfect roof report",
     "Available as both end-user platforms and developer APIs"
    ],
    "cons": [
-    "No published pricing - contact sales or early-access model",
+    "Eagleview One subscriptions and Platinum report prices need a quote",
     "Strongest fit is roofing, solar, and insurance rather than core CRE asset management",
     "Multiple overlapping apps and portals can make packaging confusing"
    ],
    "company": {
-    "name": "EagleView"
+    "name": "Eagleview Technologies"
    },
-   "last_checked": "2026-08-30",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -20150,32 +20273,42 @@
    "listing_url": "https://cresoftware.tech/products/hemlane/",
    "website": "https://www.hemlane.com",
    "tagline": "Property management software for remote landlords.",
-   "description": "Hemlane is a property management software platform designed for rental owners, real estate agents, and property managers who want flexibility in how they manage rentals. The platform combines software tools with optional human support services including 24/7 repair coordination, tenant placement, and eviction mediation. Hemlane helps landlords find qualified tenants in under 19 days through 15+ listing sites, automates rent collection with 100% of rent (including late fees) going directly to owners, and provides lease management from signing to renewals. The platform reports 70% time savings for landlords and 93% of eviction cases resolved without going to court.",
+   "description": "Hemlane is a property management software platform designed for rental owners, real estate agents, and property managers who want flexibility in how they manage rentals. The platform combines software tools with optional human support services including 24/7 repair coordination, tenant placement, and eviction mediation. Hemlane advertises rentals on listing sites, automates rent collection with 100% of rent (including late fees) going directly to owners, and provides lease management from signing to renewals. Hemlane says it is a technology company, not a property management firm.",
    "primary_category": "Property Management",
    "categories": [
     "Property Management"
    ],
    "pricing": {
     "model": "Per unit/month",
-    "starting_price": "Free; paid plans from $30/month for one unit",
+    "starting_price": "Free; paid plans from $30/month for one unit, billed annually",
     "free_trial": true,
     "free_plan": true,
     "billing": [],
     "plans": [
      {
+      "name": "Starter",
+      "price": "$0",
+      "period": ""
+     },
+     {
       "name": "Basic",
-      "price": "$28/month plus $2/unit",
-      "period": "monthly"
+      "price": "$2/unit/month plus $28/month",
+      "period": ""
      },
      {
       "name": "Essential",
-      "price": "$28/month plus $20/unit",
-      "period": "monthly"
+      "price": "$20/unit/month plus $28/month",
+      "period": ""
      },
      {
       "name": "Complete",
-      "price": "$28/month plus $58/unit",
-      "period": "monthly"
+      "price": "$58/unit/month plus $28/month",
+      "period": ""
+     },
+     {
+      "name": "Business",
+      "price": "Custom",
+      "period": ""
      }
     ]
    },
@@ -20183,7 +20316,10 @@
     "roles": [],
     "company_sizes": [],
     "property_types": [
-     "Commercial"
+     "Single-Family",
+     "Multifamily",
+     "Student Housing",
+     "Affordable Housing"
     ]
    },
    "features": [
@@ -20216,13 +20352,13 @@
    "pros": [
     "100% of rent goes to landlord with no hidden deductions",
     "24/7 repair coordination available as add-on for hands-off management",
-    "70% time savings compared to manual property management",
-    "Eviction Shield resolves 93% of cases without court",
-    "Manages properties remotely, landlords report managing from 8,434 miles away"
+    "Free Starter plan with no time limit",
+    "Hemlane says its Eviction Shield add-on settles 95% of cases without court",
+    "Built for landlords who live far from their rentals"
    ],
    "cons": [
     "Higher-tier plans needed for core features like repair coordination",
-    "Complete plan at $68/unit approaches traditional property management costs",
+    "Complete costs $58 to $65 per unit a month, plus a platform fee",
     "Smaller platform compared to major competitors"
    ],
    "company": {
@@ -20230,7 +20366,7 @@
     "founded": 2015,
     "headquarters": "San Francisco, CA"
    },
-   "last_checked": "2026-12-01",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -20600,19 +20736,43 @@
    "listing_url": "https://cresoftware.tech/products/hospitable/",
    "website": "https://hospitable.com",
    "tagline": "The operating system for serious short-term rental professionals.",
-   "description": "Hospitable is a cloud-based property management system that positions itself as an operating system for short-term rental professionals, from solo hosts to portfolios of 1,000+ properties. It syncs calendars and listings across Airbnb, Vrbo, Booking.com, Agoda, Google Vacation Rentals, and direct bookings, with AI-powered guest messaging and auto-replies across channels. Operational tools include dynamic pricing, task management with role-based auto-delegation, automated owner statements and payouts, and portfolio analytics with an AI copilot for natural-language questions. Direct booking sites come with damage coverage and chargeback protection. A free Essentials plan covers basic messaging and channel syncing, and paid tiers add AI messaging, dynamic pricing, direct booking sites, and owner portals.",
+   "description": "Hospitable is a cloud-based property management system that positions itself as an operating system for short-term rental professionals, from solo hosts to portfolios of 1,000+ properties. It syncs calendars and listings across Airbnb, Vrbo, Booking.com, Agoda, Google Vacation Rentals, and direct bookings, with AI-powered guest messaging and auto-replies across channels. Operational tools include dynamic pricing, task management with role-based auto-delegation, automated owner statements and payouts, and portfolio analytics with an AI copilot for natural-language questions. Direct booking sites start on the Professional plan, and damage and chargeback protection apply to the Premium direct booking option. A free Essentials plan covers basic messaging and channel syncing, and paid tiers add AI messaging, dynamic pricing, direct booking sites, and owner portals.",
    "primary_category": "Property Management",
    "categories": [
     "Property Management",
     "AI & Automation"
    ],
    "pricing": {
-    "model": "Subscription (free Essentials tier plus paid Host, Professional, and Mogul tiers)",
-    "starting_price": null,
+    "model": "Freemium",
+    "starting_price": "$29/month (Host, 1 property included)",
     "free_trial": true,
     "free_plan": true,
-    "billing": [],
-    "plans": []
+    "billing": [
+     "Monthly",
+     "Annual"
+    ],
+    "plans": [
+     {
+      "name": "Essentials",
+      "price": "Free",
+      "period": ""
+     },
+     {
+      "name": "Host",
+      "price": "$29/month",
+      "period": ""
+     },
+     {
+      "name": "Professional",
+      "price": "$59/month",
+      "period": ""
+     },
+     {
+      "name": "Mogul",
+      "price": "$99/month",
+      "period": ""
+     }
+    ]
    },
    "audience": {
     "roles": [
@@ -20652,18 +20812,18 @@
    "pros": [
     "Free Essentials tier with unified inbox, automated messaging, and channel syncing",
     "Strong automation and AI focus, from guest replies to a portfolio copilot",
-    "Flat-rate pricing with no add-on or revenue fees, plus a 14-day full trial",
+    "Published prices and a 14-day trial with no payment method required",
     "Scales from solo hosts to enterprise portfolios with owner portals and payouts"
    ],
    "cons": [
     "Short-term rental focus only - not built for commercial or long-term leasing",
-    "Specific plan prices require visiting the pricing calculator rather than a simple rate card",
+    "Each extra property adds $10 to $30 a month, and some add-ons and direct bookings carry fees",
     "Advanced needs like owner portals and accounting integration are reserved for top tiers"
    ],
    "company": {
-    "name": "Hospitable"
+    "name": "Hospitable, Inc."
    },
-   "last_checked": "2026-08-30",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -20672,7 +20832,7 @@
    "listing_url": "https://cresoftware.tech/products/hostaway/",
    "website": "https://www.hostaway.com",
    "tagline": "Grow a short-term rental business without growing the workload.",
-   "description": "Hostaway is cloud-based vacation rental management software for hosts and professional short-term rental management companies. Its channel manager connects to 100+ OTA platforms including Airbnb, Vrbo, and Booking.com, layered with a PMS, unified guest messaging, automated task management, review management, and pricing and revenue optimization tools. The recently launched AI CoHost assistant automates guest communication. Hostaway is an Airbnb Preferred Partner, Vrbo Elite Partner, and Booking.com Premier Partner; pricing is tailored to listing count through a demo process rather than published tiers.",
+   "description": "Hostaway is cloud-based vacation rental management software for hosts and professional short-term rental management companies. Its channel manager has direct two-way connections with Airbnb, Vrbo, Booking.com, Expedia and Google, layered with a PMS, unified guest messaging, automated task management, review management, and pricing and revenue optimization tools. AI Replies drafts and sends guest messages, and AI CoHost reviews live business data and recommends next steps. Hostaway is an Airbnb Preferred Partner, Vrbo Elite Partner, and Booking.com Premier Partner; pricing is tailored to listing count through a demo process rather than published tiers.",
    "primary_category": "Property Management",
    "categories": [
     "Property Management",
@@ -20685,7 +20845,18 @@
     "free_trial": false,
     "free_plan": false,
     "billing": [],
-    "plans": []
+    "plans": [
+     {
+      "name": "Hostaway subscription",
+      "price": "By quote",
+      "period": ""
+     },
+     {
+      "name": "Booking Website Pro add-on",
+      "price": "$49/month",
+      "period": ""
+     }
+    ]
    },
    "audience": {
     "roles": [
@@ -20717,19 +20888,19 @@
    "integrations": [],
    "api": null,
    "pros": [
-    "Very broad OTA coverage with top-tier partner status on Airbnb, Vrbo, and Booking.com",
+    "Direct connections and partner status with Airbnb, Vrbo, and Booking.com",
     "Strong automation and a large integrations marketplace",
-    "Highly rated on review platforms (4.8 stars on Capterra and G2 per its site)"
+    "A basic direct booking website is included with the subscription"
    ],
    "cons": [
-    "No published pricing; quotes depend on listing count",
-    "Aimed at multi-listing operators, so single-listing hosts are pushed to a separate path",
+    "Subscription price is by quote and depends on listing count",
+    "The pricing form starts at 2 listings, and hosts with 1 listing are sent to a waitlist",
     "Short-term rental focus only"
    ],
    "company": {
     "name": "Hostaway"
    },
-   "last_checked": "2026-08-30",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -24175,19 +24346,24 @@
     ],
     "plans": [
      {
-      "name": "Land id.",
-      "price": "$7/user/month billed annually",
-      "period": "annual"
+      "name": "Land id",
+      "price": "$7/user/month billed annually ($15 billed monthly)",
+      "period": ""
      },
      {
-      "name": "Land id. Premium",
-      "price": "$12/user/month billed annually",
-      "period": "annual"
+      "name": "Premium",
+      "price": "$12/user/month billed annually ($20 billed monthly)",
+      "period": ""
      },
      {
-      "name": "Land id. Pro",
-      "price": "$33.33/user/month (3 branded maps or tours) or $66.67 (unlimited), billed annually",
-      "period": "annual"
+      "name": "Pro, 3 maps or tours",
+      "price": "$33.33/user/month billed annually ($49.99 billed monthly)",
+      "period": ""
+     },
+     {
+      "name": "Pro, unlimited maps or tours",
+      "price": "$66.67/user/month billed annually ($79.99 billed monthly)",
+      "period": ""
      },
      {
       "name": "Organizations",
@@ -24231,7 +24407,8 @@
     "CSV Mailing Lists"
    ],
    "deployment": [
-    "Cloud"
+    "Cloud",
+    "Mobile"
    ],
    "integrations": [
     "Matterport",
@@ -24246,15 +24423,15 @@
    ],
    "cons": [
     "Best suited for rural and land work, less for urban commercial",
-    "Listed prices are per user and billed annually",
-    "Branded tours and unlimited maps require the Pro plan"
+    "Paying monthly costs more: $15 instead of $7 on the lowest plan",
+    "Branded maps, comparable sales reports and owner contacts require the Pro plan"
    ],
    "company": {
     "name": "Land id (formerly MapRight)",
     "founded": 2014,
     "headquarters": "Bozeman, MT and Austin, TX"
    },
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -26563,7 +26740,7 @@
    "listing_url": "https://cresoftware.tech/products/maintainx/",
    "website": "https://www.getmaintainx.com",
    "tagline": "Maintenance work orders and asset care from a phone.",
-   "description": "MaintainX is a computerized maintenance management system (CMMS) and enterprise asset management (EAM) platform for frontline maintenance teams. Technicians create and complete work orders, run digital checklists and inspections, and log parts from iOS and Android apps, while managers schedule preventive maintenance, track asset histories and manage parts inventory with low-stock alerts and purchasing. Its property management page pitches the product for maintenance requests, recurring inspections and multi-property reporting, and the site shows Cushman & Wakefield, Marriott and Hilton among customer logos. MaintainX AI adds work order suggestions, summaries and natural-language reporting. Documented integrations include SAP, Oracle NetSuite, Microsoft Dynamics 365, Infor, Microsoft Power BI, Samsara and Slack, plus Zapier and a REST API. The vendor states it is SOC 2 Type 2 compliant and ISO 27001:2022 certified. Autodesk agreed in May 2026 to acquire MaintainX for about $3.6 billion, and MaintainX now says it is part of Autodesk. Pricing is published: a free Basic plan, Essential at $20 and Premium at $65 per user per month billed annually (higher if billed monthly), and custom Enterprise pricing.",
+   "description": "MaintainX is a computerized maintenance management system (CMMS) and enterprise asset management (EAM) platform for frontline maintenance teams. Technicians create and complete work orders, run digital checklists and inspections, and log parts from iOS and Android apps, while managers schedule preventive maintenance, track asset histories and manage parts inventory with low-stock alerts and purchasing. Its property management page pitches the product for maintenance requests, recurring inspections and multi-property reporting, and the site shows Cushman & Wakefield, Marriott and Hilton among customer logos. MaintainX AI adds work order suggestions, summaries and natural-language reporting. Documented integrations include SAP, Oracle NetSuite, Microsoft Dynamics 365, Infor, Microsoft Power BI, Samsara and Slack, plus Zapier and a REST API. The vendor states it is SOC 2 Type 2 compliant and ISO 27001:2022 certified. Autodesk completed its purchase of MaintainX, announced at about $3.6 billion, on August 3, 2026. Pricing is published: a free Basic plan, Essential at $20 and Premium at $65 per user per month billed annually (higher if billed monthly), and custom Enterprise pricing.",
    "primary_category": "Property Management",
    "categories": [
     "Property Management",
@@ -26655,7 +26832,7 @@
      "Zapier"
     ],
     "docs_url": "https://api.getmaintainx.com/v1/docs",
-    "how": "Customers; plan eligibility for API access is not stated on the pages read"
+    "how": "API access is listed from the Premium plan up"
    },
    "pros": [
     "Published per-user pricing with a free Basic plan",
@@ -26667,13 +26844,13 @@
     "Built mainly for manufacturing and industrial maintenance; property management is one of many industries",
     "Not a property management system: no leasing, rent or accounting features",
     "Trial length for paid plans is not stated",
-    "The 2026 Autodesk acquisition may bring product or pricing changes"
+    "Parts inventory, purchase orders and API access start on the Premium plan"
    ],
    "company": {
     "name": "MaintainX",
     "founded": 2018
    },
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -31010,34 +31187,67 @@
    ],
    "pricing": {
     "model": "Subscription",
-    "starting_price": "$49/month (annual, up to 25 units)",
+    "starting_price": "$49/month (billed yearly, 1 to 25 units)",
     "free_trial": true,
     "free_plan": false,
-    "billing": [],
+    "billing": [
+     "Monthly",
+     "Annual"
+    ],
     "plans": [
      {
-      "name": "0-25 units",
-      "price": "$49/mo annual ($54 monthly)",
+      "name": "1 to 25 units",
+      "price": "$49/mo billed yearly ($54 billed monthly)",
       "period": ""
      },
      {
-      "name": "26-50 units",
-      "price": "$59/mo annual ($65 monthly)",
+      "name": "26 to 50 units",
+      "price": "$59/mo billed yearly ($65 billed monthly)",
       "period": ""
      },
      {
-      "name": "51-100 units",
-      "price": "$99/mo annual ($109 monthly)",
+      "name": "51 to 100 units",
+      "price": "$99/mo billed yearly ($109 billed monthly)",
       "period": ""
      },
      {
-      "name": "101-150 units",
-      "price": "$129/mo annual ($142 monthly)",
+      "name": "101 to 150 units",
+      "price": "$129/mo billed yearly ($142 billed monthly)",
       "period": ""
      },
      {
-      "name": "500+ units",
-      "price": "$0.55/unit/month (min $275/month)",
+      "name": "151 to 200 units",
+      "price": "$169/mo billed yearly ($186 billed monthly)",
+      "period": ""
+     },
+     {
+      "name": "201 to 300 units",
+      "price": "$199/mo billed yearly ($219 billed monthly)",
+      "period": ""
+     },
+     {
+      "name": "301 to 400 units",
+      "price": "$229/mo billed yearly ($252 billed monthly)",
+      "period": ""
+     },
+     {
+      "name": "401 to 500 units",
+      "price": "$249/mo billed yearly ($275 billed monthly)",
+      "period": ""
+     },
+     {
+      "name": "Over 500 units",
+      "price": "$0.55/unit/month",
+      "period": ""
+     },
+     {
+      "name": "Management companies",
+      "price": "$0.55/unit/month, $275/month minimum",
+      "period": ""
+     },
+     {
+      "name": "Gable AI add-on",
+      "price": "From $24.50/mo billed yearly ($27 billed monthly)",
       "period": ""
      }
     ]
@@ -31079,14 +31289,15 @@
     "Built specifically for volunteer-run, self-managed associations"
    ],
    "cons": [
-    "Payment processing, USPS mailings, and bookkeeping services carry separate fees",
+    "Online payments, mailed letters and bookkeeping cost extra",
     "Lighter than enterprise platforms used by large management companies",
-    "Management company pricing is not published"
+    "The Gable AI assistant is on by default and costs from $24.50 a month after 3 free months unless turned off"
    ],
    "company": {
-    "name": "PayHOA, LLC"
+    "name": "PayHOA, LLC",
+    "founded": 2018
    },
-   "last_checked": "2026-08-30",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -35065,7 +35276,7 @@
    "listing_url": "https://cresoftware.tech/products/qualia/",
    "website": "https://www.qualia.com",
    "tagline": "One platform for digital real estate closings.",
-   "description": "Qualia is a cloud-based real estate closing platform that connects title and escrow companies, lenders, real estate agents, and consumers on shared closing workflows. Its product family includes Core (title and escrow production), Qualia Clear (AI-powered automation), Connect (a secure closing portal for agents and clients), Shield (wire fraud detection), Atlas and Resware (enterprise title production), Marketplace (vendor management), and Assure (underwriter management). The company says the platform serves over one million title, escrow, mortgage, and real estate professionals. Its positioning and products center on residential closings, with pricing available by demo request.",
+   "description": "Qualia is a cloud-based real estate closing platform that connects title and escrow companies, lenders, real estate agents, and consumers on shared closing workflows. Its product family includes Core (title and escrow production), Qualia Clear (AI-powered automation), Connect (a secure closing portal for agents and clients), Shield (wire fraud detection), Atlas and Resware (enterprise title production), Marketplace (vendor management), and Assure (underwriter management). Qualia Closer, an AI worker for title and escrow files announced in November 2026, is in an invitation-only pilot. The company says the platform serves over one million title, escrow, mortgage, and real estate professionals. Its positioning and products center on residential closings, with pricing available by demo request.",
    "primary_category": "Broker Tools",
    "categories": [
     "Broker Tools",
@@ -35123,7 +35334,7 @@
    "company": {
     "name": "Qualia Labs, Inc."
    },
-   "last_checked": "2026-08-30",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -38211,7 +38422,7 @@
    "listing_url": "https://cresoftware.tech/products/rentcast/",
    "website": "https://www.rentcast.io/",
    "tagline": "Real-time rental property data and market insights",
-   "description": "RentCast provides rent estimates, rental comps, and market analytics for properties across the United States, drawing on a database of more than 150 million property records with roughly 500,000 updated daily. Users can look up rent prices for any address, pull up to 20 nearby rental comps, track market trends and statistics across 38,000+ zip codes, and monitor a portfolio with automated rent alerts and market updates. Reports can be exported and shared as PDFs, with white-label branding on the Pro tier. A separate self-serve property and rental data API, with a free developer plan and an official MCP server for AI assistants, serves developers and proptech companies. Coverage spans houses, condos, townhomes, apartments, multifamily, and some commercial properties.",
+   "description": "RentCast provides rent estimates, rental comps, and market analytics for properties across the United States, drawing on a database of more than 150 million property records with roughly 500,000 updated daily. Users can look up rent prices for any address, pull up to 20 nearby rental comps, track market trends and statistics across 36,000+ zip codes, and monitor a portfolio with automated rent alerts and market updates. Reports can be exported and shared as PDFs, with white-label branding on the Pro tier. A separate self-serve property and rental data API, with a free developer plan and an official MCP server for AI assistants, serves developers and proptech companies. Coverage spans houses, condos, townhomes, apartments, multifamily, and some commercial properties.",
    "primary_category": "Data & Analytics",
    "categories": [
     "Data & Analytics",
@@ -38308,9 +38519,10 @@
     "Pro plan portfolio caps mean larger operators need custom pricing"
    ],
    "company": {
-    "name": "RentCast"
+    "name": "RentCast",
+    "founded": 2020
    },
-   "last_checked": "2026-10-22",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -39471,7 +39683,7 @@
    "listing_url": "https://cresoftware.tech/products/retailsonar/",
    "website": "https://www.retailsonar.com/",
    "tagline": "Smart location decisions. Maximum ROI.",
-   "description": "RetailSonar is a European location planning and geomarketing platform that combines location data with predictive AI models to guide store network decisions. Its location planning tools forecast revenue for new sites and compare scenarios for openings, closures, and relocations, with the company claiming up to 90% accurate revenue forecasts. Performance management benchmarks each store's actual versus theoretical revenue to surface optimization opportunities, and marketing tools support customer targeting and campaign activation. The underlying data layer covers footfall analytics, retail locations, points of interest, visitor profiles, market potential, and catchment areas. RetailSonar operates in 16+ European countries and serves 200+ customers across retail, supermarkets, banking, fast food, EV charging, and retail real estate, supported by a team of geomarketing specialists.",
+   "description": "RetailSonar is a European location planning and geomarketing platform that combines location data with predictive AI models to guide store network decisions. Its location planning tools forecast revenue for new sites and compare scenarios for openings, closures, and relocations, with the company claiming up to 90% accurate revenue forecasts. Performance management benchmarks each store's actual versus theoretical revenue to surface optimization opportunities, and marketing tools support customer targeting and campaign activation. The underlying data layer covers footfall analytics, retail locations, points of interest, visitor profiles, market potential, and catchment areas. RetailSonar operates in 16+ European countries and serves 200+ customers across retail, supermarkets, banking, fast food, EV charging, and retail real estate, supported by a team of geomarketing specialists. ChargePlanner, its tool for EV charging operators, forecasts usage for car and truck charging sites.",
    "primary_category": "Site Selection",
    "categories": [
     "Site Selection",
@@ -39526,9 +39738,10 @@
     "Accuracy claims are vendor-stated and not independently verified"
    ],
    "company": {
-    "name": "RetailSonar"
+    "name": "RetailSonar NV",
+    "headquarters": "Ghent, Belgium"
    },
-   "last_checked": "2026-08-30",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -40521,22 +40734,22 @@
    "listing_url": "https://cresoftware.tech/products/roomvu/",
    "website": "https://www.roomvu.com",
    "tagline": "Personalized Videos With Your Voice & Brand",
-   "description": "Roomvu is an AI content creation and social media management platform that produces personalized, localized videos and auto-posts them daily to an agent's channels, including Facebook, Instagram, LinkedIn, TikTok, and YouTube. It generates AI avatars from a photo and can use the agent's own voice and branding, creates listing and market-update videos tied to the agent's city, and runs weekly email campaigns. The platform also includes a lite CRM with SMS and email plus AI-powered lead follow-up. Published plans run from $89.99/month (Omni-Presence) to $399.99/month (Lead Magnet, which bundles Meta ad spend and managed lead generation), each with a 7-day money-back guarantee.",
+   "description": "Roomvu is an AI content creation and social media management platform that produces personalized, localized videos and auto-posts them daily to an agent's channels, including Facebook, Instagram, LinkedIn, TikTok, and YouTube. It generates AI avatars from a photo and can use the agent's own voice and branding, creates listing and market-update videos tied to the agent's city, and runs weekly email campaigns. The platform also includes a lite CRM with SMS and email plus AI-powered lead follow-up. Published plans run from $89.99/month (Omni-Presence) to $399.99/month (Territory, which gives one agent an exclusive neighborhood page). The first payment is refundable for 7 days.",
    "primary_category": "CRM & Marketing",
    "categories": [
     "CRM & Marketing",
     "AI & Automation"
    ],
    "pricing": {
-    "model": "Subscription",
-    "starting_price": "$89.99/month",
+    "model": "Freemium",
+    "starting_price": "$89.99/month (billed yearly)",
     "free_trial": false,
-    "free_plan": false,
+    "free_plan": true,
     "billing": [],
     "plans": [
      {
       "name": "Omni-Presence",
-      "price": "$89.99/month",
+      "price": "$89.99/month billed yearly ($114.99 billed monthly)",
       "period": ""
      },
      {
@@ -40545,7 +40758,7 @@
       "period": ""
      },
      {
-      "name": "Lead Magnet",
+      "name": "Territory",
       "price": "$399.99/month",
       "period": ""
      }
@@ -40584,14 +40797,14 @@
     "Published pricing with a 7-day money-back guarantee"
    ],
    "cons": [
-    "No free tier, and plans are metered by AI credits",
-    "Top-tier lead generation pricing approaches $400/month",
+    "AI tools are metered by credits, and the pricing page does not say what the Free plan includes",
+    "The top plan is $399.99 a month and covers one neighborhood",
     "Built for individual agents and loan officers more than brokerages or commercial teams"
    ],
    "company": {
-    "name": "Roomvu"
+    "name": "Roomvu (Roomview Technologies Inc.)"
    },
-   "last_checked": "2026-08-30",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -49461,7 +49674,7 @@
    "listing_url": "https://cresoftware.tech/products/zego/",
    "website": "https://www.gozego.com",
    "tagline": "Property management software for payments and utilities.",
-   "description": "Zego (formerly PayLease) is property management software focused on payments and utilities for management companies and community associations. Zego Pay automates rent and HOA dues collection with flexible payment options, check scanning, payouts, and credit reporting. Zego Utility handles utility billing and expense recovery, including RUBS and submeter methodologies, plus vacant unit cost analysis. A resident engagement app, Zego Mobile Doorman, adds self-service tasks, work orders, and community communications. The company states its platform is used by more than 7,000 management companies across multifamily, single-family, HOA, student, and other residential portfolios.",
+   "description": "Zego, a Global Payments company that was called PayLease until 2020, is property management software focused on payments and utilities for management companies and community associations. Zego Pay automates rent and HOA dues collection with flexible payment options, check scanning, payouts, and credit reporting. Zego Utility handles utility billing and expense recovery, including RUBS and submeter methodologies, plus vacant unit cost analysis, utility accounts payable and bill auditing. A resident engagement app, Zego Mobile Doorman, adds self-service tasks, work orders, and community communications. The company states its platform is used by more than 7,000 management companies across multifamily, single-family, HOA, student, and other residential portfolios.",
    "primary_category": "Property Management",
    "categories": [
     "Property Management",
@@ -49522,9 +49735,9 @@
     "Primarily residential and community associations, not commercial office or retail"
    ],
    "company": {
-    "name": "Zego (PayLease, LLC)"
+    "name": "PayLease, LLC, doing business as Zego (a Global Payments company)"
    },
-   "last_checked": "2026-08-30",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {

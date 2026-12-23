@@ -271,7 +271,7 @@
         },
         {
           "slug": "brevitas",
-          "reason": "Free to list and join, with 200,000+ members, 350,000+ listings, and built-in email marketing and landing page tools. A strong zero-cost complement or replacement, though listing quality varies since anyone can post for free."
+          "reason": "Free to list and join, with 250,000+ real estate professionals, 85,000+ properties, and built-in email marketing and landing page tools. A strong zero-cost complement or replacement, though listing quality varies since anyone can post for free."
         },
         {
           "slug": "real-capital-markets",
@@ -301,7 +301,7 @@
       "faq": [
         {
           "question": "What is the best free alternative to LoopNet?",
-          "answer": "Crexi is the strongest free option: basic listings and property search cost nothing, and it is the fastest-growing CRE marketplace with 500,000+ active listings. Brevitas is also free to list on, with a 200,000+ member network. Keep in mind LoopNet itself has a free tier; the catch, there and elsewhere, is that free listings get less visibility than paid placements."
+          "answer": "Crexi is the strongest free option: basic listings and property search cost nothing, and it is the fastest-growing CRE marketplace with 500,000+ active listings. Brevitas is also free to list on, with a network of 250,000+ real estate professionals. Keep in mind LoopNet itself has a free tier; the catch, there and elsewhere, is that free listings get less visibility than paid placements."
         },
         {
           "question": "Is there a cheaper alternative to LoopNet for marketing multiple properties?",
@@ -322,7 +322,7 @@
         },
         {
           "slug": "brevitas",
-          "reason": "A free network of 200,000+ members with off-market deal flow and built-in email marketing tools, complementing or replacing Crexi at zero cost. Listing quality varies since anyone can post for free."
+          "reason": "A free network of 250,000+ real estate professionals with off-market deal flow and built-in email marketing tools, complementing or replacing Crexi at zero cost. Listing quality varies since anyone can post for free."
         },
         {
           "slug": "real-capital-markets",
@@ -344,7 +344,7 @@
       "faq": [
         {
           "question": "What is the best free alternative to Crexi?",
-          "answer": "Since Crexi's own basic tier is free, the question is really about free reach elsewhere. LoopNet offers free basic listings backed by the largest CRE marketplace audience (10M+ monthly visitors), though free listings get minimal visibility next to paid tiers. Brevitas is free to list on with a 200,000+ member network. Many brokers simply post to all three free tiers simultaneously."
+          "answer": "Since Crexi's own basic tier is free, the question is really about free reach elsewhere. LoopNet offers free basic listings backed by the largest CRE marketplace audience (10M+ monthly visitors), though free listings get minimal visibility next to paid tiers. Brevitas is free to list on with a network of 250,000+ real estate professionals. Many brokers simply post to all three free tiers simultaneously."
         },
         {
           "question": "Is there an alternative to Crexi with better data for institutional deals?",
@@ -475,13 +475,13 @@
         },
         {
           "slug": "brevitas",
-          "reason": "Adds a free marketplace and network of 200,000+ members with built-in email marketing and landing pages, useful marketing reach at zero cost alongside or instead of Showcase. Listing quality on the open network varies."
+          "reason": "Adds a free marketplace and network of 250,000+ real estate professionals with built-in email marketing and landing pages, useful marketing reach at zero cost alongside or instead of Showcase. Listing quality on the open network varies."
         }
       ],
       "faq": [
         {
           "question": "What is the best free alternative to Buildout?",
-          "answer": "No free product replaces Buildout's CRM-plus-marketing suite. For free marketing reach, Brevitas lets you list and network at no cost with 200,000+ members, and Crexi's free tier covers basic listings and search. For the CRM side there is no strong free option in this space; the budget route is an affordable paid tool like TheAnalyst PRO at $699.99/year for analysis and presentations."
+          "answer": "No free product replaces Buildout's CRM-plus-marketing suite. For free marketing reach, Brevitas lets you list and network at no cost with 250,000+ real estate professionals, and Crexi's free tier covers basic listings and search. For the CRM side there is no strong free option in this space; the budget route is an affordable paid tool like TheAnalyst PRO at $699.99/year for analysis and presentations."
         },
         {
           "question": "Is there a cheaper alternative to Buildout for solo brokers?",
@@ -1144,7 +1144,7 @@
         },
         {
           "slug": "cred-iq",
-          "reason": "CRED iQ focuses on the securitized debt slice: CMBS, SASB, CRE CLO and agency multifamily loans covering roughly $2.3 trillion, with maturity dates, special servicing status, borrower contacts and property operating statements, via web app, API or bulk feed. It fits lenders and distressed investors. Coverage outside securitized debt is limited and pricing is quote-based."
+          "reason": "CRED iQ focuses on the securitized debt slice: CMBS, SASB, CRE CLO and agency multifamily loans covering roughly $2.3 trillion, with maturity dates, special servicing status, borrower contacts and property operating statements, via web app, API or bulk feed. It fits lenders and distressed investors. Coverage outside securitized debt is limited. Published plans start at $625 a month billed annually, and bulk feeds need the custom-priced Enterprise plan."
         },
         {
           "slug": "msci-rca",
@@ -1199,7 +1199,7 @@
         },
         {
           "slug": "hostaway",
-          "reason": "Hostaway suits professional managers who want pricing and revenue tools inside a full PMS: a channel manager across 100-plus OTAs, unified messaging, task automation and an AI CoHost for guest communication. It replaces the operational half of AirDNA's Property Manager plan rather than its market research. Pricing is quote-based by listing count, and single-listing hosts are routed to a separate path."
+          "reason": "Hostaway suits professional managers who want pricing and revenue tools inside a full PMS: a channel manager with direct connections to Airbnb, Vrbo, Booking.com, Expedia and Google, unified messaging, task automation and an AI CoHost for guest communication. It replaces the operational half of AirDNA's Property Manager plan rather than its market research. Pricing is quote-based by listing count, and hosts with one listing are sent to a waitlist."
         }
       ],
       "faq": [
@@ -1395,7 +1395,7 @@
         },
         {
           "slug": "rentcast",
-          "reason": "RentCast is the budget API: 150M+ property records with owner details, value and rent estimates, sales and rental comps, active listings and market trends across 38,000+ zip codes, plus an MCP server. The Developer plan is free for 50 calls a month, and paid plans run $74 to $449 a month for 1,000 to 25,000 calls. It is built for residential and rental use, and per-call pricing gets expensive at the volumes where a bulk license makes sense."
+          "reason": "RentCast is the budget API: 150M+ property records with owner details, value and rent estimates, sales and rental comps, active listings and market trends across 36,000+ zip codes, plus an MCP server. The Developer plan is free for 50 calls a month, and paid plans run $74 to $449 a month for 1,000 to 25,000 calls. It is built for residential and rental use, and per-call pricing gets expensive at the volumes where a bulk license makes sense."
         }
       ],
       "faq": [
@@ -1767,7 +1767,7 @@
       ]
     },
     "rentcast": {
-      "intro": "RentCast is a rent estimate and property data service for US rentals. The app gives rent estimates and nearby comps for most residential addresses, market trends across 38,000+ zip codes and portfolio rent alerts: free with 5 comps and up to 5 portfolio properties, or Pro at $12 a month billed annually ($19 monthly) with 20 comps, branded reports and a 14-day trial. Its self-serve API covers 150+ million property records with value and rent AVMs, listings and market statistics, from a free 50-request Developer plan to Scale at $449 a month for 25,000 requests, with no long-term contracts. People look elsewhere when an estimate is not the whole job: investors want rent folded into deal analysis, multifamily operators want unit-level comps with concessions, short-term rental investors need nightly-rate data, and product teams that outgrow the API or need mortgage and risk data move to licensed national datasets.\n\nChoose by the output you need. For a quick rent number with comps on single-family and small multifamily, a dedicated rent comp tool or even a free estimate will do. For apartment communities, use a multifamily data provider that surveys units daily. For an investor deciding whether to buy, a deal analyzer that pulls rent and sale comps together saves a step. For product teams, compare price per call and coverage against licensing a national property dataset by API or bulk file.",
+      "intro": "RentCast is a rent estimate and property data service for US rentals. The app gives rent estimates and nearby comps for most residential addresses, market trends across 36,000+ zip codes and portfolio rent alerts: free with 5 comps and up to 5 portfolio properties, or Pro at $12 a month billed annually ($19 monthly) with 20 comps, branded reports and a 14-day trial. Its self-serve API covers 150+ million property records with value and rent AVMs, listings and market statistics, from a free 50-request Developer plan to Scale at $449 a month for 25,000 requests, with no long-term contracts. People look elsewhere when an estimate is not the whole job: investors want rent folded into deal analysis, multifamily operators want unit-level comps with concessions, short-term rental investors need nightly-rate data, and product teams that outgrow the API or need mortgage and risk data move to licensed national datasets.\n\nChoose by the output you need. For a quick rent number with comps on single-family and small multifamily, a dedicated rent comp tool or even a free estimate will do. For apartment communities, use a multifamily data provider that surveys units daily. For an investor deciding whether to buy, a deal analyzer that pulls rent and sale comps together saves a step. For product teams, compare price per call and coverage against licensing a national property dataset by API or bulk file.",
       "picks": [
         {
           "slug": "rentometer",
@@ -1830,7 +1830,7 @@
         },
         {
           "slug": "rentcast",
-          "reason": "RentCast is the cheaper option if you mainly used Mashvisor for long-term rent estimates: rent estimates and comps for most US residential addresses, market trends across 38,000+ zip codes and portfolio rent alerts, free or $12 a month billed annually ($19 monthly) with a 14-day trial. Its API starts free at 50 requests a month and scales to $449 for 25,000, well below Mashvisor's API pricing. It covers long-term rents and values, not short-term rental revenue."
+          "reason": "RentCast is the cheaper option if you mainly used Mashvisor for long-term rent estimates: rent estimates and comps for most US residential addresses, market trends across 36,000+ zip codes and portfolio rent alerts, free or $12 a month billed annually ($19 monthly) with a 14-day trial. Its API starts free at 50 requests a month and scales to $449 for 25,000, well below Mashvisor's API pricing. It covers long-term rents and values, not short-term rental revenue."
         },
         {
           "slug": "privy",
