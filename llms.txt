@@ -244,8 +244,8 @@ Last content update: 2026-12-23
 - [CRE software that integrates with Zillow](https://cresoftware.tech/integrations/zillow/): 17 tools
 - [CRE software that integrates with Entrata](https://cresoftware.tech/integrations/entrata/): 16 tools
 - [CRE software that integrates with SAP](https://cresoftware.tech/integrations/sap/): 15 tools
+- [CRE software that integrates with Salesforce](https://cresoftware.tech/integrations/salesforce/): 15 tools
 - [CRE software that integrates with Appfolio](https://cresoftware.tech/integrations/appfolio/): 15 tools
-- [CRE software that integrates with Salesforce](https://cresoftware.tech/integrations/salesforce/): 14 tools
 - [CRE software that integrates with TransUnion](https://cresoftware.tech/integrations/transunion/): 14 tools
 - [CRE software that integrates with DocuSign](https://cresoftware.tech/integrations/docusign/): 14 tools
 - [CRE software that integrates with QuickBooks](https://cresoftware.tech/integrations/quickbooks/): 13 tools
@@ -266,12 +266,12 @@ Last content update: 2026-12-23
 - [CRE software that integrates with Plaid](https://cresoftware.tech/integrations/plaid/): 8 tools
 - [CRE software that integrates with Quickbooks Online](https://cresoftware.tech/integrations/quickbooks-online/): 8 tools
 - [CRE software that integrates with Workday](https://cresoftware.tech/integrations/workday/): 8 tools
+- [CRE software that integrates with Microsoft Dynamics](https://cresoftware.tech/integrations/microsoft-dynamics/): 8 tools
 - [CRE software that integrates with Chatgpt](https://cresoftware.tech/integrations/chatgpt/): 8 tools
 - [CRE software that integrates with Claude](https://cresoftware.tech/integrations/claude/): 8 tools
 - [CRE software that integrates with Servicenow](https://cresoftware.tech/integrations/servicenow/): 8 tools
 - [CRE software that integrates with ARGUS](https://cresoftware.tech/integrations/argus/): 7 tools
 - [CRE software that integrates with Stripe](https://cresoftware.tech/integrations/stripe/): 7 tools
-- [CRE software that integrates with Microsoft Dynamics](https://cresoftware.tech/integrations/microsoft-dynamics/): 7 tools
 - [CRE software that integrates with Google Workspace](https://cresoftware.tech/integrations/google-workspace/): 7 tools
 - [CRE software that integrates with Microsoft Entra Id](https://cresoftware.tech/integrations/microsoft-entra-id/): 7 tools
 - [CRE software that integrates with Power BI](https://cresoftware.tech/integrations/power-bi/): 6 tools
@@ -288,6 +288,7 @@ Last content update: 2026-12-23
 - [CRE software that integrates with Google Bigquery](https://cresoftware.tech/integrations/google-bigquery/): 4 tools
 - [CRE software that integrates with Tableau](https://cresoftware.tech/integrations/tableau/): 4 tools
 - [CRE software that integrates with Autodesk](https://cresoftware.tech/integrations/autodesk/): 4 tools
+- [CRE software that integrates with Buildout](https://cresoftware.tech/integrations/buildout/): 4 tools
 - [CRE software that integrates with Google Maps](https://cresoftware.tech/integrations/google-maps/): 4 tools
 - [CRE software that integrates with Outlook](https://cresoftware.tech/integrations/outlook/): 4 tools
 - [CRE software that integrates with Matterport](https://cresoftware.tech/integrations/matterport/): 4 tools

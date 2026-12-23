@@ -533,7 +533,7 @@
   {
    "owner": "Clearlake Capital and Vista Equity Partners",
    "type": "private equity",
-   "owner_note": "Partners in EagleView since 2018.",
+   "owner_note": "Partners in Eagleview since 2018.",
    "owner_source": "https://www.eagleview.com/insurance/clearlake-capital-invest-eagleview-technologies/",
    "products": [
     "eagleview"
@@ -1765,7 +1765,7 @@
   {
    "date": "2018-06-27",
    "slug": "eagleview",
-   "target": "EagleView (stake)",
+   "target": "Eagleview (stake)",
    "acquirer": "Clearlake Capital",
    "status": "completed",
    "price": null,

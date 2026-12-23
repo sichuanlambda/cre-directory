@@ -590,7 +590,7 @@ function priceStats() {
   PRICE_STATS = { all: { flat: [], user: [] }, cat: {} };
   for (const p of PRODUCTS) {
     if (!linkable(p) || p.not_software) continue;
-    const sp = priceObj(p).starting_price, k = cmpKind(sp), n = k && priceAmount(sp);
+    const sp = priceObj(p).starting_price, k = priceObj(p).currency === 'unclear' ? null : cmpKind(sp), n = k && priceAmount(sp);
     if (!k || !(n > 0)) continue;
     const c = primaryCatOf(p);
     PRICE_STATS.all[k].push(n);
@@ -687,7 +687,7 @@ function pricingSectionHTML(product) {
 
   // How the starting price sits against others in the category (or the whole directory).
   let contextHTML = '';
-  const ck = cmpKind(pr.starting_price), n = ck && priceAmount(String(pr.starting_price));
+  const ck = pr.currency === 'unclear' ? null : cmpKind(pr.starting_price), n = ck && priceAmount(String(pr.starting_price));
   if (n > 0) {
     const st = priceStats(); let pool = cat && st.cat[cat.slug] ? st.cat[cat.slug][ck] : [], where = cat ? `in ${esc(cat.name)}` : '';
     let scope = cat;
@@ -864,7 +864,7 @@ function renderProductPage(product) {
     </div></div>`;
   });
 
-  let similarHTML = '';
+  let similarHTML = '', similarPicks = [];
   const primaryCat = (product.categories || [])[0];
   if (primaryCat) {
     // Closest matches by shared categories, roles and property types; ties fall back to ring order
@@ -872,6 +872,7 @@ function renderProductPage(product) {
     const ring = ringAfter(PRODUCTS.filter(p => linkable(p) && (p.categories || []).includes(primaryCat)), slug);
     const similar = ring.slice(10).concat(ring.slice(0, 10)).filter(p => p.slug !== slug)
       .map((p, i) => ({ p, i, s: similarity(product, p) })).sort((x, y) => y.s - x.s || x.i - y.i).slice(0, 4).map(x => x.p);
+    similarPicks = similar;
     if (similar.length) {
       similarHTML = `<div class="similar-section"><h2>Similar Products</h2><div class="similar-grid">${similar.map(compactProductCard).join('')}</div></div>`;
     }
@@ -924,8 +925,9 @@ function renderProductPage(product) {
   if (shots.length) softwareLd.screenshot = shots.map(s => BASE + s.src);
   if (pricing.starting_price) {
     // First US dollar figure only: "$74/month ($888/year)" is 74, and CAD, A$ or euro prices get no USD offer.
+    // Nor does a "$" price whose vendor never says which dollar (pricing.currency "unclear").
     const sp = String(pricing.starting_price);
-    const usd = /\bCAD\b|A\$|€/.test(sp) ? null : /\$\s?([\d,]+(?:\.\d+)?)/.exec(sp);
+    const usd = pricing.currency === 'unclear' || /\bCAD\b|A\$|€/.test(sp) ? null : /\$\s?([\d,]+(?:\.\d+)?)/.exec(sp);
     const num = /^Free\b/.test(sp) ? '0' : usd ? usd[1].replace(/,/g, '') : '';
     if (num) softwareLd.offers = { "@type": "Offer", "price": num, "priceCurrency": "USD" };
   } else if (pricing.free_tier) {
@@ -933,13 +935,27 @@ function renderProductPage(product) {
   }
 
 
+  // Answers to the questions people search for, each with the vendor page it came from (product.answers).
+  // A later edit to the listing, such as a new price from the vendor portal, hides them until they are checked again.
+  const answersStale = String(product.last_updated || '').slice(0, 10) > String(product.answers_checked || '');
+  const answers = isDefunct || answersStale ? [] : (product.answers || []).filter(a => a.q && a.a);
+  if (answersStale && (product.answers || []).length) console.warn(`answers hidden until rechecked: ${slug}`);
+  const answersHTML = answers.length ? `
+      <div class="description-section product-answers" id="sec-answers">
+        <h2>What people ask about ${esc(product.title)}</h2>
+        ${answers.map(a => `<h3>${esc(a.q)}</h3>
+        <p>${esc(a.a)}${/^https:\/\//.test(a.source || '') ? ` <a href="${esc(a.source)}" target="_blank" rel="noopener">Source</a>` : ''}</p>`).join('\n        ')}
+      </div>` : '';
+  const asksPrice = answers.some(a => /\b(cost|price|prices|pricing)\b/i.test(a.q));
+
   // FAQ derived strictly from structured fields
   const faqItems = [];
   if (!isDefunct && !isEcosystem) {
-    if (pricing.starting_price) faqItems.push({ question: `How much does ${product.title} cost?`, answer: `${product.title} pricing starts at ${pricing.starting_price}.${pricing.free_trial ? ' A free trial is available.' : ''}${pricing.free_tier ? ' A free tier is available.' : ''}` });
+    if (asksPrice) { /* answered above, in more detail */ }
+    else if (pricing.starting_price) faqItems.push({ question: `How much does ${product.title} cost?`, answer: `${product.title} pricing starts at ${pricing.starting_price}.${pricing.free_trial ? ' A free trial is available.' : ''}${pricing.free_tier ? ' A free tier is available.' : ''}` });
     else faqItems.push({ question: `How much does ${product.title} cost?`, answer: `${product.title} does not publish pricing; it is ${(pricing.model || 'quote-based').toLowerCase()}.${pricing.free_trial ? ' A free trial is available.' : ''}${pricing.free_tier ? ' A free tier is available.' : ''} Contact the vendor for a quote.` });
     if ((ta.roles || []).length) faqItems.push({ question: `Who is ${product.title} for?`, answer: `${product.title} is built for ${ta.roles.join(', ')}${(ta.property_types || []).length ? `, working with ${ta.property_types.join(', ').toLowerCase()} properties` : ''}.` });
-    if (primaryCat) faqItems.push({ question: `What are alternatives to ${product.title}?`, answer: `Popular ${primaryCat.toLowerCase()} alternatives include ${PRODUCTS.filter(p => p.slug !== slug && (p.categories || [])[0] === primaryCat).slice(0, 3).map(p => p.title).join(', ') || 'other tools in the category'}.${EDITORIAL.alternatives && EDITORIAL.alternatives[slug] ? ` See the full list of ${product.title} alternatives.` : ''}` });
+    if (primaryCat) faqItems.push({ question: `What are alternatives to ${product.title}?`, answer: `Popular ${primaryCat.toLowerCase()} alternatives include ${(answers.length ? similarPicks.slice(0, 3) : PRODUCTS.filter(p => p.slug !== slug && (p.categories || [])[0] === primaryCat).slice(0, 3)).map(p => p.title).join(', ') || 'other tools in the category'}.${EDITORIAL.alternatives && EDITORIAL.alternatives[slug] ? ` See the full list of ${product.title} alternatives.` : ''}` });
   }
   const faqBlockHTML = faqItems.length ? faqHTMLBlock(faqItems, `${product.title} FAQ`) : '';
 
@@ -956,7 +972,7 @@ function renderProductPage(product) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
-  ${headHTML({ title, description, canonical, og: ogCard(`img/og/products/${slug}.jpg`, `${product.title} screenshot from ${product.title}'s website`), jsonLd: faqItems.length ? [softwareLd, breadcrumbLd, faqLd(faqItems)] : [softwareLd, breadcrumbLd] })}
+  ${headHTML({ title, description, canonical, og: ogCard(`img/og/products/${slug}.jpg`, `${product.title} screenshot from ${product.title}'s website`), jsonLd: faqItems.length || answers.length ? [softwareLd, breadcrumbLd, faqLd(answers.map(a => ({ question: a.q, answer: a.a })).concat(faqItems))] : [softwareLd, breadcrumbLd] })}
 </head>
 <body>
   ${navHTML('directory')}
@@ -993,7 +1009,7 @@ function renderProductPage(product) {
         ${statsItems.map(s => `<div class="stat-item"><div class="stat-label">${esc(s.label)}</div><div class="stat-value" title="${esc(s.value)}">${esc(s.value)}</div></div>`).join('')}
        </div>
       </div>
-
+${answersHTML}
       <div class="description-section" id="sec-overview">
         <h2>About ${esc(product.title)}</h2>
         <div class="product-description">${esc(product.description || '').replace(/\n/g, '<br>')}</div>
