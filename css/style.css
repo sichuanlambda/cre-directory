@@ -1050,3 +1050,12 @@ html[data-theme="dark"] body.guide { --g-est: #fcd34d; --g-est-bg: rgba(252,211,
   .stack-glance th, .stack-glance td, .stack-hub-table th, .stack-hub-table td { padding: 9px 10px; }
   .stack-glance td.num, .stack-hub-table td.num { white-space: normal; }
 }
+
+/* Pricing and vendor links on guides, comparisons and alternatives (vendorLinks in scripts/build.js) */
+.vlinks { display: inline-flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13.5px; font-weight: 600; white-space: nowrap; }
+.vlinks a { color: var(--g-accent, var(--accent)); text-decoration: none; padding: 4px 0; }
+.vlinks a:hover { text-decoration: underline; }
+.pick-actions { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.cmp-table th .vlinks { display: flex; justify-content: center; margin-top: 8px; }
+.similar-section h3 + .vlinks { margin-left: auto; }
+@media (max-width: 640px) { .pick-actions { align-items: flex-start; } .cmp-table th .vlinks { flex-direction: column; align-items: center; gap: 0; } .similar-section div:has(> h3 + .vlinks) { flex-wrap: wrap; } .similar-section h3 + .vlinks { flex-basis: 100%; margin-left: 0; } }
