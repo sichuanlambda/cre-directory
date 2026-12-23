@@ -42,12 +42,6 @@ if (process.argv.includes('--seed')) {
   for (const x of seen2) q.push(`INSERT INTO stats_pages (path, day, views) VALUES ${x} ON CONFLICT(path, day) DO UPDATE SET views = views + excluded.views`);
   const sqlFile = path.join(t.site, '..', 'seed.sql'); fs.writeFileSync(sqlFile, q.join(';\n') + ';\n'); t.d1('execute', 'cre-submissions', '--file', sqlFile, '--yes');
   const g = new Client(t.base); await g.signIn('jamie@gmail.com'); await g.call('POST', '/claims', { slug: 'iris', note: 'I run marketing for IRIS. My profile is on the team page.' });
-  // Made-up accounts, visits and clicks, so the Signups tab has something to draw.
-  const srcs = ['/products/yardi/', 'search:Google', '/guides/crm.html', 'direct', '/', 'ai:ChatGPT', '/categories/site-selection/', ''], U = [], PD = [], OUT = [], ago = i => new Date(Date.now() - i * 864e5).toISOString().slice(0, 10);
-  [70, 61, 55, 47, 40, 36, 31, 27, 24, 20, 17, 13, 9, 6, 4, 2].forEach((d, i) => { const at = Date.now() - d * 864e5, yes = i % 3 !== 1; U.push(`('00000000-0000-4000-8000-0000000000${String(10 + i)}','person${i + 1}@vendor${i + 1}.example',${at},${at},'${srcs[i % 8]}','${yes ? '2026-12-22' : ''}',${yes ? at : 'NULL'},${yes && i % 2 ? 1 : 0},${yes && i % 2 ? at : 'NULL'})`); });
-  for (let i = 27; i >= 0; i--) srcs.slice(0, 7).forEach((x, k) => { if ((i + k) % 3 === 0) PD.push(`('${ago(i)}','visit','${x}',${1 + (k % 2)})`); if ((i + k) % 9 === 0) PD.push(`('${ago(i)}','code','${x}',1)`); });
-  ['/guides/crm.html', '/compare/yardi-vs-appfolio/', '/alternatives/costar/'].forEach((x, k) => { for (let i = 0; i < 20; i += k + 2) OUT.push(`('spacebase','${ago(i)}','${x}',${3 - k})`); });
-  t.d1('execute', 'cre-submissions', '--command', `INSERT INTO users (id, email, created_at, last_login_at, signup_from, terms_version, terms_at, marketing, marketing_at) VALUES ${U.join(',')}; INSERT OR REPLACE INTO portal_daily (day, step, src, n) VALUES ${PD.join(',')}; INSERT INTO stats_out (slug, day, path, clicks) VALUES ${OUT.join(',')}`);
   t.d1('execute', 'cre-submissions', '--command', "INSERT INTO submissions (id, tool_name, website, email, category, description, submitted_at) VALUES ('2026-11-30-sample','Sample Tool','https://sample-tool.example','ann@spacebaseapp.com','Property Management','A sample sent through the old form.','2026-11-30T09:00:00Z')");
 }
 setInterval(() => { try { t.d1('execute', 'cre-submissions', '--command', 'DELETE FROM rate_limits'); } catch { /* busy */ } }, 120e3);
