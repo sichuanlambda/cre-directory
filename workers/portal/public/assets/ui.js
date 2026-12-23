@@ -40,15 +40,26 @@ export const logoOf = (src, title) => (src ? h('img', { class: 'logo', src: src.
 export const fold = (title, ...k) => h('details', { class: 'card fold' }, h('summary', {}, title), k);
 export const meter = c => (c ? h('div', {}, h('span', { class: 'small muted' }, `${c.score}% filled in`), h('progress', { max: 100, value: c.score, 'aria-label': `${c.score}% filled in` })) : null);
 
+// Where this person came from. Kept for this tab only, so it survives the wait for the code email.
+export const arrival = (() => {
+  const q = new URLSearchParams(location.search); let a = null;
+  try { a = JSON.parse(sessionStorage.getItem('cre-arrival') || 'null'); } catch { /* private window */ }
+  if (!a) {
+    let ref = ''; try { const u = new URL(document.referrer); if (u.origin !== location.origin) ref = u.hostname; } catch { /* none */ }
+    a = { from: q.get('from') || (/^[A-Za-z0-9_-]+$/.test(q.get('claim') || '') ? `/products/${q.get('claim')}/` : ''), ref };
+    try { sessionStorage.setItem('cre-arrival', JSON.stringify(a)); } catch { /* private window */ }
+  }
+  return a;
+})();
 export function signInCard(onDone, admin) {
   let challenge;
   const email = h('input', { type: 'email', required: true, autocomplete: 'email', id: 'email', placeholder: 'you@company.com' });
   const code = h('input', { type: 'text', inputMode: 'numeric', autocomplete: 'one-time-code', maxLength: 7, id: 'code', required: true });
   const step = h('div');
-  const send = async () => { challenge = (await api('POST', '/auth/code', { email: email.value })).challenge; };
+  const send = async () => { challenge = (await api('POST', '/auth/code', { email: email.value, ...arrival })).challenge; };
   const first = () => {
     const b = h('button', { class: 'btn primary', type: 'submit' }, 'Email me a code');
-    const f = h('form', {}, h('label', { class: 'f' }, h('span', { class: 'l' }, admin ? 'Reviewer email' : 'Work email'), email, !admin && h('span', { class: 'hint' }, 'Use your company address. It shows us you work there.')), b, !admin && h('p', { class: 'hint' }, 'New here? This creates your account. See ', h('a', { href: '/privacy' }, 'how we use your details'), '.'));
+    const f = h('form', {}, h('label', { class: 'f' }, h('span', { class: 'l' }, admin ? 'Reviewer email' : 'Work email'), email, !admin && h('span', { class: 'hint' }, 'Use your company address. It shows us you work there.')), b, !admin && h('p', { class: 'hint' }, 'New here? This creates your account. Read the ', h('a', { href: '/terms' }, 'terms'), ' and ', h('a', { href: '/privacy' }, 'how we use your details'), '.'));
     f.addEventListener('submit', act(b, async () => { await send(); second(); }));
     step.replaceChildren(f);
   };

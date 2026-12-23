@@ -5,12 +5,12 @@ import { hostOf } from '../shared/listing.mjs';
 // Counts for listing pages. The page only reports a view after a person has read it for a few seconds
 // and scrolled, clicked, typed or touched, which leaves out nearly all automated visits. A listing page
 // also reports each load at once, so vendors can see how much of their traffic was automated.
-const BOT = /bot|crawl|spider|slurp|preview|headless|lighthouse|curl|wget|python|axios|node-fetch|monitor|scan|facebookexternalhit|embedly/i;
+export const BOT = /bot|crawl|spider|slurp|preview|headless|lighthouse|curl|wget|python|axios|node-fetch|monitor|scan|facebookexternalhit|embedly/i;
 // Cloud and hosting networks: a page load from one is nearly always automated. Cloudflare (13335) is
 // left out on purpose, since its WARP app carries ordinary people.
 const CLOUD_ASN = new Set([16509, 14618, 8987, 15169, 396982, 19527, 8075, 14061, 16276, 24940, 63949, 31898, 45102, 37963, 132203, 45090, 51167, 20473, 12876, 60781, 28753, 9009, 60068, 212238, 36352, 46606, 22612, 47583, 135377, 55286, 26496, 32244, 8100, 53667, 211252, 49981, 213230, 62567, 133199, 54290, 25820, 40021]);
 const CLOUD_ORG = /amazon|google cloud|azure|digitalocean|ovh|hetzner|linode|oracle cloud|alibaba|tencent|contabo|vultr|choopa|scaleway|leaseweb|m247|datacamp|colocrossing|hostinger|ionos|hosting|data ?cent(?:er|re)/i;
-const SOURCES = [
+export const SOURCES = [
   ['ai', 'ChatGPT', /(^|\.)(chatgpt\.com|chat\.openai\.com)$/], ['ai', 'Perplexity', /(^|\.)perplexity\.ai$/], ['ai', 'Claude', /(^|\.)claude\.ai$/],
   ['ai', 'Gemini', /^gemini\.google\.com$/], ['ai', 'Copilot', /^copilot\.microsoft\.com$/], ['ai', 'Meta AI', /(^|\.)meta\.ai$/], ['ai', 'Grok', /(^|\.)grok\.com$/],
   ['ai', 'DeepSeek', /^chat\.deepseek\.com$/], ['ai', 'You.com', /(^|\.)you\.com$/], ['ai', 'Phind', /(^|\.)phind\.com$/],
@@ -44,11 +44,11 @@ export async function collect(env, request) {
     const ua = request.headers.get('User-Agent') || '', robot = ua.length < 20 || BOT.test(ua);
     const raw = await request.text();
     if (raw.length > 600) return done;
-    const b = JSON.parse(raw), kind = { c: 'clicks', v: 'views', p: 'page', l: 'load' }[b.k];
+    const b = JSON.parse(raw), kind = { c: 'clicks', v: 'views', p: 'page', l: 'load', o: 'out' }[b.k];
     // Robots are only ever counted as a load, never as a view or a click.
     if (!kind || (robot && kind !== 'load')) return done;
     const p = kind === 'page' ? null : (await data.index(env)).find(x => x.slug === b.s && x.open);
-    const page = kind === 'page' ? String(b.p || '').slice(0, 160) : `/products/${b.s}/`;
+    const page = kind === 'page' || kind === 'out' ? String(b.p || '').slice(0, 160) : `/products/${b.s}/`;
     if (kind !== 'page' && !p) return done;
     const ip = request.headers.get('CF-Connecting-IP') || 'local', day = today();
     await limit(env, `st:${(await hmac(env, `st:${day}:${ip}`)).slice(0, 24)}`, 300, DAY);
@@ -61,6 +61,11 @@ export async function collect(env, request) {
     }
     // One view and one click per person, per page, per day.
     const first = async what => (await env.DB.prepare('INSERT INTO stats_seen (key, at) VALUES (?, ?) ON CONFLICT DO NOTHING').bind((await hmac(env, `seen:${day}:${what}:${ip}:${ua}`)).slice(0, 32), now()).run()).meta.changes > 0;
+    // A click on this tool's own link from a guide, comparison or alternatives page.
+    if (kind === 'out') {
+      if ((await data.refs(env)).pages.includes(page) && await first(`out:${page}:${p.slug}`)) await env.DB.prepare('INSERT INTO stats_out (slug, day, path, clicks) VALUES (?1, ?2, ?3, 1) ON CONFLICT(slug, day, path) DO UPDATE SET clicks = clicks + 1').bind(p.slug, day, page).run();
+      return done;
+    }
     // A page view is an impression for every product the page shows (data/portal/refs.json, from the build).
     const refs = await data.refs(env);
     if (kind !== 'clicks' && refs.pages.includes(page) && await first(`page:${page}`)) {
@@ -136,7 +141,8 @@ export async function forListing(env, slug, weeks, detail) {
 
 async function details(env, slug, from) {
   const q = (sql, ...a) => env.DB.prepare(sql).bind(slug, from, ...a).all().then(r => r.results);
-  const [mix, src, geo, also, idx, pe] = await Promise.all([
+  const [out, mix, src, geo, also, idx, pe] = await Promise.all([
+    q('SELECT path, SUM(clicks) AS n FROM stats_out WHERE slug = ? AND day >= ? GROUP BY path ORDER BY n DESC'),
     // Only days that counted loads, so the split adds up.
     env.DB.prepare('SELECT SUM(loads) AS loads, SUM(auto) AS auto, SUM(views) AS people, MIN(day) AS since FROM stats_daily WHERE slug = ? AND day >= ? AND loads > 0').bind(slug, from).first(),
     q('SELECT src, SUM(views) AS n FROM stats_from WHERE slug = ? AND day >= ? GROUP BY src ORDER BY n DESC'),
@@ -150,6 +156,8 @@ async function details(env, slug, from) {
     visits: mix?.since ? { loads, people, auto, quick: Math.max(0, loads - people - auto), since: mix.since } : null,
     sources: src.map(r => ({ src: r.src, n: r.n, title: r.src.startsWith('/') ? pe.t[r.src] || '' : '' })),
     countries: geo,
+    // Clicks to their site straight from guides, comparisons and alternatives, not in the listing's own clicks.
+    out: { total: out.reduce((t, r) => t + r.n, 0), pages: out.slice(0, 3).map(r => ({ path: r.path, n: r.n })) },
     also: {
       products: also.filter(r => !r.ref.startsWith('/') && title[r.ref]).slice(0, 8).map(r => ({ slug: r.ref, title: title[r.ref], logo: pe.p[r.ref]?.l || '', n: r.n })),
       pages: also.filter(r => r.ref.startsWith('/')).slice(0, 8).map(r => ({ path: r.ref, title: pe.t[r.ref] || '', n: r.n })),

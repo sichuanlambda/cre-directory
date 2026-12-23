@@ -2,6 +2,7 @@ import { HttpError, id, json, now, MIN, HOUR, DAY, hmac, equal, randomToken, lim
 import { send, admins } from './mail.js';
 import { index } from './data.js';
 import { emailProvesDomain } from '../shared/listing.mjs';
+import { count, placeOf } from './signups.js';
 
 const COOKIE = '__Host-cre_session';
 const VENDOR_SESSION = 14 * DAY, ADMIN_SESSION = 12 * HOUR;
@@ -14,16 +15,17 @@ export async function requestCode(env, request, body) {
   await limit(env, `code-email:${(await hmac(env, 'em:' + email)).slice(0, 24)}`, 5, HOUR);
   await limit(env, 'code-all', 200, HOUR);
   const code = String(crypto.getRandomValues(new Uint32Array(1))[0] % 1e6).padStart(6, '0');
-  const challenge = randomToken();
+  const challenge = randomToken(), src = placeOf(env, body.from, body.ref);
   await env.DB.batch([
     env.DB.prepare('DELETE FROM login_challenges WHERE expires_at < ?').bind(now() - DAY),
     env.DB.prepare('DELETE FROM sessions WHERE expires_at < ?').bind(now()),
     env.DB.prepare('DELETE FROM rate_limits WHERE window_start < ?').bind(now() - 2 * DAY),
-    env.DB.prepare('INSERT INTO login_challenges (id, email, code_hash, created_at, expires_at) VALUES (?,?,?,?,?)')
-      .bind(await hmac(env, 'ch:' + challenge), email, await hmac(env, `code:${challenge}:${code}`), now(), now() + 10 * MIN),
+    env.DB.prepare('INSERT INTO login_challenges (id, email, code_hash, created_at, expires_at, src) VALUES (?,?,?,?,?,?)')
+      .bind(await hmac(env, 'ch:' + challenge), email, await hmac(env, `code:${challenge}:${code}`), now(), now() + 10 * MIN, src),
   ]);
   await send(env, isLocal(env, request), email, `${code} is your CRE Software Directory code`,
     `Your sign-in code is ${code}\n\nIt works for 10 minutes. If you did not ask for it, you can ignore this email.\n\nCRE Software Directory\n${env.SITE}`);
+  if (!await env.DB.prepare('SELECT 1 FROM users WHERE email = ?').bind(email).first()) await count(env, 'code', src).catch(() => {});
   return json({ ok: true, challenge });
 }
 
@@ -34,13 +36,13 @@ export async function verifyCode(env, request, body) {
   const bad = () => { throw new HttpError(400, 'That code is wrong or has expired. Ask for a new one.'); };
   const key = await hmac(env, 'ch:' + challenge);
   // Spend an attempt before comparing, so guesses in parallel still count.
-  const ch = await env.DB.prepare('UPDATE login_challenges SET attempts = attempts + 1 WHERE id = ? AND used_at IS NULL AND attempts < 5 AND expires_at > ? RETURNING email, code_hash')
+  const ch = await env.DB.prepare('UPDATE login_challenges SET attempts = attempts + 1 WHERE id = ? AND used_at IS NULL AND attempts < 5 AND expires_at > ? RETURNING email, code_hash, src')
     .bind(key, now()).first();
   if (!ch || !equal(ch.code_hash, await hmac(env, `code:${challenge}:${code}`))) bad();
   const used = await env.DB.prepare('UPDATE login_challenges SET used_at = ? WHERE id = ? AND used_at IS NULL').bind(now(), key).run();
   if (!used.meta.changes) bad();
-  await env.DB.prepare('INSERT INTO users (id, email, created_at, last_login_at) VALUES (?,?,?,?) ON CONFLICT(email) DO UPDATE SET last_login_at = excluded.last_login_at')
-    .bind(id(), ch.email, now(), now()).run();
+  await env.DB.prepare('INSERT INTO users (id, email, created_at, last_login_at, signup_from) VALUES (?,?,?,?,?) ON CONFLICT(email) DO UPDATE SET last_login_at = excluded.last_login_at')
+    .bind(id(), ch.email, now(), now(), ch.src).run();
   const user = await env.DB.prepare('SELECT * FROM users WHERE email = ?').bind(ch.email).first();
   if (user.status !== 'active') throw new HttpError(403, 'This account is closed.');
   // Invitations from a colleague: the same proof rules apply as for anyone else.

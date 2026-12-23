@@ -1,7 +1,7 @@
-import { h, api, button, render, signInCard, navFor, chip, when, ago, listingForm, preview, thread, toast, words, SITE, show } from './ui.js';
+import { h, api, button, render, signInCard, navFor, chip, when, ago, listingForm, preview, thread, toast, words, bars, SITE, show } from './ui.js';
 
 let schema, me, Q;
-const TABS = [['Queue', '#'], ['Access', '#access'], ['Editorial', '#editorial'], ['Old form', '#old'], ['People', '#people'], ['Activity', '#activity'], ['Health', '#health']];
+const TABS = [['Queue', '#'], ['Access', '#access'], ['Editorial', '#editorial'], ['Old form', '#old'], ['People', '#people'], ['Signups', '#signups'], ['Activity', '#activity'], ['Health', '#health']];
 const REPLIES = {
   'Pricing needs a source': 'Please publish these prices on your site, or send us a link, so we can check them. We only list prices buyers can confirm.',
   'Wording too promotional': 'Please describe what the product does in plain terms. We leave out superlatives and claims we cannot check.',
@@ -20,7 +20,7 @@ async function route() {
     Q = await api('GET', '/admin/queue');
     const n = { Queue: Q.open.filter(r => ['submitted', 'failed'].includes(r.status)).length, Access: Q.claims.length, Editorial: Q.asks.length, 'Old form': Q.old };
     navFor(me.user, [...TABS.map(t => [t[0], t[1], n[t[0]]]), ['Vendor view', '/']], tab[0]);
-    await (id ? detail(id[1]) : { Queue: queue, Access: access, Editorial: editorial, 'Old form': old, People: people, Activity: activity, Health: health }[tab[0]]());
+    await (id ? detail(id[1]) : { Queue: queue, Access: access, Editorial: editorial, 'Old form': old, People: people, Signups: signups, Activity: activity, Health: health }[tab[0]]());
   } catch (e) { fail(e); }
 }
 const listLink = slug => h('a', { class: 'small', href: `${SITE}/products/${slug}/`, target: '_blank', rel: 'noopener' }, 'View listing');
@@ -59,7 +59,27 @@ async function people() {
   s.addEventListener('input', () => { clearTimeout(t); t = setTimeout(draw, 250); }); await draw();
   render(h('h1', {}, 'People'), h('div', { class: 'filters' }, s), box);
 }
-const SAY = { submit: 'sent for review', update: 'sent an update', withdraw: 'withdrew', approve: 'approved', published: 'went live', failed: 'failed to publish', changes_requested: 'asked for a change', rejected: 'declined', claim_approved: 'got access by domain', claim_pending: 'asked for access', claim_denied: 'asked again', claim_approve: 'gave access', claim_deny: 'declined access', block: 'blocked', unblock: 'unblocked', revoke: 'removed access', invite: 'invited a colleague', leave: 'left', editorial_done: 'answered a request', editorial_declined: 'declined a request', legacy_invite: 'invited an old submission', legacy_rejected: 'declined an old submission', legacy_processed: 'matched an old submission' };
+const placeName = s => { if (!s) return 'Not recorded'; if (s === 'direct') return 'Direct or unknown'; if (s === 'directory') return 'The directory, page unknown'; if (s === '/') return 'Home page'; if (s.startsWith('/')) return s.replace(/\.html$/, '').replace(/^\/|\/$/g, '').replace(/^products\//, 'Listing: ').replace(/^guides\//, 'Guide: ').replace(/^compare\//, 'Comparison: ').replace(/^alternatives\//, 'Alternatives: ').replace(/^categories\//, 'Category: ').replace(/-/g, ' '); return s.replace(/^(search|ai|social|site):/, ''); };
+async function signups() {
+  let n = 12; const body = h('div'), seg = h('div', { class: 'seg', role: 'group', 'aria-label': 'Period' });
+  const pct = (a, b) => (b ? `${Math.round((100 * a) / b)}%` : '');
+  const table = (head, rows) => h('div', { class: 'scroll' }, h('table', {}, h('thead', {}, h('tr', {}, head.map(x => h('th', {}, x)))), h('tbody', {}, rows.map(r => h('tr', {}, r.map(c => h('td', {}, c)))))));
+  const draw = async () => {
+    seg.replaceChildren(...[4, 12, 26].map(d => h('button', { type: 'button', 'aria-pressed': String(d === n), onclick: () => { n = d; draw(); } }, `${d} weeks`)));
+    const s = await api('GET', `/admin/signups?weeks=${n}`), t = s.steps, tracked = s.since ? `Portal visits count once per person per day and code requests count each time, both since ${new Date(s.since + 'T00:00:00Z').toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })}. The rest covers everyone who signed up in this period.` : 'The first two steps start counting with the next visitor.';
+    const steps = [['Opened the portal, signed out', t.visits, ''], ['Asked for a code with a new email', t.codes, ''], ['Signed up', t.signups, ''], ['Started or claimed a listing', t.started, pct(t.started, t.signups)], ['Sent it for review', t.sent, pct(t.sent, t.signups)], ['Manages a live listing', t.live, pct(t.live, t.signups)]];
+    body.replaceChildren(h('div', { class: 'stats' }, [[s.total, 'vendor accounts'], [s.last28, `new in 28 days, ${s.before28} in the 28 before`], [s.agreed, 'agreed to the terms'], [s.marketing, 'said yes to marketing email']].map(([a, b]) => h('div', {}, h('b', {}, a), h('span', {}, b)))),
+      h('div', { class: 'card gap' }, h('h2', {}, 'New accounts per week'), bars(s.weeks, 'signups', 'Signups')),
+      h('div', { class: 'card' }, h('h2', {}, 'How far they get'), table(['Step', 'People', 'Of signups'], steps), h('p', { class: 'hint gap' }, tracked)),
+      h('div', { class: 'card' }, h('h2', {}, 'Where they come from'), s.sources.length ? table(['Page or place', 'Portal visits', 'Signups'], s.sources.map(x => [placeName(x.src), x.visits, x.signups])) : h('p', { class: 'small muted' }, 'Nothing yet.'), s.unknown > 0 && h('p', { class: 'hint gap' }, `${s.unknown} of these accounts signed up before we recorded this.`)),
+      s.out.length > 0 && h('div', { class: 'card' }, h('h2', {}, 'Clicks to vendors from guides and comparisons'), table(['Page', 'Clicks'], s.out.map(x => [h('a', { href: SITE + x.path, target: '_blank', rel: 'noopener' }, placeName(x.path)), x.n]))) || '',
+      h('div', { class: 'card' }, h('h2', {}, 'Latest accounts'), table(['Email', 'Joined', 'Came from', 'Progress', 'Terms', 'Marketing'], s.recent.map(u => [u.email, ago(u.at), placeName(u.from), u.step, u.agreed ? 'Agreed' : 'Not yet', u.marketing ? 'Yes' : 'No']))),
+      h('div', { class: 'card row' }, h('div', { class: 'grow' }, h('h3', {}, 'Marketing list'), h('p', { class: 'small muted' }, 'Only people who ticked the box, each with their own unsubscribe link. Put that link in every marketing email.')), s.marketing ? h('a', { class: 'btn', href: '/api/admin/contacts.csv' }, `Download ${s.marketing} ${s.marketing === 1 ? 'contact' : 'contacts'}`) : h('span', { class: 'small muted' }, 'Nobody yet')));
+  };
+  render(h('div', { class: 'row' }, h('div', { class: 'grow' }, h('h1', {}, 'Signups'), h('p', { class: 'lead' }, 'Vendor accounts. Reviewers are left out.')), seg), body);
+  await draw();
+}
+const SAY = { terms_accept: 'agreed to the terms', marketing_on: 'said yes to marketing email', marketing_off: 'stopped marketing email', export_contacts: 'downloaded the marketing list', submit: 'sent for review', update: 'sent an update', withdraw: 'withdrew', approve: 'approved', published: 'went live', failed: 'failed to publish', changes_requested: 'asked for a change', rejected: 'declined', claim_approved: 'got access by domain', claim_pending: 'asked for access', claim_denied: 'asked again', claim_approve: 'gave access', claim_deny: 'declined access', block: 'blocked', unblock: 'unblocked', revoke: 'removed access', invite: 'invited a colleague', leave: 'left', editorial_done: 'answered a request', editorial_declined: 'declined a request', legacy_invite: 'invited an old submission', legacy_rejected: 'declined an old submission', legacy_processed: 'matched an old submission' };
 async function activity() {
   const body = h('tbody'), more = button('Show more', '', async () => add(await api('GET', '/admin/activity?before=' + last))); let last;
   const add = l => { l.forEach(e => body.append(h('tr', {}, h('td', {}, new Date(e.at).toLocaleString()), h('td', {}, e.actor), h('td', {}, SAY[e.action] || e.action), h('td', {}, e.title ? h('a', { href: '#' + e.target }, e.title) : e.target), h('td', {}, /^[0-9a-f]{40}$/.test(e.detail) ? e.detail.slice(0, 7) : e.detail)))); last = l.at(-1)?.id; more.hidden = l.length < 60; };

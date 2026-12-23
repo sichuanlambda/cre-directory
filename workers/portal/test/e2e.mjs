@@ -314,6 +314,34 @@ try {
     // Trails go after two days.
     t.sql(`UPDATE stats_trail SET at = ${Date.now() - 3 * 864e5}`); const d = new Date(); d.setUTCHours(14, 2, 0, 0); const out = await (await fetch(`${t.base}/cdn-cgi/local/scheduled?cron=*/10+*+*+*+*&time=${d.getTime()}`)).text(); assert.equal(t.sql('SELECT COUNT(*) AS n FROM stats_trail')[0].n, 0, out);
   });
+  await test('terms: needed before anything else; marketing email is separate, off by default and easy to stop', async () => {
+    const N = new Client(t.base); await N.signIn('new@terms.test', { terms: false });
+    const m = (await N.call('GET', '/me')).d; assert.equal(m.user.agreed, false); assert.equal(m.user.marketing, false);
+    const no = await N.call('POST', '/requests', { kind: 'new' }); is(no, 403); is(await N.call('GET', '/me/export'), 200);
+    is(await N.call('POST', '/me/terms', { version: m.terms.version, agree: false }), 400); is(await N.call('POST', '/me/terms', { version: '2020-01-01', agree: true }), 409);
+    is(await N.call('POST', '/me/terms', { version: m.terms.version, agree: true }), 200); is(await N.call('POST', '/requests', { kind: 'new' }), 200);
+    const row = () => t.sql("SELECT * FROM users WHERE email = 'new@terms.test'")[0]; assert.equal(row().marketing, 0); assert.ok(row().terms_at > 0);
+    is(await N.call('PATCH', '/me', { name: 'New', role: '', notify: 'daily', marketing: true }), 200); assert.equal(row().marketing, 1); assert.ok(row().marketing_at > 0);
+    is(await N.call('GET', '/admin/contacts.csv'), 404); is(await N.call('GET', '/admin/signups'), 404);
+    const csv = await (await fetch(t.base + '/api/admin/contacts.csv', { headers: { Cookie: A.cookie } })).text(); assert.match(csv, /new@terms\.test/); assert.ok(!csv.includes('lee@spacebaseapp.com'));
+    const link = csv.match(/http[^"]*\/unsubscribe\?[^"]*/)[0], at = t.base + link.slice(link.indexOf('/unsubscribe'));
+    assert.equal((await fetch(at)).status, 200); assert.equal(row().marketing, 1); assert.equal((await fetch(at.slice(0, -2) + 'zz', { method: 'POST' })).status, 400); assert.equal(row().marketing, 1);
+    assert.equal((await fetch(at, { method: 'POST' })).status, 200); assert.equal(row().marketing, 0);
+    for (const p of ['/terms', '/privacy']) assert.equal((await fetch(t.base + p)).status, 200);
+  });
+  await test('signups: visits, codes and the page they came from; no visitor is stored', async () => {
+    const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15) AppleWebKit/537.36 Chrome/142 Safari/537.36', S = 'http://127.0.0.1:8763';
+    const visit = (b, ua = UA) => fetch(t.base + '/api/visit', { method: 'POST', headers: { Origin: t.base, 'Content-Type': 'application/json', 'User-Agent': ua }, body: JSON.stringify(b) });
+    const n = () => t.sql("SELECT COALESCE(SUM(n), 0) AS n FROM portal_daily WHERE step = 'visit' AND src = '/guides/crm.html'")[0].n;
+    for (let i = 0; i < 3; i++) await visit({ from: '/guides/crm.html' }); await visit({ from: '/guides/crm.html' }, 'Googlebot/2.1 (+http://www.google.com/bot.html)'); await visit({ from: '/guides/crm.html', driven: true }, UA + ' Two'); assert.equal(n(), 1);
+    const V = new Client(t.base), { d } = await V.call('POST', '/auth/code', { email: 'from@source.test', from: '/guides/crm.html' }); assert.ok(d.challenge);
+    assert.equal(t.sql("SELECT src FROM login_challenges WHERE email = 'from@source.test'")[0].src, '/guides/crm.html');
+    const r = (await A.call('GET', '/admin/signups?weeks=4')).d; assert.equal(r.weeks.length, 4); assert.ok(r.steps.signups > 3 && r.steps.visits >= 1 && r.steps.codes >= 1); assert.ok(r.steps.live <= r.steps.sent || r.steps.live <= r.steps.started); assert.ok(r.sources.some(x => x.src === '/guides/crm.html' && x.visits === 1)); assert.ok(!r.recent.some(u => u.email.startsWith('admin@')));
+    // Clicks from a guide straight to a vendor: once per person per day, real pages only.
+    const refs = JSON.parse(fs.readFileSync(path.join(t.site, 'data/portal/refs.json'), 'utf8')), g = refs.pages.find(p => p.startsWith('/guides/')), out = p => fetch(t.base + '/t', { method: 'POST', headers: { Origin: S, 'User-Agent': UA, 'Content-Type': 'text/plain' }, body: JSON.stringify({ k: 'o', s: 'tactic', p }) });
+    await out(g); await out(g); await out('/made/up/'); assert.deepEqual(t.sql("SELECT path, clicks FROM stats_out WHERE slug = 'tactic'"), [{ path: g, clicks: 1 }]);
+    assert.ok(!/127\.0\.0\.1|Mozilla/.test(JSON.stringify(t.sql('SELECT * FROM portal_daily')) + JSON.stringify(t.sql('SELECT * FROM stats_out'))));
+  });
   await test('badge: finds it on the vendor\'s own homepage, never on an address someone typed', async () => {
     const E = new Client(t.base); await E.signIn('badge@gettactic.com'); await E.call('POST', '/claims', { slug: 'tactic' }); const f = path.join(t.site, 'data/portal/listings/tactic.json'), l = JSON.parse(fs.readFileSync(f, 'utf8')), set = u => fs.writeFileSync(f, JSON.stringify({ ...l, data: { ...l.data, url: u } }));
     set(`http://127.0.0.1:${t.aux}/vendor-without`); let r = await E.call('POST', '/listings/tactic/badge-check', { url: `http://127.0.0.1:${t.aux}/vendor-with` }); is(r, 200); assert.equal(r.d.found, false);

@@ -4,7 +4,9 @@ import { HttpError, json, isLocal } from './util.js';
 import * as auth from './auth.js';
 import * as vendor from './vendor.js';
 import * as admin from './admin.js';
-import { shell, privacy } from './pages.js';
+import { shell, privacy, terms } from './pages.js';
+import * as consent from './consent.js';
+import * as signups from './signups.js';
 import { collect } from './stats.js';
 import { FIELDS, IMAGE_LIMITS } from '../shared/listing.mjs';
 
@@ -23,6 +25,7 @@ async function api(request, env, url) {
   if (m === 'POST' && p === '/auth/code') return auth.requestCode(env, request, await body(request));
   if (m === 'POST' && p === '/auth/verify') return auth.verifyCode(env, request, await body(request));
   if (m === 'POST' && p === '/auth/sign-out') return auth.signOut(env, request);
+  if (m === 'POST' && p === '/visit') return signups.visit(env, request, await body(request));
   if (m === 'GET' && p === '/schema') return json({ fields: FIELDS, images: IMAGE_LIMITS, topics: vendor.TOPICS }, 200, { 'Cache-Control': 'public, max-age=300' });
 
   const user = await auth.currentUser(env, request);
@@ -30,6 +33,9 @@ async function api(request, env, url) {
   if (p === '/me') { if (m === 'GET') return vendor.me(env, request, user); if (m === 'PATCH') return vendor.updateMe(env, user, await body(request)); if (m === 'DELETE') return vendor.deleteMe(env, user); }
   if (m === 'GET' && p === '/me/export') return vendor.exportMe(env, user);
   if (m === 'POST' && p === '/auth/sign-out-everywhere') return auth.signOutEverywhere(env, user);
+  if (m === 'POST' && p === '/me/terms') return consent.accept(env, user, await body(request));
+  // Their own account and data above stay reachable without agreeing; everything below needs it.
+  if (!user.isAdmin && !consent.agreed(user)) throw new HttpError(403, 'We have added terms for the vendor portal. Reload this page to read them and carry on.', { needsTerms: true });
   if (m === 'GET' && p === '/duplicates') return vendor.duplicates(env, url);
   if (seg[0] === 'listings' && seg[1]) {
     if (m === 'GET' && seg.length === 2) return vendor.listingPage(env, user, seg[1]);
@@ -65,6 +71,8 @@ async function api(request, env, url) {
     if (m === 'POST' && seg[1] === 'access' && seg[3] === 'revoke') return admin.revoke(env, user, seg[2]);
     if (m === 'GET' && seg[1] === 'activity') return admin.activity(env, url);
     if (m === 'GET' && seg[1] === 'health') return admin.health(env);
+    if (m === 'GET' && seg[1] === 'signups') return signups.report(env, url);
+    if (m === 'GET' && seg[1] === 'contacts.csv') return signups.contacts(env, request, user);
     if (m === 'POST' && seg[1] === 'users' && seg[3] === 'unblock') return admin.unblock(env, user, seg[2]);
     if (m === 'POST' && seg[1] === 'claims' && seg[2]) return admin.decideClaim(env, request, user, seg[2], await body(request));
     if (m === 'POST' && seg[1] === 'users' && seg[3] === 'block') return admin.block(env, user, seg[2]);
@@ -88,6 +96,8 @@ export default {
       if (url.pathname === '/healthz') return new Response('ok', { headers: { 'Cache-Control': 'no-store' } });
       if (request.method === 'GET' && (url.pathname === '/' || url.pathname === '/admin')) return new Response(shell(url.pathname === '/admin' ? 'admin' : 'portal', env), { headers: pageHeaders(env) });
       if (request.method === 'GET' && url.pathname === '/privacy') return new Response(privacy(env), { headers: pageHeaders(env) });
+      if (request.method === 'GET' && url.pathname === '/terms') return new Response(terms(env), { headers: pageHeaders(env) });
+      if (url.pathname === '/unsubscribe' && ['GET', 'POST'].includes(request.method)) { const r = await consent.unsubscribe(env, request, url); return new Response(r.html, { status: r.status, headers: pageHeaders(env) }); }
       return new Response('Not found', { status: 404 });
     } catch (e) {
       if (e instanceof HttpError) return json({ error: e.message, ...e.extra }, e.status);
