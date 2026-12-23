@@ -51,6 +51,20 @@ const photoLd = ph => ({ "@context": "https://schema.org", "@type": "ImageObject
   "copyrightNotice": ph.photographer, "license": "https://unsplash.com/license", "acquireLicensePage": ph.photo_url });
 const photoPreload = ph => `<link rel="preload" as="image" href="${ph.src_small}" media="(max-width: 800px)" fetchpriority="high">
   <link rel="preload" as="image" href="${ph.src}" media="(min-width: 801px)" fetchpriority="high">`;
+// Pixel size of a local WebP or PNG, or null.
+function imageSize(src) {
+  const f = path.join(ROOT, String(src));
+  if (!String(src).startsWith('/img/') || !fs.existsSync(f)) return null;
+  const b = fs.readFileSync(f);
+  if (b.length < 30) return null;
+  if (b.toString('latin1', 1, 4) === 'PNG') return { w: b.readUInt32BE(16), h: b.readUInt32BE(20) };
+  if (b.toString('latin1', 8, 12) !== 'WEBP') return null;
+  const kind = b.toString('latin1', 12, 16);
+  if (kind === 'VP8X') return { w: b.readUIntLE(24, 3) + 1, h: b.readUIntLE(27, 3) + 1 };
+  if (kind === 'VP8L') { const n = b.readUInt32LE(21); return { w: (n & 0x3fff) + 1, h: ((n >> 14) & 0x3fff) + 1 }; }
+  return kind === 'VP8 ' ? { w: b.readUInt16LE(26) & 0x3fff, h: b.readUInt16LE(28) & 0x3fff } : null;
+}
+
 function socialMeta({ title, description, canonical, ogType = 'website', og }) {
   const o = og || DEFAULT_OG;
   return `<meta property="og:title" content="${esc(title)}">
@@ -883,22 +897,30 @@ function renderProductPage(product) {
   // Screenshots: captured from the vendor's public site by scripts/screenshot.js (see docs/SCREENSHOTS.md).
   const shots = (product.screenshots || []).map(s => typeof s === 'string' ? { src: s } : s).filter(s => s && s.src);
   const shotHost = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+  // Phone screenshots are tall and narrow: show them at their own size instead of stretching them to the gallery width.
+  const portrait = s => { const d = imageSize(s.src); return d && d.h > d.w ? d : null; };
   const screenshotsHTML = shots.length ? `<div class="screenshot-gallery" id="sec-screenshots">
         <h2>${esc(product.title)} Screenshots</h2>
-        <div class="screenshot-scroll">${shots.map((s, i) => `<figure class="screenshot-figure"><a href="${esc(s.src)}" target="_blank" rel="noopener"><img src="${esc(s.src)}" alt="${esc(s.alt || s.caption || `${product.title} screenshot ${i + 1}`)}" width="1280" height="800" loading="lazy"></a>${s.caption ? `<figcaption>${esc(s.caption)}</figcaption>` : ''}</figure>`).join('')}</div>
+        <div class="screenshot-scroll">${shots.map((s, i) => `<figure class="screenshot-figure${portrait(s) ? ' is-phone' : ''}"><a href="${esc(s.src)}" target="_blank" rel="noopener"><img src="${esc(s.src)}" alt="${esc(s.alt || s.caption || `${product.title} screenshot ${i + 1}`)}" width="${portrait(s)?.w || 1280}" height="${portrait(s)?.h || 800}" loading="lazy"></a>${s.caption ? `<figcaption>${esc(s.caption)}</figcaption>` : ''}</figure>`).join('')}</div>
         <p class="screenshot-credit">Images from ${esc(shotHost(shots[0].source_url || product.url) || product.title)}${shots[0].captured ? `, captured ${fmtDate(shots[0].captured)}` : ''}.</p>
       </div>` : '';
+
+  // Only listings rechecked in full against the vendor's own pages (rechecked) carry a visible date.
+  // The date shown is last_updated, so later vendor edits through the portal move it forward too.
+  const updatedOn = product.rechecked && product.last_updated ? String(product.last_updated).slice(0, 10) : '';
 
   const softwareLd = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": product.title,
     "url": canonical,
-    "sameAs": siteUrl,
+    // A closed product's old domain can end up with a stranger, so it is never offered as the product's site.
+    ...(isDefunct ? {} : { "sameAs": siteUrl }),
     "description": stripTags(product.short_description || product.headline || ''),
     "applicationCategory": primaryCat || "BusinessApplication",
     "operatingSystem": (product.deployment || []).join(', ') || 'Web'
   };
+  if (updatedOn) softwareLd.dateModified = updatedOn;
   if (shots.length) softwareLd.screenshot = shots.map(s => BASE + s.src);
   if (pricing.starting_price) {
     // First US dollar figure only: "$74/month ($888/year)" is 74, and CAD, A$ or euro prices get no USD offer.
@@ -956,7 +978,8 @@ function renderProductPage(product) {
           ${product.status_note ? `<div class="status-note" style="margin:10px 0;padding:8px 14px;border-radius:6px;background:rgba(243,156,18,.12);border:1px solid rgba(243,156,18,.35);font-size:14px;">ℹ️ ${esc(product.status_note)}</div>` : ''}
           ${isEcosystem ? `<div class="ecosystem-note" style="margin:10px 0;padding:8px 14px;border-radius:6px;background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.35);font-size:14px;">🏛️ Ecosystem listing: ${esc(product.title)} is ${esc(product.entity_type || 'a company in the CRE ecosystem')}, not a software product.</div>` : ''}
           ${ratingHTML}
-          <div class="hero-badges">${badges.join('')} ${cats}</div>
+          <div class="hero-badges">${badges.join('')} ${cats}</div>${updatedOn ? `
+          <p class="hero-updated">Last updated <time datetime="${updatedOn}">${fmtDate(updatedOn)}</time></p>` : ''}
           <div class="hero-actions">
             ${isDefunct
               ? `<a href="#sec-alternatives" class="cta-btn">See Alternatives →</a>`
@@ -2179,7 +2202,7 @@ const clean = v => Array.isArray(v) ? v.filter(x => x != null && x !== '' && !(A
 function toolRecord(p) {
   const pr = p.pricing || {}, ta = p.target_audience || {}, co = p.company || {}, prim = primaryCatOf(p);
   const r = {
-    name: p.title, slug: p.slug, listing_url: BASE + productPath(p.slug), website: p.url || null,
+    name: p.title, slug: p.slug, listing_url: BASE + productPath(p.slug), website: p.status === 'defunct' ? null : p.url || null,
     tagline: p.tagline || p.short_description || '', description: p.description || '',
     primary_category: prim ? prim.name : null, categories: p.categories || [],
     pricing: { model: pr.model || p.pricing_model || null, starting_price: pr.starting_price || null, free_trial: !!pr.free_trial, free_plan: !!pr.free_tier,
@@ -2309,7 +2332,7 @@ const FREE_PAGES = FREE_TOOLS.pages();
 for (const [p, html] of FREE_PAGES) writePage(p, html);
 REF_PAGES.writeIndex();
 const BADGES = writeBadges();
-injectBetween('submit.html', '<!-- PORTAL:START -->', '<!-- PORTAL:END -->', PORTAL ? `<div class="buyer-tip" style="margin:0 0 24px"><strong>Work for the company?</strong> <a href="${PORTAL}/">Sign in to the vendor portal</a> to add your product, follow its review and keep it up to date. Use the form below to suggest someone else's tool.</div>` : '');
+injectBetween('submit.html', '<!-- PORTAL:START -->', '<!-- PORTAL:END -->', PORTAL ? `<p class="submit-cta"><a href="${PORTAL}/" class="cta-btn">Sign in to the vendor portal</a></p>` : '<p>New submissions are paused. Please check back soon.</p>');
 writePage('/badges/', renderBadgesPage());
 
 // ---------- hand-maintained pages: injected blocks between marker comments ----------

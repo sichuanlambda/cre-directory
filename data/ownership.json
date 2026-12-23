@@ -372,7 +372,8 @@
    "owner_note": "e-Builder is now Trimble Unity Construct.",
    "owner_source": "https://www.trimble.com/en/blog/construction/article/what-happened-to-e-builder",
    "products": [
-    "trimble-unity-construct"
+    "trimble-unity-construct",
+    "document-crunch"
    ]
   },
   {
@@ -847,6 +848,17 @@
    "what_changed": "Trepp would become a wholly owned subsidiary of Fitch Solutions. Closing was expected in the second quarter of 2026, but a Trepp release dated November 11, 2026 still said Trepp was wholly owned by DMGT.",
    "source": "https://pulse2.com/fitch-group-to-acquire-trepp-in-structured-finance-data-deal/",
    "source_title": "Fitch Group To Acquire Trepp In Structured Finance Data Deal"
+  },
+  {
+   "date": "2026-04-04",
+   "slug": "document-crunch",
+   "target": "Document Crunch",
+   "acquirer": "Trimble",
+   "status": "completed",
+   "price": "$246.4 million",
+   "what_changed": "Trimble bought all of Document Crunch and reports it in its construction segment. Trimble said it plans to connect the contract review tools to Trimble Construction One.",
+   "source": "https://www.sec.gov/Archives/edgar/data/864749/000086474926000108/trmb-20260703.htm",
+   "source_title": "Trimble Form 10-Q, quarter ended July 3, 2026"
   },
   {
    "date": "2026-03-18",

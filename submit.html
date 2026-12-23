@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Submit a Tool - CRE Software Directory</title>
-  <meta name="description" content="Submit your commercial real estate software tool to be listed in the CRE Software Directory.">
+  <meta name="description" content="Add your commercial real estate software to the CRE Software Directory. Listings are free; sign in with your email to submit a tool and follow its review.">
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
   <meta property="og:title" content="Submit a Tool - CRE Software Directory">
-  <meta property="og:description" content="Submit your commercial real estate software tool to be listed in the CRE Software Directory.">
+  <meta property="og:description" content="Add your commercial real estate software to the CRE Software Directory. Listings are free; sign in with your email to submit a tool and follow its review.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://cresoftware.tech/submit.html">
   <meta property="og:site_name" content="CRE Software Directory">
   <meta name="twitter:title" content="Submit a Tool - CRE Software Directory">
-  <meta name="twitter:description" content="Submit your commercial real estate software tool to be listed in the CRE Software Directory.">
+  <meta name="twitter:description" content="Add your commercial real estate software to the CRE Software Directory. Listings are free; sign in with your email to submit a tool and follow its review.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="canonical" href="https://cresoftware.tech/submit.html">
@@ -63,85 +63,20 @@
   <div class="form-page">
     <div class="breadcrumbs"><a href="index.html">Home</a> / Submit a Tool</div>
     <h1>Submit a Tool</h1>
-    <p class="subtitle">Know a CRE software tool that's missing from our directory? Add it here.</p>
-    
-    <div class="success-msg" id="success-msg">
-      <div class="success-icon">✅</div>
-      <h3>Submission received</h3>
-      <p>Here's what happens next: we verify the company and research the product, and a listing goes live, usually within <strong>2 business days</strong>. We'll email your listing URL along with a "Listed on" badge for your site.</p>
-      <p style="font-size:14px">Want top-of-category placement once you're live? See <a href="advertise.html">Featured listings</a>.</p>
-      <a href="index.html" class="cta-btn cta-btn-sm">Browse Directory</a>
-    </div>
-
-    <p style="font-size:14px;color:var(--gray-600);margin:0 0 20px">Listings are free for every real CRE product. Want more visibility once you're listed? See <a href="advertise.html">Featured placement</a>.</p>
-    <div class="error-msg" id="error-msg" role="alert" style="display:none;margin:0 0 20px;padding:14px 16px;border:1px solid #f5c2c7;background:#fdf1f2;color:#842029;border-radius:6px;font-size:14px">We could not save your submission. Please try again, or email <a href="mailto:hello@cresoftware.tech">hello@cresoftware.tech</a>.</div>
-    <!-- PORTAL:START --><div class="buyer-tip" style="margin:0 0 24px"><strong>Work for the company?</strong> <a href="https://cre-portal.nathaninproduct.workers.dev/">Sign in to the vendor portal</a> to add your product, follow its review and keep it up to date. Use the form below to suggest someone else's tool.</div><!-- PORTAL:END -->
-    <form id="submit-form" action="https://cre-submit.nathaninproduct.workers.dev/" method="POST">
-      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
-      <div class="form-group">
-        <label>Tool Name <span class="req">*</span></label>
-        <input type="text" name="tool_name" required placeholder="e.g. VTS, Yardi, CoStar">
-      </div>
-      <div class="form-group">
-        <label>Website URL <span class="req">*</span></label>
-        <input type="url" name="website_url" required placeholder="https://...">
-      </div>
-      <div class="form-group">
-        <label>Your Email <span class="req">*</span></label>
-        <input type="email" name="email" required placeholder="you@company.com">
-      </div>
-      <div class="form-group">
-        <label>Your Relationship to This Tool</label>
-        <select name="relationship">
-          <option value="">Select...</option>
-          <option value="I work there">I work there</option>
-          <option value="I'm a user">I'm a user</option>
-          <option value="Just suggesting">Just suggesting</option>
-        </select>
-      </div>
-      <div class="form-group">
-        <label>Short Description <small>(one-liner)</small></label>
-        <input type="text" name="short_description" maxlength="200" placeholder="What does this tool do in one sentence?">
-      </div>
-      <div class="form-group">
-        <label>Categories</label>
-        <div class="checkbox-group" id="cat-checkboxes">
-          <label><input type="checkbox" name="categories" value="Property Management"> Property Management</label>
-          <label><input type="checkbox" name="categories" value="CRM & Marketing"> CRM & Marketing</label>
-          <label><input type="checkbox" name="categories" value="Investment & Valuation"> Investment & Valuation</label>
-          <label><input type="checkbox" name="categories" value="Data & Analytics"> Data & Analytics</label>
-          <label><input type="checkbox" name="categories" value="Construction & Development"> Construction & Development</label>
-          <label><input type="checkbox" name="categories" value="Broker Tools"> Broker Tools</label>
-          <label><input type="checkbox" name="categories" value="Site Selection"> Site Selection</label>
-          <label><input type="checkbox" name="categories" value="Tenant Experience"> Tenant Experience</label>
-          <label><input type="checkbox" name="categories" value="Accounting & Finance"> Accounting & Finance</label>
-          <label><input type="checkbox" name="categories" value="AI & Automation"> AI & Automation</label>
-          <label><input type="checkbox" name="categories" value="Listing Services"> Listing Services</label>
-          <label><input type="checkbox" name="categories" value="Crowdfunding & Investing"> Crowdfunding & Investing</label>
-          <label><input type="checkbox" name="categories" value="Legal & Compliance"> Legal & Compliance</label>
-          <label><input type="checkbox" name="categories" value="Workplace & Space Management"> Workplace & Space Management</label>
-          <label><input type="checkbox" name="categories" value="Lending & Debt"> Lending & Debt</label>
-          <label><input type="checkbox" name="categories" value="Energy & Sustainability"> Energy & Sustainability</label>
-        </div>
-      </div>
-      <div class="form-group">
-        <label>Pricing Info <small>(plans, pricing, free trial?)</small></label>
-        <textarea name="pricing_info" rows="3" placeholder="e.g. Free plan available, Pro at $49/mo, Enterprise custom pricing"></textarea>
-      </div>
-      <div class="form-group">
-        <label>Screenshot URLs <small>(comma-separated)</small></label>
-        <textarea name="screenshot_urls" rows="2" placeholder="https://example.com/screenshot1.png, https://..."></textarea>
-      </div>
-      <div class="form-group">
-        <label>Additional Notes</label>
-        <textarea name="notes" rows="4" placeholder="Anything else you'd like us to know about this tool..."></textarea>
-      </div>
-      <div class="form-submit">
-        <button type="submit" class="cta-btn">Submit Tool for Review</button>
-      </div>
-    </form>
+    <p class="subtitle">Listings are free. Sign in with your email, tell us about the product and follow its review in one place.</p>
+    <!-- PORTAL:START --><p class="submit-cta"><a href="https://cre-portal.nathaninproduct.workers.dev/" class="cta-btn">Sign in to the vendor portal</a></p><!-- PORTAL:END -->
+    <h2 class="submit-h2">How it works</h2>
+    <ol class="submit-steps">
+      <li><strong>Sign in with your email.</strong> We send a one-time code, so there is no password to remember.</li>
+      <li><strong>Add the product.</strong> Describe what it does, who it is for and what it costs. You can save a draft and come back.</li>
+      <li><strong>We review it.</strong> We check every tool against the company's own site and outside sources, and write the pros and cons ourselves.</li>
+      <li><strong>Keep it current.</strong> Once you are listed, sign in any time to update prices, features and screenshots.</li>
+    </ol>
+    <h2 class="submit-h2">What we list</h2>
+    <p>Software that people in commercial real estate buy or use: owners, brokers, investors, lenders, developers, property managers and tenants. General tools with no real estate use are not a fit.</p>
+    <p>It helps your review if we can find a working product, clear pricing or a way to get a quote, the name of the company behind it, and at least one source you did not write. New products are welcome when those are in place.</p>
+    <p>Already listed? <a href="index.html">Find your product</a> and use the claim link on its page. Want more visibility? See <a href="advertise.html">Featured placement</a>.</p>
   </div>
-
   <!-- Shared site footer: generated by scripts/build.js between the markers below; do not edit by hand -->
 <!-- SITE-FOOTER:START -->
 <footer class="site-footer">
@@ -149,7 +84,7 @@
       <div class="footer-top">
         <div class="footer-brand">
           <a href="/" class="footer-logo"><img src="/img/logo-on-dark.svg" alt="CRE Software" width="134" height="24" loading="lazy"></a>
-          <p>The independent directory of commercial real estate software: 621 tools in 16 categories, 48 buyer's guides and 12 free tools. Listings come from vendor documentation and public sources, and paid placements are labeled.</p>
+          <p>The independent directory of commercial real estate software: 634 tools in 16 categories, 48 buyer's guides and 12 free tools. Listings come from vendor documentation and public sources, and paid placements are labeled.</p>
         </div>
         <div class="footer-cta">
           <a href="/submit.html" class="footer-btn">Submit a tool</a>
@@ -182,23 +117,6 @@
   <script src="js/app.js"></script>
   <script>
     initNav();initNavSearch();
-    document.getElementById('submit-form').addEventListener('submit', async function(e) {
-      e.preventDefault();
-      const form = this;
-      const btn = form.querySelector('button[type="submit"]');
-      const err = document.getElementById('error-msg');
-      err.style.display = 'none';
-      btn.disabled = true;
-      const saved = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' }})
-        .then(r => r.ok).catch(() => false);
-      if (!saved) {
-        btn.disabled = false;
-        err.style.display = 'block';
-        return;
-      }
-      form.style.display = 'none';
-      document.getElementById('success-msg').style.display = 'block';
-    });
   </script>
 </body>
 </html>

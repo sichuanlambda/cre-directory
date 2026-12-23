@@ -4,10 +4,10 @@
  "category": "data-analytics",
  "photo": "data-analytics",
  "seo_title": "CRE Software in 2026: Deals, Rebrands and Launches",
- "seo_description": "A month by month record of 51 events in commercial real estate software in 2026: acquisitions, rebrands, shutdowns, funding and launches, each with a source.",
+ "seo_description": "A month by month record of 53 events in commercial real estate software in 2026: acquisitions, rebrands, shutdowns, funding and launches, each with a source.",
  "h1": "CRE Software in 2026: Acquisitions, Rebrands, Shutdowns and Launches",
  "published": "2026-12-14",
- "tldr": "We confirmed 51 events in commercial real estate software in 2026, and 25 of them were acquisitions or sales of a controlling stake. The largest were Autodesk buying MaintainX (about $3.6 billion), Nemetschek buying HCSS (reported at $2.4 billion) and Fitch agreeing to buy Trepp (about $1 billion, closing not confirmed).[^1,2,3] Vendors opened their data to assistants such as Claude and ChatGPT through MCP. Few products closed outright: RealData ended software sales on April 30, IBM stopped taking TRIRIGA orders on January 28, and TenantCloud accounts are moving to TurboTenant.[^4,5,6] If you renew software in 2027, check who owns the vendor now and what its contract says about a change of owner.",
+ "tldr": "We confirmed 53 events in commercial real estate software in 2026, and 27 of them were acquisitions or sales of a controlling stake. The largest were Autodesk buying MaintainX (about $3.6 billion), Nemetschek buying HCSS (reported at $2.4 billion) and Fitch agreeing to buy Trepp (about $1 billion, closing not confirmed).[^1,2,3] Vendors opened their data to assistants such as Claude and ChatGPT through MCP. Few products closed outright: RealData ended software sales on April 30, IBM stopped taking TRIRIGA orders on January 28, and TenantCloud accounts are moving to TurboTenant.[^4,5,6] If you renew software in 2027, check who owns the vendor now and what its contract says about a change of owner.",
  "intro": [
   "This is a record of what changed among the companies whose products are listed in this directory during 2026. Each event has a date in 2026 and a source you can open. Most sources are the company's own announcement; where the original was blocked or hard to reach, we cite a full reprint of the release or a party to the deal, and say so in the source list.",
   "It is not a complete list of every deal in property technology. It covers products in this directory, through December 14, 2026. Deals that were signed but not closed are marked as agreed."
@@ -39,6 +39,11 @@
        [
         "Jan 13",
         "The Baldwin Group completed its purchase of [Obie](/products/obie/), landlord insurance[^8]",
+        "Acquisition"
+       ],
+       [
+        "Jan 20",
+        "[Procore](/products/procore/) announced its completed purchase of Datagrid, AI agents that work across construction data[^62]",
         "Acquisition"
        ],
        [
@@ -128,6 +133,11 @@
        "Type"
       ],
       "rows": [
+       [
+        "Apr 4",
+        "Trimble completed its purchase of [Document Crunch](/products/document-crunch/), construction contract review, for $246.4 million[^63]",
+        "Acquisition"
+       ],
        [
         "Apr 14",
         "[Juniper Square](/products/juniper-square/) acquired Sightglass, which automates due diligence questionnaires[^17]",
@@ -501,7 +511,7 @@
     },
     {
      "ul": [
-      "**Large software and data companies buying data or adjacent workflow.** RealPage bought Cherre, which connects property data across systems.[^31] Procore bought DroneDeploy for imagery of job sites, and said that data would feed its AI.[^43] MSCI said it is integrating First Street data into its climate products.[^35] CoStar added Zonda for new home data and agreed to buy Vexcel for aerial imagery, with closing expected in the first quarter of 2027.[^39,53]",
+      "**Large software and data companies buying data or adjacent workflow.** RealPage bought Cherre, which connects property data across systems.[^31] Procore bought DroneDeploy for imagery of job sites, and said that data would feed its AI.[^43] It also bought Datagrid in January, and Trimble bought Document Crunch in April.[^62,63] MSCI said it is integrating First Street data into its climate products.[^35] CoStar added Zonda for new home data and agreed to buy Vexcel for aerial imagery, with closing expected in the first quarter of 2027.[^39,53]",
       "**Vendors buying a direct neighbor.** TurboTenant bought TenantCloud, Venn bought Zuma, Bilt bought the Livly platform, and CertifID bought both CloseSimple and Closinglock within four months.[^27,37,45,48]",
       "**Buyers from outside real estate software.** The Baldwin Group is an insurance brokerage, Wood Mackenzie sells energy data, Infillion is an advertising platform, and Arity is a subsidiary of Allstate.[^8,28,46,52]"
      ]
@@ -608,7 +618,7 @@
      }
     },
     {
-     "p": "Permitting drew two large rounds in one year. Several acquisitions were also about AI: Zuma, Nantum AI and Sightglass each became a feature inside a larger product.[^17,18,48] For tools by job, see our guides to [AI leasing assistants](/guides/ai-leasing-assistants.html), [AI underwriting](/guides/ai-underwriting-software.html) and [construction permit software](/guides/construction-permit-software.html)."
+     "p": "Permitting drew two large rounds in one year. Several acquisitions were also about AI: Zuma, Nantum AI, Sightglass and Datagrid each became a feature inside a larger product.[^17,18,48,62] For tools by job, see our guides to [AI leasing assistants](/guides/ai-leasing-assistants.html), [AI underwriting](/guides/ai-underwriting-software.html) and [construction permit software](/guides/construction-permit-software.html)."
     }
    ]
   },
@@ -702,7 +712,7 @@
    "a": "Check the assignment clause in your contract, ask the new owner in writing which product continues and at what price, and export your data before any migration starts. Terms in a signed order form generally continue until renewal, but read your own agreement."
   }
  ],
- "method": "We started from this directory's own product records and ownership data, listed every change dated in 2026, and then opened a source for each one in December 2026. An event stayed on the list only if a company announcement, a press release, a vendor support page or a party to the deal confirmed it. The HCSS price comes from trade press, not the companies. We left out events we could not confirm that way, products whose websites went dark without a notice, and changes dated before 2026. Funding amounts, valuations and product claims are the companies' own. Of the 51 events, 22 are completed or announced purchases, 3 are agreements we could not confirm as closed, 7 are funding rounds, 11 are launches, 3 are rebrands, 2 are ends of sale and 3 are other changes.",
+ "method": "We started from this directory's own product records and ownership data, listed every change dated in 2026, and then opened a source for each one in December 2026. An event stayed on the list only if a company announcement, a press release, a vendor support page or a party to the deal confirmed it. The HCSS price comes from trade press, not the companies. We left out events we could not confirm that way, products whose websites went dark without a notice, and changes dated before 2026. Funding amounts, valuations and product claims are the companies' own. Of the 53 events, 24 are completed or announced purchases, 3 are agreements we could not confirm as closed, 7 are funding rounds, 11 are launches, 3 are rebrands, 2 are ends of sale and 3 are other changes.",
  "sources": [
   {
    "title": "Autodesk to acquire MaintainX",
@@ -1008,6 +1018,16 @@
    "title": "CoreLogic rebrands to Cotality",
    "url": "https://www.housingwire.com/articles/corelogic-rebrands-to-cotality-to-reflect-its-evolution/",
    "detail": "HousingWire, March 2025"
+  },
+  {
+   "title": "Procore Acquires Datagrid to Accelerate AI Strategy and Deliver Enhanced Data Integration for Customers",
+   "url": "https://www.procore.com/press/procore-acquires-datagrid",
+   "detail": "Procore, January 20, 2026"
+  },
+  {
+   "title": "Form 10-Q for the quarter ended July 3, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/864749/000086474926000108/trmb-20260703.htm",
+   "detail": "Trimble, SEC filing, note 3"
   }
  ]
 }

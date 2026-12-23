@@ -1,0 +1,17 @@
+{
+  "tool_name": "MapGrid",
+  "website": "https://mapgrid.us/",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "Investment & Valuation, Data & Analytics",
+  "description": "Parcel research and GIS for real estate teams: look up parcels, compare available flood, environmental and zoning layers, check source attribution and save research. Coverage varies by location.",
+  "pricing": "Explorer: free. Solo: $39/month; Pro: $99/month; Team: $299/month. See https://mapgrid.us/pricing for current plan limits and features.",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "MapGrid is a real-estate parcel research and GIS platform. Public coverage, source attribution and limitations: https://mapgrid.us/data-sources. Public product walkthrough: https://mapgrid.us/demo/mapgrid-layers.mp4. Please verify feature availability and pricing from the linked official pages; no paid placement requested.",
+  "screenshot_urls": "",
+  "submitted_at": "2026-12-16T01:12:31.297Z",
+  "source": "web-form",
+  "status": "rejected",
+  "rejected_reason": "Working product with published prices and a named company, but no independent source found yet. Worth another look later.",
+  "processed_at": "2026-12-21"
+}

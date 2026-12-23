@@ -1,0 +1,17 @@
+{
+  "tool_name": "PPTOnline",
+  "website": "https://pptonline.io/",
+  "email": "[redacted - contact info kept off the public repo]",
+  "category": "CRM & Marketing",
+  "description": "Free Online PowerPoint & PPTX Editor — 100% Local WebAssembly (No Sign-In)",
+  "pricing": "Free (100% free in browser, no sign-up)",
+  "submitter_name": "",
+  "relationship": "I work there",
+  "notes": "Open, edit, present, and build PowerPoint (.pptx) presentations 100% free in your browser with zero sign-up or cloud uploads. Powered by the open-source DeckCraft WebAssembly + WebGL2/WebGPU engine, PPTOnline offers a full ribbon editor, 8 ready-to-edit pitch/business/education/tech sample decks, and 12 local-first tools including PDF to PPTX (up to 40 pages), PPTX to PDF, PNG/JPG to PPT, and Markdown/Word outline to PPTX.",
+  "screenshot_urls": "https://pptonline.io/og.png",
+  "submitted_at": "2026-12-18T07:51:57.341Z",
+  "source": "web-form",
+  "status": "rejected",
+  "rejected_reason": "Not commercial real estate software.",
+  "processed_at": "2026-12-21"
+}

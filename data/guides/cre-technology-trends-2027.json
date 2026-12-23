@@ -7,7 +7,7 @@
   "seo_description": "Seven changes in commercial real estate software going into 2027, each backed by surveys, vendor filings, deal announcements and our own listing data.",
   "h1": "CRE Technology Trends for 2027: What the Evidence Shows",
   "published": "2026-12-05",
-  "tldr": "Most CRE firms are still piloting AI, not running it everywhere: Deloitte found 8 percent have integrated AI solutions, while almost half run agentic AI in some live workflow.[^1] The changes buyers will feel in 2027 are more concrete. Core systems now open to outside assistants such as Claude and ChatGPT through connectors.[^4,5,7] AI is moving into the base price or onto usage credits.[^5,15,25] Several big 2026 deals bought data, not workflow software.[^17,18,19] And a few hard dates force migrations, including the end of ARGUS Enterprise version 13 on ARGUS Cloud on January 1, 2027.[^24] About one listing in ten in this directory records an API.[^27]",
+  "tldr": "Most CRE firms are still piloting AI, not running it everywhere: Deloitte found 8 percent have integrated AI solutions, while almost half run agentic AI in some live workflow.[^1] The changes buyers will feel in 2027 are more concrete. Core systems now open to outside assistants such as Claude and ChatGPT through connectors.[^4,5,7] AI is moving into the base price or onto usage credits.[^5,15,25] Several big 2026 deals bought data, not workflow software.[^17,18,19] And a few hard dates force migrations, including the end of ARGUS Enterprise version 13 on ARGUS Cloud on January 15, 2027.[^24] About one listing in ten in this directory records an API.[^27]",
   "intro": [
     "Every year brings a list of proptech trends. This one sticks to what we could check: published surveys with stated samples, public company filings, vendor announcements and deal releases, and the data in our own directory of CRE software. Each trend says what is happening, the evidence, and what it means if you are buying software in 2027.",
     "Two limits. Surveys of large firms describe large firms; a 20-person owner will see less of this. And vendor announcements describe what vendors say they ship, not what we measured. We read the pages in late 2026 and did not test the products."
@@ -116,7 +116,7 @@
       "h2": "6. Hard Dates Force Migrations in Early 2027",
       "blocks": [
         {
-          "p": "**What is happening.** Some changes are not optional. Altus says that from January 1, 2027 all access to ARGUS Enterprise version 13 on ARGUS Cloud is permanently discontinued, and Citrix access ends in early January 2027 in favor of browser access through the ARGUS Intelligence Platform.[^24] Tax software has a similar cliff: the IRS takes 2026 information returns only through IRIS."
+          "p": "**What is happening.** Some changes are not optional. Altus says that from January 15, 2027 all access to ARGUS Enterprise version 13 on ARGUS Cloud is permanently discontinued, and Citrix access ends in early January 2027 in favor of browser access through the ARGUS Intelligence Platform.[^24] Tax software has a similar cliff: the IRS takes 2026 information returns only through IRIS."
         },
         {
           "p": "**What it means for buyers.** Check versions and access methods before year end, not after. If you share ARGUS files with lenders or appraisers on older versions, agree on a version now. Our [investment and valuation guide](/guides/investment-valuation.html) covers alternatives, and [What Changes in 2027](/guides/what-changes-for-cre-in-2027.html) covers the IRS change."
@@ -225,7 +225,7 @@
     },
     {
       "q": "What changes for ARGUS users in 2027?",
-      "a": "Altus says access to ARGUS Enterprise version 13 on ARGUS Cloud is permanently discontinued from January 1, 2027, and Citrix access ends in early January 2027 in favor of browser access through the ARGUS Intelligence Platform."
+      "a": "Altus says access to ARGUS Enterprise version 13 on ARGUS Cloud is permanently discontinued from January 15, 2027, and Citrix access ends in early January 2027 in favor of browser access through the ARGUS Intelligence Platform."
     }
   ],
   "method": "Researched in early December 2026. We read Deloitte's 2027 Commercial Real Estate Outlook, JLL's 2025 technology survey release and 2026 investor AI survey release, the third-quarter 2026 earnings releases of AppFolio and Procore (SEC filings), CoStar (Business Wire text) and Altus Group, and the vendor and deal pages cited. Directory figures come from our listing data on December 5, 2026, counting software listings not marked unverifiable or defunct; a listing shows a price when its record has a dollar figure. The 2027 Emerging Trends in Real Estate report, MSCI, NAIOP and NMHC pages could not be read and are not used. These are desk findings, not product tests.",
