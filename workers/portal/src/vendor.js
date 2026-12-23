@@ -2,6 +2,7 @@ import { HttpError, json, now, id, DAY, limit, audit, isLocal, isEmail } from '.
 import { notify, notifyReviewers } from './mail.js';
 import * as data from './data.js';
 import * as stats from './stats.js';
+import { TERMS, MARKETING_TEXT, agreed, setMarketing } from './consent.js';
 import { FIELD_KEYS, IMAGE_LIMITS, FIELDS, checkListing, completeness, diff, emailProvesDomain, hostOf, sniffImage, project, validSlug } from '../shared/listing.mjs';
 
 const EDITABLE = ['draft', 'changes_requested'];
@@ -43,7 +44,8 @@ export async function me(env, request, user) {
   await Promise.all(access.results.filter(a => a.status === 'approved').slice(0, 20).map(async a => { live[a.slug] = await data.listing(env, a.slug).catch(() => null); }));
   const asks = await env.DB.prepare('SELECT id, slug, topic, body, status, reply, created_at FROM editorial_requests WHERE user_id = ? ORDER BY created_at DESC LIMIT 40').bind(user.id).all();
   return json({
-    user: { email: user.email, name: user.name, role: user.role, notify: user.notify, isAdmin: user.isAdmin },
+    user: { email: user.email, name: user.name, role: user.role, notify: user.notify, isAdmin: user.isAdmin, agreed: agreed(user), before: !!user.terms_version, marketing: !!user.marketing },
+    terms: { version: TERMS, marketing: MARKETING_TEXT },
     asks: asks.results,
     access: access.results.map(a => { const l = live[a.slug]; return { ...a, title: title[a.slug] || a.slug, logo: l?.logo || '', updated: l?.updated || '', tagline: l?.data.tagline || '', complete: l && completeness(l.data, { logo: l.logo, screenshots: l.screenshots?.length }) }; }),
     requests: requests.results.map(r => ({ ...r, data: undefined, title: JSON.parse(r.data).title || 'Untitled tool', reviewer_note: ['changes_requested', 'rejected'].includes(r.status) ? r.reviewer_note : '' })),
@@ -54,6 +56,7 @@ export async function me(env, request, user) {
 export async function updateMe(env, user, body) {
   const pref = user.isAdmin && ['each', 'daily', 'off'].includes(body.notify) ? body.notify : user.notify;
   await env.DB.prepare('UPDATE users SET name = ?, role = ?, notify = ? WHERE id = ?').bind(note(body.name, 80), note(body.role, 80), pref, user.id).run();
+  if (typeof body.marketing === 'boolean') await setMarketing(env, user, body.marketing, 'account page');
   return json({ ok: true });
 }
 // Removes the person. Approved changes stay (they are public listing facts) but lose the link to them.
@@ -368,7 +371,7 @@ export async function duplicates(env, url) {
 export async function exportMe(env, user) {
   const all = async s => (await env.DB.prepare(s).bind(user.id).all()).results;
   const out = {
-    account: { email: user.email, name: user.name, role: user.role, created_at: user.created_at }, listings: await all('SELECT slug, status, method, note, created_at FROM listing_access WHERE user_id = ?'),
+    account: { email: user.email, name: user.name, role: user.role, created_at: user.created_at, came_from: user.signup_from, terms_agreed: user.terms_version, terms_agreed_at: user.terms_at, marketing_email: !!user.marketing, marketing_changed_at: user.marketing_at }, listings: await all('SELECT slug, status, method, note, created_at FROM listing_access WHERE user_id = ?'),
     submissions: (await all('SELECT id, kind, slug, status, data, vendor_note, created_at, updated_at FROM change_requests WHERE user_id = ?')).map(r => ({ ...r, data: JSON.parse(r.data) })),
     messages: await all('SELECT m.request_id, m.author, m.body, m.at FROM messages m JOIN change_requests r ON r.id = m.request_id WHERE r.user_id = ?'), requests: await all('SELECT slug, topic, body, status, reply, created_at FROM editorial_requests WHERE user_id = ?'),
   };

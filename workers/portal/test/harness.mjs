@@ -82,10 +82,12 @@ export class Client {
     const set = r.headers.get('set-cookie'); if (set) this.cookie = set.split(';')[0].endsWith('=') ? '' : set.split(';')[0];
     const t = await r.text(); let d; try { d = JSON.parse(t); } catch { d = t; } return { status: r.status, d, headers: r.headers };
   }
-  async signIn(email) {
+  async signIn(email, { terms = true } = {}) {
     const { d } = await this.call('POST', '/auth/code', { email });
     const box = await (await fetch(this.base + '/dev/outbox')).json();
     const code = /code is (\d{6})/.exec(box.find(m => m.recipient === email.toLowerCase() && /code/.test(m.subject)).body)[1];
-    return this.call('POST', '/auth/verify', { challenge: d.challenge, code });
+    const r = await this.call('POST', '/auth/verify', { challenge: d.challenge, code });
+    if (terms && r.status === 200) { const { d: m } = await this.call('GET', '/me'); if (!m.user.agreed) await this.call('POST', '/me/terms', { version: m.terms.version, agree: true }); }
+    return r;
   }
 }

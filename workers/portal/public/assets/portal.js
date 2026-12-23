@@ -1,4 +1,4 @@
-import { h, api, act, button, render, signInCard, navFor, chip, when, ago, listingForm, preview, thread, fold, bars, toast, meter, logoOf, SITE, show } from './ui.js';
+import { h, api, act, button, render, signInCard, navFor, chip, when, ago, listingForm, preview, thread, fold, bars, toast, meter, logoOf, SITE, show, arrival } from './ui.js';
 
 let schema, limits, topics, me, cur;
 const SECTIONS = [
@@ -24,6 +24,7 @@ function products() {
 async function route() {
   window.onbeforeunload = null;
   try { me = await api('GET', '/me'); } catch (e) { if (e.status === 401) return landing(); return render(h('p', { class: 'note bad' }, e.message)); }
+  if (!me.user.agreed && !me.user.isAdmin) return agreeFirst();
   if (!schema) ({ fields: schema, images: limits, topics } = await api('GET', '/schema'));
   const draft = q.get('draft'), claim = q.get('claim');
   let find = '';
@@ -52,8 +53,21 @@ function nav(now) {
   if (all.length > 1) { const s = h('select', { 'aria-label': 'Product' }, all.map(p => h('option', { value: p.key }, p.title))); s.value = cur?.key || ''; s.addEventListener('change', () => { store.set(s.value); location.hash = ''; route(); }); document.getElementById('nav').prepend(s); }
 }
 
+/* ---- terms, once per version ---- */
+function agreeFirst() {
+  document.getElementById('nav').replaceChildren(h('button', { type: 'button', onclick: async () => { await api('POST', '/auth/sign-out', {}); location.assign('/'); } }, 'Sign out'));
+  const yes = h('input', { type: 'checkbox', required: true }), news = h('input', { type: 'checkbox' }), b = h('button', { class: 'btn primary', type: 'submit' }, 'Continue');
+  news.checked = me.user.marketing;
+  const f = h('form', { class: 'card gap' }, h('label', { class: 'tick' }, yes, h('span', {}, 'I agree to the ', h('a', { href: '/terms', target: '_blank' }, 'terms'), ' and have read the ', h('a', { href: '/privacy', target: '_blank' }, 'privacy page'), '.')),
+    h('label', { class: 'tick' }, news, h('span', {}, me.terms.marketing, ' ', h('span', { class: 'muted' }, '(optional)'))), h('div', { class: 'acts gap' }, b));
+  f.addEventListener('submit', act(b, async () => { await api('POST', '/me/terms', { version: me.terms.version, agree: yes.checked, marketing: news.checked }); route(); }));
+  render(h('div', { class: 'big' }, h('h1', {}, me.user.before ? 'Our terms have changed' : 'One last thing'), h('p', { class: 'lead' }, me.user.before ? 'Please read them before you carry on. Your listing and drafts are untouched.' : `You are signed in as ${me.user.email}. Agree to the terms to manage your listing.`), f));
+}
+
 /* ---- signed out ---- */
+let counted = false;
 function landing() {
+  if (!counted) { counted = true; api('POST', '/visit', { ...arrival, driven: !!navigator.webdriver }).catch(() => {}); }
   document.getElementById('nav').replaceChildren(h('a', { href: SITE }, 'Directory'));
   const faq = (a, b) => h('details', { class: 'q' }, h('summary', {}, a), h('p', {}, b));
   render(h('div', { class: 'hero' }, h('div', {}, h('h1', {}, 'Your product, in front of commercial real estate buyers'), h('p', { class: 'lead' }, 'Add your listing to CRE Software Directory, keep it accurate, and see how many people view it and visit your site. It is free.'),
@@ -158,7 +172,7 @@ async function analytics() {
       none && h('div', { class: 'state' }, h('div', { class: 'grow' }, h('b', {}, s.since ? 'No visits in this period' : 'Counting has just started'), h('p', { class: 'small' }, 'A badge on your site and a complete listing both help.')), h('div', { class: 'acts' }, h('a', { class: 'btn primary', href: '#badge' }, 'Get your badge'))),
       visitsCard(s), h('div', { class: 'duo' }, sourcesCard(s, pageName), placesCard(s)),
       h('div', { class: 'card gap' }, h('h2', {}, 'Impressions per week'), bars(s.weeks, 'impressions', 'Impressions'), h('p', { class: 'hint gap' }, `Views of the ${s.pages} pages you appear on, such as category lists, guides and comparisons.`, s.places.length ? [' Most seen on: ', s.places.slice(0, 3).map((p, i) => [i ? ', ' : '', h('a', { href: SITE + p.path, target: '_blank', rel: 'noopener' }, pageName(p.path))]), '.'] : '')),
-      h('div', { class: 'card' }, h('h2', {}, 'Listing views per week'), bars(s.weeks, 'views', 'Views')), h('div', { class: 'card' }, h('h2', {}, 'Clicks to your website per week'), bars(s.weeks, 'clicks', 'Clicks')),
+      h('div', { class: 'card' }, h('h2', {}, 'Listing views per week'), bars(s.weeks, 'views', 'Views')), h('div', { class: 'card' }, h('h2', {}, 'Clicks to your website per week'), bars(s.weeks, 'clicks', 'Clicks'), s.out?.total > 0 && h('p', { class: 'hint gap' }, `Plus ${plural(s.out.total, 'click')} straight from our guides and comparisons, not counted above: `, s.out.pages.map((p, i) => [i ? ', ' : '', h('a', { href: SITE + p.path, target: '_blank', rel: 'noopener' }, pageName(p.path)), ` (${p.n})`]), '.')),
       alsoCard(s, pageName),
       h('p', { class: 'hint gap' }, `A view counts once someone spends a few seconds on a page, once per person per day. Automated visits are left out of every number except the split at the top. We use no cookies and keep only daily totals. Each bar is seven days.${s.since ? ` Counting began ${when(s.since)}.` : ''}`)].filter(Boolean));
   };
@@ -240,9 +254,9 @@ async function badgePage() {
 }
 
 function account(all) {
-  const name = h('input', { type: 'text', maxLength: 80, autocomplete: 'name' }), role = h('input', { type: 'text', maxLength: 80, autocomplete: 'organization-title' }), pref = h('select', {}, h('option', { value: 'each' }, 'Each time'), h('option', { value: 'daily' }, 'Once a day'), h('option', { value: 'off' }, 'Never'));
-  name.value = me.user.name; role.value = me.user.role; pref.value = me.user.notify;
-  render(h('h1', {}, 'Account'), h('div', { class: 'card gap' }, h('p', {}, 'Signed in as ', h('b', {}, me.user.email)), h('div', { class: 'gap' }), h('label', { class: 'f' }, h('span', { class: 'l' }, 'Your name'), name), h('label', { class: 'f' }, h('span', { class: 'l' }, 'Job title'), role, h('span', { class: 'hint' }, 'Helps us review. Colleagues on the same listing can see it. Never published.')), me.user.isAdmin && h('label', { class: 'f' }, h('span', { class: 'l' }, 'Review emails'), pref), button('Save', 'primary', async () => { await api('PATCH', '/me', { name: name.value, role: role.value, notify: pref.value }); toast('Saved'); })),
+  const news = h('input', { type: 'checkbox' }), name = h('input', { type: 'text', maxLength: 80, autocomplete: 'name' }), role = h('input', { type: 'text', maxLength: 80, autocomplete: 'organization-title' }), pref = h('select', {}, h('option', { value: 'each' }, 'Each time'), h('option', { value: 'daily' }, 'Once a day'), h('option', { value: 'off' }, 'Never'));
+  name.value = me.user.name; role.value = me.user.role; pref.value = me.user.notify; news.checked = me.user.marketing;
+  render(h('h1', {}, 'Account'), h('div', { class: 'card gap' }, h('p', {}, 'Signed in as ', h('b', {}, me.user.email)), h('div', { class: 'gap' }), h('label', { class: 'f' }, h('span', { class: 'l' }, 'Your name'), name), h('label', { class: 'f' }, h('span', { class: 'l' }, 'Job title'), role, h('span', { class: 'hint' }, 'Helps us review. Colleagues on the same listing can see it. Never published.')), me.user.isAdmin && h('label', { class: 'f' }, h('span', { class: 'l' }, 'Review emails'), pref), h('label', { class: 'tick' }, news, h('span', {}, me.terms.marketing)), button('Save', 'primary', async () => { await api('PATCH', '/me', { name: name.value, role: role.value, notify: pref.value, marketing: news.checked }); me.user.marketing = news.checked; toast('Saved'); })),
     me.requests.length > 0 && [h('h2', {}, 'What you have sent'), h('div', { class: 'card' }, me.requests.map(r => h('div', { class: 'row gap' }, h('a', { class: 'grow', href: '#r/' + r.id }, `${r.kind === 'new' ? 'New listing' : 'Edit'}: ${r.title}`), h('span', { class: 'small muted' }, ago(r.updated_at)), chip(r.status))))],
     h('h2', {}, 'Your information'), h('div', { class: 'card' }, h('div', { class: 'acts' }, h('a', { class: 'btn', href: '/api/me/export' }, 'Download my information'), button('Sign out everywhere', '', async () => { await api('POST', '/auth/sign-out-everywhere', {}); location.assign('/'); }), button('Delete my account', 'danger', async () => {
       const d = dialog(h('h2', {}, 'Delete your account?'), h('p', {}, 'Your details, drafts, messages and access are removed now and cannot be restored. Published listings stay, without your name.'), h('div', { class: 'acts gap' }, button('Delete my account', 'danger', async () => { await api('DELETE', '/me'); location.assign('/'); }), h('button', { type: 'button', class: 'btn', onclick: () => d.close() }, 'Keep it')));
