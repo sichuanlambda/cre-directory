@@ -25,7 +25,22 @@
   }, 1000);
   function view() { if (counted) return; counted = true; clearInterval(timer); send(slug ? 'v' : 'p'); }
   ['scroll', 'pointerdown', 'pointermove', 'keydown', 'touchstart'].forEach(function (n) { addEventListener(n, function () { acted = true; }, { passive: true, once: true }); });
-  if (!slug) return;
+  // Links into the vendor portal carry the page they were clicked on, so we can see what brings sign-ups.
+  function mark(e) {
+    var a = e.target && e.target.closest && e.target.closest('a[href]');
+    if (a && to === a.origin + '/t' && !/[?&]from=/.test(a.search)) a.search += (a.search ? '&' : '?') + 'from=' + encodeURIComponent(page);
+  }
+  addEventListener('click', mark, true); addEventListener('auxclick', mark, true);
+  // On guides, comparisons and alternatives: a click on a tool's own link, with the page it came from.
+  if (!slug) {
+    var out = function (e) {
+      var a = e.target && e.target.closest && e.target.closest('a[data-vendor]');
+      if (!a || (e.type === 'auxclick' && e.button !== 1)) return;
+      view(); slug = a.dataset.vendor; send('o'); slug = '';
+    };
+    addEventListener('click', out, true); addEventListener('auxclick', out, true);
+    return;
+  }
   function click(e) {
     var a = e.target && e.target.closest && e.target.closest('a[href]');
     if (!a || !a.hostname || hosts.indexOf(a.hostname.replace(/^www\./, '')) < 0) return;

@@ -145,6 +145,16 @@ function pricingLabel(product) {
 }
 
 const productPath = slug => `/products/${slug}/`;
+// Pricing and vendor links for pages that recommend a tool (guides, comparisons, alternatives). The same
+// two links for every tool, so placement never says anything about a pick. js/listing-stats.js counts the
+// click through data-vendor.
+function vendorLinks(p) {
+  if (!p || p.status === 'defunct' || !p.url) return '';
+  const T = esc(p.title);
+  return `<span class="vlinks"><a href="${productPath(p.slug)}#sec-pricing" aria-label="${T} pricing">Pricing</a><a href="${esc(externalUrl(p.affiliate_url || p.url))}" target="_blank" rel="${p.affiliate_url ? 'sponsored noopener' : 'noopener'}" data-vendor="${p.slug}" aria-label="Visit the ${T} site">Visit site ↗</a></span>`;
+}
+// Not content: adding or restyling these links never makes a page look freshly updated.
+const stripVendorLinks = s => s.replace(/<div class="pick-actions">(<a [^>]*>Full Profile →<\/a>)<span class="vlinks">[\s\S]*?<\/span><\/div>/g, '$1').replace(/<span class="vlinks">[\s\S]*?<\/span>/g, '');
 const badSlug = s => !/^[A-Za-z0-9][A-Za-z0-9_-]*$/.test(s);
 const alternativesPath = slug => `/alternatives/${slug}/`;
 const comparePath = (a, b) => `/compare/${a}-vs-${b}/`;
@@ -167,7 +177,7 @@ const stripPresentation = s => s.replace(/<style[\s\S]*?<\/style>/g, '').replace
 function contentHash(html) {
   const s = html.indexOf('</nav>'), e = html.lastIndexOf('<footer');
   const body = s !== -1 && e !== -1 && e > s ? html.slice(s, e) : html;
-  return crypto.createHash('sha1').update(maskEdition(stripPresentation(body))).digest('hex').slice(0, 16);
+  return crypto.createHash('sha1').update(maskEdition(stripPresentation(stripVendorLinks(body)))).digest('hex').slice(0, 16);
 }
 // Relabeling the edition year is not a content change, so it is hashed as the year the stored hashes
 // were first computed with. Only the label forms "(2027)", "in 2027?" and "in 2027:" count.
@@ -1255,7 +1265,7 @@ function renderAlternativesPage(slug, alt) {
           <div style="display:flex;align-items:center;gap:12px;margin-bottom:8px;">
             <span style="font-weight:700;opacity:.5;">${i + 1}.</span>
             <div class="product-logo" style="width:40px;height:40px">${logoHTML(x.product, 40)}</div>
-            <h3 style="margin:0;"><a href="${productPath(x.slug)}">${esc(x.product.title)}</a></h3>
+            <h3 style="margin:0;"><a href="${productPath(x.slug)}">${esc(x.product.title)}</a></h3>${vendorLinks(x.product)}
           </div>
           <p style="margin:0 0 8px;">${esc(x.product.short_description || x.product.headline || '')}</p>
           <p style="margin:0;"><strong>Why pick it over ${esc(product.title)}:</strong> ${esc(x.reason)}</p>
@@ -1346,7 +1356,7 @@ function renderComparisonPage(cmp) {
     const same = String(va || '').toLowerCase() === String(vb || '').toLowerCase();
     return `<tr${same ? ' data-same="1"' : ''}><th scope="row">${esc(label)}</th><td>${f(va)}</td><td>${f(vb)}</td></tr>`;
   };
-  const cmpHead = p => `<th scope="col"><a class="cmp-product" href="${productPath(p.slug)}"><span class="product-logo">${logoHTML(p)}</span><span>${esc(p.title)}</span></a></th>`;
+  const cmpHead = p => `<th scope="col"><a class="cmp-product" href="${productPath(p.slug)}"><span class="product-logo">${logoHTML(p)}</span><span>${esc(p.title)}</span></a>${vendorLinks(p)}</th>`;
   const pm = p => (p.pricing && typeof p.pricing === 'object' ? p.pricing : {});
   const yesNo = (p, k) => typeof p.pricing === 'object' && p.pricing ? (p.pricing[k] ? 'Yes' : 'No') : '';
   const co = p => (p.company || {});
@@ -2586,6 +2596,12 @@ for (const f of guideFiles()) {
   html = applyHeadImageMeta(html, photoOg(f.replace('.html', '')) || DEFAULT_OG, ph);
   fs.writeFileSync(file, html);
   injectBetween(`guides/${f}`, '<!-- GUIDE-PHOTO:START -->', '<!-- GUIDE-PHOTO:END -->', guidePhotoHTML(ph));
+}
+// Pricing and vendor links beside every "Full Profile" button.
+for (const f of guideFiles()) {
+  const file = path.join(ROOT, 'guides', f), was = fs.readFileSync(file, 'utf8');
+  const html = stripVendorLinks(was).replace(/<a href="\/products\/([^"/]+)\/"[^>]*>Full Profile →<\/a>/g, (m, slug) => { const v = vendorLinks(PRODUCTS.find(p => p.slug === slug)); return v ? `<div class="pick-actions">${m}${v}</div>` : m; });
+  if (html !== was) fs.writeFileSync(file, html);
 }
 for (const f of guideFiles()) injectBetween(`guides/${f}`, '<!-- GUIDE-RELATED:START -->', '<!-- GUIDE-RELATED:END -->', guideRelatedHTML(f.replace('.html', '')));
 
