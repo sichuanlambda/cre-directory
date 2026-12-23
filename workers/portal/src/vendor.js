@@ -57,6 +57,7 @@ export async function updateMe(env, user, body) {
   return json({ ok: true });
 }
 // Removes the person. Approved changes stay (they are public listing facts) but lose the link to them.
+// A reader account with the same email is theirs to delete separately, so only then does the row stay.
 export async function deleteMe(env, user) {
   const q = (s, ...a) => env.DB.prepare(s).bind(...a);
   await env.DB.batch([
@@ -69,7 +70,8 @@ export async function deleteMe(env, user) {
     q('DELETE FROM listing_access WHERE user_id = ?', user.id),
     q('DELETE FROM sessions WHERE user_id = ?', user.id),
     q('DELETE FROM login_challenges WHERE email = ?', user.email),
-    q('DELETE FROM users WHERE id = ?', user.id),
+    q("UPDATE users SET name = '', role = '', notify = 'each' WHERE id = ?", user.id),
+    q('DELETE FROM users WHERE id = ? AND NOT EXISTS (SELECT 1 FROM reader_prefs p WHERE p.user_id = users.id)', user.id),
   ]);
   return json({ ok: true });
 }

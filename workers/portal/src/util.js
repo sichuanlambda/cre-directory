@@ -23,6 +23,19 @@ export const json = (data, status = 200, headers = {}) => new Response(JSON.stri
   status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', ...headers },
 });
 
+export function failure(e, path) {
+  if (e instanceof HttpError) return json({ error: e.message, ...e.extra }, e.status);
+  console.log('error', path, e && e.stack);
+  return json({ error: 'Something went wrong on our side. Please try again.' }, 500);
+}
+export async function readJson(request, max = 120000) {
+  if (!/^application\/json\b/.test(request.headers.get('Content-Type') || '')) throw new HttpError(415, 'Send JSON.');
+  const t = await request.text();
+  if (t.length > max) throw new HttpError(413, 'That is too large.');
+  try { const v = JSON.parse(t || '{}'); if (v && typeof v === 'object' && !Array.isArray(v)) return v; } catch { /* below */ }
+  throw new HttpError(400, 'Send JSON.');
+}
+
 // Counts first, so parallel requests cannot slip under the limit together.
 export async function limit(env, key, max, windowMs) {
   const t = now();

@@ -7,7 +7,11 @@ const COOKIE = '__Host-cre_session';
 const VENDOR_SESSION = 14 * DAY, ADMIN_SESSION = 12 * HOUR;
 const ip = r => r.headers.get('CF-Connecting-IP') || 'local';
 
-export async function requestCode(env, request, body) {
+// One code flow for vendors and readers, with shared limits. The kind is part of the stored key, so a code
+// asked for on the public site cannot open a portal session, and a portal code cannot open a reader one.
+const challengeKey = (env, kind, challenge) => hmac(env, `${kind === 'reader' ? 'rch' : 'ch'}:${challenge}`);
+
+export async function requestCode(env, request, body, kind = 'vendor') {
   const email = String(body.email || '').trim().toLowerCase();
   if (!isEmail(email)) throw new HttpError(400, 'Enter a valid email address.');
   await limit(env, `code-ip:${(await hmac(env, 'ip:' + ip(request))).slice(0, 24)}`, 10, HOUR);
@@ -18,21 +22,23 @@ export async function requestCode(env, request, body) {
   await env.DB.batch([
     env.DB.prepare('DELETE FROM login_challenges WHERE expires_at < ?').bind(now() - DAY),
     env.DB.prepare('DELETE FROM sessions WHERE expires_at < ?').bind(now()),
+    env.DB.prepare('DELETE FROM reader_sessions WHERE expires_at < ?').bind(now()),
     env.DB.prepare('DELETE FROM rate_limits WHERE window_start < ?').bind(now() - 2 * DAY),
     env.DB.prepare('INSERT INTO login_challenges (id, email, code_hash, created_at, expires_at) VALUES (?,?,?,?,?)')
-      .bind(await hmac(env, 'ch:' + challenge), email, await hmac(env, `code:${challenge}:${code}`), now(), now() + 10 * MIN),
+      .bind(await challengeKey(env, kind, challenge), email, await hmac(env, `code:${challenge}:${code}`), now(), now() + 10 * MIN),
   ]);
   await send(env, isLocal(env, request), email, `${code} is your CRE Software Directory code`,
-    `Your sign-in code is ${code}\n\nIt works for 10 minutes. If you did not ask for it, you can ignore this email.\n\nCRE Software Directory\n${env.SITE}`);
+    `Your sign-in code is ${code}\n\nIt works for 10 minutes${kind === 'reader' ? `, and only for your saved workspace on ${new URL(env.SITE).host}` : ''}. If you did not ask for it, you can ignore this email.\n\nCRE Software Directory\n${env.SITE}`);
   return json({ ok: true, challenge });
 }
 
-export async function verifyCode(env, request, body) {
+// Spends the code and returns the person it belongs to. Starting a session is up to the caller.
+export async function redeemCode(env, request, body, kind) {
   const challenge = String(body.challenge || ''), code = String(body.code || '').replace(/\D/g, '');
   if (!/^[0-9a-f]{64}$/.test(challenge) || code.length !== 6) throw new HttpError(400, 'Enter the 6-digit code from your email.');
   await limit(env, `verify-ip:${(await hmac(env, 'ip:' + ip(request))).slice(0, 24)}`, 40, HOUR);
   const bad = () => { throw new HttpError(400, 'That code is wrong or has expired. Ask for a new one.'); };
-  const key = await hmac(env, 'ch:' + challenge);
+  const key = await challengeKey(env, kind, challenge);
   // Spend an attempt before comparing, so guesses in parallel still count.
   const ch = await env.DB.prepare('UPDATE login_challenges SET attempts = attempts + 1 WHERE id = ? AND used_at IS NULL AND attempts < 5 AND expires_at > ? RETURNING email, code_hash')
     .bind(key, now()).first();
@@ -43,6 +49,11 @@ export async function verifyCode(env, request, body) {
     .bind(id(), ch.email, now(), now()).run();
   const user = await env.DB.prepare('SELECT * FROM users WHERE email = ?').bind(ch.email).first();
   if (user.status !== 'active') throw new HttpError(403, 'This account is closed.');
+  return user;
+}
+
+export async function verifyCode(env, request, body) {
+  const user = await redeemCode(env, request, body, 'vendor');
   // Invitations from a colleague: the same proof rules apply as for anyone else.
   const { results: invites } = await env.DB.prepare('SELECT * FROM invites WHERE email = ?').bind(user.email).all();
   if (invites.length) {
