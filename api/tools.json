@@ -1,7 +1,7 @@
 {
  "name": "CRE Software Directory",
  "url": "https://cresoftware.tech",
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "about": "Independent directory of commercial real estate software. Listings are researched from vendor documentation and public sources. Prices are as the vendor published them on the last_checked date; confirm with the vendor before buying. paid_placement marks paid Featured positioning, which never changes a listing. Please link the listing_url when you cite a listing.",
  "docs": "https://cresoftware.tech/llms.txt",
  "count": 634,
@@ -7457,7 +7457,7 @@
     "founded": 1994,
     "headquarters": "Fort Worth, TX"
    },
-   "last_checked": "2026-10-04",
+   "last_checked": "2026-12-14",
    "paid_placement": false
   },
   {
@@ -14101,11 +14101,11 @@
     "Files generated in the Procore panel are not saved to Procore automatically"
    ],
    "company": {
-    "name": "Document Crunch",
+    "name": "Document Crunch (Trimble)",
     "founded": 2019,
     "headquarters": "Alpharetta, GA"
    },
-   "last_checked": "2026-12-05",
+   "last_checked": "2026-12-22",
    "paid_placement": false
   },
   {
@@ -20738,7 +20738,7 @@
    "listing_url": "https://cresoftware.tech/products/housecanary/",
    "website": "https://www.housecanary.com",
    "tagline": "Real estate valuation and analytics platform",
-   "description": "HouseCanary is a residential real estate data and analytics company covering 136M+ US properties. Its products include automated valuation models and valuation reports, a custom valuation and comp tool, the CanaryAI generative assistant, a real estate data API, bulk property data, HPI and RPI data, MSA and ZIP level analytics, portfolio monitoring, the Instant Insights search platform for single-family rental investors, the ComeHome customer engagement platform for lenders, and a 50-state brokerage. It uses image recognition to classify rooms and assess condition. Plans are published from $19 a month (Basic) to $199 a month (Teams), with core API access starting on the $79 Pro plan and enterprise contracts above that. HouseCanary filed voluntary Chapter 11 petitions on September 22, 2026, in the US Bankruptcy Court for the District of New Jersey, and states that customers, partners and listings programs continue to be served without interruption.",
+   "description": "HouseCanary is a residential real estate data and analytics company covering 136M+ US properties. Its products include automated valuation models and valuation reports, a custom valuation and comp tool, the CanaryAI generative assistant, a real estate data API, bulk property data, HPI and RPI data, MSA and ZIP level analytics, portfolio monitoring, the Instant Insights search platform for single-family rental investors, the ComeHome customer engagement platform for lenders, and a 50-state brokerage. It uses image recognition to classify rooms and assess condition. Plans are published from $19 a month (Basic) to $199 a month (Teams), with core API access starting on the $79 Pro plan and enterprise contracts above that. HouseCanary filed for Chapter 11 on September 22, 2026, and announced on December 7, 2026 that its reorganization plan had taken effect and it had emerged. It says service continued throughout.",
    "primary_category": "Investment & Valuation",
    "categories": [
     "Investment & Valuation",
@@ -20837,7 +20837,7 @@
     "API, bulk data and portfolio monitoring from one vendor"
    ],
    "cons": [
-    "Filed for Chapter 11 on September 22, 2026; operations continue under court supervision",
+    "Went through Chapter 11 from September 22 to December 7, 2026, so ask about its financial position",
     "Primarily residential and single-family rental, with limited commercial coverage",
     "API usage carries additional usage-based costs on top of the plan",
     "50-state brokerage alongside the data business complicates positioning"
@@ -20845,7 +20845,7 @@
    "company": {
     "name": "HouseCanary"
    },
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-14",
    "paid_placement": false
   },
   {

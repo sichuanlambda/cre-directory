@@ -14539,7 +14539,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-10-04",
+    "last_updated": "2026-12-14",
     "is_verified": false,
     "is_featured": false,
     "domain": "audiense.com",
@@ -14566,7 +14566,7 @@
     "enriched": true,
     "primary_category": "site-selection",
     "status": "active",
-    "status_note": "Buxton acquired Audiense in 2025, and in July 2026 the combined company took the Audiense name. Buxton's tools are now sold as Audiense In-Person.",
+    "status_note": "Buxton acquired Audiense in 2025 and announced in July 2025 that it would take the Audiense name; the single brand and website followed in July 2026. Buxton's tools are now sold as Audiense In-Person.",
     "logo_url_source": "https://logo.clearbit.com/buxtonco.com"
   },
   {
@@ -21395,7 +21395,7 @@
     "url": "https://www.housecanary.com",
     "logo_url": "/img/logos/housecanary.png",
     "headline": "Real estate valuation and analytics platform",
-    "description": "HouseCanary is a residential real estate data and analytics company covering 136M+ US properties. Its products include automated valuation models and valuation reports, a custom valuation and comp tool, the CanaryAI generative assistant, a real estate data API, bulk property data, HPI and RPI data, MSA and ZIP level analytics, portfolio monitoring, the Instant Insights search platform for single-family rental investors, the ComeHome customer engagement platform for lenders, and a 50-state brokerage. It uses image recognition to classify rooms and assess condition. Plans are published from $19 a month (Basic) to $199 a month (Teams), with core API access starting on the $79 Pro plan and enterprise contracts above that. HouseCanary filed voluntary Chapter 11 petitions on September 22, 2026, in the US Bankruptcy Court for the District of New Jersey, and states that customers, partners and listings programs continue to be served without interruption.",
+    "description": "HouseCanary is a residential real estate data and analytics company covering 136M+ US properties. Its products include automated valuation models and valuation reports, a custom valuation and comp tool, the CanaryAI generative assistant, a real estate data API, bulk property data, HPI and RPI data, MSA and ZIP level analytics, portfolio monitoring, the Instant Insights search platform for single-family rental investors, the ComeHome customer engagement platform for lenders, and a 50-state brokerage. It uses image recognition to classify rooms and assess condition. Plans are published from $19 a month (Basic) to $199 a month (Teams), with core API access starting on the $79 Pro plan and enterprise contracts above that. HouseCanary filed for Chapter 11 on September 22, 2026, and announced on December 7, 2026 that its reorganization plan had taken effect and it had emerged. It says service continued throughout.",
     "short_description": "Residential AVMs, property and market data by API and bulk files, valuation reports and CanaryAI, with plans from $19 a month.",
     "target_audience": {
       "roles": [
@@ -21532,7 +21532,7 @@
       "API, bulk data and portfolio monitoring from one vendor"
     ],
     "cons": [
-      "Filed for Chapter 11 on September 22, 2026; operations continue under court supervision",
+      "Went through Chapter 11 from September 22 to December 7, 2026, so ask about its financial position",
       "Primarily residential and single-family rental, with limited commercial coverage",
       "API usage carries additional usage-based costs on top of the plan",
       "50-state brokerage alongside the data business complicates positioning"
@@ -21580,7 +21580,7 @@
         "CRE software"
       ]
     },
-    "last_updated": "2026-11-02",
+    "last_updated": "2026-12-14",
     "is_verified": false,
     "is_featured": false,
     "domain": "housecanary.com",
@@ -77121,7 +77121,7 @@
     ],
     "status": "active",
     "enriched": true,
-    "last_updated": "2026-12-05",
+    "last_updated": "2026-12-22",
     "seo": {},
     "title": "Document Crunch",
     "slug": "document-crunch",
@@ -77227,16 +77227,17 @@
       "Files generated in the Procore panel are not saved to Procore automatically"
     ],
     "company": {
-      "name": "Document Crunch",
+      "name": "Document Crunch (Trimble)",
       "founded": 2019,
       "headquarters": "Alpharetta, GA",
       "employees": "",
-      "funding": "Venture-backed ($21.5M Series B, 2024)"
+      "funding": "Acquired by Trimble (NASDAQ: TRMB) in April 2026 for $246.4M"
     },
     "integrations": [
       "Procore"
     ],
-    "logo_url": "/img/logos/document-crunch.png"
+    "logo_url": "/img/logos/document-crunch.png",
+    "status_note": "Trimble completed its purchase of Document Crunch on April 4, 2026."
   },
   {
     "video_url": null,

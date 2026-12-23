@@ -1,0 +1,1033 @@
+{
+ "kind": "explainer",
+ "short": "CRE Software 2026 in Review",
+ "category": "data-analytics",
+ "photo": "data-analytics",
+ "seo_title": "CRE Software in 2026: Deals, Rebrands and Launches",
+ "seo_description": "A month by month record of 53 events in commercial real estate software in 2026: acquisitions, rebrands, shutdowns, funding and launches, each with a source.",
+ "h1": "CRE Software in 2026: Acquisitions, Rebrands, Shutdowns and Launches",
+ "published": "2026-12-14",
+ "tldr": "We confirmed 53 events in commercial real estate software in 2026, and 27 of them were acquisitions or sales of a controlling stake. The largest were Autodesk buying MaintainX (about $3.6 billion), Nemetschek buying HCSS (reported at $2.4 billion) and Fitch agreeing to buy Trepp (about $1 billion, closing not confirmed).[^1,2,3] Vendors opened their data to assistants such as Claude and ChatGPT through MCP. Few products closed outright: RealData ended software sales on April 30, IBM stopped taking TRIRIGA orders on January 28, and TenantCloud accounts are moving to TurboTenant.[^4,5,6] If you renew software in 2027, check who owns the vendor now and what its contract says about a change of owner.",
+ "intro": [
+  "This is a record of what changed among the companies whose products are listed in this directory during 2026. Each event has a date in 2026 and a source you can open. Most sources are the company's own announcement; where the original was blocked or hard to reach, we cite a full reprint of the release or a party to the deal, and say so in the source list.",
+  "It is not a complete list of every deal in property technology. It covers products in this directory, through December 14, 2026. Deals that were signed but not closed are marked as agreed."
+ ],
+ "before": [
+  {
+   "h2": "The 2026 Timeline, Month by Month",
+   "id": "timeline",
+   "blocks": [
+    {
+     "p": "Dates are the day a deal closed when the company gave one, and otherwise the day it was announced. Yardi is listed by month because its source gives no day. MCP is the Model Context Protocol, an open standard that lets an AI assistant read from or act in another system."
+    },
+    {
+     "h3": "January"
+    },
+    {
+     "table": {
+      "columns": [
+       "Date",
+       "What happened",
+       "Type"
+      ],
+      "rows": [
+       [
+        "Jan 7",
+        "[Shovels](/products/shovels/) acquired ReZone, which tracks city and local government meeting decisions[^7]",
+        "Acquisition"
+       ],
+       [
+        "Jan 13",
+        "The Baldwin Group completed its purchase of [Obie](/products/obie/), landlord insurance[^8]",
+        "Acquisition"
+       ],
+       [
+        "Jan 20",
+        "[Procore](/products/procore/) announced its completed purchase of Datagrid, AI agents that work across construction data[^62]",
+        "Acquisition"
+       ],
+       [
+        "Jan 26",
+        "[Orbital](/products/orbital/), AI for real estate law, raised a $60 million Series B[^9]",
+        "Funding"
+       ],
+       [
+        "Jan 27",
+        "[ATTOM](/products/attom/) launched an MCP server for its property data[^10]",
+        "Launch"
+       ],
+       [
+        "Jan 28",
+        "IBM stopped taking orders for [TRIRIGA](/products/ibm-tririga/)[^5]",
+        "End of sale"
+       ]
+      ]
+     }
+    },
+    {
+     "h3": "February"
+    },
+    {
+     "table": {
+      "columns": [
+       "Date",
+       "What happened",
+       "Type"
+      ],
+      "rows": [
+       [
+        "Feb 4",
+        "[Zumper](/products/zumper/) launched a rental search app inside ChatGPT[^11]",
+        "Launch"
+       ],
+       [
+        "Feb",
+        "[Yardi](/products/yardi/) Virtuoso was added to Claude's connector directory[^12]",
+        "Launch"
+       ]
+      ]
+     }
+    },
+    {
+     "h3": "March"
+    },
+    {
+     "table": {
+      "columns": [
+       "Date",
+       "What happened",
+       "Type"
+      ],
+      "rows": [
+       [
+        "Mar 10",
+        "[Buildout](/products/buildout/) launched its own CRM inside Buildout Suite[^13]",
+        "Launch"
+       ],
+       [
+        "Mar 13",
+        "[PermitFlow](/products/permitflow/) raised a $54 million Series B led by Accel[^14]",
+        "Funding"
+       ],
+       [
+        "Mar 18",
+        "Warburg Pincus took a majority stake in [TheGuarantors](/products/thegaurantors/), lease guarantees[^15]",
+        "Acquisition"
+       ],
+       [
+        "Mar 24",
+        "Autodesk moved [Autodesk Construction Cloud](/products/autodesk-construction-cloud/) under the Autodesk Forma name; the earlier Forma became [Forma Site Design](/products/autodesk-forma/)[^16]",
+        "Rebrand"
+       ]
+      ]
+     }
+    },
+    {
+     "h3": "April"
+    },
+    {
+     "table": {
+      "columns": [
+       "Date",
+       "What happened",
+       "Type"
+      ],
+      "rows": [
+       [
+        "Apr 4",
+        "Trimble completed its purchase of [Document Crunch](/products/document-crunch/), construction contract review, for $246.4 million[^63]",
+        "Acquisition"
+       ],
+       [
+        "Apr 14",
+        "[Juniper Square](/products/juniper-square/) acquired Sightglass, which automates due diligence questionnaires[^17]",
+        "Acquisition"
+       ],
+       [
+        "Apr 27",
+        "Johnson Controls acquired Nantum AI for its [OpenBlue](/products/johnson-controls-openblue/) building platform[^18]",
+        "Acquisition"
+       ],
+       [
+        "Apr 29",
+        "[Arcadia](/products/arcadia/) closed its purchase of ENGIE Impact, utility bill and energy management[^19]",
+        "Acquisition"
+       ],
+       [
+        "Apr 30",
+        "Fitch Group agreed to buy [Trepp](/products/trepp/); about $1 billion in cash; we found no notice that it closed[^3,20,21]",
+        "Acquisition (agreed)"
+       ],
+       [
+        "Apr 30",
+        "[RealData](/products/real-data/) stopped selling its investment analysis software[^4]",
+        "End of sale"
+       ]
+      ]
+     }
+    },
+    {
+     "h3": "May"
+    },
+    {
+     "table": {
+      "columns": [
+       "Date",
+       "What happened",
+       "Type"
+      ],
+      "rows": [
+       [
+        "May 8",
+        "[Acres](/products/acres/) launched Acres Intelligence, an AI agent for land teams[^22]",
+        "Launch"
+       ],
+       [
+        "May 12",
+        "[Fifth Dimension](/products/fifth-dimension/) raised a $26 million Series A led by HV Capital[^23]",
+        "Funding"
+       ],
+       [
+        "May 19",
+        "[Dealpath](/products/dealpath/) released Dealpath AI, including an MCP connection for outside assistants[^24]",
+        "Launch"
+       ]
+      ]
+     }
+    },
+    {
+     "h3": "June"
+    },
+    {
+     "table": {
+      "columns": [
+       "Date",
+       "What happened",
+       "Type"
+      ],
+      "rows": [
+       [
+        "Jun 7",
+        "[Entrata](/products/entrata/) announced a long-term collaboration with OpenAI[^25]",
+        "Other"
+       ],
+       [
+        "Jun 9",
+        "[AppFolio](/products/appfolio/) connected its Realm-X AI to Anthropic's Claude[^26]",
+        "Launch"
+       ],
+       [
+        "Jun 18",
+        "[CertifID](/products/certifid/) announced its purchase of CloseSimple, closing communication[^27]",
+        "Acquisition"
+       ],
+       [
+        "Jun 24",
+        "Wood Mackenzie acquired [LandGate](/products/landgate/), land and grid data[^28]",
+        "Acquisition"
+       ]
+      ]
+     }
+    },
+    {
+     "h3": "July"
+    },
+    {
+     "table": {
+      "columns": [
+       "Date",
+       "What happened",
+       "Type"
+      ],
+      "rows": [
+       [
+        "Jul 1",
+        "Nemetschek completed its purchase of [HCSS](/products/hcss/), heavy construction software, reported at $2.4 billion[^2,29]",
+        "Acquisition"
+       ],
+       [
+        "Jul 7",
+        "[Buxton](/products/buxton/), Elevar and Audiense launched a single brand and website as Audiense[^30]",
+        "Rebrand"
+       ],
+       [
+        "Jul 14",
+        "[RealPage](/products/realpage/) completed its purchase of [Cherre](/products/cherre/), data integration[^31]",
+        "Acquisition"
+       ],
+       [
+        "Jul 16",
+        "Brightly Software completed its move to the name [Siemens Asset Management Software](/products/siemens-asset-management-software/)[^32]",
+        "Rebrand"
+       ],
+       [
+        "Jul 29",
+        "[Henry](/products/henry/) announced a $16.5 million Series A and launched Henry Deal[^33]",
+        "Funding"
+       ]
+      ]
+     }
+    },
+    {
+     "h3": "August"
+    },
+    {
+     "table": {
+      "columns": [
+       "Date",
+       "What happened",
+       "Type"
+      ],
+      "rows": [
+       [
+        "Aug 3",
+        "Autodesk completed its purchase of [MaintainX](/products/maintainx/), maintenance software, announced at about $3.6 billion[^1,34]",
+        "Acquisition"
+       ],
+       [
+        "Aug 3",
+        "MSCI completed its purchase of [First Street](/products/first-street/), climate risk data[^35]",
+        "Acquisition"
+       ],
+       [
+        "Aug 10",
+        "[RealPage](/products/realpage/) introduced the Lumina AI Suite, including model access through MCP[^36]",
+        "Launch"
+       ],
+       [
+        "Aug 18",
+        "[TurboTenant](/products/turbo-tenant/) announced its purchase of [TenantCloud](/products/tenantcloud/)[^37]",
+        "Acquisition"
+       ],
+       [
+        "Aug 19",
+        "[Green Street](/products/green-street/) described the data live on its GreenStreetAI MCP server[^38]",
+        "Launch"
+       ],
+       [
+        "Aug 21",
+        "[CoStar Group](/products/costar/) completed its $800 million cash purchase of [Zonda](/products/zonda/), new home data[^39]",
+        "Acquisition"
+       ]
+      ]
+     }
+    },
+    {
+     "h3": "September"
+    },
+    {
+     "table": {
+      "columns": [
+       "Date",
+       "What happened",
+       "Type"
+      ],
+      "rows": [
+       [
+        "Sep 1",
+        "Figure completed its purchase of [Kiavi](/products/lendinghome/), loans for real estate investors, in a $717 million deal[^40,41]",
+        "Acquisition"
+       ],
+       [
+        "Sep 1",
+        "Newmark bought the development advisory business of [Altus Group](/products/altus-group/)[^42]",
+        "Acquisition"
+       ],
+       [
+        "Sep 9",
+        "[Procore](/products/procore/) reported its purchase of [DroneDeploy](/products/dronedeploy/) complete, announced at about $845 million[^43,44]",
+        "Acquisition"
+       ],
+       [
+        "Sep 15",
+        "[Bilt](/products/bilt/) acquired the [Livly](/products/livly/) technology platform[^45]",
+        "Acquisition"
+       ],
+       [
+        "Sep 18",
+        "Infillion announced its purchase of [Foursquare](/products/foursquare-places/), location data[^46,47]",
+        "Acquisition"
+       ],
+       [
+        "Sep 22",
+        "[Venn](/products/venn/) acquired [Zuma](/products/zuma/), AI leasing, for $50 million[^48]",
+        "Acquisition"
+       ],
+       [
+        "Sep 22",
+        "Environmental Record Search joined [ERIS](/products/eris/), environmental due diligence[^49]",
+        "Acquisition"
+       ],
+       [
+        "Sep 22",
+        "[HouseCanary](/products/housecanary/) filed for Chapter 11[^50]",
+        "Other"
+       ],
+       [
+        "Sep 29",
+        "[EliseAI](/products/eliseai/) announced $350 million at a $4 billion valuation[^51]",
+        "Funding"
+       ]
+      ]
+     }
+    },
+    {
+     "h3": "October"
+    },
+    {
+     "table": {
+      "columns": [
+       "Date",
+       "What happened",
+       "Type"
+      ],
+      "rows": [
+       [
+        "Oct 1",
+        "[CertifID](/products/certifid/) announced its purchase of Closinglock, wire fraud prevention[^27]",
+        "Acquisition"
+       ],
+       [
+        "Oct 16",
+        "Arity, part of Allstate, agreed to buy substantially all the assets of [INRIX](/products/inrix/)[^52]",
+        "Acquisition (agreed)"
+       ],
+       [
+        "Oct 27",
+        "[CoStar Group](/products/costar/) agreed to buy Vexcel, aerial imagery, for about $730 million[^53]",
+        "Acquisition (agreed)"
+       ],
+       [
+        "Oct 31",
+        "[Docusign](/products/docusign/) announced general availability of its MCP server[^54]",
+        "Launch"
+       ]
+      ]
+     }
+    },
+    {
+     "h3": "November"
+    },
+    {
+     "table": {
+      "columns": [
+       "Date",
+       "What happened",
+       "Type"
+      ],
+      "rows": [
+       [
+        "Nov 17",
+        "[OfficeSpace](/products/officespace-software/) opened its AI agent (beta) to Plus clients, with MCP access[^55]",
+        "Launch"
+       ],
+       [
+        "Nov 17",
+        "[Pulley](/products/pulley/), permitting, announced $64 million in new funding[^56]",
+        "Funding"
+       ]
+      ]
+     }
+    },
+    {
+     "h3": "December"
+    },
+    {
+     "table": {
+      "columns": [
+       "Date",
+       "What happened",
+       "Type"
+      ],
+      "rows": [
+       [
+        "Dec 1",
+        "FTV Capital invested $120 million in [Re-Leased](/products/re-leased/), commercial property management[^57]",
+        "Funding"
+       ],
+       [
+        "Dec 7",
+        "[HouseCanary](/products/housecanary/) emerged from Chapter 11 with its plan in effect[^58]",
+        "Other"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h2": "Consolidation: Who Bought What",
+   "id": "consolidation",
+   "blocks": [
+    {
+     "table": {
+      "columns": [
+       "Deal",
+       "Price",
+       "Status on December 14, 2026"
+      ],
+      "rows": [
+       [
+        "Autodesk and [MaintainX](/products/maintainx/)",
+        "About $3.6 billion[^1]",
+        "Completed"
+       ],
+       [
+        "Nemetschek and [HCSS](/products/hcss/)",
+        "$2.4 billion, as reported by ENR[^2]",
+        "Completed"
+       ],
+       [
+        "Fitch Group and [Trepp](/products/trepp/)",
+        "About $1 billion[^3]",
+        "Agreed; closing not confirmed"
+       ],
+       [
+        "Procore and [DroneDeploy](/products/dronedeploy/)",
+        "About $845 million[^44]",
+        "Completed"
+       ],
+       [
+        "CoStar Group and [Zonda](/products/zonda/)",
+        "$800 million[^39]",
+        "Completed"
+       ],
+       [
+        "CoStar Group and Vexcel",
+        "About $730 million[^53]",
+        "Agreed; expected to close in the first quarter of 2027"
+       ],
+       [
+        "Figure and [Kiavi](/products/lendinghome/)",
+        "$717 million[^41]",
+        "Completed"
+       ]
+      ],
+      "note": "The seven deals over $500 million for which we found a price. Prices are as announced, before adjustments."
+     }
+    },
+    {
+     "p": "The buyers fall into three groups."
+    },
+    {
+     "ul": [
+      "**Large software and data companies buying data or adjacent workflow.** RealPage bought Cherre, which connects property data across systems.[^31] Procore bought DroneDeploy for imagery of job sites, and said that data would feed its AI.[^43] It also bought Datagrid in January, and Trimble bought Document Crunch in April.[^62,63] MSCI said it is integrating First Street data into its climate products.[^35] CoStar added Zonda for new home data and agreed to buy Vexcel for aerial imagery, with closing expected in the first quarter of 2027.[^39,53]",
+      "**Vendors buying a direct neighbor.** TurboTenant bought TenantCloud, Venn bought Zuma, Bilt bought the Livly platform, and CertifID bought both CloseSimple and Closinglock within four months.[^27,37,45,48]",
+      "**Buyers from outside real estate software.** The Baldwin Group is an insurance brokerage, Wood Mackenzie sells energy data, Infillion is an advertising platform, and Arity is a subsidiary of Allstate.[^8,28,46,52]"
+     ]
+    },
+    {
+     "p": "**One company went the other way.** [Altus Group](/products/altus-group/), which sells [ARGUS](/products/argus/), sold its Canadian appraisal business to Newmark in March and its development advisory business in September. Altus called the second sale the end of its planned divestitures for the year.[^42,59]"
+    },
+    {
+     "p": "**Still open.** Fitch Group expected to close its purchase of Trepp in the second quarter of 2026, but a Trepp release dated November 11, 2026 still said it was wholly owned by DMGT.[^20,21] We also found no closing notice for INRIX.[^52] Our [ownership page](/who-owns-cre-software/) tracks parents and deals across the directory."
+    }
+   ]
+  },
+  {
+   "h2": "Rebrands: Same Product, New Name",
+   "id": "rebrands",
+   "blocks": [
+    {
+     "table": {
+      "columns": [
+       "Old name",
+       "New name",
+       "What the vendor says"
+      ],
+      "rows": [
+       [
+        "Autodesk Construction Cloud",
+        "Autodesk Forma",
+        "No changes to logins, URLs, APIs or project data. Autodesk Docs is now Forma Data Management.[^16]"
+       ],
+       [
+        "Autodesk Forma (site design)",
+        "Forma Site Design",
+        "Renamed on the same date, March 24, 2026.[^16]"
+       ],
+       [
+        "Brightly Software",
+        "Siemens Asset Management Software",
+        "Transition into the Siemens brand completed in July 2026.[^32]"
+       ],
+       [
+        "Buxton and Elevar",
+        "Audiense",
+        "Location products are sold as Audiense In-Person. The name was first announced in July 2025; the single brand and website followed in July 2026.[^30,60]"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "The Autodesk change is the easiest to trip over. A contract, training guide or integration that says \"Forma\" from before March 24, 2026 means the site design tool, not the construction platform. The rebrand of CoreLogic to [Cotality](/products/corelogic/) is sometimes placed in 2026, but it happened in March 2025.[^61]"
+    }
+   ]
+  },
+  {
+   "h2": "AI Tools: Where the Money Went",
+   "id": "ai",
+   "blocks": [
+    {
+     "p": "Seven funding rounds made the list, and all seven companies describe AI as part of the product. The amounts below are as announced."
+    },
+    {
+     "table": {
+      "columns": [
+       "Company",
+       "Job it does",
+       "Round"
+      ],
+      "rows": [
+       [
+        "[EliseAI](/products/eliseai/)",
+        "Leasing and resident communication for apartments",
+        "$350 million at a $4 billion valuation[^51]"
+       ],
+       [
+        "[Re-Leased](/products/re-leased/)",
+        "Commercial property management",
+        "$120 million from FTV Capital[^57]"
+       ],
+       [
+        "[Pulley](/products/pulley/)",
+        "Permitting and early site decisions",
+        "$64 million in new funding[^56]"
+       ],
+       [
+        "[Orbital](/products/orbital/)",
+        "Real estate legal work",
+        "$60 million Series B[^9]"
+       ],
+       [
+        "[PermitFlow](/products/permitflow/)",
+        "Construction permitting",
+        "$54 million Series B[^14]"
+       ],
+       [
+        "[Fifth Dimension](/products/fifth-dimension/)",
+        "Investment analysis for real assets",
+        "$26 million Series A[^23]"
+       ],
+       [
+        "[Henry](/products/henry/)",
+        "Offering memorandums and deal documents for brokers",
+        "$16.5 million Series A[^33]"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Permitting drew two large rounds in one year. Several acquisitions were also about AI: Zuma, Nantum AI, Sightglass and Datagrid each became a feature inside a larger product.[^17,18,48,62] For tools by job, see our guides to [AI leasing assistants](/guides/ai-leasing-assistants.html), [AI underwriting](/guides/ai-underwriting-software.html) and [construction permit software](/guides/construction-permit-software.html)."
+    }
+   ]
+  },
+  {
+   "h2": "Data and Agent Access: Vendors Opened a Door",
+   "id": "agents",
+   "blocks": [
+    {
+     "p": "The most common launch of the year was a way for an outside AI assistant to reach a vendor's data."
+    },
+    {
+     "ul": [
+      "**Data vendors:** ATTOM launched its MCP server in January, and Green Street described research, market data, forecasts and company data as live on its server in August.[^10,38]",
+      "**Property management:** Yardi Virtuoso joined Claude's connector directory in February, AppFolio announced its Claude connector in June, and RealPage opened its platform to outside models in August, with the first connector live with OpenAI.[^12,26,36]",
+      "**Deal, workplace and document tools:** Dealpath, OfficeSpace and Docusign all announced MCP access between May and November.[^24,54,55]"
+     ]
+    },
+    {
+     "p": "Access is not the same as permission to do anything with the data. License terms, paid add-ons and user permissions still apply. Our [agent-ready data guide](/guides/agent-ready-cre-data.html) compares access and terms, and separate guides cover tools that work with [Claude](/guides/cre-software-that-works-with-claude.html), [ChatGPT](/guides/cre-software-that-works-with-chatgpt.html) and [Microsoft Copilot](/guides/cre-software-that-works-with-microsoft-copilot.html)."
+    }
+   ]
+  },
+  {
+   "h2": "Shutdowns and Products Winding Down",
+   "id": "shutdowns",
+   "blocks": [
+    {
+     "p": "Outright closures with a dated announcement were rare. Three changes need action from customers."
+    },
+    {
+     "ul": [
+      "**[RealData](/products/real-data/).** New software sales ended on April 30, 2026. The company says existing software keeps working and points users to its knowledge base.[^4]",
+      "**[IBM TRIRIGA](/products/ibm-tririga/).** Ordering ended on January 28, 2026, and the support lifecycle ends on September 30, 2027. IBM names Maximo Real Estate and Facilities as the upgrade path and offers sustained support for up to five years after that date.[^5]",
+      "**[TenantCloud](/products/tenantcloud/).** Accounts are moving to TurboTenant and the old account is read only. Property, tenant, payment and document records moved. Screening reports, past applications, maintenance requests and message history did not, so download what you need while the old login still works.[^6]"
+     ]
+    },
+    {
+     "p": "**[HouseCanary](/products/housecanary/) did not shut down.** It filed for Chapter 11 on September 22, 2026 and emerged on December 7. The company says it operated normally throughout and that the plan pays allowed creditor claims in full.[^58]"
+    },
+    {
+     "p": "Some other products went quiet without an announcement. We note dead websites on the product page itself, but leave them out of this list because nobody has published a date."
+    }
+   ]
+  }
+ ],
+ "after": [
+  {
+   "h2": "What This Means for Buyers Planning 2027 Software",
+   "id": "buyers",
+   "blocks": [
+    {
+     "ol": [
+      "**Confirm the legal owner of every vendor you renew.** Look at the name on the invoice and the order form, then compare it with the timeline above. Our [stack checker](/free-tools/software-stack-checker/) does this for a list of tools.",
+      "**Read the assignment clause.** It decides whether your contract moves to a new owner without your consent. The [contract terms comparison](/guides/cre-software-contract-terms.html) shows how vendors word it.",
+      "**Ask for the product plan in writing.** If your vendor was bought in 2026, ask which product survives, for how long, and what happens to your price at renewal.",
+      "**Export your data before a migration, not after.** The TenantCloud move shows that some record types can be left behind.[^6]",
+      "**Put TRIRIGA on the 2027 calendar.** September 30, 2027 is close for a system that runs leases and facilities.[^5] Compare options in [workplace and space management](/categories/workplace-space-management/).",
+      "**Ask three questions about AI access.** Which plan includes the connector, does it follow your user permissions, and can it write as well as read?",
+      "**Update names in your own documents.** Autodesk, Siemens and Audiense customers may have contracts, security reviews and integrations filed under the old name."
+     ]
+    },
+    {
+     "p": "For the year ahead, see [What Changes for CRE in 2027](/guides/what-changes-for-cre-in-2027.html), [CRE technology trends for 2027](/guides/cre-technology-trends-2027.html) and [how to switch property management software](/guides/switch-property-management-software.html)."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What were the biggest CRE software acquisitions of 2026?",
+   "a": "By price: Autodesk buying MaintainX for about $3.6 billion, Nemetschek buying HCSS in a deal reported at $2.4 billion, Procore buying DroneDeploy for about $845 million, CoStar Group buying Zonda for $800 million, and Figure buying Kiavi for $717 million. Two more were signed but not confirmed as closed: Fitch Group for Trepp at about $1 billion and CoStar for Vexcel at about $730 million. Many other deals, including RealPage buying Cherre, came without a price in the announcement."
+  },
+  {
+   "q": "Which CRE software was discontinued in 2026?",
+   "a": "RealData stopped selling its investment analysis software on April 30, 2026, though existing copies keep working. IBM stopped taking TRIRIGA orders on January 28, 2026 and ends its support lifecycle on September 30, 2027. TenantCloud accounts are being moved to TurboTenant after an acquisition announced on August 18, 2026."
+  },
+  {
+   "q": "Did CoreLogic become Cotality in 2026?",
+   "a": "No. CoreLogic announced the Cotality name in March 2025. The main 2026 rebrands we confirmed were Autodesk Construction Cloud becoming Autodesk Forma, Brightly Software becoming Siemens Asset Management Software, and Buxton and Elevar moving to a single Audiense brand."
+  },
+  {
+   "q": "Is HouseCanary still in business?",
+   "a": "Yes. HouseCanary filed for Chapter 11 on September 22, 2026 and announced on December 7, 2026 that its plan had taken effect and it had emerged. The company says service to customers continued throughout."
+  },
+  {
+   "q": "Has Fitch completed its purchase of Trepp?",
+   "a": "We could not confirm it. Fitch Group announced the agreement on April 30, 2026. A Trepp release dated November 11, 2026 still described Trepp as wholly owned by DMGT."
+  },
+  {
+   "q": "What should I do if my software vendor was acquired?",
+   "a": "Check the assignment clause in your contract, ask the new owner in writing which product continues and at what price, and export your data before any migration starts. Terms in a signed order form generally continue until renewal, but read your own agreement."
+  }
+ ],
+ "method": "We started from this directory's own product records and ownership data, listed every change dated in 2026, and then opened a source for each one in December 2026. An event stayed on the list only if a company announcement, a press release, a vendor support page or a party to the deal confirmed it. The HCSS price comes from trade press, not the companies. We left out events we could not confirm that way, products whose websites went dark without a notice, and changes dated before 2026. Funding amounts, valuations and product claims are the companies' own. Of the 53 events, 24 are completed or announced purchases, 3 are agreements we could not confirm as closed, 7 are funding rounds, 11 are launches, 3 are rebrands, 2 are ends of sale and 3 are other changes.",
+ "sources": [
+  {
+   "title": "Autodesk to acquire MaintainX",
+   "url": "https://adsknews.autodesk.com/en/news/autodesk-to-acquire-maintainx-advancing-unified-platform-in-operations/",
+   "detail": "Autodesk, May 28, 2026"
+  },
+  {
+   "title": "Nemetschek to Buy HCSS for $2.4B",
+   "url": "https://www.enr.com/articles/62828-nemetschek-to-buy-hcss-for-24b-expanding-reach-into-heavy-civil-contractor-software",
+   "detail": "Engineering News-Record, April 15, 2026; price is the publication's figure"
+  },
+  {
+   "title": "Disposal of Trepp",
+   "url": "https://webdisclosure.com/press-release/daily-mail-and-general-trust-plc-etr-daily-mail-and-general-trust-plc-disposal-of-trepp-Jxcrbky2HeQ",
+   "detail": "Daily Mail and General Trust regulatory announcement, April 30, 2026"
+  },
+  {
+   "title": "Software End of Life",
+   "url": "https://www.realdata.com/software-end-of-life/",
+   "detail": "RealData, read December 2026"
+  },
+  {
+   "title": "Maximo Real Estate and Facilities (The Evolution of TRIRIGA)",
+   "url": "https://www.ibm.com/support/pages/node/7246856",
+   "detail": "IBM Support, read December 2026"
+  },
+  {
+   "title": "TenantCloud to TurboTenant Transition FAQ",
+   "url": "https://support.turbotenant.com/en/articles/16101310-tenantcloud-turbotenant-transition-frequently-asked-questions",
+   "detail": "TurboTenant help center, read December 2026"
+  },
+  {
+   "title": "Shovels Acquires ReZone",
+   "url": "https://www.shovels.ai/blog/shovels-acquires-rezone/",
+   "detail": "Shovels, January 7, 2026"
+  },
+  {
+   "title": "The Baldwin Group Completes Acquisition of Obie",
+   "url": "https://baldwin.com/news/the-baldwin-group-completes-acquisition-of-obie-a-leading-investment-property-insurance-platform/",
+   "detail": "The Baldwin Group, January 13, 2026"
+  },
+  {
+   "title": "Orbital raises $60M Series B",
+   "url": "https://www.bpc.com/insights/orbital-raises-60m-series-b-to-automate-real-estate-law-with-ai-amid-rapid-us-expansion",
+   "detail": "Press release on the site of lead investor Brighton Park Capital, January 26, 2026"
+  },
+  {
+   "title": "ATTOM Introduces MCP Server and Databricks Delivery",
+   "url": "https://www.attomdata.com/news/most-recent/attom-introduces-mcp-server-and-databricks-delivery/",
+   "detail": "ATTOM, January 27, 2026"
+  },
+  {
+   "title": "Zumper Launches App in ChatGPT",
+   "url": "https://www.prnewswire.com/news-releases/zumper-launches-app-in-chatgpt-bringing-real-time-rentals-and-market-trends-directly-into-ai-conversations-302679084.html",
+   "detail": "Zumper via PR Newswire, February 4, 2026"
+  },
+  {
+   "title": "Yardi Virtuoso connector",
+   "url": "https://claude.com/marketplace/connectors/yardi-virtuoso",
+   "detail": "Claude connector directory, added February 2026"
+  },
+  {
+   "title": "Buildout launches CRM",
+   "url": "https://www.buildout.com/press/buildout-launches-crm-completing-the-industrys-first-ai-powered-end-to-end-deal-engine-for-cre",
+   "detail": "Buildout, March 10, 2026"
+  },
+  {
+   "title": "PermitFlow Raises $54 Million Series B",
+   "url": "https://www.permitflow.com/blog/permitflow-series-b",
+   "detail": "PermitFlow, March 13, 2026"
+  },
+  {
+   "title": "TheGuarantors Announces Growth Investment from Warburg Pincus",
+   "url": "https://www.theguarantors.com/blog/company-updates/theguarantors-and-warburg-pincus-growth-investment",
+   "detail": "TheGuarantors, March 18, 2026"
+  },
+  {
+   "title": "Get to know the new Autodesk Forma Industry Cloud",
+   "url": "https://aps.autodesk.com/blog/get-know-new-autodesk-forma-industry-cloud",
+   "detail": "Autodesk Platform Services, March 24, 2026"
+  },
+  {
+   "title": "Juniper Square Acquires Sightglass",
+   "url": "https://www.junipersquare.com/news/sightglass",
+   "detail": "Juniper Square, April 14, 2026"
+  },
+  {
+   "title": "Johnson Controls acquires Nantum AI",
+   "url": "https://www.johnsoncontrols.com/media-center/news/press-releases/2026/04/27/johnson-controls-acquires-nantum-ai-to-accelerate-ai-driven-energy-optimization",
+   "detail": "Johnson Controls, April 27, 2026"
+  },
+  {
+   "title": "Arcadia has acquired ENGIE Impact",
+   "url": "https://arcadia.com/acquiring-engie-impact",
+   "detail": "Arcadia, read December 2026"
+  },
+  {
+   "title": "Fitch Group Enters Into Agreement to Acquire Trepp",
+   "url": "https://www.webwire.com/ViewPressRel.asp?aId=354202",
+   "detail": "Fitch Group release via WebWire, May 4, 2026; first issued April 30"
+  },
+  {
+   "title": "Trepp and CRE Direct Release Q3 2026 Quarterly Data Review",
+   "url": "https://www.trepp.com/press-releases/trepp-and-cre-direct-release-q3-2026-quarterly-data-review-as-rising-yields-test-cre-credit-momentum",
+   "detail": "Trepp, November 11, 2026; names its owner"
+  },
+  {
+   "title": "Acres.com Launches Acres Intelligence",
+   "url": "https://www.acres.com/blog/acres.com-launches-acres-intelligence",
+   "detail": "Acres.com, May 8, 2026"
+  },
+  {
+   "title": "Fifth Dimension Raises $26M Series A",
+   "url": "https://www.bisnow.com/biswire/fifth-dimension-2026-05-11-134511",
+   "detail": "Fifth Dimension press release via Biswire, May 12, 2026"
+  },
+  {
+   "title": "Dealpath Announces Dealpath AI",
+   "url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-5-19-dealpath-announces-dealpath-ai-bringing-native-ai-capabilities-to-the-full-investment-lifecycle",
+   "detail": "Dealpath via Business Wire, May 19, 2026"
+  },
+  {
+   "title": "Entrata Collaborates with OpenAI",
+   "url": "https://www.entrata.com/press/entrata-collaborates-with-openai",
+   "detail": "Entrata, June 7, 2026"
+  },
+  {
+   "title": "AppFolio Connects Realm-X to Anthropic's Claude",
+   "url": "https://www.appfolio.com/newsroom/appfolio-connects-realm-x-to-anthropics-claude-2026",
+   "detail": "AppFolio, June 9, 2026"
+  },
+  {
+   "title": "CertifID press page",
+   "url": "https://www.certifid.com/company/press",
+   "detail": "CertifID, entries dated June 18 and October 1, 2026"
+  },
+  {
+   "title": "Wood Mackenzie acquires LandGate",
+   "url": "https://www.landgate.com/news/wood-mackenzie-acquires-landgate",
+   "detail": "LandGate, June 24, 2026"
+  },
+  {
+   "title": "Nemetschek Group Successfully Completes Acquisition of HCSS",
+   "url": "https://www.thomabravo.com/press-releases/nemetschek-group-successfully-completes-acquisition-of-hcss",
+   "detail": "Thoma Bravo, July 1, 2026"
+  },
+  {
+   "title": "Audiense unveils new brand and website",
+   "url": "https://www.audiense.com/resources/news/audiense-unveils-new-brand-and-website/",
+   "detail": "Audiense, July 7, 2026"
+  },
+  {
+   "title": "RealPage Acquires Cherre",
+   "url": "https://www.realpage.com/news/realpage-acquires-cherre/",
+   "detail": "RealPage, July 14, 2026"
+  },
+  {
+   "title": "Siemens, Asset Management Software, Formerly Brightly Software",
+   "url": "https://techintelpro.com/pressreleases/siemens-asset-management-software-formerly-brightly-software-expands-solutions-portfolio-to-deliver-more-connected-insights",
+   "detail": "Siemens press release, reprinted by TechIntelPro, July 16, 2026"
+  },
+  {
+   "title": "Henry AI Raises $16.5M Series A and Launches Henry Deal",
+   "url": "https://www.prnewswire.com/news-releases/henry-ai-raises-16-5m-series-a-and-launches-henry-deal-302837784.html",
+   "detail": "Henry AI via PR Newswire, July 29, 2026"
+  },
+  {
+   "title": "Welcoming MaintainX to Autodesk",
+   "url": "https://adsknews.autodesk.com/en/news/welcoming-maintainx/",
+   "detail": "Autodesk, August 3, 2026"
+  },
+  {
+   "title": "MSCI completes acquisition of First Street",
+   "url": "https://www.msci.com/discover-msci/media-room/msci-completes-acquisition-of-first-street",
+   "detail": "MSCI, August 3, 2026"
+  },
+  {
+   "title": "Realpage Introduces the Lumina AI Suite",
+   "url": "https://www.realpage.com/news/realpage-introduces-lumina-ai-suite/",
+   "detail": "RealPage, August 10, 2026"
+  },
+  {
+   "title": "TurboTenant Acquires TenantCloud",
+   "url": "https://www.llrpartners.com/turbotenant-acquires-tenantcloud-expanding-its-property-management-solution",
+   "detail": "TurboTenant release on the site of its investor LLR Partners, August 18, 2026"
+  },
+  {
+   "title": "GreenStreetAI MCP Server",
+   "url": "https://eu.greenstreet.com/greenstreetai-mcp-server-commercial-real-estate/",
+   "detail": "Green Street, August 19, 2026"
+  },
+  {
+   "title": "CoStar Group Completes Acquisition of Zonda",
+   "url": "https://finviz.com/news/384527/costar-group-completes-acquisition-of-zonda-expanding-into-new-home-data-analytics-and-online-marketplaces",
+   "detail": "CoStar Group release via Business Wire, August 21, 2026"
+  },
+  {
+   "title": "Figure Completes Acquisition of Kiavi",
+   "url": "https://www.kiavi.com/press/figure-completes-acquisition-of-kiavi",
+   "detail": "Kiavi, September 1, 2026"
+  },
+  {
+   "title": "Figure Enters into Agreement to Acquire Kiavi",
+   "url": "https://finviz.com/news/360769/figure-enters-into-agreement-to-acquire-kiavi-bolstering-blockchain-native-marketplace",
+   "detail": "Figure release, June 2026"
+  },
+  {
+   "title": "Newmark Closes Acquisition of Altus Group's Development Advisory Business",
+   "url": "https://finviz.com/news/387647/newmark-closes-acquisition-of-altus-groups-development-advisory-business",
+   "detail": "Newmark release via PR Newswire, September 1, 2026"
+  },
+  {
+   "title": "Procore acquires DroneDeploy",
+   "url": "https://www.procore.com/blog/procore-acquires-dronedeploy-to-bring-visual-intelligence-to-every-jobsite",
+   "detail": "Procore, September 9, 2026"
+  },
+  {
+   "title": "Procore to Acquire DroneDeploy",
+   "url": "https://www.procore.com/press/procore-to-acquire-dronedeploy-creating-next-generation-platform-that-sees-understands-and-acts-on-the-jobsite",
+   "detail": "Procore, July 29, 2026"
+  },
+  {
+   "title": "Bilt Partners with Collective Residential and Acquires Livly",
+   "url": "https://newsroom.biltrewards.com/collectiveresidential-livly",
+   "detail": "Bilt, September 15, 2026"
+  },
+  {
+   "title": "Infillion to Acquire Foursquare",
+   "url": "https://www.newswire.com/newsroom/en/publishing-and-media/infillion-to-acquire-foursquare-closing-the-loop-between-advertising-and-real-world-1223779",
+   "detail": "Infillion via Newswire, September 18, 2026"
+  },
+  {
+   "title": "Foursquare home page",
+   "url": "https://foursquare.com/",
+   "detail": "States that Foursquare has joined Infillion, read December 2026"
+  },
+  {
+   "title": "Venn acquires Zuma for $50 million",
+   "url": "https://venn.city/resources/venn-acquires-zuma-for-50-million",
+   "detail": "Venn, September 22, 2026"
+  },
+  {
+   "title": "ERS is Now Part of ERIS",
+   "url": "https://www.erisinfo.com/updates/ers-joins-eris/",
+   "detail": "ERIS, September 22, 2026"
+  },
+  {
+   "title": "HouseCanary reorganization page",
+   "url": "https://www.housecanary.com/reorganization",
+   "detail": "HouseCanary, read December 2026"
+  },
+  {
+   "title": "Intelligence is getting cheaper. Life should too.",
+   "url": "https://eliseai.com/blog/intelligence-is-getting-cheaper-life-should-too",
+   "detail": "EliseAI, September 29, 2026"
+  },
+  {
+   "title": "Arity to Acquire INRIX",
+   "url": "https://www.webdisclosure.com/press-release/arity-to-acquire-inrix-advancing-a-connected-vision-for-the-future-of-transportation-nn1z2hzLzLI",
+   "detail": "Arity press release, October 16, 2026"
+  },
+  {
+   "title": "CoStar Group to Acquire Vexcel",
+   "url": "https://finviz.com/news/409319/costar-group-to-acquire-vexcel-adding-the-worlds-largest-survey-grade-high-resolution-aerial-imagery-program-to-power-richer-search-and-discovery-across-costar-with-tens-of-billions-of-new-ai-derived-data-fields",
+   "detail": "CoStar Group release via Business Wire, October 27, 2026"
+  },
+  {
+   "title": "Docusign MCP Server: General Availability",
+   "url": "https://www.docusign.com/blog/docusign-mcp-server-general-availability",
+   "detail": "Docusign, October 31, 2026"
+  },
+  {
+   "title": "OfficeSpace extends agentic AI leadership",
+   "url": "https://www.officespacesoftware.com/news/officespace-ai-agent/",
+   "detail": "OfficeSpace, November 17, 2026"
+  },
+  {
+   "title": "Pulley Raises $64M to Accelerate Every Phase of Development",
+   "url": "https://www.withpulley.com/resources/pulley-next-chapter",
+   "detail": "Pulley, November 17, 2026"
+  },
+  {
+   "title": "FTV Capital Invests in Re-Leased",
+   "url": "https://www.orrick.com/en/News/2026/12/FTV-Capital-Invests-in-Re-Leased",
+   "detail": "Orrick, FTV Capital's law firm, December 1, 2026"
+  },
+  {
+   "title": "HouseCanary Completes Reorganization and Emerges From Chapter 11",
+   "url": "https://www.housecanary.com/blog/housecanary-emerges-from-chapter-11",
+   "detail": "HouseCanary, December 7, 2026"
+  },
+  {
+   "title": "Altus Group Announces Sale of its Development Advisory Business",
+   "url": "https://www.altusgroup.com/press-releases/altus-group-announces-sale-of-its-development-advisory-business-to-newmark/",
+   "detail": "Altus Group, August 4, 2026"
+  },
+  {
+   "title": "Buxton, Elevar, and Audiense Unite Under a New Brand",
+   "url": "https://www.financialcontent.com/article/gnwcq-2025-7-18-buxton-elevar-and-audiense-unite-under-a-new-brand-audiense",
+   "detail": "Audiense via GlobeNewswire, July 18, 2025"
+  },
+  {
+   "title": "CoreLogic rebrands to Cotality",
+   "url": "https://www.housingwire.com/articles/corelogic-rebrands-to-cotality-to-reflect-its-evolution/",
+   "detail": "HousingWire, March 2025"
+  },
+  {
+   "title": "Procore Acquires Datagrid to Accelerate AI Strategy and Deliver Enhanced Data Integration for Customers",
+   "url": "https://www.procore.com/press/procore-acquires-datagrid",
+   "detail": "Procore, January 20, 2026"
+  },
+  {
+   "title": "Form 10-Q for the quarter ended July 3, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/864749/000086474926000108/trmb-20260703.htm",
+   "detail": "Trimble, SEC filing, note 3"
+  }
+ ]
+}

@@ -2,7 +2,7 @@
 
 > Every published listing in the CRE Software Directory (634 commercial real estate software tools in 16 categories), with pricing, audience, integrations, pros and cons, followed by the ranked picks from every buyer's guide and alternatives guide, and every head-to-head comparison. Generated from the same data as https://cresoftware.tech.
 
-Updated: 2026-12-21
+Updated: 2026-12-23
 Index for this file: https://cresoftware.tech/llms.txt
 The same listings as JSON: https://cresoftware.tech/api/tools.json
 
@@ -4389,12 +4389,12 @@ Cons: Multifamily only; no office, retail, or industrial coverage; Portfolio pri
 - For: Lenders, Appraisers, Real Estate Investors, Government Agencies
 - Property types: Residential, Commercial
 - Integrations: [object Object], [object Object], [object Object], [object Object]
-- Last checked: 2026-11-02
+- Last checked: 2026-12-14
 
-HouseCanary is a residential real estate data and analytics company covering 136M+ US properties. Its products include automated valuation models and valuation reports, a custom valuation and comp tool, the CanaryAI generative assistant, a real estate data API, bulk property data, HPI and RPI data, MSA and ZIP level analytics, portfolio monitoring, the Instant Insights search platform for single-family rental investors, the ComeHome customer engagement platform for lenders, and a 50-state brokerage. It uses image recognition to classify rooms and assess condition. Plans are published from $19 a month (Basic) to $199 a month (Teams), with core API access starting on the $79 Pro plan and enterprise contracts above that. HouseCanary filed voluntary Chapter 11 petitions on September 22, 2026, in the US Bankruptcy Court for the District of New Jersey, and states that customers, partners and listings programs continue to be served without interruption.
+HouseCanary is a residential real estate data and analytics company covering 136M+ US properties. Its products include automated valuation models and valuation reports, a custom valuation and comp tool, the CanaryAI generative assistant, a real estate data API, bulk property data, HPI and RPI data, MSA and ZIP level analytics, portfolio monitoring, the Instant Insights search platform for single-family rental investors, the ComeHome customer engagement platform for lenders, and a 50-state brokerage. It uses image recognition to classify rooms and assess condition. Plans are published from $19 a month (Basic) to $199 a month (Teams), with core API access starting on the $79 Pro plan and enterprise contracts above that. HouseCanary filed for Chapter 11 on September 22, 2026, and announced on December 7, 2026 that its reorganization plan had taken effect and it had emerged. It says service continued throughout.
 
 Pros: Published plans from $19 a month, with API access from $79; Residential AVMs, valuation reports and data on 136M+ properties; Image recognition for room type and condition; API, bulk data and portfolio monitoring from one vendor
-Cons: Filed for Chapter 11 on September 22, 2026; operations continue under court supervision; Primarily residential and single-family rental, with limited commercial coverage; API usage carries additional usage-based costs on top of the plan; 50-state brokerage alongside the data business complicates positioning
+Cons: Went through Chapter 11 from September 22 to December 7, 2026, so ask about its financial position; Primarily residential and single-family rental, with limited commercial coverage; API usage carries additional usage-based costs on top of the plan; 50-state brokerage alongside the data business complicates positioning
 
 ### IntellCRE
 - Listing: https://cresoftware.tech/products/intellcre/
@@ -6124,7 +6124,7 @@ Cons: Paid module pricing is custom and not published; Strongest footprint is Eu
 - For: General Contractors, Project Managers, Risk Managers, Contract Administrators, Preconstruction Teams
 - Property types: Commercial
 - Integrations: Procore
-- Last checked: 2026-12-05
+- Last checked: 2026-12-22
 
 Document Crunch is an AI platform for reviewing construction contracts and project documents. Its CrunchAI engine reads full contracts, specifications and addenda, connects related documents, such as a spec that conflicts with the contract, and answers with the page and highlighted clause as the source. Project Assist is an agentic layer that answers questions across a project and drafts submittals, notices and RFIs for review. Playbooks capture a company's review standards so pursuit, preconstruction and field teams check the same risks, and a risk status dashboard assigns and tracks open and overdue items. Other tools include auto redlining, version comparison, division checklists and spec inconsistency checks. A Procore integration opens a Document Crunch panel inside Procore tools such as RFIs, submittals, commitments and budgets, though generated files must be saved to Procore by hand. The vendor says it holds a SOC 2 Type II attestation, encrypts data with AES-256 at rest and TLS 1.2 or higher in transit, does not allow third-party model training on customer data, and routes tasks across several large language models. Named customers are mainly general and specialty contractors; owner and developer use is not described on the site. Pricing is not published; the site offers a free trial and demos.
 
@@ -6822,7 +6822,7 @@ Cons: Launched in 2026 with no independent reviews or press yet; Factor weights 
 - Categories: Site Selection, Data & Analytics
 - Pricing: Quote-based
 - Property types: Commercial
-- Last checked: 2026-10-04
+- Last checked: 2026-12-14
 
 Buxton is a customer analytics and location intelligence platform used for site selection, market planning, and location performance optimization. Drawing on household-level consumer intelligence and more than 50 data sources, it scores potential sites, defines trade areas, analyzes foot traffic, and supports whitespace and expansion planning through its web-based SCOUT analytics tool. Since 1994 it has served multi-unit operators in retail, restaurants, healthcare, and hospitality, along with the real estate teams planning their expansion. Buxton is now part of audience-intelligence company Audiense and is offered as Audiense In-Person.
 
@@ -9369,6 +9369,13 @@ https://cresoftware.tech/guides/cre-loan-servicing-software.html
 Eleven tools lenders and servicers use for the 2026 to 2027 maturity wall: origination, servicing, covenant monitoring, surveillance and construction loan administration.
 
 Tools named in the guide: nCino Commercial Real Estate Lending, Moody's Lending Suite for CRE, Backshop, McCracken STRATEGY, Trepp, CRED iQ, Lev, Pereview, Land Gorilla, Built Technologies, Rabbet, Blooma, Clik.ai, Dealpath, Prodeal
+
+### CRE Software in 2026: Acquisitions, Rebrands, Shutdowns and Launches
+https://cresoftware.tech/guides/cre-software-2026-year-in-review.html
+
+A month by month record of 53 events in commercial real estate software in 2026: acquisitions, rebrands, shutdowns, funding and launches, each with a source.
+
+Tools named in the guide: Shovels, Obie, Procore, Orbital, ATTOM, IBM TRIRIGA, Zumper, Yardi, Buildout, PermitFlow, TheGuarantors, Autodesk Construction Cloud, Forma Site Design, Document Crunch, Juniper Square
 
 ### CRE Software Contract Terms Compared: Renewal, Notice, Price and Data
 https://cresoftware.tech/guides/cre-software-contract-terms.html
