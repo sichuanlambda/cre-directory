@@ -905,16 +905,22 @@ function renderProductPage(product) {
         <p class="screenshot-credit">Images from ${esc(shotHost(shots[0].source_url || product.url) || product.title)}${shots[0].captured ? `, captured ${fmtDate(shots[0].captured)}` : ''}.</p>
       </div>` : '';
 
+  // Only listings rechecked in full against the vendor's own pages (rechecked) carry a visible date.
+  // The date shown is last_updated, so later vendor edits through the portal move it forward too.
+  const updatedOn = product.rechecked && product.last_updated ? String(product.last_updated).slice(0, 10) : '';
+
   const softwareLd = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": product.title,
     "url": canonical,
-    "sameAs": siteUrl,
+    // A closed product's old domain can end up with a stranger, so it is never offered as the product's site.
+    ...(isDefunct ? {} : { "sameAs": siteUrl }),
     "description": stripTags(product.short_description || product.headline || ''),
     "applicationCategory": primaryCat || "BusinessApplication",
     "operatingSystem": (product.deployment || []).join(', ') || 'Web'
   };
+  if (updatedOn) softwareLd.dateModified = updatedOn;
   if (shots.length) softwareLd.screenshot = shots.map(s => BASE + s.src);
   if (pricing.starting_price) {
     // First US dollar figure only: "$74/month ($888/year)" is 74, and CAD, A$ or euro prices get no USD offer.
@@ -972,7 +978,8 @@ function renderProductPage(product) {
           ${product.status_note ? `<div class="status-note" style="margin:10px 0;padding:8px 14px;border-radius:6px;background:rgba(243,156,18,.12);border:1px solid rgba(243,156,18,.35);font-size:14px;">ℹ️ ${esc(product.status_note)}</div>` : ''}
           ${isEcosystem ? `<div class="ecosystem-note" style="margin:10px 0;padding:8px 14px;border-radius:6px;background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.35);font-size:14px;">🏛️ Ecosystem listing: ${esc(product.title)} is ${esc(product.entity_type || 'a company in the CRE ecosystem')}, not a software product.</div>` : ''}
           ${ratingHTML}
-          <div class="hero-badges">${badges.join('')} ${cats}</div>
+          <div class="hero-badges">${badges.join('')} ${cats}</div>${updatedOn ? `
+          <p class="hero-updated">Last updated <time datetime="${updatedOn}">${fmtDate(updatedOn)}</time></p>` : ''}
           <div class="hero-actions">
             ${isDefunct
               ? `<a href="#sec-alternatives" class="cta-btn">See Alternatives →</a>`
@@ -2195,7 +2202,7 @@ const clean = v => Array.isArray(v) ? v.filter(x => x != null && x !== '' && !(A
 function toolRecord(p) {
   const pr = p.pricing || {}, ta = p.target_audience || {}, co = p.company || {}, prim = primaryCatOf(p);
   const r = {
-    name: p.title, slug: p.slug, listing_url: BASE + productPath(p.slug), website: p.url || null,
+    name: p.title, slug: p.slug, listing_url: BASE + productPath(p.slug), website: p.status === 'defunct' ? null : p.url || null,
     tagline: p.tagline || p.short_description || '', description: p.description || '',
     primary_category: prim ? prim.name : null, categories: p.categories || [],
     pricing: { model: pr.model || p.pricing_model || null, starting_price: pr.starting_price || null, free_trial: !!pr.free_trial, free_plan: !!pr.free_tier,
