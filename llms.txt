@@ -1,6 +1,6 @@
 # CRE Software Directory
 
-> Independent, editorially maintained directory of 636 commercial real estate (CRE) software tools across 16 categories, with buyer's guides, ranked alternatives guides, and head-to-head comparisons. Listings are researched from vendor documentation and public sources. Featured placements are labeled as paid and never change editorial content. No star ratings or user reviews are published.
+> Independent, editorially maintained directory of 637 commercial real estate (CRE) software tools across 16 categories, with buyer's guides, ranked alternatives guides, and head-to-head comparisons. Listings are researched from vendor documentation and public sources. Featured placements are labeled as paid and never change editorial content. No star ratings or user reviews are published.
 
 Site: https://cresoftware.tech
 Contact: hello@cresoftware.tech
@@ -14,7 +14,7 @@ Last content update: 2026-12-29
 - Every page may be read, quoted and cited by AI assistants and search engines (see https://cresoftware.tech/robots.txt).
 
 ## Categories
-- [Data & Analytics software](https://cresoftware.tech/categories/data-analytics/): 189 tools. Market research, benchmarking, and portfolio analytics platforms that turn raw property data into actionable insights. Track comps, forecast trends, and make smarter investment decisions.
+- [Data & Analytics software](https://cresoftware.tech/categories/data-analytics/): 190 tools. Market research, benchmarking, and portfolio analytics platforms that turn raw property data into actionable insights. Track comps, forecast trends, and make smarter investment decisions.
 - [Property Management software](https://cresoftware.tech/categories/property-management/): 156 tools. End-to-end platforms for managing commercial properties, from lease administration and rent collection to maintenance coordination and tenant communications. Compare tools built for portfolios of every size.
 - [AI & Automation software](https://cresoftware.tech/categories/ai-automation/): 135 tools. AI-powered tools transforming CRE workflows, from automated document extraction and lease abstraction to predictive analytics and intelligent property matching.
 - [CRM & Marketing software](https://cresoftware.tech/categories/crm-marketing/): 126 tools. CRM systems and marketing platforms purpose-built for commercial real estate. Manage broker relationships, automate outreach, track deal pipelines, and nurture tenant and investor leads.
