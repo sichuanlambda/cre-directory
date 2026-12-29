@@ -4,7 +4,7 @@
  "updated": "2026-12-29",
  "about": "Independent directory of commercial real estate software. Listings are researched from vendor documentation and public sources. Prices are as the vendor published them on the last_checked date; confirm with the vendor before buying. paid_placement marks paid Featured positioning, which never changes a listing. Please link the listing_url when you cite a listing.",
  "docs": "https://cresoftware.tech/llms.txt",
- "count": 636,
+ "count": 637,
  "tools": [
   {
    "name": "4Degrees",
@@ -46369,6 +46369,95 @@
     "headquarters": "New York, NY"
    },
    "last_checked": "2026-02-19",
+   "paid_placement": false
+  },
+  {
+   "name": "TimberSentry",
+   "slug": "timbersentry",
+   "listing_url": "https://cresoftware.tech/products/timbersentry/",
+   "website": "https://timbersentry.com/tools",
+   "tagline": "Rural land maps and reports, no account.",
+   "description": "TimberSentry is a set of browser-based map tools for rural land. You draw or import a property boundary and check it against public map layers: USGS aerial and topographic maps, FEMA flood zones, federal wetlands data, USDA soils and slope. It estimates acreage, perimeter and how much of the tract falls in mapped flood or wetland areas. The Property Map Report builds a land sale packet with a one-page brochure, seven maps, a land facts sheet and an editable Word file. Other builders cover hunting land, trails, forestry and timber cruise plots, and converters handle KML, GPX, GeoJSON and shapefiles. There are no accounts or subscriptions. Viewing and basic exports are free, and print-ready files are one-time purchases. It does not include county parcel lines, owner or tax records, or sales comps, and the site says its output is not a survey or an official flood determination.",
+   "primary_category": "Data & Analytics",
+   "categories": [
+    "Data & Analytics"
+   ],
+   "pricing": {
+    "model": "Free tools with one-time exports",
+    "starting_price": "$4.99 one-time",
+    "free_trial": false,
+    "free_plan": true,
+    "billing": [],
+    "plans": [
+     {
+      "name": "Map tools",
+      "price": "$0",
+      "period": ""
+     },
+     {
+      "name": "Map export pack",
+      "price": "$4.99 one-time",
+      "period": ""
+     },
+     {
+      "name": "Hunting, trail or cruise pack",
+      "price": "$9.99 one-time",
+      "period": ""
+     },
+     {
+      "name": "Property Map Report",
+      "price": "$24.95 one-time",
+      "period": ""
+     }
+    ]
+   },
+   "audience": {
+    "roles": [
+     "Land Buyers",
+     "Landowners",
+     "Land Brokers",
+     "Foresters"
+    ],
+    "company_sizes": [
+     "Solo",
+     "Small"
+    ],
+    "property_types": [
+     "Land"
+    ]
+   },
+   "features": [
+    "Flood and Wetland Overlays",
+    "Soil and Slope Report",
+    "Acreage Calculator",
+    "Land Sale Packet",
+    "Print-Ready Maps",
+    "File Converters",
+    "Forestry Map Builder",
+    "Cruise Plot Designer",
+    "Hunting Map Builder"
+   ],
+   "deployment": [
+    "Cloud"
+   ],
+   "integrations": [],
+   "api": null,
+   "pros": [
+    "Flood, wetland, soil and slope checks are free, with no account",
+    "One-time prices, published in full, with no subscription",
+    "Land sale packet with a brochure, maps and an editable Word file for $24.95",
+    "Exports to KML, GPX, GeoJSON and shapefile for use in other mapping tools"
+   ],
+   "cons": [
+    "No county parcel lines, owner or tax records, or sales comps, so you draw or import the boundary yourself",
+    "The site does not name the company or people behind it",
+    "New in 2026, and we found no outside reviews",
+    "Results are estimates for reference, not a survey or an official flood or wetland determination"
+   ],
+   "company": {
+    "name": "TimberSentry"
+   },
+   "last_checked": "2026-12-29",
    "paid_placement": false
   },
   {

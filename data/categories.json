@@ -700,7 +700,7 @@
     "name": "Data & Analytics",
     "slug": "data-analytics",
     "description": "Market research, benchmarking, and portfolio analytics platforms that turn raw property data into actionable insights. Track comps, forecast trends, and make smarter investment decisions.",
-    "product_count": 189,
+    "product_count": 190,
     "products": [
       "alteryx",
       "altus-group",
@@ -890,7 +890,8 @@
       "shovels",
       "vergesense",
       "realai",
-      "housingfeed"
+      "housingfeed",
+      "timbersentry"
     ],
     "seo_title": "Best Data & Analytics Platforms for CRE (2027) | CRE Software Directory",
     "seo_description": "Compare data and analytics platforms for commercial real estate. Find tools for market research, comp analysis, property intelligence, and business analytics.",
