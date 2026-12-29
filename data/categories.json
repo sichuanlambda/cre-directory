@@ -700,7 +700,7 @@
     "name": "Data & Analytics",
     "slug": "data-analytics",
     "description": "Market research, benchmarking, and portfolio analytics platforms that turn raw property data into actionable insights. Track comps, forecast trends, and make smarter investment decisions.",
-    "product_count": 188,
+    "product_count": 189,
     "products": [
       "alteryx",
       "altus-group",
@@ -889,7 +889,8 @@
       "robin",
       "shovels",
       "vergesense",
-      "realai"
+      "realai",
+      "housingfeed"
     ],
     "seo_title": "Best Data & Analytics Platforms for CRE (2027) | CRE Software Directory",
     "seo_description": "Compare data and analytics platforms for commercial real estate. Find tools for market research, comp analysis, property intelligence, and business analytics.",
@@ -938,7 +939,7 @@
     "name": "Broker Tools",
     "slug": "broker-tools",
     "description": "Deal management, commission tracking, and workflow tools designed for commercial brokers and brokerage firms. Streamline listings, proposals, and transaction coordination.",
-    "product_count": 109,
+    "product_count": 110,
     "products": [
       "apto",
       "avison-young",
@@ -1048,7 +1049,8 @@
       "intellisite",
       "propensa",
       "pepperlot",
-      "cognicrew"
+      "cognicrew",
+      "helprange"
     ],
     "seo_title": "Best Broker Tools & Software for CRE (2027) | CRE Software Directory",
     "seo_description": "Compare software tools built for commercial real estate brokers. Find platforms for deal management, comp analysis, prospecting, and commission tracking.",
@@ -1647,7 +1649,7 @@
     "name": "Listing Services",
     "slug": "listing-services",
     "description": "Commercial listing platforms and marketing tools for advertising available spaces. Syndicate listings, generate lead traffic, and connect landlords with prospective tenants.",
-    "product_count": 45,
+    "product_count": 46,
     "products": [
       "brevitas",
       "costar",
@@ -1693,7 +1695,8 @@
       "zoomprospector",
       "apartments-com",
       "storable",
-      "pepperlot"
+      "pepperlot",
+      "housingfeed"
     ],
     "seo_title": "Best Listing Services & Platforms for CRE (2027) | CRE Software Directory",
     "seo_description": "Compare commercial real estate listing platforms and marketing services. Find tools to list, market, and distribute your available properties to qualified tenants and buyers.",
@@ -1816,7 +1819,7 @@
     "name": "Legal & Compliance",
     "slug": "legal-compliance",
     "description": "Lease review, contract management, and regulatory compliance tools for commercial real estate. Automate abstraction, track obligations, and reduce legal risk across your portfolio.",
-    "product_count": 48,
+    "product_count": 49,
     "products": [
       "opencounter",
       "sertifi",
@@ -1865,7 +1868,8 @@
       "upcodes",
       "illumend",
       "leasecake",
-      "allocations"
+      "allocations",
+      "helprange"
     ],
     "seo_title": "Best Legal & Compliance Software for CRE (2027) | CRE Software Directory",
     "seo_description": "Compare legal and compliance tools for commercial real estate. Find software for lease review, regulatory compliance, zoning analysis, and risk management.",

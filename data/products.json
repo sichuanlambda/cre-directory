@@ -90134,5 +90134,345 @@
       "how": ""
     },
     "slug": "rentsera"
+  },
+  {
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-29",
+    "seo": {},
+    "deployment": [
+      "Cloud",
+      "API"
+    ],
+    "title": "HousingFeed",
+    "slug": "housingfeed",
+    "url": "https://housingfeed.com",
+    "domain": "housingfeed.com",
+    "headline": "US rental listings from property managers' own websites, licensed for display in other products.",
+    "tagline": "Rental listings you can license and show.",
+    "short_description": "US rental listings read from property managers' own websites, rechecked weekly and licensed for display, from $99 a month per city.",
+    "description": "HousingFeed collects US rental listings from property managers' and owners' own websites and supplies them to other companies in one format. It sells two products with different rights. The Display Feed comes with a written license to show listings, descriptions and photos in the customer's own site or app, with the manager named and a link back to the source page. It is priced by area, from one city to the whole US, and delivered weekly as CSV or JSON files or through an API, with added, changed and removed records. The Data API is pay-per-row access to the wider database for research and internal tools, without display rights. Listings copied from rental portals are kept out of the Display Feed, and a listing that has not been confirmed for 30 days is dropped. It covers apartments, houses and rooms, not commercial space. HousingFeed started in July 2026 and is run by Iron Holding B.V. in Amsterdam.",
+    "categories": [
+      "Data & Analytics",
+      "Listing Services"
+    ],
+    "primary_category": "data-analytics",
+    "target_audience": {
+      "roles": [
+        "Rental Search Sites",
+        "Proptech Product Teams",
+        "Relocation Companies",
+        "Market Researchers"
+      ],
+      "company_sizes": [
+        "Small",
+        "Mid-Market"
+      ],
+      "property_types": [
+        "Residential",
+        "Multifamily",
+        "Single-Family Rental"
+      ]
+    },
+    "property_types": [
+      "Residential",
+      "Multifamily",
+      "Single-Family Rental"
+    ],
+    "feature_groups": [
+      {
+        "name": "Listing Data",
+        "features": [
+          {
+            "name": "Manager-Direct Sources",
+            "description": "Listings are read from property managers' and owners' own websites, not from rental portals."
+          },
+          {
+            "name": "Weekly Rechecks",
+            "description": "Each source is read again every week, and confirmed removals are delivered so leased units can come down."
+          },
+          {
+            "name": "Record Details",
+            "description": "Rent, address, coordinates, photo links, source link, and first-seen and last-verified dates. Coverage of each field varies by source."
+          }
+        ]
+      },
+      {
+        "name": "Licensing and Delivery",
+        "features": [
+          {
+            "name": "Display License",
+            "description": "Public terms allow showing listings, descriptions and photos, with the manager credited and linked."
+          },
+          {
+            "name": "Files and API",
+            "description": "CSV and JSON files plus an API, with added, changed and removed records."
+          },
+          {
+            "name": "Test Key",
+            "description": "Build with up to 2,000 listings from your area for 14 days before paying."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Subscription by area, or pay per row",
+      "starting_price": "$99/month",
+      "free_trial": true,
+      "free_tier": false,
+      "plans": [
+        {
+          "name": "Display Feed: City",
+          "price": "$99/month",
+          "description": "One city or town, up to 5,000 listings"
+        },
+        {
+          "name": "Display Feed: Metro",
+          "price": "$395/month",
+          "description": "One metro area"
+        },
+        {
+          "name": "Display Feed: State",
+          "price": "$795/month",
+          "description": "One state"
+        },
+        {
+          "name": "Display Feed: National",
+          "price": "$1,495/month",
+          "description": "All 50 states and DC"
+        },
+        {
+          "name": "Data API",
+          "price": "$3 per 1,000 rows",
+          "description": "Internal use only, billed through Apify"
+        },
+        {
+          "name": "Analytics license",
+          "price": "From $2,500/month",
+          "description": "Adds the weekly archive and change log for data teams"
+        }
+      ]
+    },
+    "pricing_model": "Subscription",
+    "is_free": false,
+    "pros": [
+      "Written license to display listings, descriptions and photos, with the full terms published",
+      "Prices published by area, month to month with 30 days' notice",
+      "Test key with up to 2,000 local listings for 14 days before you pay",
+      "Removed listings are delivered weekly, so leased units can come down"
+    ],
+    "cons": [
+      "New: started in July 2026, with a thin track record and few outside reviews",
+      "Residential rentals only, with commercial space filtered out",
+      "The terms do not promise that listings are complete or accurate, and liability is capped",
+      "Updates are weekly by default; a daily refresh costs $150 a month and covers one metro"
+    ],
+    "company": {
+      "name": "HousingFeed (Iron Holding B.V.)",
+      "founded": 2026,
+      "headquarters": "Amsterdam, Netherlands"
+    },
+    "integrations": [
+      "Apify"
+    ],
+    "api": {
+      "access": [
+        "API",
+        "CSV and JSON files"
+      ],
+      "docs_url": "https://housingfeed.com/docs",
+      "how": "Subscribers use the Feed API; a 14-day test key is available before subscribing"
+    },
+    "logo_url": "/img/logos/housingfeed.png",
+    "screenshots": [
+      {
+        "src": "/img/screenshots/housingfeed/1.webp",
+        "caption": "HousingFeed Display Feed page with an example listing",
+        "source_url": "https://housingfeed.com/display-feed",
+        "captured": "2026-12-29"
+      },
+      {
+        "src": "/img/screenshots/housingfeed/2.webp",
+        "caption": "HousingFeed pricing by area",
+        "source_url": "https://housingfeed.com/pricing",
+        "captured": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "video_url": null,
+    "rating": null,
+    "review_count": 0,
+    "is_verified": false,
+    "is_featured": false,
+    "status": "active",
+    "enriched": true,
+    "last_updated": "2026-12-29",
+    "seo": {},
+    "deployment": [
+      "Cloud",
+      "API"
+    ],
+    "title": "HelpRange",
+    "slug": "helprange",
+    "url": "https://www.helprange.com",
+    "domain": "helprange.com",
+    "headline": "Data rooms and tracked document sharing, priced per team or per deal.",
+    "tagline": "Data rooms priced per team or per deal.",
+    "short_description": "Virtual data room for smaller deals, with an NDA before access and page-level reading reports, from $49 a month per team or $299 for one deal.",
+    "description": "HelpRange is a virtual data room and document sharing tool aimed at smaller deals. In a property sale, the seller or broker sets up a room for each asset or portfolio and adds leases, rent rolls, financials and environmental reports. Buyers confirm their email and sign an NDA online before the files open. Documents can be view-only, with each reader's email printed on the page, and the seller sees who opened what, which pages they read and for how long. The Deal plan adds unlimited rooms, a Q&A area and uploads from guests, such as LOIs or proof of funds. Prices are flat per team with unlimited users, and a one-time pass covers a single deal for 90 days. A free plan handles light document sharing. HelpRange has run since 2017, is operated by its founder as a sole proprietorship in Poland, and stores files on Amazon Web Services in Germany.",
+    "categories": [
+      "Broker Tools",
+      "Legal & Compliance"
+    ],
+    "primary_category": "broker-tools",
+    "target_audience": {
+      "roles": [
+        "Commercial Brokers",
+        "Property Owners",
+        "Real Estate Investors",
+        "Real Estate Lawyers"
+      ],
+      "company_sizes": [
+        "Solo",
+        "Small",
+        "Mid-Market"
+      ],
+      "property_types": [
+        "Commercial",
+        "Retail",
+        "Multifamily",
+        "Industrial",
+        "Office",
+        "Land",
+        "Mixed-Use"
+      ]
+    },
+    "property_types": [
+      "Commercial",
+      "Retail",
+      "Multifamily",
+      "Industrial",
+      "Office",
+      "Land",
+      "Mixed-Use"
+    ],
+    "feature_groups": [
+      {
+        "name": "Access Control",
+        "features": [
+          {
+            "name": "NDA Before Access",
+            "description": "Guests confirm their email and sign the NDA online before any file opens, with a PDF record of each signature."
+          },
+          {
+            "name": "View-Only Files and Watermarks",
+            "description": "Turn downloads off and print each reader's email on every page."
+          },
+          {
+            "name": "End Access Anytime",
+            "description": "Close the room to one buyer or to everyone."
+          }
+        ]
+      },
+      {
+        "name": "Buyer Activity",
+        "features": [
+          {
+            "name": "Page-Level Reports",
+            "description": "See who opened each document, which pages they read and for how long."
+          },
+          {
+            "name": "Q&A and Guest Uploads",
+            "description": "Buyers ask questions and upload LOIs or proof of funds in the room. Deal plan and up."
+          },
+          {
+            "name": "Deal Record",
+            "description": "Download the signed NDAs and an access statement for each guest when the deal closes."
+          }
+        ]
+      }
+    ],
+    "pricing": {
+      "model": "Flat subscription per team, or one-time pass",
+      "starting_price": "$49/month",
+      "free_trial": true,
+      "free_tier": true,
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "description": "Basic document sharing, 100 views a month"
+        },
+        {
+          "name": "Pro",
+          "price": "$49/month",
+          "description": "Up to 3 data rooms with NDA, unlimited users"
+        },
+        {
+          "name": "Deal",
+          "price": "$87/month",
+          "description": "Unlimited data rooms, Q&A and guest uploads"
+        },
+        {
+          "name": "Firm",
+          "price": "$174/month",
+          "description": "Adds custom domain, single sign-on and document approvals"
+        },
+        {
+          "name": "Deal Room Pass",
+          "price": "$299 once",
+          "description": "90 days, does not renew"
+        }
+      ]
+    },
+    "pricing_model": "Subscription",
+    "is_free": false,
+    "pros": [
+      "Flat price per team with unlimited users, published in full",
+      "One-time $299 pass for a single sale, with no subscription to cancel",
+      "Online NDA before access on every paid plan",
+      "Reports show which pages each buyer read and for how long"
+    ],
+    "cons": [
+      "General-purpose data room, not built only for real estate",
+      "Run by one person as a sole proprietorship, with few public reviews",
+      "Q&A and guest uploads need the $87 Deal plan or the pass",
+      "Files are stored in Germany, and its pricing and company pages do not mention SOC 2 or ISO 27001"
+    ],
+    "company": {
+      "name": "HelpRange",
+      "founded": 2017,
+      "headquarters": "Nowe Paski, Poland"
+    },
+    "integrations": [
+      "Zapier",
+      "Make",
+      "n8n",
+      "Claude",
+      "ChatGPT"
+    ],
+    "api": {
+      "access": [
+        "API",
+        "MCP server"
+      ],
+      "docs_url": "https://www.helprange.com/developers",
+      "how": "Public REST API documentation, plus an MCP server for Claude and ChatGPT"
+    },
+    "logo_url": "/img/logos/helprange.png",
+    "screenshots": [
+      {
+        "src": "/img/screenshots/helprange/1.webp",
+        "caption": "A sample HelpRange data room as a buyer sees it",
+        "source_url": "https://www.helprange.com",
+        "captured": "2026-12-28"
+      }
+    ]
   }
 ]
